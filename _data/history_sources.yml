@@ -41,6 +41,8 @@ g-vice: { text: "UBOAT recasts the sub sim as a roguelike management game. Vice,
 g-automaton: { text: "UBOAT released. Automaton, 5 August 2024 (in Japanese).", link: "https://automaton-media.com/articles/newsjp/uboat-submarine-simulator-released-20240805-304553/" }
 # History
 wp-u-48: { text: "German submarine U-48. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-48_(1939)" }
+wp-schepke: { text: "Joachim Schepke. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Joachim_Schepke" }
+wp-henke: { text: "Werner Henke. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Werner_Henke" }
 wp-u-47: { text: "German submarine U-47. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-47_(1938)" }
 wp-u-4: { text: "German submarine U-4. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-4_(1935)" }
 wp-u-137: { text: "German submarine U-137. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-137_(1940)" }

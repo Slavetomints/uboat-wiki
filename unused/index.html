@@ -35,6 +35,9 @@ sources: { All: [text, code, data] }
 <p>The {{ "war-correspondent" | ref: "modifiers" }} was once to ask for pictures of the crew. The question is written, but never asked.</p>
 <blockquote>{{ u.photo }}</blockquote>
 
+<h3>Remarks on patrol</h3>
+<p>{{ site.data.talk.data.unused.size }} spoken remarks for the patrol are never used. They are listed under <a href="{{ '/crew/talk/' | relative_url }}#unused-lines">crew talk</a>.</p>
+
 <h2>Skills</h2>
 <p>Three <a href="{{ '/crew/' | relative_url }}">officer skills</a> have a name and a description, but no entry among the skills an officer can learn.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Skill</th><th>Description in the game files</th></tr></thead><tbody>{% for s in u.skills %}<tr><td>{{ s.name }}</td><td>{{ s.text }}</td></tr>{% endfor %}</tbody></table></div>

@@ -1,0 +1,33 @@
+---
+title: Crew talk
+names: [conversations, dialogue, voice lines, quotes, chatter, what the crew says]
+description: "What the crew says in UBOAT when it is not giving reports: at cards, at meals, ashore, on certain missions and when a private message arrives."
+sources: { All: [text, code, data] }
+---
+{% assign t = site.data.talk.data %}<article class="entry"><h1>{{ page.title }}</h1>
+<div class="prose">
+<p><b>Crew talk</b> in <i>UBOAT</i> is what officers and sailors say to each other apart from their reports. The lines are spoken aloud in German or English, and the texts here are the English subtitles.</p>
+<h2>On patrol</h2>
+<p>During a patrol assignment, an officer other than the commanding one makes one remark. It comes at a random moment after the first five minutes at sea, when nothing else is happening. The game picks one of {{ t.trip.size }} lines.</p>
+{% include lines.html list=t.trip %}
+<h2>At the table</h2>
+<p>Someone at the table speaks every 56 to 96 seconds. The subject depends on what that person is doing. Nobody talks while the crew is on alert.</p>
+<h3>Playing cards</h3>
+{% include lines.html list=t.cards %}
+<h3>Eating soup</h3>
+{% include lines.html list=t.soup %}
+<h3>Eating other meals</h3>
+{% include lines.html list=t.meal %}
+<h2>Ashore</h2>
+<p>Two people who stand together in port talk to each other, with a line every 10 to 16 seconds.</p>
+{% include lines.html list=t.land %}
+<h2>On missions</h2>
+<p>Some missions have lines of their own.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Mission</th><th>Lines</th></tr></thead><tbody>{% for m in t.missions %}<tr><td>{{ m.name | ref: "objectives" }}</td><td>{{ m.lines | join: "<br>" }}</td></tr>{% endfor %}<tr><td>Weather station missions</td><td>{{ t.weather | join: "<br>" }}</td></tr></tbody></table></div>
+<h2>Private messages</h2>
+<p>In the random event {{ "personal-message" | ref: "random_events" }} the skipper passes on news from home.</p>
+<div class="scroll"><table class="data"><thead><tr><th>News</th><th>Skipper</th><th>Crew member</th></tr></thead><tbody>{% for m in t.letters %}<tr><td>{{ m.name }}</td><td>{{ m.skipper }}</td><td>{{ m.sailor }}</td></tr>{% endfor %}</tbody></table></div>
+<h2>Unused lines</h2>
+<p>Another {{ t.unused.size }} remarks for the patrol are in the game files, but they are sorted into a group that the game never asks for. Among them are thoughts about the outbreak of the war, about the dead and about <i>Twenty Thousand Leagues Under the Seas</i>.</p>
+{% include lines.html list=t.unused %}
+</div></article>
