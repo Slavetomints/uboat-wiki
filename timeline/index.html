@@ -1,0 +1,9 @@
+---
+title: Timeline
+description: "Everything in UBOAT with a date, month by month: projects, campaign starts, objectives, enemy equipment and new ships."
+---
+<h1>Timeline</h1>
+<p>The research date is when a project stops costing extra. Ships and equipment show the first country to get them.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Date</th><th>What</th><th>Name</th></tr></thead><tbody>
+{% for t in site.data.timeline.data %}{% if t.date >= "1939-07-01" %}{% assign y = t.date | slice: 0, 4 %}{% if y != year %}<tr id="y{{ y }}" class="this"><td colspan="3">{{ y }}</td></tr>{% assign year = y %}{% endif %}<tr><td>{% if t.date != before %}{{ t.date | day }}{% endif %}</td><td>{{ t.what }}</td><td>{{ t.id | ref: t.set }}</td></tr>
+{% assign before = t.date %}{% endif %}{% endfor %}</tbody></table></div>

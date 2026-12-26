@@ -1,0 +1,9 @@
+---
+title: Other ports
+description: "Every other port in UBOAT: who owns it and where it is."
+---
+<h1>Other ports</h1>
+<p>You can't be based in these.</p>
+<div class="scroll"><table class="data sortable"><thead><tr><th>Port</th><th>At the start of the war</th><th>Later</th><th class="n">Latitude</th><th class="n">Longitude</th></tr></thead><tbody>
+{% assign list = site.data.ports.data | sort: "name" %}{% for p in list %}{% capture l %}{{ p.id | ref: "ports" }}{% endcapture %}{% if l contains "/ports/all/" %}<tr id="{{ p.id }}"><td>{{ p.name }}</td><td>{{ p.country }}</td><td>{% for o in p.owners %}{% unless forloop.first %}, {% endunless %}{{ o.country }} from {{ o.date | day }}{% endfor %}</td><td class="n">{{ p.lat | round: 1 }}</td><td class="n">{{ p.lon | round: 1 }}</td></tr>
+{% endif %}{% endfor %}</tbody></table></div>

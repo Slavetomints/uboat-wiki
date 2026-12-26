@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign docs = site.html_pages | concat: site.documents %}{% for p in docs %}{% unless p.sitemap == false %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc>{% if p.changed %}<lastmod>{{ p.changed }}</lastmod>{% endif %}</url>
+{% endunless %}{% endfor %}</urlset>

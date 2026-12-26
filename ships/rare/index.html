@@ -1,0 +1,9 @@
+---
+title: Ships outside normal traffic
+description: "Ship classes in UBOAT's files that convoys and patrols never use, with their stats."
+---
+<h1>Ships outside normal traffic</h1>
+<p>Convoys, lone ships and patrols never pick these classes.</p>
+<div class="scroll"><table class="data sortable"><thead><tr><th>Ship</th><th>Kind</th><th class="n">Speed, knots</th><th class="n">Crew</th><th class="n">Pays</th></tr></thead><tbody>
+{% assign list = site.data.ships.data | sort: "name" %}{% for s in list %}{% unless s.in_traffic %}<tr id="{{ s.id }}"><td>{{ s.name }}</td><td>{{ s.category }}</td><td class="n">{{ s.speed_kn }}</td><td class="n">{{ s.crew | num }}</td><td class="n">{{ s.reward | num }}</td></tr>
+{% endunless %}{% endfor %}</tbody></table></div>
