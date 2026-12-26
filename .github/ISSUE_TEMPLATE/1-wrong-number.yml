@@ -1,0 +1,42 @@
+name: "Wrong number"
+description: "A stat, price or time does not match the game"
+labels: ["wrong number"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: input
+    id: wiki
+    attributes:
+      label: "What does the wiki say?"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: "What do you see in game?"
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: "Your difficulty settings"
+      description: "Balanced, Realistic, or the ones you changed. Many numbers depend on them."
+  - type: input
+    id: boat
+    attributes:
+      label: "U-boat and in-game date"
+      description: "For example: Type VIIC, March 1942."
+  - type: input
+    id: mods
+    attributes:
+      label: "Mods and DLC"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot"
+      description: "Drag pictures into the box."

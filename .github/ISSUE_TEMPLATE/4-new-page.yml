@@ -1,0 +1,18 @@
+name: "New page"
+description: "Something in the game has no page"
+labels: ["new page"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: "What should it be about?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What should it cover?"
+  - type: textarea
+    id: known
+    attributes:
+      label: "What do you already know about it?"

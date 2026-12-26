@@ -1,0 +1,31 @@
+name: "Picture problem"
+description: "A picture is wrong, missing or broken"
+labels: ["picture"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "What is wrong?"
+      options:
+        - "Wrong picture"
+        - "Missing"
+        - "Does not load"
+        - "Bad quality"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Which picture?"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot"
+      description: "A replacement, if you have one."

@@ -1,0 +1,20 @@
+name: "Changed in an update"
+description: "A game update made something here out of date"
+labels: ["game update"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page, if there is one."
+  - type: textarea
+    id: changed
+    attributes:
+      label: "What changed?"
+      description: "How it was before, and how it is now."
+    validations:
+      required: true
+  - type: input
+    id: notes
+    attributes:
+      label: "Link to the patch notes"

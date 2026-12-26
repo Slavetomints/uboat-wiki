@@ -1,0 +1,22 @@
+name: "Missing information"
+description: "A page does not answer your question"
+labels: ["missing info"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "What did you want to know?"
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: "Do you know the answer?"
+      description: "Leave this empty if not."

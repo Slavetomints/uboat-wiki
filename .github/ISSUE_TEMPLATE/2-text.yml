@@ -1,0 +1,21 @@
+name: "Wrong or confusing text"
+description: "A sentence is wrong, out of date or hard to follow"
+labels: ["text"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: textarea
+    id: sentence
+    attributes:
+      label: "Which sentence?"
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: "What should it say?"

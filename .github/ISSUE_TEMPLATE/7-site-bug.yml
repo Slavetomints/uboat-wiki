@@ -1,0 +1,31 @@
+name: "Site bug"
+description: "The website looks wrong or does not work"
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+  - type: input
+    id: browser
+    attributes:
+      label: "Device and browser"
+      description: "For example: Firefox on Windows, or Safari on iPhone."
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot"
+      description: "Drag pictures into the box."

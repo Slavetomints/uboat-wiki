@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug in the game itself
+    url: https://steamcommunity.com/app/494840/discussions/
+    about: This wiki is not run by Deep Water Studio. Report game bugs on the game's Steam discussions.
