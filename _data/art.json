@@ -2046,6 +2046,80 @@
     103,
     103
    ]
+  },
+  "emblems": {
+   "sword": [
+    478,
+    480
+   ],
+   "jolly-roger": [
+    353,
+    480
+   ],
+   "tiger-and-boat": [
+    480,
+    294
+   ],
+   "donkey": [
+    480,
+    319
+   ],
+   "pig": [
+    381,
+    448
+   ],
+   "viking-ship": [
+    420,
+    426
+   ],
+   "victory-clover": [
+    280,
+    480
+   ],
+   "steering-wheel": [
+    396,
+    480
+   ],
+   "city-key": [
+    391,
+    471
+   ],
+   "devils": [
+    480,
+    286
+   ],
+   "fox": [
+    466,
+    476
+   ],
+   "polar-bear": [
+    368,
+    480
+   ],
+   "crocodile": [
+    480,
+    480
+   ],
+   "hearts-and-torpedo": [
+    420,
+    260
+   ],
+   "dwarves": [
+    480,
+    421
+   ],
+   "sawfish": [
+    480,
+    342
+   ],
+   "cat-times-3": [
+    358,
+    480
+   ],
+   "anchor-and-sword": [
+    420,
+    412
+   ]
   }
  }
 }

@@ -1,0 +1,16 @@
+---
+layout: section
+title: Emblems
+names: [badges, conning tower art, painters, plaques, camouflage]
+description: "All emblems for the conning tower in UBOAT, how to unlock each one, where the painters are, and the plaques in the headquarters."
+---
+<p>An emblem is a picture on the conning tower of the boat in <i>UBOAT</i>. It does not change how the boat performs. Emblems are unlocked by campaign starts, by moving to another flotilla and by painters in some ports.</p>
+<h2>All emblems</h2>
+<ul class="cards store badges">{% for e in site.data.emblems.data %}<li><a href="{{ '/emblems/' | append: e.id | append: '/' | relative_url }}"><span class="art">{% include pic.html kind="emblems" id=e.id alt="" %}</span><span class="name">{{ e.name }}</span></a></li>{% endfor %}</ul>
+<h2>How to get them</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Emblem</th><th>Campaign start</th><th>Flotilla based in</th><th>Painter</th><th>Add-on</th></tr></thead><tbody>{% for e in site.data.emblems.data %}<tr><td>{{ e.id | ref: "emblems" }}</td><td>{{ e.campaigns | refs: "campaigns" }}</td><td>{{ e.flotillas | refs: "ports" }}</td><td>{% if e.painter %}{{ e.painter.id | ref: "characters" }}, {{ e.painter.port | ref: "ports" }}{% endif %}</td><td>{% if e.addon %}{{ e.addon | ref: "addons" }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<h2>Painters</h2>
+{% assign f = site.data.emblems.data | first %}<p>Five ports have a painter who sells one emblem for {{ f.cost | num }}. The painter is only there as long as the player does not have the emblem.</p>
+<h2>Plaques</h2>
+<p>The walls of the flotilla headquarters have plaques with the emblems and names of real U-boats. A plaque appears on its date. It is left out if the player has commanded the boat of that name. When the player completes an assignment, a plaque with the player's own boat and current emblem is added to the headquarters of the flotilla.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Boat</th><th>Emblem</th><th>Headquarters</th><th>Shown from</th></tr></thead><tbody>{% for e in site.data.emblems.data %}{% for q in e.plaques %}<tr><td>{{ q.boat }}</td><td>{{ e.id | ref: "emblems" }}</td><td>{{ q.port | ref: "ports" }}</td><td>{% if q.date == "1939-01-01" %}the start{% else %}{{ q.date | day }}{% endif %}</td></tr>{% endfor %}{% endfor %}</tbody></table></div>

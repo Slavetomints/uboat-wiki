@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{% assign c = page.data_id | find_row: "characters" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+{% unless c.hello %}<aside class="sheet" aria-label="Facts"><dl>
+{% if c.boat %}<div><dt>Boat</dt><dd>{% if c.campaign %}{{ c.campaign | ref: "campaigns" }}{% else %}{{ c.boat }}{% endif %}</dd></div>{% endif %}
+{% if c.role %}<div><dt>Role</dt><dd>{{ c.role }}</dd></div>{% endif %}
+{% if c.job %}<div><dt>Job</dt><dd>{{ c.job | ref: "characters" }}</dd></div>{% endif %}
+{% if c.skill %}<div><dt>Class</dt><dd>{{ c.skill | ref: "crew" }}</dd></div>{% endif %}
+{% if c.port %}<div><dt>Port</dt><dd>{{ c.port | ref: "ports" }}</dd></div>{% elsif c.place %}<div><dt>Port</dt><dd>{{ c.place }}</dd></div>{% endif %}
+{% if c.born %}<div><dt>Born</dt><dd>{{ c.born | day }}</dd></div>{% elsif c.kind != "staff" %}<div><dt>Age</dt><dd>Random, 20 to 52</dd></div>{% endif %}
+{% if c.age %}<div><dt>Age at the start</dt><dd>{{ c.age }}</dd></div>{% endif %}
+{% if c.wears.size > 0 %}<div><dt>Wears</dt><dd>{{ c.wears | join: ", " }}</dd></div>{% endif %}</dl></aside>{% endunless %}
+<div class="prose">
+{% case c.kind %}
+{% when "officer" %}<p><b>{{ c.name }}</b> is an officer in <i>UBOAT</i> who serves on {% if c.campaign %}{{ c.campaign | ref: "campaigns" }}{% else %}{{ c.boat }}{% endif %} as {{ c.role | downcase }}. {% if c.campaign %}The officer is on board when a campaign with that boat begins.{% else %}That campaign start belongs to the expansion {{ "type-ix-distant-coasts" | ref: "addons" }}.{% endif %}</p>
+<h2>Skills</h2>
+<p>The officer has the class {{ c.skill | ref: "crew" }} and starts at <a href="{{ '/crew/levels/' | relative_url }}">level 1</a>. The role decides which jobs the officer does without being told, and the player can change it.</p>
+{% assign mates = site.data.characters.data | where: "boat", c.boat %}<h2>Other officers of {{ c.boat }}</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Officer</th><th>Role</th><th>Class</th></tr></thead><tbody>{% for m in mates %}{% unless m.id == c.id %}<tr><td>{{ m.id | ref: "characters" }}</td><td>{{ m.role }}</td><td>{{ m.skill | ref: "crew" }}</td></tr>{% endunless %}{% endfor %}</tbody></table></div>
+{% when "sailor" %}{% assign i = c.story | minus: 1 %}{% assign b = site.data.backgrounds.data[i] %}<p><b>{{ c.name }}</b> is one of the {% assign all = site.data.characters.data | where: "kind", "sailor" %}{{ all.size }} sailors with whom a campaign of <i>UBOAT</i> can begin. All of them are on board at the start, except on {{ "type-iia" | ref: "boats" }} and {{ "type-iid" | ref: "boats" }}, which have room for 14 that the game picks at random.</p>
+<h2>Background</h2>
+<p>The crew screen calls this <a href="{{ '/characters/backgrounds/' | relative_url }}">background</a> "{{ b.name }}". It has no effect on skills.</p>
+<blockquote>{{ b.text | replace: "[Name]", c.name }}</blockquote>
+{% when "passenger" %}<p><b>{{ c.name }}</b> is a character in <i>UBOAT</i> who is taken on board during the campaign objective {{ c.objective | ref: "objectives" }}.</p>
+{% if c.story %}{% assign i = c.story | minus: 1 %}{% assign b = site.data.backgrounds.data[i] %}<h2>Background</h2>
+<blockquote>{{ b.text | replace: "[Name]", c.name }}</blockquote>{% endif %}
+{% when "painter" %}{% assign e = c.emblem | find_row: "emblems" %}<p><b>{{ c.name }}</b> is a painter in <i>UBOAT</i> who can be found in the {{ c.port | ref: "ports" }}.</p>
+<h2>Emblem</h2>
+<p>For {{ e.cost | num }} the painter puts the emblem {{ e.id | ref: "emblems" }} on the conning tower. The boat has to be docked. The emblem stays unlocked after that, and the painter is gone. A player who already has the emblem never meets the painter.</p>
+{% include pic.html kind="emblems" id=e.id alt=e.name %}
+{% when "staff" %}{% assign j = c.job | find_row: "jobs" %}<p><b>{{ c.name }}</b> is {% if c.job == "operations-officer" %}an{% else %}a{% endif %} {% assign jn = j.name | downcase %}{{ j.id | ref: "characters", jn }} in <i>UBOAT</i>{% if c.port %}, stationed in the {{ c.port | ref: "ports" }}{% elsif c.place %}, stationed in the {{ c.place }}, which belongs to the expansion {{ "type-ix-distant-coasts" | ref: "addons" }}{% else %}, who works in these flotilla headquarters: {{ c.ports | refs: "ports" }}{% endif %}.</p>
+<h2>Introduction</h2>
+<p>This is what the character says at the first meeting.</p>
+<blockquote>{{ c.text }}</blockquote>
+{% endcase %}
+{{ content }}
+{% if c.hello %}{% if c.asks.size > 0 %}<h2>What can be asked</h2>
+<ul>{% for a in c.asks %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}
+{% assign who = site.data.characters.data | where: "job", c.id %}<h2>Where</h2>
+{% if who.size > 0 %}<div class="scroll"><table class="data"><thead><tr><th>Port</th><th>Name</th></tr></thead><tbody>{% for w in who %}<tr><td>{% if w.port %}{{ w.port | ref: "ports" }}{% elsif w.ports %}{{ w.ports | refs: "ports" }}{% else %}{{ w.place }}{% endif %}</td><td>{{ w.id | ref: "characters" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+{% unless who.size > 0 and c.id != "driver" %}<p>{% if who.size > 0 %}All ports with a driver: {% endif %}{{ c.ports | refs: "ports" }}.</p>{% endunless %}{% endif %}
+</div></article>

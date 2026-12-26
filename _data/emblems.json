@@ -1,0 +1,491 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "anchor-and-sword",
+   "key": "Badge Anchor and Sword",
+   "name": "Anchor and sword",
+   "addon": null,
+   "painter": {
+    "id": "henri-delacroix",
+    "name": "Henri Delacroix",
+    "port": "port-of-marseille"
+   },
+   "cost": 1000,
+   "campaigns": [
+    "u-138"
+   ],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1939-09-26",
+     "boat": "U-29"
+    },
+    {
+     "port": "port-of-kiel",
+     "date": "1939-11-14",
+     "boat": "U-61"
+    },
+    {
+     "port": "la-rochelle-port",
+     "date": "1942-02-06",
+     "boat": "U-82"
+    },
+    {
+     "port": "bergen-port",
+     "date": "1944-09-18",
+     "boat": "U-285"
+    },
+    {
+     "port": "port-of-narvik",
+     "date": "1944-11-09",
+     "boat": "U-295"
+    }
+   ]
+  },
+  {
+   "id": "cat-times-3",
+   "key": "Badge Cat Times 3",
+   "name": "Cat times 3",
+   "addon": null,
+   "painter": {
+    "id": "alessandro-visconti",
+    "name": "Alessandro Visconti",
+    "port": "port-of-brunsbuttel"
+   },
+   "cost": 1000,
+   "campaigns": [
+    "u-48",
+    "u-564"
+   ],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1939-09-17",
+     "boat": "U-41"
+    },
+    {
+     "port": "port-of-kiel",
+     "date": "1939-09-29",
+     "boat": "U-24"
+    },
+    {
+     "port": "la-rochelle-port",
+     "date": "1939-10-17",
+     "boat": "U-24"
+    },
+    {
+     "port": "port-of-brest",
+     "date": "1941-08-27",
+     "boat": "U-564"
+    }
+   ]
+  },
+  {
+   "id": "city-key",
+   "key": "Badge City Key",
+   "name": "City key",
+   "addon": null,
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [
+    "u-4",
+    "u-764"
+   ],
+   "flotillas": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "plaques": [
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1939-01-01",
+     "boat": "U-31"
+    },
+    {
+     "port": "port-of-brest",
+     "date": "1942-05-24",
+     "boat": "U-582"
+    }
+   ]
+  },
+  {
+   "id": "crocodile",
+   "key": "Badge Crocodile",
+   "name": "Crocodile",
+   "addon": "type-ix-distant-coasts",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": []
+  },
+  {
+   "id": "devils",
+   "key": "Badge Devils",
+   "name": "Devils",
+   "addon": null,
+   "painter": {
+    "id": "dietrich-von-bismarck",
+    "name": "Dietrich von Bismarck",
+    "port": "helgoland-port"
+   },
+   "cost": 1000,
+   "campaigns": [
+    "u-47",
+    "u-552",
+    "u-616"
+   ],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "port-of-kiel",
+     "date": "1939-09-01",
+     "boat": "U-57"
+    },
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1940-01-25",
+     "boat": "U-57"
+    },
+    {
+     "port": "port-of-brest",
+     "date": "1941-05-06",
+     "boat": "U-552"
+    }
+   ]
+  },
+  {
+   "id": "donkey",
+   "key": "Badge Donkey",
+   "name": "Donkey",
+   "addon": null,
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [
+    "u-559"
+   ],
+   "flotillas": [
+    "la-spezia-port",
+    "port-of-marseille",
+    "salamis-naval-base"
+   ],
+   "plaques": [
+    {
+     "port": "la-spezia-port",
+     "date": "1941-12-04",
+     "boat": "U-559"
+    },
+    {
+     "port": "port-of-marseille",
+     "date": "1941-12-04",
+     "boat": "U-559"
+    },
+    {
+     "port": "la-spezia-port",
+     "date": "1942-08-11",
+     "boat": "U-77"
+    },
+    {
+     "port": "port-of-marseille",
+     "date": "1942-08-11",
+     "boat": "U-77"
+    },
+    {
+     "port": "la-spezia-port",
+     "date": "1943-01-17",
+     "boat": "U-617"
+    },
+    {
+     "port": "port-of-marseille",
+     "date": "1943-01-17",
+     "boat": "U-617"
+    }
+   ]
+  },
+  {
+   "id": "fox",
+   "key": "Badge Grinning Fox",
+   "name": "Fox",
+   "addon": "supporter-pack",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1939-12-14",
+     "boat": "U-43"
+    },
+    {
+     "port": "port-of-narvik",
+     "date": "1942-07-15",
+     "boat": "U-255"
+    }
+   ]
+  },
+  {
+   "id": "dwarves",
+   "key": "Badge Hats",
+   "name": "Dwarves",
+   "addon": "free-skins-addon",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "port-of-narvik",
+     "date": "1944-05-23",
+     "boat": "U-995"
+    }
+   ]
+  },
+  {
+   "id": "hearts-and-torpedo",
+   "key": "Badge Hearts and Torpedo",
+   "name": "Hearts and torpedo",
+   "addon": null,
+   "painter": {
+    "id": "lorenzo-moretti",
+    "name": "Lorenzo Moretti",
+    "port": "port-of-tobruk"
+   },
+   "cost": 1000,
+   "campaigns": [
+    "u-137"
+   ],
+   "flotillas": [],
+   "plaques": []
+  },
+  {
+   "id": "jolly-roger",
+   "key": "Badge Jolly Roger",
+   "name": "Jolly Roger",
+   "addon": "supporter-pack",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1939-11-19",
+     "boat": "U-25"
+    },
+    {
+     "port": "la-rochelle-port",
+     "date": "1942-02-01",
+     "boat": "U-753"
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "key": "Badge Pig",
+   "name": "Pig",
+   "addon": null,
+   "painter": {
+    "id": "wilhelm-von-manstein",
+    "name": "Wilhelm von Manstein",
+    "port": "port-of-dunkirk"
+   },
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "la-rochelle-port",
+     "date": "1939-01-01",
+     "boat": "U-10"
+    },
+    {
+     "port": "port-of-kiel",
+     "date": "1939-09-19",
+     "boat": "U-10"
+    },
+    {
+     "port": "wilhelmshaven-port",
+     "date": "1940-02-20",
+     "boat": "U-10"
+    }
+   ]
+  },
+  {
+   "id": "polar-bear",
+   "key": "Badge Polar Bear",
+   "name": "Polar bear",
+   "addon": null,
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [
+    "u-606",
+    "u-1172"
+   ],
+   "flotillas": [
+    "bergen-port",
+    "port-of-narvik"
+   ],
+   "plaques": [
+    {
+     "port": "bergen-port",
+     "date": "1942-07-15",
+     "boat": "U-251"
+    },
+    {
+     "port": "bergen-port",
+     "date": "1942-08-12",
+     "boat": "U-589"
+    },
+    {
+     "port": "bergen-port",
+     "date": "1942-08-14",
+     "boat": "U-591"
+    },
+    {
+     "port": "bergen-port",
+     "date": "1942-09-20",
+     "boat": "U-405"
+    },
+    {
+     "port": "port-of-narvik",
+     "date": "1943-01-15",
+     "boat": "U-354"
+    }
+   ]
+  },
+  {
+   "id": "steering-wheel",
+   "key": "Badge Steering Wheel",
+   "name": "Steering wheel",
+   "addon": "supporter-pack",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "la-rochelle-port",
+     "date": "1942-04-14",
+     "boat": "U-85"
+    }
+   ]
+  },
+  {
+   "id": "sword",
+   "key": "Badge Sword",
+   "name": "Sword",
+   "addon": "type-ix-distant-coasts",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": []
+  },
+  {
+   "id": "sawfish",
+   "key": "Badge Swordfish",
+   "name": "Sawfish",
+   "addon": null,
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [
+    "u-96",
+    "u-995"
+   ],
+   "flotillas": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "plaques": [
+    {
+     "port": "port-of-brest",
+     "date": "1941-01-22",
+     "boat": "U-96"
+    },
+    {
+     "port": "port-of-narvik",
+     "date": "1942-03-19",
+     "boat": "U-377"
+    },
+    {
+     "port": "bergen-port",
+     "date": "1942-07-25",
+     "boat": "U-377"
+    },
+    {
+     "port": "la-spezia-port",
+     "date": "1944-05-21",
+     "boat": "U-230"
+    },
+    {
+     "port": "port-of-marseille",
+     "date": "1944-05-21",
+     "boat": "U-230"
+    }
+   ]
+  },
+  {
+   "id": "tiger-and-boat",
+   "key": "Badge Tiger and Boat",
+   "name": "Tiger and Boat",
+   "addon": "type-ix-distant-coasts",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": []
+  },
+  {
+   "id": "victory-clover",
+   "key": "Badge Victory Clover",
+   "name": "Victory Clover",
+   "addon": "type-ix-distant-coasts",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": []
+  },
+  {
+   "id": "viking-ship",
+   "key": "Badge Viking Ship",
+   "name": "Viking ship",
+   "addon": "supporter-pack",
+   "painter": null,
+   "cost": 1000,
+   "campaigns": [],
+   "flotillas": [],
+   "plaques": [
+    {
+     "port": "la-spezia-port",
+     "date": "1941-02-24",
+     "boat": "U-83"
+    },
+    {
+     "port": "port-of-marseille",
+     "date": "1941-02-24",
+     "boat": "U-83"
+    },
+    {
+     "port": "port-of-brest",
+     "date": "1941-10-31",
+     "boat": "U-83"
+    },
+    {
+     "port": "port-of-narvik",
+     "date": "1942-07-11",
+     "boat": "U-88"
+    },
+    {
+     "port": "la-rochelle-port",
+     "date": "1943-05-06",
+     "boat": "U-630"
+    }
+   ]
+  }
+ ]
+}

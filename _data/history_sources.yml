@@ -368,3 +368,5 @@ wp-metox: { text: "Metox radar detector. Wikipedia, read 26 December 2026.", lin
 wp-ghg: { text: "Gruppenhorchgerät. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Gruppenhorchgerät" }
 wp-snorkel: { text: "Submarine snorkel. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Submarine_snorkel" }
 wp-blackmay: { text: "Black May (1943). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Black_May_(1943)" }
+historynet-suhren: { text: "Teddy Suhren's Last Patrol. HistoryNet, read 26 December 2026.", link: "https://historynet.com/teddy-suhrens-last-patrol/" }
+wp-bremen-arms: { text: "Coat of arms of Bremen. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Coat_of_arms_of_Bremen" }

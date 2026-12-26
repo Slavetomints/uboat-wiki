@@ -15,6 +15,12 @@ layout: default
 <div class="prose">
 <blockquote>{{ c.text | paragraphs }}</blockquote>
 <div class="pair">{% include pic.html kind="campaign-map" id=c.id alt="The starting port on the game's map" %}{% include pic.html kind="campaign-crew" id=c.id alt="The crew" %}</div>
+<h2>Crew</h2>
+<p>These four officers are on board besides the skipper. The boat also starts with <a href="{{ '/characters/' | relative_url }}#sailors">sailors</a> who are the same in every campaign.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Officer</th><th>Role</th><th>Class</th></tr></thead><tbody>{% assign mates = site.data.characters.data | where: "campaign", c.id %}{% for m in mates %}<tr><td>{{ m.id | ref: "characters" }}</td><td>{{ m.role }}</td><td>{{ m.skill | ref: "crew" }}</td></tr>{% endfor %}</tbody></table></div>
+{% for e in site.data.emblems.data %}{% if e.campaigns contains c.id %}<h2>Emblem</h2>
+<p>The boat starts with the emblem {{ e.id | ref: "emblems" }}.</p>
+{% include pic.html kind="emblems" id=e.id alt=e.name %}{% endif %}{% endfor %}
 {% if c.done.size > 0 %}<h2>Projects already finished</h2>
 <ul>{% for d in c.done %}<li>{{ d | ref: "projects" }}</li>{% endfor %}</ul>{% endif %}
 <h2>Objectives open on day one</h2>

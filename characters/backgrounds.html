@@ -1,0 +1,12 @@
+---
+layout: section
+title: Backgrounds
+permalink: /characters/backgrounds/
+names: [background story, sailor stories, biography]
+description: "All background stories of the sailors in UBOAT."
+---
+<p>A background is a short life story that sailors have in <i>UBOAT</i>. It can be read when hiring and on the crew screen. It has no effect on what the sailor can do. A new sailor gets one of {{ site.data.backgrounds.data.size }} stories at random. The texts are the game's own.</p>
+{% for b in site.data.backgrounds.data %}<h2 id="{{ b.id }}">{{ b.name }}</h2>
+<blockquote>{{ b.text }}</blockquote>
+{% assign i = forloop.index %}{% capture w %}{% for c in site.data.characters.data %}{% if c.story == i %}{{ c.id | ref: "characters" }} {% endif %}{% endfor %}{% endcapture %}{% assign w = w | strip %}{% if w != "" %}<p>Characters with this background: {{ w | replace: "</a> <a", "</a>, <a" }}.</p>{% endif %}
+{% endfor %}

@@ -1,0 +1,145 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "flotilla-commander",
+   "name": "Flotilla commander",
+   "asks": [
+    "I'm ready for orders. What's the situation?",
+    "I have to ask for a different assignment.",
+    "My crew requires training.",
+    "I'd like to request a new command.",
+    "I have some special requests to discuss, sir.",
+    "Request flotilla change."
+   ],
+   "hello": "Ah, you must be our new arrival. I'm commander of this flotilla. I've read your file - the Kriegsmarine needs capable men, and I expect you to prove yourself worthy of the boat we're entrusting to you.",
+   "ports": [
+    "bergen-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "wilhelmshaven-port"
+   ]
+  },
+  {
+   "id": "operations-officer",
+   "name": "Operations officer",
+   "asks": [
+    "I'm ready for orders. What's the situation?",
+    "I have to ask for a different assignment.",
+    "My crew requires training."
+   ],
+   "hello": "Commander. I'm Korvettenkapitän Klaus Schmid, First Admiral Staff Officer for FdU West. I'll be handling your operational briefings and grid allocations in the Atlantic on behalf of the BdU. Is your boat ready for sea?",
+   "ports": [
+    "bergen-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "wilhelmshaven-port"
+   ]
+  },
+  {
+   "id": "flotilla-adjutant",
+   "name": "Flotilla adjutant",
+   "asks": [
+    "Show me the files of available personnel.",
+    "I'll choose the crew for the next assignment.",
+    "I've brought survivors from a sunk ship.",
+    "My crew needs a break."
+   ],
+   "hello": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+   "ports": [
+    "bergen-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "wilhelmshaven-port"
+   ]
+  },
+  {
+   "id": "supply-officer",
+   "name": "Supply officer",
+   "asks": [
+    "I need my U-boat prepared for the next patrol.",
+    "I require certain upgrades to my U-boat."
+   ],
+   "hello": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+   "ports": [
+    "bergen-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "wilhelmshaven-port"
+   ]
+  },
+  {
+   "id": "harbor-captain",
+   "name": "Harbor captain",
+   "asks": [
+    "My U-boat needs a few repairs.",
+    "I need my U-boat prepared for the next patrol.",
+    "I require certain upgrades to my U-boat.",
+    "I require additional crewmen.",
+    "I have brought survivors from a sunk ship."
+   ],
+   "hello": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+   "ports": [
+    "bergen-port",
+    "helgoland-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-brunsbuttel",
+    "port-of-copenhagen",
+    "port-of-dunkirk",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "port-of-rotterdam",
+    "port-of-tobruk",
+    "port-of-tunis",
+    "salamis-naval-base",
+    "wilhelmshaven-port"
+   ]
+  },
+  {
+   "id": "driver",
+   "name": "Driver",
+   "asks": [
+    "Flotilla headquarters.",
+    "Accommodation."
+   ],
+   "hello": "Commander? I'm your driver. I'll take you wherever you need to go.",
+   "ports": [
+    "bergen-port",
+    "helgoland-port",
+    "la-rochelle-port",
+    "la-spezia-port",
+    "port-of-brest",
+    "port-of-brunsbuttel",
+    "port-of-copenhagen",
+    "port-of-dunkirk",
+    "port-of-kiel",
+    "port-of-marseille",
+    "port-of-narvik",
+    "port-of-rotterdam",
+    "port-of-tobruk",
+    "port-of-tunis",
+    "salamis-naval-base",
+    "wilhelmshaven-port"
+   ]
+  }
+ ]
+}

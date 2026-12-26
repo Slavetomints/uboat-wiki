@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign e = page.data_id | find_row: "emblems" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">{% include pic.html kind="emblems" id=e.id alt=e.name %}
+<dl>{% if e.addon %}<div><dt>Add-on</dt><dd>{{ e.addon | ref: "addons" }}</dd></div>{% endif %}{% if e.painter %}<div><dt>Painter</dt><dd>{{ e.painter.id | ref: "characters" }}</dd></div><div><dt>Port</dt><dd>{{ e.painter.port | ref: "ports" }}</dd></div><div><dt>Price</dt><dd><span class="cash">{{ e.cost | num }}</span></dd></div>{% endif %}{% if e.flotillas.size > 0 %}<div><dt>Emblem of</dt><dd>{{ e.flotillas | refs: "ports" }}</dd></div>{% endif %}</dl></aside>
+<div class="prose">
+<p><b>{{ e.name }}</b> is an <a href="{{ '/emblems/' | relative_url }}">emblem</a> in <i>UBOAT</i> that is painted on the conning tower. {% if e.addon %}It belongs to {{ e.addon | ref: "addons" }}.{% else %}It has no effect on how the boat performs.{% endif %}</p>
+{% unless e.addon %}<h2>How to get it</h2>
+<ul>{% if e.campaigns.size > 0 %}<li>The boat has it from the beginning in the campaign start{% if e.campaigns.size > 1 %}s{% endif %} {{ e.campaigns | refs: "campaigns" }}.</li>{% endif %}
+{% if e.flotillas.size > 0 %}<li>It is the reward for moving to a flotilla that is based in {{ e.flotillas | refs: "ports" }}.</li>{% endif %}
+{% if e.painter %}<li>{{ e.painter.id | ref: "characters" }} paints it for {{ e.cost | num }} in the {{ e.painter.port | ref: "ports" }}.</li>{% endif %}</ul>
+<p>Once it is unlocked it can be put on the boat in port, in the same screen as the <a href="{{ '/upgrades/' | relative_url }}">upgrades</a>.</p>{% endunless %}
+{% if e.plaques.size > 0 %}<h2>Plaques</h2>
+<p>This emblem is on commemorative plaques in these flotilla headquarters.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Boat</th><th>Headquarters</th><th>Shown from</th></tr></thead><tbody>{% for q in e.plaques %}<tr><td>{{ q.boat }}</td><td>{{ q.port | ref: "ports" }}</td><td>{% if q.date == "1939-01-01" %}the start{% else %}{{ q.date | day }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+{{ content }}
+{% include others.html list=site.emblems title="Other emblems" look="store badges" kind="emblems" %}
+</div></article>

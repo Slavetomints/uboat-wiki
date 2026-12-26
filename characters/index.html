@@ -1,0 +1,20 @@
+---
+layout: section
+title: Characters
+names: [people, officers, sailors, names, crew members, NPC]
+description: "Everyone with a name in UBOAT: the officers and sailors of each campaign start, the people in port, painters and passengers."
+---
+<p>These are the people in <i>UBOAT</i> who are written into the game. Officers and sailors who are hired in port get a random name, look and background.</p>
+<h2>Port staff</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Job</th><th>Where</th></tr></thead><tbody>{% assign l = site.data.characters.data | where: "kind", "staff" %}{% for c in l %}<tr><td>{{ c.id | ref: "characters" }}</td><td>{{ c.job | ref: "characters" }}</td><td>{% if c.port %}{{ c.port | ref: "ports" }}{% elsif c.ports %}{{ c.ports | refs: "ports" }}{% else %}{{ c.place }} ({{ "type-ix-distant-coasts" | ref: "addons" }}){% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<p>The {{ "supply-officer" | ref: "characters", "supply officers" }}, {{ "flotilla-adjutant" | ref: "characters", "flotilla adjutants" }} and {{ "harbor-captain" | ref: "characters", "harbor captains" }} do not give their names.</p>
+<h2>Painters</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Port</th><th>Emblem</th></tr></thead><tbody>{% assign l = site.data.characters.data | where: "kind", "painter" %}{% for c in l %}<tr><td>{{ c.id | ref: "characters" }}</td><td>{{ c.port | ref: "ports" }}</td><td>{{ c.emblem | ref: "emblems" }}</td></tr>{% endfor %}</tbody></table></div>
+<h2>Passengers</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Campaign objective</th></tr></thead><tbody>{% assign l = site.data.characters.data | where: "kind", "passenger" %}{% for c in l %}<tr><td>{{ c.id | ref: "characters" }}</td><td>{{ c.objective | ref: "objectives" }}</td></tr>{% endfor %}</tbody></table></div>
+<h2>Officers</h2>
+<p>Every campaign start has four officers of its own.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Boat</th><th>Role</th><th>Class</th><th>Born</th></tr></thead><tbody>{% assign l = site.data.characters.data | where: "kind", "officer" %}{% for c in l %}<tr><td>{{ c.id | ref: "characters" }}</td><td>{% if c.campaign %}{{ c.campaign | ref: "campaigns" }}{% else %}{{ c.boat }} ({{ "type-ix-distant-coasts" | ref: "addons" }}){% endif %}</td><td>{{ c.role }}</td><td>{{ c.skill | ref: "crew" }}</td><td>{% if c.born %}{{ c.born | day }}{% else %}Random{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<h2 id="sailors">Sailors</h2>
+<p>The sailors are the same in every campaign. Their <a href="{{ '/characters/backgrounds/' | relative_url }}">backgrounds</a> have no effect on skills.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Background</th></tr></thead><tbody>{% assign l = site.data.characters.data | where: "kind", "sailor" %}{% for c in l %}{% assign i = c.story | minus: 1 %}<tr><td>{{ c.id | ref: "characters" }}</td><td>{{ site.data.backgrounds.data[i].name }}</td></tr>{% endfor %}</tbody></table></div>

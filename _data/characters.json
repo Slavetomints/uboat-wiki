@@ -1,0 +1,1506 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "hubert-leimkuhler",
+   "name": "Hubert Leimkühler",
+   "kind": "officer",
+   "born": "1916-07-10",
+   "wears": [
+    "binoculars"
+   ],
+   "boat": "U-4",
+   "campaign": "u-4",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 23
+  },
+  {
+   "id": "harro-von-dresky",
+   "name": "Harro von Dresky",
+   "kind": "officer",
+   "born": "1889-07-16",
+   "wears": [],
+   "boat": "U-4",
+   "campaign": "u-4",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 50
+  },
+  {
+   "id": "joachim-rieger",
+   "name": "Joachim Rieger",
+   "kind": "officer",
+   "born": "1900-07-14",
+   "wears": [],
+   "boat": "U-4",
+   "campaign": "u-4",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 39
+  },
+  {
+   "id": "friedrich-zetzsche",
+   "name": "Friedrich Zetzsche",
+   "kind": "officer",
+   "born": "1906-07-13",
+   "wears": [],
+   "boat": "U-4",
+   "campaign": "u-4",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 33
+  },
+  {
+   "id": "gunther-schultze",
+   "name": "Günther Schultze",
+   "kind": "officer",
+   "born": "1909-07-12",
+   "wears": [],
+   "boat": "U-47",
+   "campaign": "u-47",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 30
+  },
+  {
+   "id": "joachim-rosing",
+   "name": "Joachim Rösing",
+   "kind": "officer",
+   "born": "1889-07-16",
+   "wears": [],
+   "boat": "U-47",
+   "campaign": "u-47",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 50
+  },
+  {
+   "id": "hans-rudolf-schepke",
+   "name": "Hans-Rudolf Schepke",
+   "kind": "officer",
+   "born": "1900-07-14",
+   "wears": [],
+   "boat": "U-47",
+   "campaign": "u-47",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 39
+  },
+  {
+   "id": "emil-bleichrodt",
+   "name": "Emil Bleichrodt",
+   "kind": "officer",
+   "born": "1906-07-13",
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-47",
+   "campaign": "u-47",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 33
+  },
+  {
+   "id": "kurt-hoffmann",
+   "name": "Kurt Hoffmann",
+   "kind": "officer",
+   "born": "1908-08-08",
+   "wears": [
+    "binoculars",
+    "glasses"
+   ],
+   "boat": "U-48",
+   "campaign": "u-48",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 31
+  },
+  {
+   "id": "horst-weber",
+   "name": "Horst Weber",
+   "kind": "officer",
+   "born": "1887-08-13",
+   "wears": [],
+   "boat": "U-48",
+   "campaign": "u-48",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 52
+  },
+  {
+   "id": "michael-knod",
+   "name": "Michael Knod",
+   "kind": "officer",
+   "born": "1896-08-10",
+   "wears": [],
+   "boat": "U-48",
+   "campaign": "u-48",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 43
+  },
+  {
+   "id": "karl-heinz-schuster",
+   "name": "Karl-Heinz Schuster",
+   "kind": "officer",
+   "born": "1895-08-11",
+   "wears": [],
+   "boat": "U-48",
+   "campaign": "u-48",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 44
+  },
+  {
+   "id": "herbert-dierks",
+   "name": "Herbert Dierks",
+   "kind": "officer",
+   "born": "1892-08-11",
+   "wears": [],
+   "boat": "U-137",
+   "campaign": "u-137",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 47
+  },
+  {
+   "id": "hans-joachim-fischer",
+   "name": "Hans-Joachim Fischer",
+   "kind": "officer",
+   "born": "1906-08-09",
+   "wears": [],
+   "boat": "U-137",
+   "campaign": "u-137",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 33
+  },
+  {
+   "id": "gerth-brunning",
+   "name": "Gerth Brünning",
+   "kind": "officer",
+   "born": "1904-08-09",
+   "wears": [],
+   "boat": "U-137",
+   "campaign": "u-137",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 35
+  },
+  {
+   "id": "gunther-massmann",
+   "name": "Günther Massmann",
+   "kind": "officer",
+   "born": "1889-08-12",
+   "wears": [],
+   "boat": "U-137",
+   "campaign": "u-137",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 50
+  },
+  {
+   "id": "wolfgang-gramitzky",
+   "name": "Wolfgang Gramitzky",
+   "kind": "officer",
+   "born": "1908-08-08",
+   "wears": [
+    "binoculars"
+   ],
+   "boat": "U-138",
+   "campaign": "u-138",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 32
+  },
+  {
+   "id": "peter-lohmeyer",
+   "name": "Peter Lohmeyer",
+   "kind": "officer",
+   "born": "1887-08-13",
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-138",
+   "campaign": "u-138",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 52
+  },
+  {
+   "id": "franz-schimmel",
+   "name": "Franz Schimmel",
+   "kind": "officer",
+   "born": "1896-08-10",
+   "wears": [],
+   "boat": "U-138",
+   "campaign": "u-138",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 44
+  },
+  {
+   "id": "erich-gemeiner",
+   "name": "Erich Gemeiner",
+   "kind": "officer",
+   "born": "1895-08-11",
+   "wears": [],
+   "boat": "U-138",
+   "campaign": "u-138",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 44
+  },
+  {
+   "id": "klaus-hagenau",
+   "name": "Klaus Hagenau",
+   "kind": "officer",
+   "born": "1904-08-09",
+   "wears": [],
+   "boat": "U-96",
+   "campaign": "u-96",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 36
+  },
+  {
+   "id": "hans-jurgen-oestermann",
+   "name": "Hans-Jürgen Oestermann",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-96",
+   "campaign": "u-96",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "hermann-oldorp",
+   "name": "Hermann Oldörp",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-96",
+   "campaign": "u-96",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "alfred-wachter",
+   "name": "Alfred Wächter",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-96",
+   "campaign": "u-96",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "georg-weber",
+   "name": "Georg Weber",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-552",
+   "campaign": "u-552",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "horst-klug",
+   "name": "Horst Klug",
+   "kind": "officer",
+   "born": null,
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-552",
+   "campaign": "u-552",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "otto-bender",
+   "name": "Otto Bender",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-552",
+   "campaign": "u-552",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "jurgen-gange",
+   "name": "Jürgen Gänge",
+   "kind": "officer",
+   "born": null,
+   "wears": [
+    "a pipe"
+   ],
+   "boat": "U-552",
+   "campaign": "u-552",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "arno-wieboldt",
+   "name": "Arno Wieboldt",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-564",
+   "campaign": "u-564",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "rudolf-wysk",
+   "name": "Rudolf Wysk",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-564",
+   "campaign": "u-564",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "heinz-wolfram",
+   "name": "Heinz Wolfram",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-564",
+   "campaign": "u-564",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "erwin-von-gaza",
+   "name": "Erwin von Gaza",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-564",
+   "campaign": "u-564",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "karl-heinz-bielig",
+   "name": "Karl-Heinz Bielig",
+   "kind": "officer",
+   "born": "1900-08-10",
+   "wears": [],
+   "boat": "U-559",
+   "campaign": "u-559",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 41
+  },
+  {
+   "id": "alexander-gericke",
+   "name": "Alexander Gericke",
+   "kind": "officer",
+   "born": null,
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-559",
+   "campaign": "u-559",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "johann-prassdorf",
+   "name": "Johann Prassdorf",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-559",
+   "campaign": "u-559",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "paul-sthamer",
+   "name": "Paul Sthamer",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-559",
+   "campaign": "u-559",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "kurt-koch",
+   "name": "Kurt Koch",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-606",
+   "campaign": "u-606",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "joachim-mader",
+   "name": "Joachim Mäder",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-606",
+   "campaign": "u-606",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "albrecht-zander",
+   "name": "Albrecht Zander",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-606",
+   "campaign": "u-606",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "hans-burmeister",
+   "name": "Hans Burmeister",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-606",
+   "campaign": "u-606",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "karl-heinz-hirsacker",
+   "name": "Karl-Heinz Hirsacker",
+   "kind": "officer",
+   "born": "1919-09-06",
+   "wears": [],
+   "boat": "U-616",
+   "campaign": "u-616",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 23
+  },
+  {
+   "id": "walter-zehe",
+   "name": "Walter Zehe",
+   "kind": "officer",
+   "born": "1919-09-06",
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-616",
+   "campaign": "u-616",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": 23
+  },
+  {
+   "id": "werner-henke",
+   "name": "Werner Henke",
+   "kind": "officer",
+   "born": "1919-09-06",
+   "wears": [],
+   "boat": "U-616",
+   "campaign": "u-616",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": 23
+  },
+  {
+   "id": "paul-winner",
+   "name": "Paul Winner",
+   "kind": "officer",
+   "born": "1919-09-06",
+   "wears": [],
+   "boat": "U-616",
+   "campaign": "u-616",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": 23
+  },
+  {
+   "id": "gert-baberg",
+   "name": "Gert Baberg",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-764",
+   "campaign": "u-764",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "jurgen-ibbeken",
+   "name": "Jürgen Ibbeken",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-764",
+   "campaign": "u-764",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "friedrich-weber",
+   "name": "Friedrich Weber",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-764",
+   "campaign": "u-764",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "gunther-zapp",
+   "name": "Günther Zapp",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-764",
+   "campaign": "u-764",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "uwe-carlsen",
+   "name": "Uwe Carlsen",
+   "kind": "officer",
+   "born": "1906-08-09",
+   "wears": [
+    "glasses"
+   ],
+   "boat": "U-995",
+   "campaign": "u-995",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 37
+  },
+  {
+   "id": "ernst-cranz",
+   "name": "Ernst Cranz",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-995",
+   "campaign": "u-995",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "franz-barsch",
+   "name": "Franz Barsch",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-995",
+   "campaign": "u-995",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "walter-bohme",
+   "name": "Walter Böhme",
+   "kind": "officer",
+   "born": null,
+   "wears": [
+    "a pipe"
+   ],
+   "boat": "U-995",
+   "campaign": "u-995",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "uwe-rademacher",
+   "name": "Uwe Rademacher",
+   "kind": "officer",
+   "born": "1901-08-10",
+   "wears": [],
+   "boat": "U-1172",
+   "campaign": "u-1172",
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": 43
+  },
+  {
+   "id": "karl-neide",
+   "name": "Karl Neide",
+   "kind": "officer",
+   "born": null,
+   "wears": [
+    "a pipe",
+    "glasses"
+   ],
+   "boat": "U-1172",
+   "campaign": "u-1172",
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "hans-jurgen-opitz",
+   "name": "Hans-Jürgen Opitz",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-1172",
+   "campaign": "u-1172",
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "erwin-sachs",
+   "name": "Erwin Sachs",
+   "kind": "officer",
+   "born": null,
+   "wears": [],
+   "boat": "U-1172",
+   "campaign": "u-1172",
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "karl-friedrich-dressler",
+   "name": "Karl-Friedrich Dressler",
+   "kind": "officer",
+   "born": "1912-07-15",
+   "wears": [],
+   "boat": "U-68",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "erich-vossmann",
+   "name": "Erich Vossmann",
+   "kind": "officer",
+   "born": "1908-03-22",
+   "wears": [],
+   "boat": "U-68",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "helmut-behrens",
+   "name": "Helmut Behrens",
+   "kind": "officer",
+   "born": "1914-11-05",
+   "wears": [],
+   "boat": "U-68",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "siegfried-waltke",
+   "name": "Siegfried Waltke",
+   "kind": "officer",
+   "born": "1910-09-18",
+   "wears": [],
+   "boat": "U-68",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "joachim-herold",
+   "name": "Joachim Herold",
+   "kind": "officer",
+   "born": "1910-06-03",
+   "wears": [],
+   "boat": "U-37",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "fritz-regenauer",
+   "name": "Fritz Regenauer",
+   "kind": "officer",
+   "born": "1907-01-28",
+   "wears": [],
+   "boat": "U-37",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "walther-kessler",
+   "name": "Walther Kessler",
+   "kind": "officer",
+   "born": "1913-04-11",
+   "wears": [],
+   "boat": "U-37",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "rudolf-lampe",
+   "name": "Rudolf Lampe",
+   "kind": "officer",
+   "born": "1909-08-20",
+   "wears": [],
+   "boat": "U-37",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "hans-peter-voigt",
+   "name": "Hans-Peter Voigt",
+   "kind": "officer",
+   "born": "1911-12-09",
+   "wears": [],
+   "boat": "U-38",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "konrad-steinbach",
+   "name": "Konrad Steinbach",
+   "kind": "officer",
+   "born": "1906-05-17",
+   "wears": [],
+   "boat": "U-38",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "lorenz-diehl",
+   "name": "Lorenz Diehl",
+   "kind": "officer",
+   "born": "1915-02-14",
+   "wears": [],
+   "boat": "U-38",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "bernhard-thalmann",
+   "name": "Bernhard Thalmann",
+   "kind": "officer",
+   "born": "1908-10-30",
+   "wears": [],
+   "boat": "U-38",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "gunther-riedel",
+   "name": "Günther Riedel",
+   "kind": "officer",
+   "born": "1916-07-25",
+   "wears": [],
+   "boat": "U-515",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "horst-pfluger",
+   "name": "Horst Pflüger",
+   "kind": "officer",
+   "born": "1911-11-12",
+   "wears": [],
+   "boat": "U-515",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "manfred-eisner",
+   "name": "Manfred Eisner",
+   "kind": "officer",
+   "born": "1918-03-08",
+   "wears": [],
+   "boat": "U-515",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "detlef-schramm",
+   "name": "Detlef Schramm",
+   "kind": "officer",
+   "born": "1913-06-19",
+   "wears": [],
+   "boat": "U-515",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "viktor-ahlborn",
+   "name": "Viktor Ahlborn",
+   "kind": "officer",
+   "born": "1914-09-02",
+   "wears": [],
+   "boat": "U-185",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "werner-gutknecht",
+   "name": "Werner Gutknecht",
+   "kind": "officer",
+   "born": "1909-04-27",
+   "wears": [],
+   "boat": "U-185",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "dieter-feldhoff",
+   "name": "Dieter Feldhoff",
+   "kind": "officer",
+   "born": "1917-01-16",
+   "wears": [],
+   "boat": "U-185",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "arno-beckschafer",
+   "name": "Arno Beckschäfer",
+   "kind": "officer",
+   "born": "1912-08-05",
+   "wears": [],
+   "boat": "U-185",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "ulrich-hartenstein",
+   "name": "Ulrich Hartenstein",
+   "kind": "officer",
+   "born": "1915-10-21",
+   "wears": [],
+   "boat": "U-532",
+   "campaign": null,
+   "role": "Chief Boatswain",
+   "skill": "leader",
+   "age": null
+  },
+  {
+   "id": "friedrich-borchert",
+   "name": "Friedrich Borchert",
+   "kind": "officer",
+   "born": "1910-02-08",
+   "wears": [],
+   "boat": "U-532",
+   "campaign": null,
+   "role": "Radio Officer",
+   "skill": "radioman",
+   "age": null
+  },
+  {
+   "id": "jurgen-wendt",
+   "name": "Jürgen Wendt",
+   "kind": "officer",
+   "born": "1918-07-30",
+   "wears": [],
+   "boat": "U-532",
+   "campaign": null,
+   "role": "Chief Engineer",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "theodor-grunwald",
+   "name": "Theodor Grünwald",
+   "kind": "officer",
+   "born": "1911-12-14",
+   "wears": [],
+   "boat": "U-532",
+   "campaign": null,
+   "role": "Torpedo Mechanic",
+   "skill": "engineer",
+   "age": null
+  },
+  {
+   "id": "erik-schwarz",
+   "name": "Erik Schwarz",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 11
+  },
+  {
+   "id": "stefan-meyer",
+   "name": "Stefan Meyer",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 5
+  },
+  {
+   "id": "daniel-lorenz",
+   "name": "Daniel Lorenz",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 1
+  },
+  {
+   "id": "dierk-maas",
+   "name": "Dierk Maas",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 20
+  },
+  {
+   "id": "dietrich-luther",
+   "name": "Dietrich Luther",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 19
+  },
+  {
+   "id": "stefan-keller",
+   "name": "Stefan Keller",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 3
+  },
+  {
+   "id": "conrad-otto",
+   "name": "Conrad Otto",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 9
+  },
+  {
+   "id": "david-peters",
+   "name": "David Peters",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 2
+  },
+  {
+   "id": "albert-vogel",
+   "name": "Albert Vogel",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 21
+  },
+  {
+   "id": "alwin-keller",
+   "name": "Alwin Keller",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 4
+  },
+  {
+   "id": "claus-vogel",
+   "name": "Claus Vogel",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 13
+  },
+  {
+   "id": "walter-koss",
+   "name": "Walter Koss",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 8
+  },
+  {
+   "id": "felix-schmidt",
+   "name": "Felix Schmidt",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 7
+  },
+  {
+   "id": "erik-luther",
+   "name": "Erik Luther",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 6
+  },
+  {
+   "id": "alwin-peters",
+   "name": "Alwin Peters",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 10
+  },
+  {
+   "id": "dietrich-meyer",
+   "name": "Dietrich Meyer",
+   "kind": "sailor",
+   "born": null,
+   "wears": [],
+   "story": 12
+  },
+  {
+   "id": "bernhard-scholz",
+   "name": "Bernhard Scholz",
+   "kind": "sailor",
+   "born": "1910-09-10",
+   "wears": [],
+   "story": 18
+  },
+  {
+   "id": "aldrich-falk",
+   "name": "Aldrich Falk",
+   "kind": "sailor",
+   "born": "1910-09-10",
+   "wears": [],
+   "story": 17
+  },
+  {
+   "id": "dr-ernst-prien",
+   "name": "Dr Ernst Prien",
+   "kind": "passenger",
+   "born": "1902-05-31",
+   "wears": [],
+   "objective": "retrieve-enigma-from-sunk-submarine",
+   "skill": "radioman",
+   "story": null
+  },
+  {
+   "id": "lothar-forstmann",
+   "name": "Lothar Forstmann",
+   "kind": "passenger",
+   "born": null,
+   "wears": [],
+   "objective": "retrieve-enigma-from-sunk-submarine",
+   "skill": null,
+   "story": 9
+  },
+  {
+   "id": "fritz-kramer",
+   "name": "Fritz Krämer",
+   "kind": "passenger",
+   "born": "1888-09-14",
+   "wears": [
+    "glasses"
+   ],
+   "objective": "rescue-kriegsmarine-official",
+   "skill": null,
+   "story": null
+  },
+  {
+   "id": "dietrich-von-bismarck",
+   "name": "Dietrich von Bismarck",
+   "kind": "painter",
+   "born": "1893-08-11",
+   "wears": [
+    "glasses"
+   ],
+   "port": "helgoland-port",
+   "emblem": "devils"
+  },
+  {
+   "id": "wilhelm-von-manstein",
+   "name": "Wilhelm von Manstein",
+   "kind": "painter",
+   "born": "1890-07-16",
+   "wears": [
+    "a pipe"
+   ],
+   "port": "port-of-dunkirk",
+   "emblem": "pig"
+  },
+  {
+   "id": "henri-delacroix",
+   "name": "Henri Delacroix",
+   "kind": "painter",
+   "born": "1890-07-16",
+   "wears": [],
+   "port": "port-of-marseille",
+   "emblem": "anchor-and-sword"
+  },
+  {
+   "id": "alessandro-visconti",
+   "name": "Alessandro Visconti",
+   "kind": "painter",
+   "born": "1890-07-16",
+   "wears": [
+    "a pipe"
+   ],
+   "port": "port-of-brunsbuttel",
+   "emblem": "cat-times-3"
+  },
+  {
+   "id": "lorenzo-moretti",
+   "name": "Lorenzo Moretti",
+   "kind": "painter",
+   "born": "1888-07-16",
+   "wears": [
+    "a pipe",
+    "glasses"
+   ],
+   "port": "port-of-tobruk",
+   "emblem": "hearts-and-torpedo"
+  },
+  {
+   "id": "walter-brennicke",
+   "name": "Walter Brennicke",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "la-rochelle-port",
+   "place": "La Rochelle Port",
+   "text": "Ah, you must be our new arrival. I'm Fregattenkapitän Walter Brennicke, commander of this flotilla. I've read your file - the Kriegsmarine needs capable men, and I expect you to prove yourself worthy of the boat we're entrusting to you."
+  },
+  {
+   "id": "wilhelm-hartmann",
+   "name": "Wilhelm Hartmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "wilhelmshaven-port",
+   "place": "Wilhelmshaven Port",
+   "text": "So, you're the new commander. I'm Fregattenkapitän Wilhelm Hartmann, in charge of this flotilla. Your record looks promising - now let's see if you can live up to it. Take good care of the boat we're assigning to you."
+  },
+  {
+   "id": "georg-hermann",
+   "name": "Georg Hermann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "bergen-port",
+   "place": "Bergen Port",
+   "text": "Ah, a fresh face. I'm Fregattenkapitän Georg Hermann, commander of this flotilla. I've gone over your service record - the Kriegsmarine expects results, and so do I. Show me you deserve the boat we're placing under your command."
+  },
+  {
+   "id": "alfred-lindemann",
+   "name": "Alfred Lindemann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "port-of-brest",
+   "place": "Port of Brest",
+   "text": "You must be our newest arrival. Fregattenkapitän Alfred Lindemann - I command this flotilla. I've reviewed your file and it speaks well of you. Now prove that it wasn't exaggerated - starting with the boat we're entrusting to you."
+  },
+  {
+   "id": "theodor-roth",
+   "name": "Theodor Roth",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "port-of-kiel",
+   "place": "Port of Kiel",
+   "text": "Welcome, Commander. I'm Fregattenkapitän Theodor Roth, commanding this flotilla. I've had a look at your papers - you seem capable enough on paper. Let's see how you handle the boat we're putting at your disposal."
+  },
+  {
+   "id": "paul-meyer",
+   "name": "Paul Meyer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "port-of-narvik",
+   "place": "Port of Narvik",
+   "text": "So you've made it here. I'm Fregattenkapitän Paul Meyer, flotilla commander. I've seen your file - the Kriegsmarine needs officers who deliver, and I trust you won't disappoint. Take care of the boat we're giving you."
+  },
+  {
+   "id": "helmut-wolf",
+   "name": "Helmut Wolf",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "la-spezia-port",
+   "place": "La Spezia Port",
+   "text": "Ah, our new arrival. I'm Fregattenkapitän Helmut Wolf, commander of this flotilla. Your file has crossed my desk - the Kriegsmarine has high expectations, and so do I. Prove yourself worthy of the boat under your command."
+  },
+  {
+   "id": "joachim-schuster",
+   "name": "Joachim Schuster",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": "port-of-marseille",
+   "place": "Port of Marseille",
+   "text": "You must be the new commander. I'm Fregattenkapitän Joachim Schuster, in command of this flotilla. I've read through your record - the Kriegsmarine needs dependable men, and I expect nothing less. I run a tight operation here - I trust you'll fit right in."
+  },
+  {
+   "id": "johann-zimmermann",
+   "name": "Johann Zimmermann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "port": null,
+   "place": "Port of Penang",
+   "text": "Ah, you've arrived at last. I'm Fregattenkapitän Johann Zimmermann, commander of this flotilla. I've reviewed your service record - the Kriegsmarine doesn't send men this far without good reason. I look forward to seeing what you can do."
+  },
+  {
+   "id": "harald-teske",
+   "name": "Harald Teske",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "la-rochelle-port",
+   "place": "La Rochelle Port",
+   "text": "Commander? I'm Harald Teske, your driver. I'll take you wherever you need to go."
+  },
+  {
+   "id": "erwin-klein",
+   "name": "Erwin Klein",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "wilhelmshaven-port",
+   "place": "Wilhelmshaven Port",
+   "text": "Commander? Erwin Klein, your assigned driver. Wherever you need to be, I'll get you there."
+  },
+  {
+   "id": "edmund-sommer",
+   "name": "Edmund Sommer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "bergen-port",
+   "place": "Bergen Port",
+   "text": "Commander? Edmund Sommer, at your service. I'll have you where you need to be in no time."
+  },
+  {
+   "id": "heinrich-schuster",
+   "name": "Heinrich Schuster",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-brest",
+   "place": "Port of Brest",
+   "text": "Commander? Heinrich Schuster, your driver. Just say the word and I'll take you wherever you need."
+  },
+  {
+   "id": "wilhelm-kramer",
+   "name": "Wilhelm Krämer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-kiel",
+   "place": "Port of Kiel",
+   "text": "Commander? I'm Wilhelm Krämer, your driver. I know this area well - wherever you need to go, leave it to me."
+  },
+  {
+   "id": "konrad-hahn",
+   "name": "Konrad Hahn",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-narvik",
+   "place": "Port of Narvik",
+   "text": "Commander? Konrad Hahn, your driver. Ready to take you wherever you need to go."
+  },
+  {
+   "id": "oskar-baumann",
+   "name": "Oskar Baumann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "la-spezia-port",
+   "place": "La Spezia Port",
+   "text": "Commander? Oskar Baumann, reporting as your driver. I'll get you wherever you need to be."
+  },
+  {
+   "id": "heinz-kraus",
+   "name": "Heinz Kraus",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-marseille",
+   "place": "Port of Marseille",
+   "text": "Commander? Heinz Kraus, your driver here. Point me in the right direction and I'll have you there."
+  },
+  {
+   "id": "albrecht-berger",
+   "name": "Albrecht Berger",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": null,
+   "place": "Port of Penang",
+   "text": "Commander? Albrecht Berger, your driver. Long way from home, but I know my way around. I'll take you wherever you need."
+  },
+  {
+   "id": "franz-weber",
+   "name": "Franz Weber",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "salamis-naval-base",
+   "place": "Salamis Naval Base",
+   "text": "Commander? Franz Weber, your driver. I'm ready to take you wherever you need to go."
+  },
+  {
+   "id": "bernhard-braun",
+   "name": "Bernhard Braun",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-dunkirk",
+   "place": "Port of Dunkirk",
+   "text": "Commander? Bernhard Braun, at your disposal. I'll drive you wherever you need."
+  },
+  {
+   "id": "erich-hoffmann",
+   "name": "Erich Hoffmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-brunsbuttel",
+   "place": "Port of Brunsbuttel",
+   "text": "Commander? Erich Hoffmann, your driver. Wherever you need to go, I'll have you there."
+  },
+  {
+   "id": "manfred-haas",
+   "name": "Manfred Haas",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-tunis",
+   "place": "Port of Tunis",
+   "text": "Commander? Manfred Haas, your driver. Tell me where and I'll get you there."
+  },
+  {
+   "id": "ludwig-meyer",
+   "name": "Ludwig Meyer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "port": "port-of-tobruk",
+   "place": "Port of Tobruk",
+   "text": "Commander? Ludwig Meyer, your driver. I'll take you wherever you need to go."
+  },
+  {
+   "id": "ulrich-reuter",
+   "name": "Ulrich Reuter",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "operations-officer",
+   "port": null,
+   "ports": [
+    "bergen-port",
+    "la-spezia-port",
+    "port-of-marseille",
+    "port-of-narvik"
+   ],
+   "text": "Commander. I'm Korvettenkapitän Ulrich Reuter, First Admiral Staff Officer for FdU Norway. I'll be handling your operational briefings and grid allocations in the Arctic on behalf of the BdU. Is your boat ready for sea?"
+  },
+  {
+   "id": "klaus-schmid",
+   "name": "Klaus Schmid",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "operations-officer",
+   "port": null,
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest",
+    "port-of-kiel",
+    "wilhelmshaven-port"
+   ],
+   "text": "Commander. I'm Korvettenkapitän Klaus Schmid, First Admiral Staff Officer for FdU West. I'll be handling your operational briefings and grid allocations in the Atlantic on behalf of the BdU. Is your boat ready for sea?"
+  }
+ ]
+}

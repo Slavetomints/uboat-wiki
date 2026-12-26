@@ -11,7 +11,7 @@ names: ["DLC", "Type IX DLC", "expansion", "Monsoon Group", "Penang"]
 - The Monsoon Group, based at Penang
 - Long patrols modelled on the groups Cape Town, Eisbär and Seehund
 - Missions about Operation Kiebitz, the auxiliary cruiser *Atlantis* and the rescue of the survivors of the *Laconia*, which is described on {{ "laconia-order" | ref: "events" }}
-- Emblems of U-68, U-504 and U-518{% src g-store-ix %}
+- The emblems {{ "crocodile" | ref: "emblems" }}, {{ "sword" | ref: "emblems" }}, {{ "tiger-and-boat" | ref: "emblems" }} and {{ "victory-clover" | ref: "emblems" }}. The studio names the emblems of U-68, U-504 and U-518{% src g-store-ix %}
 
 The texts of the game also name six campaign starts with Type IX boats: U-37, U-38, U-68, U-185, U-515 and U-532.{% src text %}
 

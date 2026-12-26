@@ -8,7 +8,7 @@ The **Free Skins Addon** is a free add-on for *UBOAT* that changes how the boat 
 ## What it adds
 
 - Camouflage no. 4, also in versions with a wooden deck, with a shark and with both
-- The emblem Dwarves
+- The emblem {{ "dwarves" | ref: "emblems" }}
 
 With the add-on, the campaign start {{ "u-995" | ref: "campaigns" }} begins with the Dwarves emblem on the boat.{% src data text %}
 

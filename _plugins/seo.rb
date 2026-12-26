@@ -8,7 +8,7 @@ class Seo < Jekyll::Generator
   GAME = "UBOAT"
   PARENT = {
     "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
-    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "trainings" => ["Tutorial", "/tutorial/"], "random_events" => ["Random events", "/random-events/"], "side_missions" => ["Side missions", "/side-missions/"], "modifiers" => ["Assignment modifiers", "/assignment-modifiers/"], "modes" => ["Game modes", "/game-modes/"], "addons" => ["Add-ons", "/add-ons/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "trainings" => ["Tutorial", "/tutorial/"], "random_events" => ["Random events", "/random-events/"], "side_missions" => ["Side missions", "/side-missions/"], "modifiers" => ["Assignment modifiers", "/assignment-modifiers/"], "modes" => ["Game modes", "/game-modes/"], "emblems" => ["Emblems", "/emblems/"], "characters" => ["Characters", "/characters/"], "addons" => ["Add-ons", "/add-ons/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -49,6 +49,8 @@ class Seo < Jekyll::Generator
     when "sailors" then ["#{title} (sailor speciality)", "#{title} in #{GAME}: #{x['text']}"]
     when "reputation" then ["#{title}: reputation purchase", "#{title} in #{GAME} costs #{x['cost']} reputation. #{x['text']}"]
     when "assignments" then ["#{title}: pay and steps", "#{title} assignments in #{GAME}: pay by difficulty, what you are told to do and how often they come up."]
+    when "emblems" then ["#{title} (emblem)", "The #{title} emblem in #{GAME}: how to get it, which campaign starts and flotillas have it, and the boats on its plaques."]
+    when "characters" then ["#{title} (character)", x["hello"] ? "The #{title.downcase} in the ports of #{GAME}: what the player can ask for, and where to find them." : "#{title}, a character in #{GAME}: job, place and what the game says about them."]
     when "modes" then ["#{title} (game mode)", "#{title} in #{GAME}: how it works and which settings go with it."]
     when "addons" then ["#{title} (add-on)", "#{title}, an add-on for #{GAME}: what it contains and how to get it."]
     when "modifiers" then ["#{title} (assignment modifier)", "#{title}, an assignment modifier in #{GAME}: what it changes, how likely it is and what it pays."]
@@ -70,7 +72,7 @@ class Seo < Jekyll::Generator
     set = doc.respond_to?(:collection) ? doc.collection.label : nil
     id = doc.data["data_id"]
     folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes],
-                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments], "trainings" => %w[trainings], "stations" => %w[stations], "interiors" => %w[boat-drawings] }[set] || []
+                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments], "trainings" => %w[trainings], "emblems" => %w[emblems], "stations" => %w[stations], "interiors" => %w[boat-drawings] }[set] || []
     id ||= doc.data["data_ids"]&.first
     folders.map { |f| "/assets/img/#{f}/#{id}.webp" }.find { |f| File.exist?(File.join(@site.source, f)) }
   end

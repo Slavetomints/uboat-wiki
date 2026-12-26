@@ -1,0 +1,140 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "story-1",
+   "name": "Weapon lover",
+   "text": "A German of Austrian descent. A weapon lover and a hunter. Service in the navy is his dream. Ambitious. He counts on a rapid promotion in the military hierarchy."
+  },
+  {
+   "id": "story-2",
+   "name": "Reluctant recruit",
+   "text": "[Name] comes from a poor family. His father sent him to the forces to learn discipline. He hates his military service."
+  },
+  {
+   "id": "story-3",
+   "name": "Pharmacist's son",
+   "text": "A pharmacist's son. He's in the military for money. After returning, he wants to help his father in business."
+  },
+  {
+   "id": "story-4",
+   "name": "Homeless",
+   "text": "Orphaned and homeless. The military committee accepted him out of pity. He plans to rebuild his life in Kriegsmarine."
+  },
+  {
+   "id": "story-5",
+   "name": "Resourceful mechanic",
+   "text": "Handyman. In civilian life he was a car mechanic. With piece of metal and wire he can do anything. Favorite of colleagues in the barracks."
+  },
+  {
+   "id": "story-6",
+   "name": "Reveler",
+   "text": "A playboy and reveler. He joined up because it is easier to pick up girls in uniform. He is too big for his boots."
+  },
+  {
+   "id": "story-7",
+   "name": "Resigned recluse",
+   "text": "The war deprived him of everything. He does not like people, but still finds himself in the service. Weirdo."
+  },
+  {
+   "id": "story-8",
+   "name": "Brawler",
+   "text": "A brawler. When the fight comes he's the first in line. A natural born sailor. Cleans his shoes everyday."
+  },
+  {
+   "id": "story-9",
+   "name": "Musical sailor",
+   "text": "As the son of teachers [Name] is very well-read. He is most fascinated by books about seafaring and adventurous naval heroes like Admiral Nelson. He is also musically talented and plays several instruments. Faced with the choice whether he wanted to become a musician or rather go to sea, he decided to join the Kriegsmarine. Unlike many of his comrades, he did not receive his basic nautical training on a regular training ship, but on a sailing training ship. However, he discovered that working at great heights and especially on masts was not necessarily one of his favourites. So after finishing his training he joined the U-boat flotilla for further use and completed his training there with distinction. He is very much appreciated in his comrades' circle because of his musical talent, is sociable and often provides a little variety on board with musical interludes on the harmonica."
+  },
+  {
+   "id": "story-10",
+   "name": "Brilliant mechanic",
+   "text": "[Name] grew up in a small village in Austria and has been tinkering with motorbikes since his youth. His uncle persuaded him to join the Kriegsmarine and tried his luck as an engineer with his knowledge of mechanics. During his training he was always very exemplary. He can repair almost anything with a piece of wire. He is very popular with most sailors and likes to play cards."
+  },
+  {
+   "id": "story-11",
+   "name": "Former fisherman",
+   "text": "Coming from Schwarzwald. Moved to the Baltic Sea coast with his parents as a child. As a boy he was a long fisherman on his father's boat and soon joined the navy. He has always been drawn to the submarine fleet. He impressed his instructors at the U-School in Kiel with his experience at sea. He is rather introverted and likes to withdraw in case of conflicts. Otherwise a very obedient sailor."
+  },
+  {
+   "id": "story-12",
+   "name": "Would-be pilot",
+   "text": "Born in Berlin / Neukölln in the vicinity of Airport Berlin Tempelhof [Name] has been fascinated by airplanes since his youth. He learned a lot about engines and technology and as soon he graduated from high school he volunteered for the german Luftwaffe for pilot training. However, he was classified as unsuitable because he was too short for the cockpit. Instead, because of his size, he was sent to the Marine U-boot Schule in Kiel. He started his duty reluctantly but adapted to the situation during his training and was finally pleased with to work in submarine technology. Gained a good knowledge of navigation and was trained as a helmsman. Is appreciated by his comrades, does what they told, but rarely shows initiative."
+  },
+  {
+   "id": "story-13",
+   "name": "Ambitious opportunist",
+   "text": "[Name] comes from a Prussian officer family. He also wanted to enter officer candidate school, but he couldn't wait to pay back the British for World War I, in which his uncle died at sea. His father does not respect him because he has not obtained the rank of officer, therefore he does everything in his power to achieve the rank of senior mate as soon as possible and earn medals. According to him, all methods are allowed, which makes him unpopular with his comrades."
+  },
+  {
+   "id": "story-14",
+   "name": "Former convicted",
+   "text": "Raised as an orphan in a home in Dresden. As a young adult he never really found his place. After serving a prison sentence for petty crimes he decided to join the Kriegsmarine to start a new life. In the barracks he was always in a bad mood with his comrades and officers because of his rugged nature. When he heard about the submarine fleet and the close community, he switched to submarine training. From the very beginning, he had difficulty adjusting to the discipline, but finally managed to establish himself in his new reality. He is known for his dirty talk."
+  },
+  {
+   "id": "story-15",
+   "name": "Would-be pilot",
+   "text": "Born in 1923 in Husum on the North Sea. At first he thought about the Luftwaffe. His dream was to become a pilot of the Me-109 fighter. Due to his height, he was rejected as a pilot. The real reason for going into service on submarines was the fear of being drafted into infantry and being sent to the Eastern Front."
+  },
+  {
+   "id": "story-16",
+   "name": "Bricklayer",
+   "text": "As the son of a miner from the Ruhr [Name], he had to work hard at an early age. He left school early and practiced as a bricklayer. With no prospects for the future, he left his home in Dortmund and went to Hamburg to work in the port. He gets angry easily and often gets into fights. Due to his muscularity and aggressive and dominant behavior, he often intimidates others and uses it from time to time to bully the weaker. He can lead people, but is also not afraid to get his hands dirty. He is used to working long hours. If muscle strength or a loud voice is needed, then he is the right person. He is prone to rough jokes. He doesn't have much education."
+  },
+  {
+   "id": "story-17",
+   "name": "Electrical engineer",
+   "text": "He grew up in Hunsrück. An experienced electrical engineer. When his wife and daughter lost their lives following the RAF raid on Wilhelmshaven, which he barely survived, he immediately offered the Kriegsmarine his electrical skills and began training in the School's U-boat Fleet."
+  },
+  {
+   "id": "story-18",
+   "name": "Cook by vocation",
+   "text": "[Name] never thought about serving at sea. His parents have a tavern outside Munich. Even in his youth, he regularly helped in the kitchen. However, the start of the war changed his plan of taking over the tavern. He was called up for military service and served as a kitchen assistant in an infantry battalion. Lentil soup with bacon from the field kitchen was not enough for him, so he volunteered as a ship's cook at the Kriegsmarine. [Name] is always in a good mood and has an inexhaustible repertoire of jokes, which is not always liked by senior officers. Nevertheless, he is highly appreciated by most captains as he maintains high morale even in difficult situations thanks to his cooking skills and cheerful disposition. Additionally, they turn a blind eye to his weight problem. Has good knowledge of food storage."
+  },
+  {
+   "id": "story-19",
+   "name": "Amateur writer",
+   "text": "[Name] comes from a family of sailors living near Bremen. His father is a Kriegsmarine officer and his two brothers serve aboard submarines. It is said that in the barracks he only met the recruiting requirements thanks to his father's connections. Consequently, his training path was not easy. He is very ambitious and works hard to show that he can handle it without any help. Reading is his passion. He is writing his own novel. Due to his strict Catholic upbringing, he is often ridiculed by others."
+  },
+  {
+   "id": "story-20",
+   "name": "Ship's captain",
+   "text": "Born in Osterfeld, he was separated from his father at a young age and grew up in Lübeck with his uncle Hans. He left gymnasium and joined the merchant navy. He quickly became a captain and then was unemployed for a long time. Due to lack of prospects, he joined the Kriegsmarine as a midshipman."
+  },
+  {
+   "id": "story-21",
+   "name": "Nature lover",
+   "text": "Growing up in the mountains on his parents' farm [Name] he learned to work hard. He loved being in nature, being free, and he loved hunting. [Name] however, he decided to experience something new and volunteered to serve his country in the ranks of the Kriegsmarine."
+  },
+  {
+   "id": "story-22",
+   "name": "Blacksmith",
+   "text": "[Name] was born as the oldest of four children. His parents divorced around 1928. His single mother moved to Embsen near Lüneburg. After eight years at school, [Name] began an apprenticeship as a blacksmith. With his bicycle he undertook numerous bicycle tours, which also led him to Hamburg. After visiting the port of Hamburg he decided to become a sailor. The beginning of the war thwarted his plans. He volunteered to serve on a submarine."
+  },
+  {
+   "id": "story-23",
+   "name": "Dentist",
+   "text": "Born and raised in Trier, he trained as a dentist in Kiel. His goal was to become a rich man at the age of 30, but after unsuccessful financial speculations he had to close his practice. With no funds, he volunteered for the Kriegsmarine. His colleagues, who underwent basic training with him, emphasize his loyalty to those around him."
+  },
+  {
+   "id": "story-24",
+   "name": "Locksmith",
+   "text": "Growing up in the small village of Schmiedefeld near Dresden, [Name] always dreamed of seeing the big wide world. After his apprenticeship as a locksmith, he was commissioned to work on the coast of Kiel. There, he became interested in working on large ships. When he heard that they were looking for submarine sailors, he volunteered for duty without hesitation."
+  },
+  {
+   "id": "story-25",
+   "name": "Poor nobleman",
+   "text": "A descendant of an impoverished noble family. After they bet on the wrong horse during the change of power, all the old splendor was gone. Now, during the war, the family try their best to regain the favor of the authorities, if necessary, also by the heroic deeds of their children."
+  },
+  {
+   "id": "story-26",
+   "name": "Baker",
+   "text": "[Name] had a very happy childhood and grew up in the countryside. After completing his apprenticeship as a baker, he opened a small pastry shop in Friborg on the Elbe. When it was destroyed by fire, he lost everything he had. After that, he decided to join the Kriegsmarine as a sailor and was quickly accepted into the submarine training flotilla. After eight months of basic training, he became a torpedo mechanic. He is popular with his colleagues and likes to make jokes about the officers."
+  },
+  {
+   "id": "story-27",
+   "name": "Butcher",
+   "text": "Born in Munich, he helped his parents on the farm at an early age as a pig farmer. He learned butchery and was later trained as a cook. When the war started, he wanted to serve as the ship's cook. As there was an empty seat on the submarine, he volunteered to become \"Smutje\". He copes very well with the lack of space in the galley. While cooking, he likes to tell stories about the mountains near Munich. His culinary skills are deeply appreciated by the crew."
+  }
+ ]
+}
