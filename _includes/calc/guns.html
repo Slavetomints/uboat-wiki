@@ -1,0 +1,9 @@
+{% assign g = site.data.calc.data.guns %}<label>Shooting at<select name="at"><option value="ship">A ship</option><option value="aircraft">An aircraft</option></select></label>
+<label data-if="at=ship">Ship<select name="ship">{% for s in site.data.calc.data.ships %}{% if g.odds[s.id] %}<option value="{{ s.id }}"{% if s.id == "c3" %} selected{% endif %}>{{ s.name }}</option>{% endif %}{% endfor %}</select></label>
+<label data-if="at=ship">8.8 cm shell<select name="shell">{% for x in site.data.calc.data.guns.shells %}<option value="{{ x.id }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label data-if="at=ship">Hits land<select name="where"><option value="side">On the side, above the water</option><option value="waterline">At the waterline</option></select></label>
+<label data-if="at=ship">Sinking physics<select name="physics"><option value="realistic">Realistic</option><option value="quick">Quick</option></select></label>
+<label data-if="at=ship">Shells that hit (%)<input type="number" name="hit" value="50" min="1" max="100" step="1" inputmode="numeric"></label>
+<label data-if="at=aircraft">Aircraft<select name="aircraft">{% for x in site.data.calc.data.guns.planes %}<option value="{{ x.id }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label data-if="at=aircraft">Gun<select name="gun">{% for x in site.data.calc.data.guns.flak %}<option value="{{ x.id }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label data-if="at=aircraft">2 cm ammo<select name="ammo">{% for x in site.data.calc.data.guns.small %}<option value="{{ x.id }}">{{ x.name }}</option>{% endfor %}</select></label>

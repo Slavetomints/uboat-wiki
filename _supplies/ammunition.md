@@ -4,7 +4,7 @@ layout: "plain"
 overview: true
 names: ["ammo", "HE", "AP", "shells"]
 description: "Deck gun and anti-aircraft ammunition in UBOAT: prices, stack sizes and the difference between HE and AP."
-sources: {"Prices": ["data"], "HE or AP": ["text"], "Which gun": ["data"]}
+sources: {"Prices": ["data"], "HE or AP": ["data","code"], "Which gun": ["data"]}
 ---
 {% assign ids = "ammo-small-calibre-he,ammo-small-calibre-ap,ammo-large-calibre-he,ammo-large-calibre-ap" | split: "," %}
 ## Prices
@@ -15,7 +15,16 @@ sources: {"Prices": ["data"], "HE or AP": ["text"], "Which gun": ["data"]}
 
 ## HE or AP
 
-HE does normal damage to hull and crew over a wide area and starts more fires. AP does high damage to the hull.
+{% assign g = site.data.calc.data.guns %}<div class="scroll"><table class="data"><thead><tr><th>Shell</th><th class="n">Hull damage</th><th class="n">Reaches</th></tr></thead><tbody>
+<tr><td>8.8 cm HE</td><td class="n">{{ g.shells[1].damage }}</td><td class="n">{{ g.shells[1].radius }} m</td></tr>
+<tr><td>8.8 cm AP</td><td class="n">{{ g.shells[0].damage }}</td><td class="n">{{ g.shells[0].radius }} m</td></tr>
+<tr><td>2 cm HE</td><td class="n">{{ g.small[0].damage }}</td><td class="n">{{ g.small[0].radius }} m</td></tr>
+<tr><td>2 cm AP</td><td class="n">{{ g.small[1].damage }}</td><td class="n">{{ g.small[1].radius }} m</td></tr>
+</tbody></table></div>
+
+- AP does more damage to the hull. HE hurts crew over a wider area and is 4 times as likely to start fires.
+- The game gives AP shells an armor piercing value, but nothing uses it. Against thick armor AP is only better because it does more damage.
+- The [Deck gun and flak calculator](/calculators/deck-gun-and-flak/) shows how many shells each ship takes.
 
 ## Which gun
 

@@ -58,6 +58,42 @@ const calcs = {
     const back = missing <= 0 ? '' : '<h2>Recharging on the diesels</h2>' + table(['Gear', 'Time to full', 'Extra fuel'], [['Stopped, charging', E.stopped_amps, E.stopped_litres], ...D.fuel.gears.map((x, i) => [i + 1, x.charge_amps, x.charge_litres])].map(([n, a, l]) => a / b.battery_ah * T.speed > other ? [n, time(full(a)), `${fmt(full(a) * T.speed * l * D.fuel.tonnes_per_litre, 2)} t`] : [n, 'Does not charge', '']));
     return facts([['Time under', time(first), airH < h ? 'Air runs out first' : 'Battery runs out first'], ['Air', time(airH)], ['Battery', time(h)], ['Distance', `${fmt(went(g, first), 1)} km`]]) + table(['Gear', 'Speed', 'Battery lasts', 'Distance before air or battery ends'], rows, g) + back;
   },
+  patrol() {
+    const b = by(D.boats, F.boat.value), T = by(D.travel, F.travel.value), out = num('out') ?? 0, days = num('days') ?? 0, tonnes = b.tank / 1000 * (num('fuel') ?? 0) / 100;
+    const burn = g => D.fuel.gears[g].litres * D.fuel.tonnes_per_litre, use = eaten(num('crew') ?? 1, num('kinds') ?? 1, F.cook.checked);
+    const plan = g => { const h = out / b.diesel_kmh[g], leg = h * burn(g), wait = days * 24 * T.speed * burn(+F.slow.value - 1); return { h: h / T.speed, leg, wait, left: tonnes - leg * 2 - wait, days: h * 2 / T.speed / 24 + days }; };
+    const g = +F.gear.value - 1, me = plan(g), food = me.days * use, slots = Math.ceil(food / D.food.stack);
+    return facts([['Whole trip', `${fmt(me.days, 1)} days`, `${time(me.h)} each way`], ['Fuel', `${fmt(tonnes - me.left, 1)} t`, `of ${fmt(tonnes, 1)} t`], ['Fuel left at home', me.left >= 0 ? `${fmt(me.left, 1)} t` : 'Not enough', me.left >= 0 ? `${pct(me.left / tonnes)} of what you took` : `${fmt(-me.left, 1)} t short`], ['Food', fmt(Math.ceil(food)), `${slots} slot${slots === 1 ? '' : 's'}`]])
+      + table(['Gear there and back', 'Each way', 'Fuel both ways', 'Fuel left at home'], [0, 1, 2, 3, 4].map(i => { const x = plan(i); return [i + 1, time(x.h), `${fmt(x.leg * 2, 1)} t`, x.left >= 0 ? `${fmt(x.left, 1)} t` : `${fmt(-x.left, 1)} t short`]; }), g);
+  },
+  food() {
+    const crew = num('crew') ?? 1, days = num('days') ?? 1, kinds = num('kinds') ?? 1, cook = F.cook.checked, a = eaten(crew, kinds, cook), need = Math.ceil(a * days), slots = Math.max(cook ? kinds : 1, Math.ceil(need / D.food.stack)), have = num('have');
+    return facts([['Food to take', fmt(need), `${slots} slot${slots === 1 ? '' : 's'}`], ['Eaten a day', fmt(a, 1)], have !== null ? ['What you have lasts', time(have / a * 24)] : null, have !== null ? [have >= need ? 'Spare' : 'Missing', fmt(Math.abs(have - need))] : null])
+      + (cook ? table(['Kinds served', 'Eaten a day', 'For the trip'], [1, 2, 3, 4, 6, 9, 13].map(k => [k, fmt(eaten(crew, k, true), 1), fmt(Math.ceil(eaten(crew, k, true) * days))]), [1, 2, 3, 4, 6, 9, 13].indexOf(kinds)) : '');
+  },
+  guns() {
+    const G = D.guns;
+    if (F.at.value === 'ship') {
+      const odds = G.odds[F.ship.value][F.shell.value][F.physics.value][F.where.value], hit = (num('hit') ?? 100) / 100, fire = n => Math.ceil(n / hit), takes = n => clock(fire(n) * G.reload);
+      const need = p => { const i = odds.findIndex(o => o[0] >= p); return i < 0 ? null : G.counts[i]; }, half = need(50), most = need(90), say = n => n === null ? `More than ${G.counts.at(-1)}` : n === G.counts[0] ? `${n} or fewer` : `About ${n}`;
+      const row = n => n === null ? '' : `${fire(n)} shells, ${takes(n)}`;
+      return facts([['Hits for even odds', say(half), row(half)], ['Hits for 90%', say(most), row(most)]])
+        + table(['Hits', 'Shells fired', 'Firing for', 'Sinks', 'Usual time to sink'], G.counts.map((n, i) => [n, fire(n), takes(n), pct(odds[i][0] / 100), odds[i][1] ? time(odds[i][1] / 60) : '']));
+    }
+    const a = by(G.planes, F.aircraft.value), g = by(G.flak, F.gun.value), hits = x => { const d = x.damage / a.guard; return [Math.ceil(G.wing / (2 * d)), Math.ceil(G.wing / d)]; }, say = ([lo, hi]) => lo === hi ? `${lo}` : `${lo} to ${hi}`, burst = g.magazine * g.gap;
+    return facts([['Direct hits on one wing', say(hits(by(G.small, F.ammo.value)))], ['Real shells in a magazine', fmt(Math.floor(g.magazine / g.every)), `${g.magazine} if you aim yourself`], ['One magazine lasts', `${fmt(burst, 1)} s`, `${fmt(g.reload, 1)} s to reload`]])
+      + table(['Aircraft', ...G.small.map(x => `${x.name} hits`)], G.planes.map(p => [p.name, ...G.small.map(x => { const d = x.damage / p.guard; return say([Math.ceil(G.wing / (2 * d)), Math.ceil(G.wing / d)]); })]), G.planes.indexOf(a));
+  },
+  intercept() {
+    const d = num('distance'), v = (num('speed') ?? 0) * 1.852, s = (num('own') ?? 0) * 1.852, b = num('bearing'), c = num('course');
+    if (d === null || b === null || c === null) return '<p class="note">Fill in the bearing, distance and course.</p>';
+    const P = [d * Math.sin(b * rad), d * Math.cos(b * rad)], V = [v * Math.sin(c * rad), v * Math.cos(c * rad)], A = v * v - s * s, B = 2 * (P[0] * V[0] + P[1] * V[1]), bow = Math.acos(Math.max(-1, Math.min(1, -(B / 2) / (d * v || 1)))) / rad;
+    const roots = Math.abs(A) < 1e-9 ? [-d * d / B] : B * B < 4 * A * d * d ? [] : [-1, 1].map(k => (-B + k * Math.sqrt(B * B - 4 * A * d * d)) / (2 * A)), t = Math.min(...roots.filter(x => x > 0 && Number.isFinite(x)));
+    const slowest = v ? (bow < 90 ? v * Math.sin(bow * rad) : v) : 0;
+    if (!Number.isFinite(t)) return facts([['Meeting', 'Not possible', 'It is too fast at this angle'], ['Slowest speed that works', `${bow < 90 ? '' : 'over '}${fmt(slowest / 1.852, 1)} knots`]]);
+    const M = [P[0] + V[0] * t, P[1] + V[1] * t], steer = (Math.atan2(M[0], M[1]) / rad + 360) % 360;
+    return facts([['Steer', `${fmt(steer) % 360}°`], ['Meet in', time(t)], ['You travel', `${fmt(s * t, 1)} km`], ['Target travels', `${fmt(v * t, 1)} km`], ['Slowest speed that works', bow < 90 || !v ? `${fmt(slowest / 1.852, 1)} knots` : `over ${fmt(slowest / 1.852, 1)} knots`]]) + meeting(P, M, c, steer);
+  },
   detection() {
     const S = D.spot, b = by(D.boats, F.boat.value), plane = by(S.aircraft, F.watcher.value), w = plane ?? by(S.ships, F.watcher.value), at = F.at.value, hard = +F.hard.value, alarmed = F.alarmed.checked;
     if (form.dataset.watcher !== w.id) { if (form.dataset.watcher || !new URLSearchParams(location.search).has('device')) F.device.value = w.device ?? ''; form.dataset.watcher = w.id; }
@@ -85,6 +121,15 @@ const calcs = {
   }
 };
 
+// Food the whole crew eats in a day.
+function eaten(crew, kinds, cook) { return D.food.a_day * crew * (cook ? Math.sqrt(kinds) : D.food.no_cook); }
+// The meeting from above, north up.
+function meeting(P, M, course, steer) {
+  const pts = [[0, 0], P, M].map(([x, y]) => [x, -y]), xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), mid = [(Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2];
+  const k = 1 / Math.max((Math.max(...xs) - Math.min(...xs)) / 320, (Math.max(...ys) - Math.min(...ys)) / 250, 1e-9), [u, t, m] = pts.map(p => [200 + (p[0] - mid[0]) * k, 165 + (p[1] - mid[1]) * k]);
+  const l = (p, q, cls) => `<line class="${cls}" x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}"/>`, hull = (p, r, cls) => `<path class="${cls}" d="M0-15C5-8 5 6 3 15H-3C-5 6-5-8 0-15Z" transform="translate(${p.map(n => n.toFixed(1))})rotate(${r.toFixed(1)})"/>`;
+  return `<figure class="shot"><svg viewBox="0 0 400 330" role="img" aria-label="The meeting from above, north up: steer ${fmt(steer)} degrees">${l(u, t, 'look')}${l(t, m, 'course')}${l(u, m, 'track')}${hull(t, course, 'target')}${hull(m, course, 'target later')}${hull(u, steer, 'us')}</svg><figcaption><span class="key look">Line to the target</span><span class="key course">Target's course</span><span class="key track">Your course</span></figcaption></figure>`;
+}
 // The shot from above. You are at the bottom, the target crosses in front of you.
 function shot({ v, R, bow, lead, run, apex, set, m }) {
   const T = [0, -R], a = lead * rad * m, H = [Math.sin(a) * run, -Math.cos(a) * run], pts = [[0, 0], T, H];

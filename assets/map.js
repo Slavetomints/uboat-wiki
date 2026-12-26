@@ -74,7 +74,7 @@ const km = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) * D.km_per_degree;
 function measured() {
   const on = F.ruler.getAttribute('aria-pressed') === 'true'; routeText.hidden = !on; if (!on) return;
   const total = route.slice(1).reduce((s, p, i) => s + km(route[i], p), 0); routeText.replaceChildren(route.length < 2 ? 'Click the map to add points.' : `${fmt(total)} km, ${fmt(total / 1.852)} nautical miles. `);
-  if (route.length > 1) { const a = document.createElement('a'); a.href = `${site}calculators/fuel-and-range/?distance=${Math.round(total)}`; a.textContent = 'Fuel for this trip'; routeText.append(a); }
+  if (route.length > 1) { const a = document.createElement('a'); a.href = `${site}calculators/fuel-and-range/?distance=${Math.round(total)}`; a.textContent = 'Fuel for this trip'; routeText.append(a); const b = document.createElement('a'); b.href = `${site}calculators/patrol-planner/?out=${Math.round(total)}`; b.textContent = 'Plan a patrol'; routeText.append(' ', b); }
   if (route.length) { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn'; b.textContent = 'Undo'; b.onclick = () => { route.pop(); measured(); save(); draw(); }; routeText.append(' ', b); }
 }
 let later; function save() { clearTimeout(later); later = setTimeout(() => { const [a, b] = [latOf(view.y), lonOf(view.x)], p = new URLSearchParams({ at: `${a.toFixed(2)},${b.toFixed(2)},${Math.round(view.z)}` }); if (F.objective.value) p.set('objective', F.objective.value); if (picked?.id) p.set('port', picked.id); if (target) p.set('square', target.n); if (route.length) p.set('route', route.map(r => r.map(v => v.toFixed(2)).join(',')).join(';')); history.replaceState(null, '', `${location.pathname}?${p}`); }, 300); }

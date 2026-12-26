@@ -1,0 +1,10 @@
+<label>U-boat<select name="boat">{% for b in site.data.calc.data.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>Way out (km)<input type="number" name="out" value="1500" min="0" max="25000" step="10" inputmode="numeric"></label>
+<label>Gear there and back<select name="gear"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>Days on patrol<input type="number" name="days" value="7" min="0" max="200" step="1" inputmode="numeric"></label>
+<label>Gear on patrol<select name="slow"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>Fuel at the start (%)<input type="number" name="fuel" value="100" min="0" max="100" step="1" inputmode="numeric"></label>
+<label>People aboard<input type="number" name="crew" value="20" min="1" max="60" step="1" inputmode="numeric"></label>
+<label>Kinds of food served<input type="number" name="kinds" value="1" min="1" max="13" step="1" inputmode="numeric"></label>
+<label class="tick"><input type="checkbox" name="cook" checked>Someone works in the galley</label>
+<label>Travel system<select name="travel">{% for t in site.data.calc.data.travel %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select></label>

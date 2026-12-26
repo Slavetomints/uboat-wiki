@@ -1,0 +1,6 @@
+<label>U-boat<select name="boat">{% for b in site.data.calc.data.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>People aboard<input type="number" name="crew" value="20" min="1" max="60" step="1" inputmode="numeric"></label>
+<label>Days at sea<input type="number" name="days" value="30" min="1" max="365" step="1" inputmode="numeric"></label>
+<label>Kinds of food served<input type="number" name="kinds" value="1" min="1" max="13" step="1" inputmode="numeric"></label>
+<label class="tick"><input type="checkbox" name="cook" checked>Someone works in the galley</label>
+<label>Food you have now<input type="number" name="have" value="" min="0" max="9999" step="1" inputmode="numeric" placeholder="Optional"></label>
