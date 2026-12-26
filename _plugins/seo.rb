@@ -9,7 +9,7 @@ class Seo < Jekyll::Generator
   PARENT = {
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
-    "supplies" => ["Supplies", "/supplies/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "mechanics" => ["How it works", "/how-it-works/"]
+    "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "mechanics" => ["How it works", "/how-it-works/"]
   }.freeze
 
   def generate(site)
@@ -30,11 +30,14 @@ class Seo < Jekyll::Generator
     case set
     when "boats" then ["#{title}: depth, upgrades and stats", "#{title} in #{GAME}: test depth #{x['screen']['Test depth']}, hull fails below #{n.(x['crush'])} m, #{x['screen']['Torpedoes']} torpedoes. Upgrades it can take, and how to get it."]
     when "upgrades" then ["#{title}: price, research and stats", "#{title} in #{GAME}: costs #{n.(x['price'][1])} on medium economy. #{x['text']}"]
-    when "ships" then ["#{title}: speed, tonnage and reward", "#{title} (#{x['category'].downcase}) in #{GAME}: #{n.(x['speed_kn'])} knots, draught #{n.(x['draught'])} m, pays #{n.(x['reward'])} when sunk. Guns, sonar and who builds it."]
+    when "ships" then ["#{title}: speed, tonnage and reward", "#{title} (#{x['category'].downcase}) in #{GAME}: #{n.(x['speed_kn'])} knots, #{"draught #{n.(x['draught'])} m, " if x['draught'].to_f.positive?}pays #{n.(x['reward'])} when sunk.#{' Guns, sonar and who builds it.' if x['in_traffic']}"]
     when "aircraft" then ["#{title}: speed, range and weapons", "#{title} in #{GAME}: #{n.(x['speed_kn'])} knots, range #{n.(x['range_km'])} km, pays #{n.(x['reward'])} when shot down. Bombs, depth charges and radar."]
     when "crew" then ["#{title} (#{x['role']} skill)", "#{title} in #{GAME}: #{x['text']}"]
-    when "ports" then ["#{title}: air raids, projects and campaigns", "#{title} in #{GAME}: air raid chance #{(x['raid'] * 100).round} percent, submarine pens, campaign starts and objectives from here."]
-    when "supplies" then ["#{title}: price and use", "#{title} in #{GAME}: costs #{n.(x['price'][1])} on medium economy. #{x['text']}"]
+    when "ports" then ["#{title}: air raids, projects and campaigns", "#{title} in #{GAME}: #{x['raid'].to_f.positive? ? "air raid chance #{(x['raid'] * 100).round} percent, submarine pens, campaign starts and objectives from here." : "who owns it, when that changes and where it is on the map."}"]
+    when "supplies" then ["#{title}: price and use", "#{title} in #{GAME}: #{"costs #{n.(x['price'][1])} on medium economy. " if x['price'][1].positive?}#{x['text']}"]
+    when "guns" then ["#{title}: range, reload and who has it", "#{title} in #{GAME}: #{n.(x['calibre'])} mm shells, range #{n.(x['range'])} m, reloads in #{n.(x['reload'])} seconds.#{' The ships and aircraft that carry it.' if x['used_by'].any?}"]
+    when "projects" then ["#{title}: headquarters project", "#{title} in #{GAME}: #{x['days']} days, #{x['reputation']} reputation, #{x['officer'].join(' or ').downcase}. What it gives and what it needs first."]
+    when "enemy" then ["#{title}: range, dates and ships", "#{title} in #{GAME}: #{x['kind'] ? "#{x['kind'].downcase} of the enemy. Range, when each navy gets it and which ships carry it." : "damage #{n.(x['damage'])}, blast radius #{n.(x['blast'])} m.#{' How deep it goes and when it arrives.' if x['max_depth']}"}"]
     when "campaigns" then ["#{title} campaign start", "#{title} in #{GAME}: starts #{Game.date(x['date'])} with #{n.(x['budget'])} budget. #{x['text']}"]
     when "objectives" then ["#{title}: requirements and rewards", "#{title} in #{GAME}, open #{Game.date(x['start'])} to #{Game.date(x['end'])}. #{x['text']}"]
     else [title, nil]
@@ -44,7 +47,7 @@ class Seo < Jekyll::Generator
   def picture(doc)
     set = doc.respond_to?(:collection) ? doc.collection.label : nil
     id = doc.data["data_id"]
-    folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "torpedoes" => %w[torpedoes] }[set] || []
+    folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes] }[set] || []
     id ||= doc.data["data_ids"]&.first
     folders.map { |f| "/assets/img/#{f}/#{id}.webp" }.find { |f| File.exist?(File.join(@site.source, f)) }
   end

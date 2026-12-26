@@ -8,12 +8,9 @@ module Game
   SETS = {
     "boats" => %w[boats dlc_boats], "torpedoes" => %w[torpedoes], "upgrades" => %w[gear], "ships" => %w[ships], "aircraft" => %w[aircraft],
     "enemy" => %w[enemy_tech depth_charges], "crew" => %w[skills], "ports" => %w[ports], "supplies" => %w[items food],
-    "campaigns" => %w[campaigns], "objectives" => %w[objectives]
+    "guns" => %w[guns], "projects" => %w[projects], "campaigns" => %w[campaigns], "objectives" => %w[objectives]
   }.freeze
-  ON_PAGE = { "projects" => "/headquarters/", "reputation" => "/headquarters/" }.freeze
-
-  # without a page of their own, these are rows in a list
-  LISTED = { "ports" => "/ports/all/", "ships" => "/ships/rare/" }.freeze
+  ON_PAGE = { "reputation" => "/headquarters/" }.freeze
 
   module_function
 
@@ -32,7 +29,7 @@ module Game
   def url(site, set, id)
     return "#{ON_PAGE[set]}##{id}" if ON_PAGE[set]
 
-    pages(site)[[set, id]] || (LISTED[set] && row(site, set, id)["in_traffic"] != true ? "#{LISTED[set]}##{id}" : nil)
+    pages(site)[[set, id]]
   end
 
   def link(site, set, id, text = nil)

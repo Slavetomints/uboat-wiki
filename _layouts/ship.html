@@ -7,18 +7,19 @@ layout: default
   {% include plate.html kind="ships" id=s.id alt=s.name %}
   <dl><div><dt>Kind</dt><dd>{{ s.category }}</dd></div>
   <div><dt>Speed</dt><dd>{{ s.speed_kn | num }} knots</dd></div>
-  <div><dt>Draught</dt><dd>{{ s.draught | num }} m</dd></div>
-  <div><dt>Mast height</dt><dd>{{ s.mast | num }} m</dd></div>
-  <div><dt>Length</dt><dd>{{ s.length | num }} m</dd></div>
-  <div><dt>Beam</dt><dd>{{ s.beam | num }} m</dd></div>
-  <div><dt>Tonnage</dt><dd>{% assign g = s.grt | split: " - " %}{{ g[0] | num }}{% if g[1] %} to {{ g[1] | num }}{% endif %} GRT</dd></div>
-  <div><dt>Displacement</dt><dd>{{ s.standard_t | num }} t, full {{ s.full_t | num }} t</dd></div>
-  <div><dt>Crew</dt><dd>{{ s.crew | num }}</dd></div>
-  <div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>
+  {% if s.draught > 0 %}<div><dt>Draught</dt><dd>{{ s.draught | num }} m</dd></div>{% endif %}
+  {% if s.mast > 0 %}<div><dt>Mast height</dt><dd>{{ s.mast | num }} m</dd></div>{% endif %}
+  {% if s.length > 0 %}<div><dt>Length</dt><dd>{{ s.length | num }} m</dd></div>{% endif %}
+  {% if s.beam > 0 %}<div><dt>Beam</dt><dd>{{ s.beam | num }} m</dd></div>{% endif %}
+  {% if s.grt %}<div><dt>Tonnage</dt><dd>{% assign g = s.grt | split: " - " %}{{ g[0] | num }}{% if g[1] %} to {{ g[1] | num }}{% endif %} GRT</dd></div>{% endif %}
+  {% if s.full_t > 0 %}<div><dt>Displacement</dt><dd>{{ s.standard_t | num }} t, full {{ s.full_t | num }} t</dd></div>{% endif %}
+  {% if s.crew > 0 %}<div><dt>Crew</dt><dd>{{ s.crew | num }}</dd></div>{% endif %}
+  {% if s.range_km > 0 %}<div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>{% endif %}
   <div><dt>Pays when sunk</dt><dd><span class="cash">{{ s.reward | num }}</span></dd></div>
   <div><dt>Iron Cross points</dt><dd>{{ s.iron_cross | num }}</dd></div></dl>
 </aside>
 <div class="prose">
+{% unless s.in_traffic %}<p>Convoys, lone ships and patrols never pick this class.</p>{% endunless %}
 {{ content }}
 {% include weapons.html x=s %}
 {% include built.html x=s %}

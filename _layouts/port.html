@@ -10,7 +10,7 @@ layout: default
   <div><dt>Position</dt><dd>{% if p.lat < 0 %}{{ p.lat | abs | round: 2 }}° S{% else %}{{ p.lat | round: 2 }}° N{% endif %}, {% if p.lon < 0 %}{{ p.lon | abs | round: 2 }}° W{% else %}{{ p.lon | round: 2 }}° E{% endif %}</dd></div></dl>
 </aside>
 <div class="prose">
-<blockquote>{{ p.text | paragraphs }}</blockquote>
+{% if p.text and p.text != "" %}<blockquote>{{ p.text | paragraphs }}</blockquote>{% endif %}
 {{ content }}
 {% capture hol %}{% for h in site.data.holidays.data %}{% if h.ports contains p.id %}<tr><td>{{ h.name }}</td><td class="n">{{ h.days }}</td><td class="n">{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</td></tr>{% endif %}{% endfor %}{% endcapture %}{% if hol contains "<tr>" %}<h2>Holidays only from here</h2>
 <p>What each one does is on <a href="{{ '/crew/holidays/' | relative_url }}">Holidays</a>.</p>

@@ -22,6 +22,8 @@ defaults:
   campaigns: { Lead: [text, data], All: [data] }
   objectives: { Lead: [text, data], All: [data, code] }
   mechanics: { All: [data, code] }
+  guns: { All: [data] }
+  projects: { Lead: [text], All: [data, code] }
   /headquarters/: { All: [data, code] }
   /compare/ships/: { All: [data] }
   /compare/guns/: { All: [data] }

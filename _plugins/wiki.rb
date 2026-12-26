@@ -7,7 +7,7 @@ require "json"
 class Wiki < Jekyll::Generator
   priority :lowest
   KINDS = { "boats" => "U-boat", "torpedoes" => "Torpedo", "upgrades" => "Upgrade", "ships" => "Ship", "aircraft" => "Aircraft", "enemy" => "Enemy equipment", "crew" => "Skill",
-            "ports" => "Port", "supplies" => "Supplies", "campaigns" => "Campaign start", "objectives" => "Objective", "mechanics" => "How it works" }.freeze
+            "ports" => "Port", "supplies" => "Supplies", "guns" => "Gun", "projects" => "Project", "campaigns" => "Campaign start", "objectives" => "Objective", "mechanics" => "How it works" }.freeze
   SITE = %w[/about/ /sitemap/ /search/ /versions/ /changes/ /categories/ /data/ /privacy/].freeze
 
   def generate(site)
@@ -29,7 +29,7 @@ class Wiki < Jekyll::Generator
       kind = d.respond_to?(:collection) ? KINDS.fetch(d.collection.label) : d.data["layout"] == "category" ? "Category" : SITE.include?(d.url) ? "Site" : "Page"
       { "t" => d.data["title"], "k" => kind, "u" => base + d.url, "a" => d.data["names"], "d" => summary(d), "i" => d.data["seo_image"] && base + d.data["seo_image"] }.compact
     end
-    list + @site.data["projects"]["data"].reject { |x| x["id"] == "research-improved-toilets" }.uniq { |x| x["name"] }.map { |x| { "t" => x["name"], "k" => "Project", "u" => "#{base}/headquarters/##{x['id']}", "d" => x["text"].to_s.split(/(?<=[.])\s/).first } }
+    list
   end
 
   # Commits, newest first, with the wiki pages each one touched

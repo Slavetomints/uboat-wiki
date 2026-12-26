@@ -17,6 +17,8 @@ collections:
   supplies: { output: true, permalink: "/supplies/:name/" }
   campaigns: { output: true, permalink: "/campaigns/:name/" }
   objectives: { output: true, permalink: "/objectives/:name/" }
+  guns: { output: true, permalink: "/guns/:name/" }
+  projects: { output: true, permalink: "/headquarters/:name/" }
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
 defaults:
   - { scope: { path: "" }, values: { layout: default } }
@@ -31,5 +33,7 @@ defaults:
   - { scope: { type: supplies }, values: { layout: item } }
   - { scope: { type: campaigns }, values: { layout: campaign } }
   - { scope: { type: objectives }, values: { layout: objective } }
+  - { scope: { type: guns }, values: { layout: gun } }
+  - { scope: { type: projects }, values: { layout: project } }
   - { scope: { type: mechanics }, values: { layout: plain } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

@@ -1,7 +1,7 @@
 ---
 title: "Ammunition"
 layout: "plain"
-data_ids: ["ammo-small-calibre-he", "ammo-small-calibre-ap", "ammo-large-calibre-he", "ammo-large-calibre-ap"]
+overview: true
 names: ["ammo", "HE", "AP", "shells"]
 description: "Deck gun and anti-aircraft ammunition in UBOAT: prices, stack sizes and the difference between HE and AP."
 sources: {"Prices": ["data"], "HE or AP": ["text"], "Which gun": ["data"]}
@@ -10,7 +10,7 @@ sources: {"Prices": ["data"], "HE or AP": ["text"], "Which gun": ["data"]}
 ## Prices
 
 <div class="scroll"><table class="data"><thead><tr><th></th><th>Ammo</th><th class="n">Cost</th><th class="n">Fits in one slot</th></tr></thead><tbody>
-{% for id in ids %}{% assign i = id | find_row: "supplies" %}<tr><td class="thumb">{% include pic.html kind="items" id=i.id alt="" %}</td><td id="{{ i.id }}">{{ i.name }}</td><td class="n">{{ i.price | price }}</td><td class="n">{{ i.stack | num }}</td></tr>
+{% for id in ids %}{% assign i = id | find_row: "supplies" %}<tr><td class="thumb">{% include pic.html kind="items" id=i.id alt="" %}</td><td id="{{ i.id }}">{{ i.id | ref: "supplies" }}</td><td class="n">{{ i.price | price }}</td><td class="n">{{ i.stack | num }}</td></tr>
 {% endfor %}</tbody></table></div>
 
 ## HE or AP

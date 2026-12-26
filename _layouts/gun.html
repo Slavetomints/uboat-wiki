@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign g = page.data_id | find_row: "guns" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="guns" id=g.id alt=g.name %}
+  <dl><div><dt>Shell calibre</dt><dd>{{ g.calibre | num }} mm</dd></div>
+  <div><dt>Range</dt><dd>{{ g.range | num }} m</dd></div>
+  <div><dt>Reload</dt><dd>{{ g.reload | num }} seconds</dd></div>
+  <div><dt>Magazine</dt><dd>{{ g.magazine | num }}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% if g.used_by.size > 0 %}<h2>Carried by</h2>
+<table class="data"><thead><tr><th>Ship or aircraft</th><th class="n">Number</th></tr></thead><tbody>{% for u in g.used_by %}{% assign sh = site.data.ships.data | where: "id", u.id | first %}<tr><td>{% if sh %}{{ u.id | ref: "ships" }}{% else %}{{ u.id | ref: "aircraft" }}{% endif %}</td><td class="n">{{ u.count }}</td></tr>{% endfor %}</tbody></table>
+{% else %}<p>No ship or aircraft class has it on its standard gun list.</p>{% endif %}
+<h2>Same calibre</h2>
+{% assign same = site.data.guns.data | where: "calibre", g.calibre %}{% if same.size > 1 %}<table class="data"><thead><tr><th>Gun</th><th class="n">Range</th><th class="n">Reload</th><th class="n">Magazine</th></tr></thead><tbody>{% for x in same %}<tr{% if x.id == g.id %} class="this"{% endif %}><td>{% if x.id == g.id %}{{ x.name }}{% else %}{{ x.id | ref: "guns" }}{% endif %}</td><td class="n">{{ x.range | num }} m</td><td class="n">{{ x.reload | num }} s</td><td class="n">{{ x.magazine | num }}</td></tr>{% endfor %}</tbody></table>{% else %}<p>No other gun in the game shares it. All of them are on <a href="{{ '/compare/guns/' | relative_url }}">Compare guns</a>.</p>{% endif %}
+</div></article>

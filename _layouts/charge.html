@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign c = page.data_id | find_row: "enemy" %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  <dl>{% if c.british_from %}<div><dt>British from</dt><dd>{{ c.british_from | day }}</dd></div>{% endif %}
+  {% if c.max_depth %}<div><dt>Deepest</dt><dd>{{ c.max_depth | num }} m</dd></div>{% endif %}
+  <div><dt>Blast radius at the surface</dt><dd>{{ c.blast | num }} m</dd></div>
+  <div><dt>Damage</dt><dd>{{ c.damage | num }}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% if c.max_depth %}{% assign grow = c.max_depth | divided_by: rules.charge_growth_depth | plus: 1 %}<h2>Reach</h2>
+<p>At its deepest the blast radius is {{ c.blast | times: grow | round }} m, so it can hurt a boat down to {{ c.blast | times: grow | plus: c.max_depth | round }} m. All types next to each other are on <a href="{{ '/enemy-equipment/depth-charges/' | relative_url }}">Depth charges</a>.</p>
+<table class="data"><thead><tr><th>Boat</th><th class="n">Hull fails below</th></tr></thead><tbody>{% for b in site.data.boats.data %}<tr><td>{{ b.id | ref: "boats" }}</td><td class="n">{{ b.crush | num }} m</td></tr>{% endfor %}</tbody></table>{% endif %}
+</div></article>

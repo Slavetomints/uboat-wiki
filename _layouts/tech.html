@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign t = page.data_id | find_row: "enemy" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  <dl><div><dt>Kind</dt><dd>{{ t.kind }}</dd></div>
+  {% if t.sonar_range %}<div><dt>Sonar range</dt><dd>{{ t.sonar_range | num }} m</dd></div>{% endif %}
+  {% if t.hydrophone_range %}<div><dt>Hydrophone range</dt><dd>{{ t.hydrophone_range | num }} m</dd></div>{% endif %}
+  {% if t.radar_range %}<div><dt>Radar range</dt><dd>{{ t.radar_range | divided_by: 1000.0 | num }} km</dd></div>{% endif %}
+  {% if t.wavelength_cm %}<div><dt>Wavelength</dt><dd>{{ t.wavelength_cm | num }} cm</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% if t.wavelength_cm %}<h2>What hears it</h2>
+<p>{% if t.heard_by.size > 0 %}{{ t.heard_by | refs: "upgrades" }}{% else %}None of your radar detectors.{% endif %}</p>{% endif %}
+{% if t.issued.size > 0 %}<h2>When it arrives</h2>
+<table class="data"><thead><tr><th>Date</th><th>Navy</th></tr></thead><tbody>{% assign when = t.issued | sort: "date" %}{% for x in when %}<tr><td>{{ x.date | day }}</td><td>{{ x.country }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+{% assign on = "ships" %}{% if t.kind == "Aircraft radar" %}{% assign on = "aircraft" %}{% endif %}{% if t.fitted_on.size > 0 %}<h2>{{ on | capitalize }} that come{% if on == "aircraft" %}{% endif %} with one</h2>
+<ul class="sitelist">{% for s in t.fitted_on %}<li>{{ s | ref: on }}</li>{% endfor %}</ul>{% endif %}
+<p>{% case t.kind %}{% when "Sonar" %}How sonar works, and every set compared: <a href="{{ '/enemy-equipment/sonar/' | relative_url }}">Sonar and hydrophones</a>.{% when "Radio direction finder" %}How far they listen and how often they catch you: <a href="{{ '/enemy-equipment/radio-direction-finders/' | relative_url }}">Radio direction finders</a>.{% else %}Every radar compared: <a href="{{ '/enemy-equipment/radar/' | relative_url }}">Radar</a>.{% endcase %}</p>
+</div></article>

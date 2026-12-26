@@ -1,6 +1,6 @@
 ---
 title: Radio direction finders
-data_ids: [fh-3, fh-4]
+overview: true
 names: [Huff-Duff, HF/DF, triangulation, radio]
 description: "Radio direction finders in UBOAT: how far they listen, how often they catch a message and when ships get them."
 sources: { All: [data, code], When they arrive: [data] }

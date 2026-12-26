@@ -1,13 +1,21 @@
 ---
 layout: default
 ---
-{% assign i = page.data_id | find_row: "supplies" %}
+{% assign i = page.data_id | find_row: "supplies" %}{% assign rules = site.data.rules.data %}{% assign mid = i.price[1] %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
-  {% include pic.html kind="items" id=i.id alt=i.name %}
-  <dl><div><dt>Cost</dt><dd>{{ i.price | price }}</dd></div><div><dt>Fits in one slot</dt><dd>{{ i.stack | num }}</dd></div></dl>
+  {% if page.group == "food" %}{% include pic.html kind="food" id=i.id alt=i.name %}{% else %}{% include pic.html kind="items" id=i.id alt=i.name %}{% endif %}
+  <dl>{% if mid > 0 or page.group == nil %}<div><dt>Cost</dt><dd>{{ i.price | price }}</dd></div>{% endif %}<div><dt>Fits in one slot</dt><dd>{{ i.stack | num }}</dd></div></dl>
 </aside>
 <div class="prose">
-<blockquote>{{ i.text | paragraphs }}</blockquote>
+{% if i.text != "" and i.text %}<blockquote>{{ i.text | paragraphs }}</blockquote>{% endif %}
 {{ content }}
+{% if page.group == "food" %}<h2>Cooking</h2>
+<p>It has to be in the galley before the cook can use it. How cooking works is on <a href="{{ '/supplies/food/' | relative_url }}">Food</a>.</p>{% endif %}
+{% if page.group == "trade-goods" and mid > 0 %}<h2>Selling</h2>
+<p>Selling pays {{ rules.sell_percent }}% of the buying price.</p>{% endif %}
+{% if page.group == "ammunition" %}<h2>Which gun</h2>
+<p>{% if i.id contains "large" %}Large caliber is for the {{ "artillery-8-8-cm" | ref: "upgrades", "8.8 cm deck gun" }}.{% else %}Small caliber is for the anti-aircraft guns.{% endif %} HE and AP are compared on <a href="{{ '/supplies/ammunition/' | relative_url }}">Ammunition</a>.</p>{% endif %}
+{% if page.group %}{% assign head = page.group | replace: "-", " " | capitalize %}<h2>{% if page.group == "ammunition" %}Other ammunition{% else %}Other {{ head | downcase }}{% endif %}</h2>
+<ul class="sitelist">{% for d in site.supplies %}{% if d.group == page.group and d.url != page.url %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
 </div></article>
