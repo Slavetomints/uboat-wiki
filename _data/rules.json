@@ -282,6 +282,80 @@
     "CO",
     "CP"
    ]
+  },
+  "side": {
+   "min_days": 2.7,
+   "max_days": 5.4,
+   "slower": [
+    1,
+    1.5,
+    4
+   ],
+   "lost_days": 3.5,
+   "lost_pay": 2500,
+   "lost_enemy_percent": 65,
+   "help_days": 3,
+   "help_food": 10,
+   "help_reputation": 65,
+   "hunt_times": 2,
+   "hunt_odds": [
+    100,
+    20,
+    0.1
+   ],
+   "meet_odds": [
+    100,
+    25,
+    5
+   ],
+   "change_percent": 70,
+   "change_km": 700,
+   "intel_pay": 3000,
+   "intel_km": 800,
+   "meet_fuel": 60,
+   "meet_near_km": 200,
+   "meet_far_km": 2500,
+   "meet_kmh": 20,
+   "back_home_km": 300,
+   "back_start_km": 1000,
+   "back_waves": [
+    {
+     "level": "Easy",
+     "at_once": 2,
+     "ships": [
+      8.4,
+      12
+     ],
+     "planes": [
+      24,
+      33.6
+     ]
+    },
+    {
+     "level": "Medium",
+     "at_once": 3,
+     "ships": [
+      6.7,
+      8.6
+     ],
+     "planes": [
+      19.2,
+      24
+     ]
+    },
+    {
+     "level": "Hard",
+     "at_once": 4,
+     "ships": [
+      4.8,
+      7.2
+     ],
+     "planes": [
+      16.8,
+      21.6
+     ]
+    }
+   ]
   }
  }
 }

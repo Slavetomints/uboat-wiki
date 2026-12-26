@@ -1,0 +1,16 @@
+---
+layout: section
+title: Side missions
+names: [special orders, extra missions, headquarters messages]
+description: "The eight side missions of UBOAT: when headquarters sends them, how often and what they pay."
+---
+{% assign s = site.data.rules.data.side %}<p>A <b>side mission</b> in <i>UBOAT</i> is an extra order that arrives by radio while the boat is on an <a href="{{ '/assignments/' | relative_url }}">assignment</a>.</p>
+<h2>How often they come</h2>
+<p>On Realistic travel, the default, the game tries to start a side mission every {{ s.min_days }} to {{ s.max_days }} days. The setting {{ "mission-types" | ref: "settings" }} makes the wait {{ s.slower[1] }} times as long on Mostly routine and {{ s.slower[2] }} times as long on Routine. A new one does not start while another is running, except during a change of patrol area or a patrol on the way home.</p>
+<p>The same side mission does not come twice during one assignment, except in free roam, and in most cases it also stays away for the next one or two.</p>
+<h2>Missions</h2>
+<p>A mission with twice the weight of another is twice as likely, as long as both are possible. If the weights of all possible missions add up to less than 1, there is a chance that none is sent.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Mission</th><th class="n">Weight</th><th>Given during</th><th>Pays</th></tr></thead><tbody>{% for m in site.data.side_missions.data %}<tr><td>{{ m.id | ref: "side_missions" }}</td><td class="n">{{ m.weight }}</td>{% case m.id %}{% when "lost-u-boat" %}<td>Patrol, free roam</td><td><span class="cash">{{ s.lost_pay | num }}</span>, 25% of a reputation point</td>{% when "call-for-help" %}<td>Patrol, free roam</td><td>{{ s.help_reputation }}% of a reputation point</td>{% when "sink-enemy-ship" %}<td>Patrol, free roam</td><td>{{ s.hunt_times }} times the reward for the ship</td>{% when "change-of-patrol-area" %}<td>Patrol</td><td>Nothing extra</td>{% when "gather-intel" %}<td>Patrol, free roam, espionage</td><td><span class="cash">{{ s.intel_pay | num }}</span></td>{% when "rendezvous-with-a-japanese-submarine" %}<td>Patrol, free roam</td><td>Nothing extra</td>{% else %}<td>Espionage, rendezvous</td><td>Nothing extra</td>{% endcase %}</tr>{% endfor %}</tbody></table></div>
+<h2>The mission types setting</h2>
+<p>Two of the missions are also less likely when {{ "mission-types" | ref: "settings" }} is not set to Varied. Their weight is multiplied by these values:</p>
+<div class="scroll"><table class="data"><thead><tr><th>Mission</th><th class="n">Varied</th><th class="n">Mostly routine</th><th class="n">Routine</th></tr></thead><tbody><tr><td>{{ "sink-enemy-ship" | ref: "side_missions" }}</td>{% for x in s.hunt_odds %}<td class="n">{{ x }}%</td>{% endfor %}</tr><tr><td>{{ "rendezvous-with-a-japanese-submarine" | ref: "side_missions" }}</td>{% for x in s.meet_odds %}<td class="n">{{ x }}%</td>{% endfor %}</tr></tbody></table></div>
