@@ -10,6 +10,7 @@ layout: default
   <div><dt>Arms after</dt><dd>{{ t.arming | num }} m</dd></div>
   <div><dt>Stays maintained for</dt><dd>{{ t.maintained_minutes }} minutes</dd></div>
   <div><dt>Cost, first version</dt><dd>{{ t.price | price }}</dd></div></dl>
+  {% include calc-links.html kind="torpedo" id=t.id %}
 </aside>
 <div class="prose">
 {{ content }}

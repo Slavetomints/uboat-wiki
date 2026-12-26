@@ -1,0 +1,5 @@
+<label>U-boat<select name="boat">{% for b in site.data.calc.data.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>Diesel gear<select name="gear"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>Fuel left (%)<input type="number" name="fuel" value="100" min="0" max="100" step="1" inputmode="numeric"></label>
+<label>Distance to go (km)<input type="number" name="distance" value="" min="0" max="50000" step="10" inputmode="numeric" placeholder="Optional"></label>
+<label>Travel system<select name="travel">{% for t in site.data.calc.data.travel %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select></label>

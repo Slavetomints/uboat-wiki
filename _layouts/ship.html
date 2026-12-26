@@ -17,6 +17,7 @@ layout: default
   {% if s.range_km > 0 %}<div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>{% endif %}
   <div><dt>Pays when sunk</dt><dd><span class="cash">{{ s.reward | num }}</span></dd></div>
   <div><dt>Iron Cross points</dt><dd>{{ s.iron_cross | num }}</dd></div></dl>
+  {% include calc-links.html kind="ship" id=s.id %}
 </aside>
 <div class="prose">
 {% unless s.in_traffic %}<p>Convoys, lone ships and patrols never pick this class.</p>{% endunless %}

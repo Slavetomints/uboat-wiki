@@ -49,4 +49,4 @@ One sailor panics, picked at random, and stress goes back to {{ rules.stress_res
 
 ## Fatigue
 
-Fatigue starts to build {{ rules.rested_days }} days after a holiday and grows a little each day.
+Fatigue starts to build {{ rules.rested_days }} days after a holiday, or {{ rules.rested_days_dynamic }} on Dynamic travel, and grows a little each day.

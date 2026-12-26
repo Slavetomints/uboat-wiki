@@ -10,6 +10,7 @@ layout: default
   {% if s.crew > 0 %}<div><dt>Crew</dt><dd>{{ s.crew }}</dd></div>{% endif %}
   <div><dt>Pays when shot down</dt><dd><span class="cash">{{ s.reward | num }}</span></dd></div>
   <div><dt>Iron Cross points</dt><dd>{{ s.iron_cross | num }}</dd></div></dl>
+  {% include calc-links.html kind="aircraft" id=s.id %}
 </aside>
 <div class="prose">
 {{ content }}

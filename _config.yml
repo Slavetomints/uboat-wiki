@@ -3,6 +3,7 @@ description: Unofficial stats and reference for UBOAT, the submarine simulator b
 game_build: "24913406"
 studio_url: https://store.steampowered.com/app/494840/ # the studio's own domains are parked or dead
 steam_url: https://store.steampowered.com/app/494840/
+reddit_url: https://www.reddit.com/r/uboatgame/
 dlc_url: https://store.steampowered.com/app/3985670/
 repo_url: https://github.com/Slavetomints/uboat-wiki
 collections:
@@ -19,6 +20,7 @@ collections:
   objectives: { output: true, permalink: "/objectives/:name/" }
   guns: { output: true, permalink: "/guns/:name/" }
   projects: { output: true, permalink: "/headquarters/:name/" }
+  calculators: { output: true, permalink: "/calculators/:name/" }
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
 defaults:
   - { scope: { path: "" }, values: { layout: default } }
@@ -35,5 +37,6 @@ defaults:
   - { scope: { type: objectives }, values: { layout: objective } }
   - { scope: { type: guns }, values: { layout: gun } }
   - { scope: { type: projects }, values: { layout: project } }
+  - { scope: { type: calculators }, values: { layout: calculator } }
   - { scope: { type: mechanics }, values: { layout: plain } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

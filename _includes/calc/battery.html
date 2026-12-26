@@ -1,0 +1,9 @@
+<label>U-boat<select name="boat">{% for b in site.data.calc.data.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>Electric gear<select name="gear"><option value="0">Stopped</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>People on board<input type="number" name="crew" value="20" min="1" max="60" step="1" inputmode="numeric"></label>
+<label>Accumulators<select name="cells">{% for b in site.data.calc.data.energy.batteries %}<option value="{{ forloop.index0 }}">{{ b.name }}</option>{% endfor %}</select></label>
+<label>Battery left (%)<input type="number" name="battery" value="100" min="0" max="100" step="1" inputmode="numeric"></label>
+<label>Air left (%)<input type="number" name="air" value="100" min="0" max="100" step="1" inputmode="numeric"></label>
+<label>Travel system<select name="travel">{% for t in site.data.calc.data.travel %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select></label>
+<label class="tick"><input type="checkbox" name="vent" checked> Ventilation running</label>
+<label class="tick"><input type="checkbox" name="silent"> Silent run</label>

@@ -9,6 +9,7 @@ layout: default
   <div><dt>Hull fails below</dt><dd>{{ b.crush | num }} meters</dd></div>
   <div><dt>Diesels</dt><dd>{{ b.diesels | replace: " x ", " × " }}</dd></div><div><dt>Motors</dt><dd>{{ b.motors | replace: " x ", " × " }}</dd></div>
   <div><dt>Conning tower</dt><dd>{{ b.tower }}</dd></div></dl>
+  {% include calc-links.html kind="boat" id=b.id %}
 </aside>
 <div class="prose">
 <p>The size and speed figures are the ones on the game's own boat screen.</p>

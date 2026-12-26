@@ -1,0 +1,17 @@
+{% assign d = site.data.calc.data.spot %}<label>U-boat<select name="boat">{% for b in site.data.calc.data.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>You are<select name="at"><option value="surface">Surfaced</option><option value="periscope">At periscope depth</option><option value="deep">Deeper</option></select></label>
+<label data-if="at=deep">Depth (m)<input type="number" name="depth" value="60" min="15" max="150" step="5" inputmode="numeric"></label>
+<label data-if="at=periscope">Periscope<select name="scope"><option value="">Down</option>{% for p in d.periscopes %}<option value="{{ forloop.index0 }}">{{ p.name }}, fully up</option>{% endfor %}</select></label>
+<label data-if="at=surface">Engines<select name="engine"><option value="diesel">Diesel</option><option value="electric">Electric</option></select></label>
+<label>Gear<select name="gear"><option value="0">Stopped</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>Who is looking<select name="watcher"><optgroup label="Ships">{% assign l = d.ships | sort: "name" %}{% for s in l %}<option value="{{ s.id }}"{% if s.id == "flower-class" %} selected{% endif %}>{{ s.name }}</option>{% endfor %}</optgroup><optgroup label="Aircraft">{% assign l = d.aircraft | sort: "name" %}{% for s in l %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}</optgroup></select></label>
+<label>Its sonar<select name="device"><option value="">None</option>{% for s in d.devices %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}</select></label>
+<label>Distance (m)<input type="number" name="distance" value="2000" min="50" max="25000" step="50" inputmode="numeric"></label>
+<label>Light<select name="light">{% for x in d.light %}<option value="{{ forloop.index0 }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label>Sky<select name="sky">{% for x in d.sky %}<option value="{{ forloop.index0 }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label>Fog<select name="fog">{% for x in d.fog %}<option value="{{ forloop.index0 }}">{{ x.name }}</option>{% endfor %}</select></label>
+<label>Sea state<select name="sea"><option value="4">4 or lower</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8 or higher</option></select></label>
+<label>Enemies setting<select name="hard"><option value="0">Normal</option><option value="1" selected>High</option><option value="2">Very high</option></select></label>
+<label class="tick"><input type="checkbox" name="silent"> Silent run</label>
+<label class="tick"><input type="checkbox" name="vent" checked> Ventilation running</label>
+<label class="tick"><input type="checkbox" name="alarmed"> It is alarmed</label>

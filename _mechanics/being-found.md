@@ -27,11 +27,13 @@ The hydrophone line counts for your own set as well.
 
 ## Ships that are not alarmed
 
-An escort that does not know about you yet gets {{ rules.calm_sonar_percent }}% of its sonar range and {{ rules.calm_hydrophone_percent }}% of its hydrophone range.
+An escort that does not know about you yet is less likely to notice you. Its sonar has {{ rules.calm_sonar_percent }}% of the usual chance and its hydrophone {{ rules.calm_hydrophone_percent }}%. The ranges stay the same.
+
+The [Being found calculator](/calculators/being-found/) works out the distances for your boat, speed and weather.
 
 ## Radio
 
-Sending a message can give you away. Ships with a radio direction finder within {{ rules.finder_km }} km have a {{ rules.finder_percent }}% chance to catch it, checked again and again until you stop sending. {{ "radio-usage-practice" | ref: "crew" }} makes messages shorter.
+Sending a message can give you away. Ships with a radio direction finder within {{ rules.finder_km }} km have a {{ rules.finder_percent }}% chance to catch it on Realistic travel, the default, and {{ rules.finder_percent_dynamic }}% on Dynamic, checked again and again until you stop sending. {{ "radio-usage-practice" | ref: "crew" }} makes messages shorter.
 
 ## Difficulty
 

@@ -1,0 +1,6 @@
+<label>Torpedo<select name="torpedo">{% for t in site.data.calc.data.torpedoes %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select></label>
+<label>Speed setting<select name="setting"></select></label>
+<label>Target speed<span class="two"><input type="number" name="speed" value="9" min="0" max="45" step="0.5" inputmode="decimal"><select name="unit" aria-label="Unit for the target speed"><option value="kn">knots</option><option value="kmh">km/h</option></select></span></label>
+<label>Range to the target (m)<input type="number" name="range" value="1000" min="100" max="15000" step="50" inputmode="numeric"></label>
+<label>Angle on the bow (°)<input type="number" name="bow" value="75" min="0" max="180" step="1" inputmode="numeric"></label>
+<label>Side of the target you see<select name="side"><option value="starboard">Starboard</option><option value="port">Port</option></select></label>

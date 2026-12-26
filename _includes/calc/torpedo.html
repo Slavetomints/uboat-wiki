@@ -1,0 +1,9 @@
+<label>Ship<select name="ship">{% assign l = site.data.calc.data.ships | sort: "name" %}{% for s in l %}{% if s.hits %}<option value="{{ s.id }}"{% if s.id == "c3" %} selected{% endif %}>{{ s.name }}</option>{% endif %}{% endfor %}</select></label>
+<label>Where it hits<select name="where"><option value="middle">Amidships</option><option value="ends">Near the bow or stern</option><option value="any">Anywhere</option></select></label>
+<label>Sinking physics<select name="physics"><option value="realistic">Realistic</option><option value="quick">Quick</option></select></label>
+<label>Torpedo<select name="torpedo">{% for t in site.data.calc.data.torpedoes %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select></label>
+<label>Pistol setting<select name="pistol"><option value="impact">Impact</option><option value="magnetic">Magnetic</option></select></label>
+<label>Torpedo flaws<select name="flaws"><option value="simple">Basic</option><option value="semi" selected>Semi-realistic</option><option value="real">Realistic</option></select></label>
+<label data-if="pistol=impact">Degrees off a square hit<input type="number" name="angle" value="0" min="0" max="90" step="1" inputmode="numeric"></label>
+<label data-if="pistol=magnetic">Range to the ship (m)<input type="number" name="range" value="1000" min="200" max="15000" step="50" inputmode="numeric"></label>
+<label class="tick"><input type="checkbox" name="maintained" checked> Maintained</label>

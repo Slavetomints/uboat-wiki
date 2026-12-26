@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="entry wide"><h1>{{ page.title }}</h1>
+<form class="calc" id="calc" data-calc="{{ page.calc }}" onsubmit="return false">{% include calc/{{ page.calc }}.html %}</form>
+<div class="answer" id="answer" aria-live="polite"><noscript><p class="note">The calculator needs JavaScript. The formulas and tables below work without it.</p></noscript></div>
+<p class="share hint" hidden><button type="button" class="btn" id="share">Copy link to this result</button></p>
+<div class="prose">{{ content }}</div></article>
+<script type="application/json" id="calc-data">{ {% for k in page.uses %}{{ k | jsonify }}: {{ site.data.calc.data[k] | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} }</script>
+<script src="{{ '/assets/calc.js' | relative_url }}" defer></script>

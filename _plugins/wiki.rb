@@ -7,7 +7,7 @@ require "json"
 class Wiki < Jekyll::Generator
   priority :lowest
   KINDS = { "boats" => "U-boat", "torpedoes" => "Torpedo", "upgrades" => "Upgrade", "ships" => "Ship", "aircraft" => "Aircraft", "enemy" => "Enemy equipment", "crew" => "Skill",
-            "ports" => "Port", "supplies" => "Supplies", "guns" => "Gun", "projects" => "Project", "campaigns" => "Campaign start", "objectives" => "Objective", "mechanics" => "How it works" }.freeze
+            "ports" => "Port", "supplies" => "Supplies", "guns" => "Gun", "projects" => "Project", "campaigns" => "Campaign start", "objectives" => "Objective", "calculators" => "Calculator", "mechanics" => "How it works" }.freeze
   SITE = %w[/about/ /sitemap/ /search/ /versions/ /changes/ /categories/ /data/ /privacy/].freeze
 
   def generate(site)
@@ -61,7 +61,7 @@ end
 module WikiPages
   MARK = %r{<!--body-->(.*)<!--/body-->}m
   TOC_FROM = 4
-  NOT_SOURCES = %w[/ /sitemap/ /search/ /404.html /compare/ships/ /versions/ /about/ /changes/ /categories/ /data/ /privacy/].freeze
+  NOT_SOURCES = %w[/ /sitemap/ /search/ /404.html /compare/ships/ /versions/ /about/ /changes/ /categories/ /data/ /privacy/ /calculators/].freeze
 
   module_function
 

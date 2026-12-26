@@ -245,7 +245,7 @@
      "name": "Music Discipline Modifier",
      "label": null,
      "values": [
-      2e-05,
+      2.0e-05,
       1.5e-05,
       1.5e-05
      ]
