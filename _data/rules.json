@@ -29,6 +29,8 @@
   "fist_noise_percent": 30,
   "fist_sailor_percent": 15,
   "navigator_percent": 150,
+  "focus_aim_percent": 10,
+  "focus_steady_percent": 30,
   "handyman_speed": 1.25,
   "thrifty_percent": 10,
   "engineer_percent": 5,

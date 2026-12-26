@@ -119,6 +119,44 @@ const calcs = {
     return known + facts([['All finished', ok.length ? say(last) : 'Never', ok.length ? `${fmt((last - now) / DAY)} days from now` : 'Too late for these'], ['Reputation', fmt(ok.reduce((a, x) => a + x.cost, 0)), rows.some(x => x.early) ? `${fmt(ok.reduce((a, x) => a + x.cost - x.p.reputation, 0))} of it for starting early` : ''], ['Projects', total, total > want.length - have.length ? `${total - want.length + have.length} needed first` : '']])
       + table(['Project', 'Officer', 'Start', 'Finished', 'Reputation'], rows.map(x => [`<a href="${root}headquarters/${x.p.id}/">${x.p.name}</a>`, x.p.officer === 'Any' ? 'Any officer' : x.p.officer, x.no ? 'Too late' : `${say(x.s)}${x.early ? ', early' : ''}`, x.no ? '' : say(x.e), x.no ? '' : x.cost]));
   },
+  officers() {
+    const O = D.officers, n = O.n, root = form.dataset.root, link = (id, at = 'crew') => { const s = by(at === 'crew' ? O.skills : O.rewards, id); return `<a href="${root}${at}/${id}/">${s.name}</a>`; }, got = id => F[`r-${id}`].checked, more = x => `+${fmt((x - 1) * 100)}%`, less = x => `${fmt((x - 1) * 100)}%`;
+    const DO = { supporter: 'The first time stress hits 100% on an assignment does nothing', management: `Leads ${n.management_sailors} more sailor`, navigator: `Navigation quality up to ${n.navigator_percent}%`, salvager: `Makes a replacement part from ${n.scrap_per_part} scrap`, 'engine-specialist': 'Less smoke while at the diesel engines', 'medical-coordinator': 'Sailors with the officer can treat the wounded',
+      cook: 'Raises discipline in the galley', connections: 'Fits every class a project asks for', specialist: `Projects ${n.specialist_percent}% faster`, tough: `${fmt(n.tough_health)} more health`, runner: `Walks and runs ${n.runner_percent}% faster`, merchant: `Goods and upgrades ${n.merchant_percent}% cheaper, once per crew`, diverskill: `Lasts ${n.diver_air} times as long without air`, linguist: 'Speaks most languages', 'english-speaker': 'Speaks English', 'spanish-speaker': 'Speaks Spanish', 'portuguese-speaker': 'Speaks Portuguese' };
+    let out = '', points = 0, spent = 0, crew = 0, over = 0;
+    for (let i = 1; i <= 7; i++) {
+      const f = k => F[`o${i}-${k}`], role = f('role').value; for (const k of ['level', 'sailors', 'personal']) f(k).parentElement.hidden = !role;
+      if (!role) continue; crew++;
+      const level = +f('level').value, L = by(O.levels.map(l => ({ ...l, id: l.level })), level), mine = O.skills.filter(s => s.role === role && f(s.id).checked), has = id => mine.some(s => s.id === id), own = f('personal').value, room = O.lead[role] + (has('management') ? n.management_sailors : 0), men = Math.min(+f('sailors').value, room), rows = [], add = (what, much, where) => rows.push([what, much, where ?? '']), CS = 'Command station';
+      points += level - 1; spent += mine.length; const bad = [];
+      if (mine.length > level - 1) { over++; bad.push(`${mine.length - level + 1} skill${mine.length - level > 0 ? 's' : ''} too many for level ${level}`); }
+      if (level < O.advanced && mine.some(s => s.tier === 'Advanced')) { over++; bad.push(`advanced skills need level ${O.advanced}`); }
+      if (+f('sailors').value > room) bad.push(`leads ${room} sailors at most`);
+      if (role === 'Leader') {
+        const aim = (has('focus') ? n.focus_aim_percent : 0) + (got('bullseye') ? n.bullseye.aim : 0), steady = (has('focus') ? n.focus_steady_percent : 0) + (got('bullseye') ? n.bullseye.steady : 0), noise = (has('iron-fist') ? 1 - (n.fist_noise_percent + n.fist_sailor_percent * men) / 100 : 1) * (got('silent-run') ? 1 + n.silent.noise / 100 : 1);
+        if (aim) { add('Tracking a target', `+${aim}%`, 'Periscope and UZO'); add('Sway taken out of the view', `+${steady}%`, 'Periscope and UZO'); }
+        if (has('gunner')) add('Gun spread and recoil', less(n.gunner), 'Guns');
+        if (noise < 1) add('Crew noise', less(noise), CS);
+        if (has('leader-personal-skills')) add('Stress growth', `-${n.personal_stress_percent + n.personal_sailor_percent * men}%`, CS);
+      } else if (men || role === 'Engineer') { if (men) add('Damage to equipment', `-${(has('thrifty') ? n.thrifty_percent : n.engineer_percent) * men}%`, CS); }
+      if (role === 'Engineer') {
+        const fix = (has('handyman') ? n.handyman_speed : 1) * (got('a-matter-of-survival') ? 1 + n.survival.repair / 100 : 1), load = (has('torpedo-mechanic') ? n.torpedo_mechanic_speed : 1) * (got('quick-loading') ? 1 + n.quick.loading / 100 : 1);
+        if (fix > 1) add('Repair speed', more(fix), 'Repairs'); if (load > 1) add('Torpedo loading speed', more(load), 'Torpedo rooms');
+        if (has('thrifty')) add('Scrap from major repairs', 'Yes', 'Repairs');
+        if (has('thorough')) add('Torpedoes stay maintained', more(n.thorough_time), 'Torpedo rooms'); if (got('torpedo-crisis-veteran')) add('Duds in torpedoes the officer maintains', `${n.crisis.duds}%`, 'Torpedo rooms');
+        if (has('pyrotechnic')) { add('Torpedo damage', `+${n.pyrotechnic_percent}%`, CS); add('Scuttles ships without explosives', 'Yes', 'Boarding'); }
+      }
+      if (role === 'Radioman') {
+        const h = has('sensitive-hearing'), p = has('propeller-recognition'), R = got('remote-patrols-experience'), loud = (h ? n.hear_loud : 1) * (p ? n.prop_loud : 1) * (R ? 1 + n.remote.loud / 100 : 1), back = (h ? n.hear_back : 1) * (p ? n.prop_back : 1) * (R ? 1 + n.remote.background / 100 : 1), HY = 'Hydrophone';
+        if (h) add('Hydrophone range', more(n.hear_range), HY); if (R) add('Range for distant groups', `+${n.remote.range}%`, HY); if (loud > 1) { add('Propellers', `${more(loud)} louder`, HY); add('Background noise', less(back), HY); }
+        if (p) add('Tells speed and type', 'Yes', HY); if (has('radio-usage-practice')) { add('Receiving speed', more(n.radio_receive), 'Radio'); add('Time to send', less(n.radio_send), 'Radio'); } if (R) add('Radio range', `+${n.remote.radio}%`, 'Radio');
+        add('Treating with a medkit', `×${has('medical-training') ? n.medkit_trained : n.medkit_radioman}`, 'Wounded'); if (has('medical-training')) add('Treats without a medkit', 'Yes', 'Wounded');
+      }
+      for (const s of [...mine.map(s => s.id), own]) if (DO[s]) add(link(s), DO[s]);
+      out += `<h2>Officer ${i}, ${role}</h2>${bad.length ? `<p class="note">Not possible: ${bad.join(', ')}.</p>` : ''}` + facts([['Skill points', `${mine.length} of ${level - 1}`], ['XP to get here', fmt(L.xp)], ['Health', fmt(L.health + (own === 'tough' ? n.tough_health : 0), 2)]]) + (rows.length ? table(['What', 'Change', 'Where'], rows) : '');
+    }
+    return crew ? facts([['Officers', crew], ['Skill points', `${spent} of ${points}`, over ? 'Some picks are not possible' : '']]) + out : '<p class="note">Pick a class for at least one officer.</p>';
+  },
   loadout() {
     const L = D.loadout, b = by(L.boats, F.boat.value), e = +F.economy.value, off = F.merchant.checked ? 1 - L.merchant : 1, buy = p => Math.ceil(p[e] * off), sell = p => Math.ceil(p[e] * L.sell), root = form.dataset.root;
     const q = new URLSearchParams(location.search), fresh = form.dataset.of !== b.id, rows = []; let cost = 0, hours = 0; const wait = [];

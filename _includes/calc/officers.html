@@ -1,0 +1,8 @@
+{% assign f = site.data.calc.data.officers %}{% assign roles = "Leader,Engineer,Radioman" | split: "," %}{% assign start = "Leader,Engineer,Radioman,,,," | split: "," %}{% for i in (1..7) %}{% assign at = forloop.index0 %}<fieldset class="pick officer"><legend>Officer {{ i }}</legend>
+<label>Class<select name="o{{ i }}-role"><option value="">Nobody</option>{% for r in roles %}<option{% if start[at] == r %} selected{% endif %}>{{ r }}</option>{% endfor %}</select></label>
+<label>Level<select name="o{{ i }}-level">{% for l in f.levels %}{% if l.level > 0 %}<option{% if l.level == 5 %} selected{% endif %}>{{ l.level }}</option>{% endif %}{% endfor %}</select></label>
+<label>Sailors with the officer<select name="o{{ i }}-sailors">{% for n in (0..3) %}<option{% if n == 2 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<label>Personal skill<select name="o{{ i }}-personal"><option value="">None yet</option>{% for s in f.skills %}{% if s.tier == "Personal" %}<option value="{{ s.id }}">{{ s.name }}</option>{% endif %}{% endfor %}</select></label>
+{% for s in f.skills %}{% if s.tier != "Personal" %}<label class="tick" data-if="o{{ i }}-role={{ s.role }}"><input type="checkbox" name="o{{ i }}-{{ s.id }}"> {{ s.name }}{% if s.tier == "Advanced" %} (advanced){% endif %}</label>
+{% endif %}{% endfor %}</fieldset>
+{% endfor %}<fieldset class="pick"><legend>Reward skills the crew has</legend>{% for p in f.rewards %}<label class="tick"><input type="checkbox" name="r-{{ p.id }}"> {{ p.name }}</label>{% endfor %}</fieldset>

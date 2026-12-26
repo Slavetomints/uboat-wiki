@@ -8,6 +8,7 @@ layout: default
   <dl><div><dt>Officer</dt><dd>{{ s.role }}</dd></div><div><dt>Kind</dt><dd>{{ s.tier }}</dd></div>
   {% if s.tier == "Advanced" %}<div><dt>From level</dt><dd>{{ rules.advanced_skill_level }}</dd></div>{% endif %}
   {% if s.starting %}<div><dt>Costs</dt><dd>Nothing, every {{ s.role | downcase }} has it</dd></div>{% elsif s.tier != "Personal" %}<div><dt>Costs</dt><dd>1 skill point</dd></div>{% endif %}</dl>
+{% unless s.starting %}{% if s.role == "Any officer" %}{% capture q %}o1-personal={{ s.id }}{% endcapture %}{% else %}{% capture q %}o1-role={{ s.role }}&amp;o1-{{ s.id }}=1{% endcapture %}{% endif %}<div class="calc-links"><b>Calculators</b><ul><li><a href="{{ '/calculators/officer-builder/' | relative_url }}?{{ q }}">Officer builder</a></li></ul></div>{% endunless %}
 </aside>
 <div class="prose">
 <blockquote>{{ s.text | paragraphs }}</blockquote>

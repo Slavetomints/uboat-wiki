@@ -184,5 +184,6 @@ table.data { overflow-wrap: normal; border-collapse: collapse; margin: 0 0 1rem;
 .pick{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.3rem 1.1rem;margin:0;padding:.5rem 0 0;border:0;border-top:1px solid var(--edge)}
 .pick legend{float:left;grid-column:1/-1;padding:0 0 .2rem;font-weight:600}
 details.pick{display:block}.pick summary{cursor:pointer;min-height:2.4rem;padding:.35rem 0}.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.3rem 1.1rem}
+.calc [hidden]{display:none!important}.officer{border-top-width:2px}@media(max-width:40rem){.officer{grid-template-columns:1fr 1fr}}
 .swap{display:grid;grid-template-columns:1fr 1fr;gap:.2rem .5rem;margin-bottom:.5rem}.swap[hidden]{display:none}.swap b{grid-column:1/-1;font-weight:600}
 .versus th img{display:block;width:100%;min-width:9rem;max-width:16rem;height:5rem;object-fit:contain}.versus tr.same{color:var(--dim)}.versus tbody th{font-weight:400;text-align:left}

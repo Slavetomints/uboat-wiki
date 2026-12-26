@@ -696,6 +696,315 @@
     }
    ]
   },
+  "officers": {
+   "advanced": 3,
+   "levels": [
+    {
+     "level": 0,
+     "xp": 0,
+     "health": 1
+    },
+    {
+     "level": 1,
+     "xp": 10,
+     "health": 1.25
+    },
+    {
+     "level": 2,
+     "xp": 30,
+     "health": 1.5
+    },
+    {
+     "level": 3,
+     "xp": 70,
+     "health": 1.75
+    },
+    {
+     "level": 4,
+     "xp": 150,
+     "health": 2
+    },
+    {
+     "level": 5,
+     "xp": 310,
+     "health": 2.25
+    }
+   ],
+   "lead": {
+    "Leader": 2,
+    "Engineer": 2,
+    "Radioman": 2
+   },
+   "skills": [
+    {
+     "id": "gunner",
+     "name": "Gunner",
+     "role": "Leader",
+     "tier": "Basic"
+    },
+    {
+     "id": "focus",
+     "name": "Focus",
+     "role": "Leader",
+     "tier": "Basic"
+    },
+    {
+     "id": "supporter",
+     "name": "Supporter",
+     "role": "Leader",
+     "tier": "Basic"
+    },
+    {
+     "id": "leader-personal-skills",
+     "name": "Personal Skills",
+     "role": "Leader",
+     "tier": "Basic"
+    },
+    {
+     "id": "iron-fist",
+     "name": "Iron Fist",
+     "role": "Leader",
+     "tier": "Advanced"
+    },
+    {
+     "id": "management",
+     "name": "Management",
+     "role": "Leader",
+     "tier": "Advanced"
+    },
+    {
+     "id": "navigator",
+     "name": "Navigator",
+     "role": "Leader",
+     "tier": "Advanced"
+    },
+    {
+     "id": "salvager",
+     "name": "Salvager",
+     "role": "Engineer",
+     "tier": "Basic"
+    },
+    {
+     "id": "handyman",
+     "name": "Handyman",
+     "role": "Engineer",
+     "tier": "Basic"
+    },
+    {
+     "id": "thrifty",
+     "name": "Mechanic",
+     "role": "Engineer",
+     "tier": "Basic"
+    },
+    {
+     "id": "thorough",
+     "name": "Thorough",
+     "role": "Engineer",
+     "tier": "Basic"
+    },
+    {
+     "id": "engine-specialist",
+     "name": "Engine Specialist",
+     "role": "Engineer",
+     "tier": "Basic"
+    },
+    {
+     "id": "torpedo-mechanic",
+     "name": "Torpedo Mechanic",
+     "role": "Engineer",
+     "tier": "Advanced"
+    },
+    {
+     "id": "pyrotechnic",
+     "name": "Ship Engineer",
+     "role": "Engineer",
+     "tier": "Advanced"
+    },
+    {
+     "id": "medical-training",
+     "name": "Paramedic",
+     "role": "Radioman",
+     "tier": "Basic"
+    },
+    {
+     "id": "sensitive-hearing",
+     "name": "Sensitive Hearing",
+     "role": "Radioman",
+     "tier": "Basic"
+    },
+    {
+     "id": "radio-usage-practice",
+     "name": "Radio Usage Practice",
+     "role": "Radioman",
+     "tier": "Basic"
+    },
+    {
+     "id": "medical-coordinator",
+     "name": "Medical Coordinator",
+     "role": "Radioman",
+     "tier": "Advanced"
+    },
+    {
+     "id": "propeller-recognition",
+     "name": "Propeller Recognition",
+     "role": "Radioman",
+     "tier": "Advanced"
+    },
+    {
+     "id": "cook",
+     "name": "Cook",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "connections",
+     "name": "Connections",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "specialist",
+     "name": "Expert",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "tough",
+     "name": "Tough",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "runner",
+     "name": "Runner",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "merchant",
+     "name": "Merchant",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "diverskill",
+     "name": "Diver",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "linguist",
+     "name": "Linguist",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "english-speaker",
+     "name": "English Speaker",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "spanish-speaker",
+     "name": "Spanish Speaker",
+     "role": "Any officer",
+     "tier": "Personal"
+    },
+    {
+     "id": "portuguese-speaker",
+     "name": "Portuguese Speaker",
+     "role": "Any officer",
+     "tier": "Personal"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "torpedo-crisis-veteran",
+     "name": "Torpedo Crisis Veteran",
+     "role": "Engineer"
+    },
+    {
+     "id": "remote-patrols-experience",
+     "name": "Remote Patrols Experience",
+     "role": "Radioman"
+    },
+    {
+     "id": "bullseye",
+     "name": "Bullseye",
+     "role": "Leader"
+    },
+    {
+     "id": "a-matter-of-survival",
+     "name": "A Matter of Survival",
+     "role": "Engineer"
+    },
+    {
+     "id": "silent-run",
+     "name": "Silent Run",
+     "role": "Leader"
+    },
+    {
+     "id": "quick-loading",
+     "name": "Quick Loading",
+     "role": "Engineer"
+    }
+   ],
+   "n": {
+    "focus_aim_percent": 10,
+    "focus_steady_percent": 30,
+    "gunner": 0.7,
+    "personal_stress_percent": 10,
+    "personal_sailor_percent": 10,
+    "fist_noise_percent": 30,
+    "fist_sailor_percent": 15,
+    "navigator_percent": 150,
+    "management_sailors": 1,
+    "handyman_speed": 1.25,
+    "thrifty_percent": 10,
+    "engineer_percent": 5,
+    "torpedo_mechanic_speed": 1.33,
+    "thorough_time": 1.25,
+    "pyrotechnic_percent": 6,
+    "scrap_per_part": 2,
+    "radio_receive": 1.33,
+    "radio_send": 0.67,
+    "medkit_trained": 2.0,
+    "medkit_radioman": 1.2,
+    "merchant_percent": 25,
+    "specialist_percent": 35,
+    "runner_percent": 10,
+    "tough_health": 2.0,
+    "diver_air": 1.5,
+    "hear_loud": 1.25,
+    "hear_back": 0.55,
+    "hear_range": 1.1,
+    "prop_loud": 1.25,
+    "prop_back": 0.55,
+    "bullseye": {
+     "aim": 15,
+     "steady": 3
+    },
+    "survival": {
+     "repair": 10
+    },
+    "quick": {
+     "loading": 15,
+     "mechanic": 33
+    },
+    "remote": {
+     "radio": 10,
+     "loud": 10,
+     "range": 6,
+     "background": -10
+    },
+    "silent": {
+     "noise": -15
+    },
+    "crisis": {
+     "duds": -20
+    }
+   }
+  },
   "loadout": {
    "merchant": 0.25,
    "sell": 0.75,
