@@ -29,4 +29,4 @@ Three things lower prices:
 
 ## Earning it
 
-Most budget comes from assignments. The amounts are on [Assignments](/assignments/). Every enemy ship that is sunk pays as well, and [Compare ships](/compare/ships/) has the amount for each class. [Projects](/headquarters/) and [campaign objectives](/objectives/) can also give budget.
+Most budget comes from assignments. The amounts are on [Assignments](/assignments/). Every enemy ship that is sunk pays as well, and [Compare ships](/compare/ships/) has the amount for each class. Merchant ships give extra budget, or cost some if they were neutral, as described on [Inspecting ships](/how-it-works/inspecting-ships/). [Projects](/headquarters/) and [campaign objectives](/objectives/) can also give budget.

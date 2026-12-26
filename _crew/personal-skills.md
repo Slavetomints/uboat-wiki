@@ -23,3 +23,5 @@ Three sailors need the {{ "management" | ref: "crew" }} skill.
 When a neutral freighter is inspected, the boarding team can put pressure on its captain. The skill raises the chance that a captain who is hiding something tells the truth. Weapons carried by the team raise it as well.
 
 <table class="data"><thead><tr><th>Boarding team</th><th class="n">Chance to hear the truth</th></tr></thead><tbody><tr><td>Neither</td><td class="n">{{ rules.persuade.Normal }}%</td></tr><tr><td>Armed</td><td class="n">{{ rules.persuade.Armed }}%</td></tr><tr><td>With this skill</td><td class="n">{{ rules.persuade.PersonalSkills }}%</td></tr><tr><td>Armed and with this skill</td><td class="n">{{ rules.persuade.Armed_PersonalSkills }}%</td></tr></tbody></table>
+
+The visit to a merchant ship is described on [Inspecting ships](/how-it-works/inspecting-ships/).

@@ -173,6 +173,7 @@
   "alarm_energy": 3,
   "rested_days": 10,
   "rested_days_dynamic": 7,
+  "toilet_depth": 40.0,
   "toilet_percent": 5,
   "arrest_percent": 10,
   "install_seconds": 20,

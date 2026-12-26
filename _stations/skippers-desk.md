@@ -8,4 +8,8 @@ The **skipper's desk** is a small desk on the Type VII boats where the journal c
 
 ## Use
 
-It only works in first person. Using the desk opens the journal.
+The desk only works in first person, and using it opens the journal. The journal can also be opened from the ordinary view.
+
+## Journal
+
+The journal collects the radio messages and reports that the boat has received, in groups by subject and month. Opening a group marks its messages as read. At the bottom of each group is a field where the player can write an entry of their own, which is saved with the others.

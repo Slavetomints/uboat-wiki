@@ -1,0 +1,158 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "metres": 600,
+  "kmh": 18,
+  "leaves": 75,
+  "hidden_tea": 50,
+  "papers": 20,
+  "tea_truth": 40,
+  "search_xp": 25,
+  "routes": [
+   {
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-01",
+    "closes": null,
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon"
+    ]
+   },
+   {
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-01",
+    "closes": null,
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon"
+    ]
+   },
+   {
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-29",
+    "closes": "1940-02-12",
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon"
+    ]
+   },
+   {
+    "start": "port-of-freetown",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-14",
+    "closes": "1944-11-25",
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon",
+     "port-of-rotterdam"
+    ]
+   },
+   {
+    "start": "port-of-liverpool",
+    "to": "port-of-boston",
+    "opens": "1939-09-07",
+    "closes": "1941-07-21",
+    "chance": 20,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon"
+    ]
+   },
+   {
+    "start": "port-of-new-york-and-new-jersey",
+    "to": "port-of-gibraltar",
+    "opens": "1942-10-24",
+    "closes": null,
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon"
+    ]
+   },
+   {
+    "start": "port-of-liverpool",
+    "to": "port-of-freetown",
+    "opens": "1941-07-24",
+    "closes": null,
+    "chance": 50,
+    "flags": [
+     "ES",
+     "PT",
+     "AR",
+     "CH"
+    ],
+    "says": [
+     "port-of-vigo",
+     "port-of-lisbon",
+     "port-of-buenos-aires"
+    ]
+   }
+  ],
+  "pay": [
+   {
+    "cargo": "Valuables",
+    "valid": 1000.0,
+    "false_flag": 1500.0,
+    "neutral": -1000.0,
+    "reputation": -1.0
+   },
+   {
+    "cargo": "Medical supplies",
+    "valid": 200.0,
+    "false_flag": 300.0,
+    "neutral": -1000.0,
+    "reputation": -2.0
+   },
+   {
+    "cargo": "Anything else",
+    "valid": 200.0,
+    "false_flag": 300.0,
+    "neutral": -200.0,
+    "reputation": -0.5
+   }
+  ]
+ }
+}

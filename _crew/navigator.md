@@ -13,3 +13,5 @@ Navigation quality shows how well the crew knows where the boat is. Other office
 ## Inspecting ships
 
 In the boarding team of a neutral freighter, the officer can tell the captain that the course of the ship does not fit the port named in its papers. This choice is not offered without the skill.
+
+The visit to a merchant ship is described on [Inspecting ships](/how-it-works/inspecting-ships/).

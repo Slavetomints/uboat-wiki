@@ -383,3 +383,6 @@ wp-21k: { text: "45 mm anti-aircraft gun (21-K). Wikipedia, read 26 December 202
 wp-37c30: { text: "3.7 cm SK C/30. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/3.7_cm_SK_C/30" }
 wp-37in: { text: "QF 3.7-inch AA gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/QF_3.7-inch_AA_gun" }
 wp-bl6: { text: "BL 6-inch Mk VII naval gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/BL_6-inch_Mk_VII_naval_gun" }
+wp-cruiser-rules: { text: "Cruiser rules. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Cruiser_rules" }
+wp-unrestricted: { text: "Unrestricted submarine warfare. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Unrestricted_submarine_warfare" }
+wp-london-1936: { text: "Second London Naval Treaty. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Second_London_Naval_Treaty" }

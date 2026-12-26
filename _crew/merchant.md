@@ -12,4 +12,4 @@ Goods and upgrades cost {{ rules.merchant_percent }}% less while an officer with
 
 ## Inspecting ships
 
-In the boarding team of a neutral freighter, the officer can tell the captain that the cargo in the papers is not one that is normally shipped to the port they name. This choice is not offered without the skill.
+In the boarding team of a neutral freighter, the officer can tell the captain that the cargo in the papers is not one that is normally shipped to the port they name. This choice is not offered without the skill. In this build the captain never gives in to it. The whole visit is described on [Inspecting ships](/how-it-works/inspecting-ships/).
