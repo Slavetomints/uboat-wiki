@@ -1,0 +1,7 @@
+{% assign r = site.data.calc.data.projects %}<label>Campaign<select name="campaign">{% for c in r.starts %}<option value="{{ c.id }}">{{ c.name }}, {{ c.date | day }}</option>{% endfor %}</select></label>
+<label>Date now<input type="date" name="start" value="{{ r.starts[0].date }}" min="1939-09-01" max="1945-05-08"></label>
+<label>Projects at once<select name="slots"><option value="1">1</option><option value="2">2, with Headquarters Influences II</option></select></label>
+<label>Before a project's date<select name="timing"><option value="wait">Wait for the date</option><option value="early">Start early</option></select></label>
+<label class="tick"><input type="checkbox" name="expert"> Expert officer on every project</label>
+{% for g in r.groups %}<fieldset class="pick"><legend>{{ g.name }}</legend>{% for p in g.items %}<label class="tick"><input type="checkbox" name="w-{{ p.id }}"> {{ p.name }}</label>{% endfor %}</fieldset>
+{% endfor %}<details class="pick"><summary>Projects you have already finished</summary><div class="picks">{% for g in r.groups %}{% for p in g.items %}<label class="tick"><input type="checkbox" name="d-{{ p.id }}"> {{ p.name }}</label>{% endfor %}{% endfor %}</div></details>

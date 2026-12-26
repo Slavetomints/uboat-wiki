@@ -6,7 +6,8 @@
    "name": "Specialized Crew I",
    "text": "Increases officers limit on board to 6.",
    "needs": [],
-   "cost": 1
+   "cost": 1,
+   "opens": null
   },
   {
    "id": "raise-officer-limit-to-6",
@@ -15,21 +16,24 @@
    "needs": [
     "raise-officer-limit-to-5"
    ],
-   "cost": 1
+   "cost": 1,
+   "opens": null
   },
   {
    "id": "free-roam",
    "name": "Free Roam",
    "text": "Having this right would allow us to leave ports without any assignments from Headquarters.",
    "needs": [],
-   "cost": 1
+   "cost": 1,
+   "opens": null
   },
   {
    "id": "hq-influences",
    "name": "Headquarters Influences",
    "text": "Opens up the possibility of sending officers on missions in Headquarters.",
    "needs": [],
-   "cost": 1
+   "cost": 1,
+   "opens": null
   },
   {
    "id": "hq-influences-lvl-2",
@@ -38,21 +42,24 @@
    "needs": [
     "hq-influences"
    ],
-   "cost": 1
+   "cost": 1,
+   "opens": null
   },
   {
    "id": "unlock-eagles-nest-vacation",
    "name": "Access to Eagle's Nest",
    "text": "This will allow us to send the crew on vacations to the Eagle's Nest in between patrols.",
    "needs": [],
-   "cost": 6
+   "cost": 6,
+   "opens": "1941-01-01"
   },
   {
    "id": "additional-mission-choice-i",
    "name": "Additional Mission Choice I",
    "text": "Adds one more mission to choose from on the mission selection screen.",
    "needs": [],
-   "cost": 2
+   "cost": 2,
+   "opens": null
   },
   {
    "id": "additional-mission-choice-ii",
@@ -61,7 +68,8 @@
    "needs": [
     "additional-mission-choice-i"
    ],
-   "cost": 3
+   "cost": 3,
+   "opens": null
   }
  ]
 }

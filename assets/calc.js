@@ -97,6 +97,63 @@ const calcs = {
     document.getElementById('more').innerHTML = left.length ? table(['Points you are leaving out', 'You get', 'Most it gives'], left.map(x => [x.s.name, fmt(x.p, 2), fmt(x.top, 2)])) : '';
     return facts([['Realism', `${me}%`], ['Ace of the Depths', me >= R.need ? 'Yes' : 'No', me >= R.need ? `${fmt(sum - enough, 2)} points to spare` : `${fmt(enough - sum, 2)} points short of ${R.need}%`], ['Points', `${fmt(sum, 2)} of ${R.full}`]]);
   },
+  research() {
+    const R = D.projects, all = R.groups.flatMap(g => g.items), c = by(R.starts, F.campaign.value), at = d => d ? Date.parse(d) : -Infinity, now = Date.parse(F.start.value || c.date), DAY = 864e5, ticked = k => all.filter(p => F[k + p.id].checked).map(p => p.id);
+    const done = new Set([...(now >= at(c.date) ? c.done : []), ...ticked('d-')]), want = ticked('w-'), need = new Set(), add = id => { if (done.has(id) || need.has(id)) return; by(all, id).needs.forEach(add); need.add(id); };
+    want.forEach(add);
+    const have = want.filter(id => done.has(id)).map(id => by(all, id).name), known = have.length ? `<p class="note">Already finished: ${have.join(', ')}</p>` : '';
+    if (!need.size) return known || '<p class="note">Tick the projects you want finished. What they need first is added for you.</p>';
+    const total = need.size, slots = Array(+F.slots.value).fill(now), end = {}, late = new Set(), rows = [], rate = 1 + (F.expert.checked ? R.expert : 0), say = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+    const behind = id => by(all, id).days + Math.max(0, ...[...need].filter(n => by(all, n).needs.includes(id)).map(behind));
+    while (need.size) {
+      let best = null;
+      for (const id of need) {
+        const p = by(all, id); if (p.needs.some(n => need.has(n))) continue;
+        const free = Math.max(Math.min(...slots), ...p.needs.map(n => end[n] ?? now), at(p.opens)), date = at(p.date), slow = p.days * DAY / rate, wait = Math.max(free, date), early = F.timing.value === 'early' && date > free && free + slow / R.early < wait + slow;
+        const x = { p, early, s: early ? free : wait, e: early ? free + slow / R.early : wait + slow, cost: p.reputation + (early ? 1 + Math.floor(Math.floor((date - free) / DAY) / 365) : 0), no: p.needs.some(n => late.has(n)) || !!p.closes && (early ? free : wait) > at(p.closes), rank: behind(id) };
+        if (!best || x.s < best.s || (x.s === best.s && x.rank > best.rank)) best = x;
+      }
+      need.delete(best.p.id); if (best.no) late.add(best.p.id); else { slots[slots.indexOf(Math.min(...slots))] = best.e; end[best.p.id] = best.e; } rows.push(best);
+    }
+    const ok = rows.filter(x => !x.no), last = Math.max(now, ...ok.map(x => x.e)), root = form.dataset.root;
+    return known + facts([['All finished', ok.length ? say(last) : 'Never', ok.length ? `${fmt((last - now) / DAY)} days from now` : 'Too late for these'], ['Reputation', fmt(ok.reduce((a, x) => a + x.cost, 0)), rows.some(x => x.early) ? `${fmt(ok.reduce((a, x) => a + x.cost - x.p.reputation, 0))} of it for starting early` : ''], ['Projects', total, total > want.length - have.length ? `${total - want.length + have.length} needed first` : '']])
+      + table(['Project', 'Officer', 'Start', 'Finished', 'Reputation'], rows.map(x => [`<a href="${root}headquarters/${x.p.id}/">${x.p.name}</a>`, x.p.officer === 'Any' ? 'Any officer' : x.p.officer, x.no ? 'Too late' : `${say(x.s)}${x.early ? ', early' : ''}`, x.no ? '' : say(x.e), x.no ? '' : x.cost]));
+  },
+  loadout() {
+    const L = D.loadout, b = by(L.boats, F.boat.value), e = +F.economy.value, off = F.merchant.checked ? 1 - L.merchant : 1, buy = p => Math.ceil(p[e] * off), sell = p => Math.ceil(p[e] * L.sell), root = form.dataset.root;
+    const q = new URLSearchParams(location.search), fresh = form.dataset.of !== b.id, rows = []; let cost = 0, hours = 0; const wait = [];
+    const project = x => { if (x.project && !wait.includes(x.project)) wait.push(x.project); };
+    for (const [key, kind] of L.kinds) {
+      const s = b.slots.find(x => x.kind === kind), box = form.querySelector(`[data-kind="${kind}"]`), now = F[`${key}-now`], to = F[key]; box.hidden = !s; if (!s) continue;
+      if (fresh) {
+        const old = to.value || q.get(key), was = now.value || q.get(`${key}-now`), names = s.options.map(o => new Option(o.name, o.id));
+        now.replaceChildren(...(s.standard ? [] : [new Option('Nothing', '')]), ...names.map(o => o.cloneNode(true))); to.replaceChildren(new Option('Keep it', ''), ...names);
+        now.value = !form.dataset.of && s.options.some(o => o.id === was) ? was : s.standard ?? ''; to.value = s.options.some(o => o.id === old) ? old : '';
+      }
+      const a = by(s.options, now.value), n = by(s.options, to.value); if (!n || n === a) continue;
+      const back = a ? sell(a.price) : 0, h = Math.max(n.price[0], L.install_from) * L.install_seconds / 3600; cost += buy(n.price) - back; hours += h; project(n);
+      rows.push([`<a href="${root}upgrades/${n.id}/">${n.name}</a>`, fmt(buy(n.price)), back ? fmt(back) : '', fmt(buy(n.price) - back), time(h)]);
+    }
+    form.dataset.of = b.id;
+    let count = 0, kg = 0; const load = [];
+    for (const t of L.torpedoes) { const n = num(`t-${t.id}`) ?? 0; if (!n) continue; count += n; kg += n * t.mass; cost += n * buy(t.price); project(t); load.push([`<a href="${root}torpedoes/${t.id}/">${t.name}</a>`, n, fmt(n * buy(t.price)), `${fmt(n * t.mass / 1000, 1)} t`]); }
+    if (!rows.length && !count) return '<p class="note">Pick upgrades and torpedoes to see what they cost.</p>';
+    const loading = count * L.load_hours, dates = wait.map(id => [id, ...L.dates[id]]).sort((x, y) => x[2] < y[2] ? -1 : 1);
+    return facts([cost < 0 ? ['You get back', fmt(-cost)] : ['Cost', fmt(cost)], ['Time in port', time(Math.max(hours, loading)), hours && loading ? 'Fitting and loading run side by side' : ''], ['Torpedoes', `${count} of ${b.torpedoes}`, count > b.torpedoes ? `${count - b.torpedoes} too many` : count ? `${fmt(kg / 1000, 1)} t` : '']])
+      + (rows.length ? table(['Upgrade', 'Price', 'Old one gives back', 'You pay', 'Time to fit'], rows) : '') + (load.length ? table(['Torpedo', 'Number', 'Cost', 'Weight'], load) : '')
+      + (dates.length ? table(['Project needed', 'Its date'], dates.map(([id, n, d]) => [`<a href="${root}headquarters/${id}/">${n}</a>`, new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })])) : '');
+  },
+  compare() {
+    const kind = F.kind.value, K = D.compare[kind], q = new URLSearchParams(location.search), root = form.dataset.root, taken = [];
+    ['a', 'b', 'c', 'd'].forEach((n, i) => {
+      const s = F[n]; if (s.dataset.of === kind) return; const ask = q.get(n);
+      s.replaceChildren(...(i > 1 ? [new Option('None', '')] : []), ...K.items.map(x => new Option(x.name, x.id)));
+      s.value = K.items.some(x => x.id === ask) ? ask : i > 1 ? '' : K.items.find(x => !taken.includes(x.id) && x.id !== q.get('b')).id; taken.push(s.value); s.dataset.of = kind;
+    });
+    const picked = ['a', 'b', 'c', 'd'].map(n => by(K.items, F[n].value)).filter(Boolean), say = (v, u) => v === null || v === '' ? '' : typeof v === 'number' ? `${fmt(v, 2)}${u ? (u === '%' || u === '°' ? '' : ' ') + u : ''}` : `${v}${u ? ` ${u}` : ''}`;
+    const rows = K.rows.map(([k, u], i) => [k, picked.map(x => say(x.v[i], u))]).filter(r => r[1].some(Boolean));
+    return `<div class="scroll"><table class="data versus"><thead><tr><th></th>${picked.map(x => `<th>${x.pic ? `<img src="${root}assets/img/renders/${x.pic}.webp" alt="" loading="lazy">` : ''}<a href="${root}${K.at}/${x.id}/">${x.name}</a></th>`).join('')}</tr></thead><tbody>${rows.map(([k, v]) => `<tr${v.every(x => x === v[0]) ? ' class="same"' : ''}><th scope="row">${k}</th>${v.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  },
   intercept() {
     const d = num('distance'), v = (num('speed') ?? 0) * 1.852, s = (num('own') ?? 0) * 1.852, b = num('bearing'), c = num('course');
     if (d === null || b === null || c === null) return '<p class="note">Fill in the bearing, distance and course.</p>';
@@ -167,14 +224,16 @@ function run() {
 }
 function address() {
   const p = new URLSearchParams();
-  for (const i of F) if (i.name && !i.disabled && !i.closest('[hidden]')) p.set(i.name, i.type === 'checkbox' ? +i.checked : i.value);
+  for (const i of F) if (i.name && !i.disabled && !i.closest('[hidden]') && !(i.type === 'checkbox' && !i.checked && !i.defaultChecked) && !(i.type === 'number' && i.value === '0' && i.defaultValue === '0')) p.set(i.name, i.type === 'checkbox' ? +i.checked : i.value);
   return `${location.pathname}?${p}`;
 }
 const boat = F.boat, crew = F.crew;
+F.campaign?.addEventListener('change', () => { F.start.value = by(D.projects.starts, F.campaign.value).date; });
 boat?.addEventListener('change', () => { if (crew) crew.value = by(D.boats, boat.value).crew; });
 const level = (id, list) => { const i = document.getElementById(id); if (!i) return; const put = () => { for (const [k, v] of Object.entries(D.realism.presets[list].find(p => p.id === i.value)?.set ?? {})) F[k].value = v; }; i.addEventListener('change', put); if (!location.search) put(); };
 level('simulation', 'simulation'); level('crew-level', 'crew');
 read();
+if (F.campaign && !new URLSearchParams(location.search).has('start')) F.start.value = by(D.projects.starts, F.campaign.value).date;
 if (crew && !new URLSearchParams(location.search).has('crew')) crew.value = by(D.boats, boat.value).crew;
 run();
 let wait;

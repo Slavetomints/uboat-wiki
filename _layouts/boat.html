@@ -28,8 +28,8 @@ layout: default
 {% for c in starts %}<tr><td>{{ c.id | ref: "campaigns" }}</td><td>{{ c.date | day }}</td><td>{{ c.port | ref: "ports" }}</td><td class="n">{{ c.budget | num }}</td></tr>
 {% endfor %}</tbody></table>{% endif %}
 <h2>Upgrades</h2>
-<div class="scroll"><table class="data"><thead><tr><th>Upgrade</th><th>Kind</th><th class="n">Cost</th><th>Research date</th></tr></thead><tbody>
-{% for g in site.data.gear.data %}{% if g.boats contains b.id %}<tr><td>{{ g.id | ref: "upgrades" }}</td><td>{{ g.kind }}</td><td class="n">{% if g.standard_on contains b.id %}Fitted{% else %}{{ g.price | price }}{% endif %}</td><td>{% if g.project %}{% assign p = g.project | find_row: "projects" %}<a href="{{ '/headquarters/#' | append: p.id | relative_url }}">{{ p.date | day }}</a>{% endif %}</td></tr>
+<div class="scroll"><table class="data"><thead><tr><th>Upgrade</th><th>Kind</th><th class="n">Cost</th><th>Research</th></tr></thead><tbody>
+{% for g in site.data.gear.data %}{% if g.boats contains b.id %}<tr><td>{{ g.id | ref: "upgrades" }}</td><td>{{ g.kind }}</td><td class="n">{% if g.standard_on contains b.id %}Fitted{% else %}{{ g.price | price }}{% endif %}</td><td>{% if g.project %}{% assign p = g.project | find_row: "projects" %}{{ p.id | ref: "projects" }}, {{ p.date | day }}{% endif %}</td></tr>
 {% endif %}{% endfor %}</tbody></table></div>
 {{ content }}
 </div></article>{% else %}
@@ -39,5 +39,5 @@ layout: default
 <h2>Objectives it can take</h2>
 <p>These campaign objectives in the main game list it as a boat they accept.</p>
 <table class="data"><thead><tr><th>Objective</th><th>From</th><th>Until</th></tr></thead><tbody>
-{% for o in site.data.objectives.data %}{% if o.boats contains b.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{{ o.end | day }}</td></tr>
+{% for o in site.data.objectives.data %}{% if o.boats contains b.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</td></tr>
 {% endif %}{% endfor %}</tbody></table></div></article>{% endif %}

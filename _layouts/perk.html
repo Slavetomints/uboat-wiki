@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign p = page.data_id | find_row: "perks" %}{% assign o = p.objective | find_row: "objectives" %}{% assign does = p.does %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="perks" id=p.id alt=p.name %}
+  <dl><div><dt>Who gets it</dt><dd>{{ p.who }}</dd></div><div><dt>From</dt><dd>{{ p.objective | ref: "objectives" }}{% if o.grt or o.counts %}, {{ p.stage }} stage{% endif %}</dd></div></dl>
+</aside>
+<div class="prose">
+<blockquote>{{ p.text | paragraphs }}</blockquote>
+{{ content }}
+<h2>Getting it</h2>
+{% assign at = 0 %}{% if p.stage == "silver" %}{% assign at = 1 %}{% elsif p.stage == "gold" %}{% assign at = 2 %}{% endif %}<p>It is the reward for {{ p.objective | ref: "objectives" }}{% if o.grt %} at {{ o.grt[at] | num }} GRT sunk{% elsif o.kind == "PlantMines" %} at {{ o.counts[at] }} minefields laid{% elsif o.counts %} at {{ o.counts[at] }} assignments completed{% endif %}, open from {{ o.start | day }} to {% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}. It costs no skill points, and later recruits get it too.</p>
+{% include others.html list=site.perks title="Other reward skills" look="skills" kind="perks" %}
+</div></article>

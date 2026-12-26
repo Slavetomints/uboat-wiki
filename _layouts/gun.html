@@ -9,6 +9,7 @@ layout: default
   <div><dt>Range</dt><dd>{{ g.range | num }} m</dd></div>
   <div><dt>Reload</dt><dd>{{ g.reload | num }} seconds</dd></div>
   <div><dt>Magazine</dt><dd>{{ g.magazine | num }}</dd></div></dl>
+  {% include calc-links.html kind="gun" id=g.id %}
 </aside>
 <div class="prose">
 {{ content }}

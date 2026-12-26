@@ -10,3 +10,4 @@ art: torpedoes
 look: store
 priced: true
 ---
+<ul class="names">{% assign all = site.torpedoes | where_exp: "d", "d.model" | sort: "url" %}{% for d in all %}<li><a href="{{ d.url | relative_url }}">Every {{ d.title }}</a></li>{% endfor %}</ul>

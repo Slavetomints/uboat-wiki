@@ -1,7 +1,6 @@
 ---
 title: G7a torpedo (T1)
 model: T1
-data_ids: [g7a-torpedo-t1-pi1, g7a-torpedo-t1-pi1-1, g7a-torpedo-t1-pi3, g7a-torpedo-t1-pi3-fat, g7a-torpedo-t1-pi3-lut]
 names: [T1, G7a, steam torpedo]
 description: "G7a (T1) torpedo in UBOAT: three speed settings, five versions, prices, impact angles and early explosions."
 ---

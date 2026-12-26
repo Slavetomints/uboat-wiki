@@ -1,0 +1,18 @@
+---
+layout: section
+title: Assignments
+names: [missions, pay]
+description: "Every kind of assignment in UBOAT and what each one pays."
+set: assignments
+art: assignments
+look: photos
+---
+{% assign rules = site.data.rules.data %}{% assign hard = "Easy,Medium,Hard" | split: "," %}<h2>Pay</h2>
+<p>Easy, medium and hard here belong to the assignment, not to your settings. Each one is picked at random, with the same chance.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Assignment</th><th>Difficulty</th><th class="n">Budget</th><th class="n">Reputation</th><th class="n">XP</th></tr></thead><tbody>
+{% for a in site.data.assignments.data %}{% for h in hard %}{% assign i = forloop.index0 %}<tr>{% if i == 0 %}<td rowspan="3">{{ a.id | ref: "assignments" }}</td>{% endif %}<td>{{ h }}</td><td class="n"><span class="cash">{{ a.budget[i] | num }}</span></td><td class="n">{% if a.reputation[i] > 0 %}{{ a.reputation[i] }}{% endif %}</td><td class="n">{% if a.xp %}{{ a.xp[i] }}{% endif %}</td></tr>
+{% endfor %}{% endfor %}</tbody></table></div>
+<h2>Survivors</h2>
+<p>Picking up a survivor pays {{ rules.survivor_reward }}. A captain, engineer or pilot pays {{ rules.survivor_vip_reward }}.</p>
+<h2>Campaign objectives</h2>
+<p>Longer goals with their own rewards are on <a href="{{ '/objectives/' | relative_url }}">Campaign objectives</a>.</p>

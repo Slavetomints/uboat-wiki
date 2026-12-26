@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign t = page.data_id | find_row: "torpedoes" %}{% assign rules = site.data.rules.data %}{% assign d = t.duds %}{% assign all = site.torpedoes | where: "model", t.model | first %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="torpedoes" id=t.id alt=page.title %}
+  <dl><div><dt>Cost</dt><dd>{{ t.price | price }}</dd></div>
+  <div><dt>Damage</dt><dd>{{ t.damage[0] }} to {{ t.damage[1] }}</dd></div>
+  <div><dt>Blast radius</dt><dd>{{ t.blast }} m</dd></div>
+  <div><dt>Arms after</dt><dd>{{ t.arming | num }} m</dd></div>
+  <div><dt>Stays maintained for</dt><dd>{{ t.maintained_minutes }} minutes</dd></div>
+  <div><dt>Model</dt><dd><a href="{{ all.url | relative_url }}">{{ all.title }}</a></dd></div></dl>
+  {% include calc-links.html kind="torpedo" id=t.id %}
+</aside>
+<div class="prose">
+{% if t.text %}<blockquote>{{ t.text | paragraphs }}</blockquote>{% endif %}
+{{ content }}
+<h2>Getting it</h2>
+{% if t.project %}{% assign p = t.project | find_row: "projects" %}<p>It needs the {{ t.project | ref: "projects" }} project: {{ p.days }} days, {{ p.reputation }} reputation, dated {{ p.date | day }}.</p>{% elsif t.prototype %}<p>It is a prototype. No project unlocks it.</p>{% else %}<p>You can buy it from the start.</p>{% endif %}
+<h2>Speed and range</h2>
+<table class="data"><thead><tr><th class="n">Speed</th><th class="n">Range</th></tr></thead><tbody>{% assign speeds = t.settings | uniq %}{% for s in speeds %}<tr><td class="n">{{ s.speed_kn }} knots</td><td class="n">{{ s.range | num }} m</td></tr>{% endfor %}</tbody></table>
+{% if t.id contains "-fat" or t.id contains "-lut" %}{% if t.id contains "-lut" %}{% assign w = rules.lut %}{% else %}{% assign w = rules.fat %}{% endif %}<h2>Search pattern</h2>
+<p>It runs straight for the distance you set, {{ rules.pattern_from | num }} to {{ rules.pattern_to | num }} m, then turns back and forth until it hits something or runs out. {% if t.id contains "-lut" %}It first turns to the angle you set.{% else %}The legs follow the course it was on.{% endif %}</p>
+<table class="data"><thead><tr><th class="n">Before the first turn back</th><th class="n">Each leg after that</th><th class="n">Between legs</th></tr></thead><tbody><tr><td class="n">{{ w.first | num }} m</td><td class="n">{{ w.leg | num }} m</td><td class="n">{{ w.apart | num }} m</td></tr></tbody></table>{% endif %}
+<h2>Impact setting</h2>
+<p>The angle is measured from a square hit, so 0° is straight into the side. Up to {{ t.contact_always | num }}° is a good angle and from {{ t.contact_never | num }}° a bad one. Between the two, each torpedo gets its own limit when it is fired.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Torpedo flaws</th><th>Angle</th><th class="n">Dud</th><th class="n">Dud, maintained</th></tr></thead><tbody>
+<tr><td>Basic</td><td>Any</td><td class="n">{{ d.simple[0] }}%</td><td class="n">{{ d.simple[1] }}%</td></tr>
+<tr><td>Semi-realistic</td><td>Good</td><td class="n">{{ d.semi_good[0] }}%</td><td class="n">{{ d.semi_good[1] }}%</td></tr>
+<tr><td>Semi-realistic</td><td>Bad</td><td class="n">{{ d.semi_bad[0] }}%</td><td class="n">{{ d.semi_bad[1] }}%</td></tr>
+<tr><td>Realistic</td><td>Good</td><td class="n">{{ d.real_good[0] }}%</td><td class="n">{{ d.real_good[1] }}%</td></tr>
+<tr><td>Realistic</td><td>Bad</td><td class="n">{{ d.real_bad[0] }}%</td><td class="n">{{ d.real_bad[1] }}%</td></tr></tbody></table></div>
+<h2>Magnetic setting</h2>
+<div class="scroll"><table class="data"><thead><tr><th>What goes wrong</th><th class="n">Chance</th></tr></thead><tbody>
+<tr><td>Goes off as it arms</td><td class="n">{{ t.magnetic_early[0] }}%</td></tr><tr><td>Goes off early, every {{ rules.magnetic_check_m }} m after that</td><td class="n">{{ t.magnetic_early[1] }}%</td></tr><tr><td>Fails under the ship</td><td class="n">{{ t.magnetic_fail }}%</td></tr></tbody></table></div>
+<p>Maintenance multiplies both early chances by {{ rules.magnetic_maintained }} and does nothing for failures under the ship.</p>
+{% assign kin = site.torpedoes | where: "family", page.family %}{% include others.html list=kin title="Other versions" look="store" kind="torpedoes" %}
+</div></article>

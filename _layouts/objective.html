@@ -5,7 +5,7 @@ layout: default
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
   {% include pic.html kind="banners" id=o.id alt="" %}
-  <dl><div><dt>Opens</dt><dd>{{ o.start | day }}</dd></div><div><dt>Closes</dt><dd>{{ o.end | day }}</dd></div>
+  <dl><div><dt>Opens</dt><dd>{{ o.start | day }}</dd></div><div><dt>Closes</dt><dd>{% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</dd></div>
   <div><dt>From</dt><dd>{{ o.ports | refs: "ports" }}</dd></div>
   <div><dt>Boats</dt><dd>{% if o.boats %}{{ o.boats | refs: "boats" }}{% else %}Any{% endif %}</dd></div>
   {% if o.squares.size > 0 %}<div><dt>Map squares</dt><dd>{{ o.squares | join: ", " }}<br><a href="{{ '/map/' | relative_url }}?objective={{ o.id }}">Show on the map</a></dd></div>{% endif %}</dl>
@@ -24,8 +24,10 @@ layout: default
 {% else %}<h2>Reward</h2>
 <ul>{% for r in o.gold %}<li>{{ r | reward }}</li>{% endfor %}</ul>{% endif %}
 {% assign perks = site.data.perks.data | where: "objective", o.id %}{% for p in perks %}<h2>{{ p.name }}</h2>
-<p>{{ p.who }} on board and later recruits get this skill{% if o.grt or o.counts %} at the {{ p.stage }} stage{% endif %}. Every perk is on <a href="{{ '/crew/rewards/' | relative_url }}">Reward skills</a>.</p>
+<p>{{ p.who }} on board and later recruits get {{ p.id | ref: "perks" }}{% if o.grt or o.counts %} at the {{ p.stage }} stage{% endif %}. </p>
 {% endfor %}{% if o.steps.size > 1 %}<h2>The mission</h2>
 <ol>{% for t in o.steps %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
+{% assign ach = site.data.achievements.data | where: "objective", o.id %}{% if ach.size > 0 %}<h2>Achievement</h2>
+<p>Completing it gives {% for a in ach %}{{ a.id | ref: "achievements" }}{% unless forloop.last %} and {% endunless %}{% endfor %}.</p>{% endif %}
 {{ content }}
 </div></article>

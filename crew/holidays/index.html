@@ -1,0 +1,13 @@
+---
+layout: section
+title: Holidays
+names: [vacation, rest]
+description: "Every crew holiday in UBOAT, what it costs and what it gives."
+set: holidays
+art: holidays
+look: photos
+---
+{% assign rules = site.data.rules.data %}<h2>Side by side</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Holiday</th><th class="n">Days</th><th class="n">Cost</th><th class="n">Rested after</th><th class="n">XP</th><th class="n">Project speed</th></tr></thead><tbody>
+{% for h in site.data.holidays.data %}<tr><td>{{ h.id | ref: "holidays" }}</td><td class="n">{{ h.days }}</td><td class="n">{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</td><td class="n">{{ h.rested_days }} days</td><td class="n">{% if h.xp_percent > 0 %}+{{ h.xp_percent }}%{% endif %}</td><td class="n">{% if h.project_speed_percent > 0 %}+{{ h.project_speed_percent }}%{% endif %}</td></tr>
+{% endfor %}</tbody></table></div>

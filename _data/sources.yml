@@ -28,6 +28,20 @@ defaults:
   /compare/ships/: { All: [data] }
   /compare/guns/: { All: [data] }
   /timeline/: { All: [data] }
-  /achievements/: { All: [text] }
+  achievements: { All: [text, code] }
+  medals: { Lead: [text, data], All: [data, code] }
+  perks: { Lead: [text], All: [data, code] }
+  holidays: { All: [data, code] }
+  sailors: { Lead: [text], All: [code, sums] }
+  reputation: { Lead: [text, data], All: [data, code] }
+  assignments: { Lead: [text], All: [data, code] }
+  settings: { Lead: [text], All: [text, code] }
+  /achievements/: { All: [text, code] }
+  /medals/: { All: [data, code] }
+  /crew/rewards/: { All: [data, code] }
+  /crew/holidays/: { All: [data, code] }
+  /crew/sailors/: { All: [code] }
+  /settings/: { All: [text, code] }
+  /assignments/: { All: [data, code] }
   /ports/all/: { All: [data] }
   /ships/rare/: { All: [data] }

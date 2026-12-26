@@ -1,6 +1,4011 @@
 {
  "game_build": "24913406",
  "data": {
+  "projects": {
+   "early": 0.5,
+   "expert": 0.35,
+   "groups": [
+    {
+     "name": "Torpedoes",
+     "items": [
+      {
+       "id": "torpedo-pistol-pi1-1",
+       "name": "Improved torpedo pistols",
+       "group": "Torpedoes",
+       "officer": "Engineer",
+       "days": 8,
+       "reputation": 1,
+       "date": "1940-10-01",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "g7e-torpedo-t3-pi2",
+       "name": "G7e Torpedo (T3)",
+       "group": "Torpedoes",
+       "officer": "Engineer",
+       "days": 8,
+       "reputation": 1,
+       "date": "1942-01-10",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "torpedo-pistol-pi1-1"
+       ]
+      },
+      {
+       "id": "torpedo-control-program-fat",
+       "name": "Torpedo control program - FAT",
+       "group": "Torpedoes",
+       "officer": "Engineer",
+       "days": 5,
+       "reputation": 1,
+       "date": "1941-12-01",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "g7e-torpedo-t3-pi2"
+       ]
+      },
+      {
+       "id": "torpedo-control-program-lut",
+       "name": "Torpedo control program - LUT",
+       "group": "Torpedoes",
+       "officer": "Engineer",
+       "days": 5,
+       "reputation": 1,
+       "date": "1943-08-01",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "torpedo-control-program-fat"
+       ]
+      },
+      {
+       "id": "g7es-zaunkonig-torpedo-t5",
+       "name": "G7es \"Zaunkönig\" Torpedo (T5)",
+       "group": "Torpedoes",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1943-02-01",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "g7e-torpedo-t3-pi2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Upgrades",
+     "items": [
+      {
+       "id": "research-snorkels",
+       "name": "Snorkels",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1942-07-05",
+       "opens": "1940-05-14",
+       "closes": "1945-05-05",
+       "needs": []
+      },
+      {
+       "id": "research-anti-radar-coated-snorkel",
+       "name": "Anti-Radar Coating for Snorkels",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1944-01-10",
+       "opens": "1940-05-14",
+       "closes": "1945-05-05",
+       "needs": [
+        "research-snorkels"
+       ]
+      },
+      {
+       "id": "research-fumb-1-metox",
+       "name": "Metox Radar Detector (T1)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 6,
+       "reputation": 1,
+       "date": "1941-08-05",
+       "opens": "1940-06-25",
+       "closes": "1944-09-18",
+       "needs": []
+      },
+      {
+       "id": "research-fumb-10-borkum",
+       "name": "Borkum Radar Detector (T2)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 12,
+       "reputation": 1,
+       "date": "1942-12-10",
+       "opens": "1940-06-25",
+       "closes": "1944-09-18",
+       "needs": [
+        "research-fumb-1-metox"
+       ]
+      },
+      {
+       "id": "research-fumb-7-naxos-i",
+       "name": "Naxos Radar Detector (T3)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 12,
+       "reputation": 1,
+       "date": "1943-08-01",
+       "opens": "1940-06-25",
+       "closes": "1944-09-18",
+       "needs": [
+        "research-fumb-10-borkum"
+       ]
+      },
+      {
+       "id": "research-fumb-26-tunis",
+       "name": "Tunis Radar Detector (T4)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 12,
+       "reputation": 1,
+       "date": "1944-02-01",
+       "opens": "1940-06-25",
+       "closes": "1944-09-18",
+       "needs": [
+        "research-fumb-7-naxos-i"
+       ]
+      },
+      {
+       "id": "research-kdb",
+       "name": "Hydrophone: KDB (T1)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 12,
+       "reputation": 1,
+       "date": "1941-07-01",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "research-ghg-balkon",
+       "name": "Hydrophone: GHG-Balkon (T2)",
+       "group": "Upgrades",
+       "officer": "Radioman",
+       "days": 12,
+       "reputation": 1,
+       "date": "1941-09-05",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "research-kdb"
+       ]
+      },
+      {
+       "id": "research-accumulators-i",
+       "name": "Accumulators I",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1939-09-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "research-accumulators-ii",
+       "name": "Accumulators II",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1942-03-05",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "research-accumulators-i"
+       ]
+      },
+      {
+       "id": "research-accumulators-iii",
+       "name": "Accumulators III",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1944-03-05",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "research-accumulators-ii"
+       ]
+      },
+      {
+       "id": "research-turm-i",
+       "name": "Armoured Conning Towers (T1)",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1941-08-01",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "research-turm-ii",
+       "name": "Armoured Conning Towers (T2)",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1942-04-01",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "research-turm-i"
+       ]
+      },
+      {
+       "id": "research-turm-iv",
+       "name": "Armoured Conning Towers (T4)",
+       "group": "Upgrades",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1944-02-01",
+       "opens": null,
+       "closes": null,
+       "needs": [
+        "research-turm-ii"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Supplies",
+     "items": [
+      {
+       "id": "research-sonar-decoys",
+       "name": "Sonar decoys",
+       "group": "Supplies",
+       "officer": "Engineer",
+       "days": 12,
+       "reputation": 1,
+       "date": "1941-04-12",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "ammunition-factory-i",
+       "name": "Ammunition Production I",
+       "group": "Supplies",
+       "officer": "Leader",
+       "days": 12,
+       "reputation": 1,
+       "date": "1941-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "equipment-production-i",
+       "name": "Equipment Production I",
+       "group": "Supplies",
+       "officer": "Leader",
+       "days": 12,
+       "reputation": 1,
+       "date": "1939-08-01",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      }
+     ]
+    },
+    {
+     "name": "Port defences",
+     "items": [
+      {
+       "id": "identify-defense-scapa-flow",
+       "name": "Aerial reconnaissance (Scapa Flow)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-cardiff",
+       "name": "Aerial reconnaissance (Cardiff)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-portsmouth",
+       "name": "Aerial reconnaissance (Portsmouth)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-belfast",
+       "name": "Aerial reconnaissance (Belfast)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-malta",
+       "name": "Aerial reconnaissance (Malta)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-alexandria",
+       "name": "Aerial reconnaissance (Alexandria)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "identify-defense-gibraltar",
+       "name": "Aerial reconnaissance (Gibraltar)",
+       "group": "Port defences",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 1,
+       "date": "1938-11-05",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      }
+     ]
+    },
+    {
+     "name": "Submarine pens",
+     "items": [
+      {
+       "id": "build-la-rochelle-submarine-pen-1",
+       "name": "Build: La Rochelle Pens (1)",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1939-01-01",
+       "opens": "1941-05-01",
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "build-la-rochelle-submarine-pen-2",
+       "name": "Build: La Rochelle Pens (2)",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1939-01-01",
+       "opens": "1942-01-01",
+       "closes": null,
+       "needs": [
+        "build-la-rochelle-submarine-pen-1"
+       ]
+      },
+      {
+       "id": "build-helgoland-submarine-pen",
+       "name": "Build: Helgoland Pens",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1939-01-01",
+       "opens": null,
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "build-bergen-submarine-pen",
+       "name": "Build: Bergen Pens",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1940-06-10",
+       "opens": "1940-12-01",
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "build-brest-submarine-pen-1",
+       "name": "Build: Brest Pens (1)",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1939-01-01",
+       "opens": "1941-05-01",
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "build-brest-submarine-pen-2",
+       "name": "Build: Brest Pens (2)",
+       "group": "Submarine pens",
+       "officer": "Leader",
+       "days": 30,
+       "reputation": 1,
+       "date": "1939-01-01",
+       "opens": "1942-01-01",
+       "closes": null,
+       "needs": [
+        "build-brest-submarine-pen-1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Other",
+     "items": [
+      {
+       "id": "locate-military-storage-bergen",
+       "name": "Military stash (Bergen)",
+       "group": "Other",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 0,
+       "date": "1940-11-05",
+       "opens": "1940-06-10",
+       "closes": null,
+       "needs": []
+      },
+      {
+       "id": "locate-military-storage-nantes",
+       "name": "Military stash (Nantes)",
+       "group": "Other",
+       "officer": "Leader",
+       "days": 8,
+       "reputation": 0,
+       "date": "1941-01-05",
+       "opens": "1940-06-25",
+       "closes": "1944-09-18",
+       "needs": []
+      }
+     ]
+    }
+   ],
+   "starts": [
+    {
+     "id": "u-48",
+     "name": "U-48",
+     "date": "1939-09-01",
+     "done": []
+    },
+    {
+     "id": "u-47",
+     "name": "U-47",
+     "date": "1939-09-01",
+     "done": []
+    },
+    {
+     "id": "u-4",
+     "name": "U-4",
+     "date": "1939-09-01",
+     "done": []
+    },
+    {
+     "id": "u-137",
+     "name": "U-137",
+     "date": "1940-07-04",
+     "done": []
+    },
+    {
+     "id": "u-138",
+     "name": "U-138",
+     "date": "1940-08-10",
+     "done": []
+    },
+    {
+     "id": "u-96",
+     "name": "U-96",
+     "date": "1941-01-09",
+     "done": [
+      "torpedo-pistol-pi1-1"
+     ]
+    },
+    {
+     "id": "u-552",
+     "name": "U-552",
+     "date": "1941-02-18",
+     "done": [
+      "torpedo-pistol-pi1-1"
+     ]
+    },
+    {
+     "id": "u-564",
+     "name": "U-564",
+     "date": "1941-06-01",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "research-turm-i",
+      "build-helgoland-submarine-pen"
+     ]
+    },
+    {
+     "id": "u-559",
+     "name": "U-559",
+     "date": "1941-11-01",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "research-fumb-1-metox",
+      "research-kdb",
+      "research-turm-i",
+      "build-la-rochelle-submarine-pen-1",
+      "build-helgoland-submarine-pen",
+      "build-brest-submarine-pen-1"
+     ]
+    },
+    {
+     "id": "u-606",
+     "name": "U-606",
+     "date": "1942-09-01",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "g7e-torpedo-t3-pi2",
+      "torpedo-control-program-fat",
+      "research-fumb-1-metox",
+      "research-fumb-10-borkum",
+      "research-kdb",
+      "research-sonar-decoys",
+      "research-turm-i",
+      "research-turm-ii",
+      "build-la-rochelle-submarine-pen-1",
+      "build-helgoland-submarine-pen",
+      "build-brest-submarine-pen-1"
+     ]
+    },
+    {
+     "id": "u-616",
+     "name": "U-616",
+     "date": "1943-06-01",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "research-fumb-1-metox",
+      "research-kdb",
+      "research-turm-i",
+      "build-la-rochelle-submarine-pen-1",
+      "build-helgoland-submarine-pen",
+      "build-brest-submarine-pen-1"
+     ]
+    },
+    {
+     "id": "u-764",
+     "name": "U-764",
+     "date": "1943-11-01",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "g7e-torpedo-t3-pi2",
+      "torpedo-control-program-fat",
+      "research-fumb-1-metox",
+      "research-fumb-10-borkum",
+      "research-kdb",
+      "research-sonar-decoys",
+      "research-snorkels",
+      "research-accumulators-i",
+      "research-turm-i",
+      "research-turm-ii",
+      "build-la-rochelle-submarine-pen-1",
+      "build-la-rochelle-submarine-pen-2",
+      "build-helgoland-submarine-pen",
+      "build-bergen-submarine-pen",
+      "build-brest-submarine-pen-1",
+      "build-brest-submarine-pen-2"
+     ]
+    },
+    {
+     "id": "u-995",
+     "name": "U-995",
+     "date": "1944-04-10",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "g7e-torpedo-t3-pi2",
+      "torpedo-control-program-fat",
+      "torpedo-control-program-lut",
+      "research-fumb-1-metox",
+      "research-fumb-10-borkum",
+      "research-kdb",
+      "research-sonar-decoys",
+      "research-snorkels",
+      "research-accumulators-i",
+      "research-turm-i",
+      "research-turm-ii",
+      "research-turm-iv",
+      "build-la-rochelle-submarine-pen-1",
+      "build-la-rochelle-submarine-pen-2",
+      "build-helgoland-submarine-pen",
+      "build-bergen-submarine-pen",
+      "build-brest-submarine-pen-1",
+      "build-brest-submarine-pen-2"
+     ]
+    },
+    {
+     "id": "u-1172",
+     "name": "U-1172",
+     "date": "1944-12-11",
+     "done": [
+      "torpedo-pistol-pi1-1",
+      "g7e-torpedo-t3-pi2",
+      "torpedo-control-program-fat",
+      "torpedo-control-program-lut",
+      "research-fumb-1-metox",
+      "research-fumb-10-borkum",
+      "research-kdb",
+      "research-sonar-decoys",
+      "research-fumb-7-naxos-i",
+      "research-fumb-26-tunis",
+      "research-snorkels",
+      "research-anti-radar-coated-snorkel",
+      "research-accumulators-i",
+      "research-accumulators-ii",
+      "research-turm-i",
+      "research-turm-ii",
+      "research-turm-iv",
+      "build-la-rochelle-submarine-pen-1",
+      "build-la-rochelle-submarine-pen-2",
+      "build-helgoland-submarine-pen",
+      "build-bergen-submarine-pen",
+      "build-brest-submarine-pen-1",
+      "build-brest-submarine-pen-2"
+     ]
+    }
+   ]
+  },
+  "loadout": {
+   "merchant": 0.25,
+   "sell": 0.75,
+   "install_seconds": 20,
+   "install_from": 1000,
+   "load_hours": 8,
+   "kinds": [
+    [
+     "hydrophones",
+     "Hydrophones"
+    ],
+    [
+     "radar-detectors",
+     "Radar detectors"
+    ],
+    [
+     "snorkels",
+     "Snorkels"
+    ],
+    [
+     "batteries",
+     "Batteries"
+    ],
+    [
+     "conning-towers",
+     "Conning towers"
+    ],
+    [
+     "deck-guns",
+     "Deck guns"
+    ]
+   ],
+   "boats": [
+    {
+     "id": "type-iia",
+     "name": "Type IIA",
+     "torpedoes": 5,
+     "slots": [
+      {
+       "kind": "Hydrophones",
+       "standard": "ghg",
+       "options": [
+        {
+         "id": "ghg",
+         "name": "GHG",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "kdb",
+         "name": "KDB",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-kdb"
+        },
+        {
+         "id": "ghg-balkon",
+         "name": "GHG-Balkon",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-ghg-balkon"
+        }
+       ]
+      },
+      {
+       "kind": "Radar detectors",
+       "standard": null,
+       "options": [
+        {
+         "id": "fumb-1-metox",
+         "name": "FuMB 1 \"Metox\"",
+         "price": [
+          3500,
+          5250,
+          7000
+         ],
+         "project": "research-fumb-1-metox"
+        },
+        {
+         "id": "fumb-10-borkum",
+         "name": "FuMB 10 \"Borkum\"",
+         "price": [
+          7000,
+          10500,
+          14000
+         ],
+         "project": "research-fumb-10-borkum"
+        },
+        {
+         "id": "fumb-7-naxos-i",
+         "name": "FuMB 7 \"Naxos I\"",
+         "price": [
+          14000,
+          21000,
+          28000
+         ],
+         "project": "research-fumb-7-naxos-i"
+        },
+        {
+         "id": "fumb-26-tunis",
+         "name": "FuMB 26 \"Tunis\"",
+         "price": [
+          21000,
+          31500,
+          42000
+         ],
+         "project": "research-fumb-26-tunis"
+        }
+       ]
+      },
+      {
+       "kind": "Batteries",
+       "standard": null,
+       "options": [
+        {
+         "id": "accumulators-i",
+         "name": "Accumulators I",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-accumulators-i"
+        },
+        {
+         "id": "accumulators-ii",
+         "name": "Accumulators II",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-accumulators-ii"
+        },
+        {
+         "id": "accumulators-iii",
+         "name": "Accumulators III",
+         "price": [
+          24000,
+          36000,
+          48000
+         ],
+         "project": "research-accumulators-iii"
+        }
+       ]
+      },
+      {
+       "kind": "Conning towers",
+       "standard": "turm-iia",
+       "options": [
+        {
+         "id": "turm-iia",
+         "name": "Turm IIA",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "type-iid",
+     "name": "Type IID",
+     "torpedoes": 5,
+     "slots": [
+      {
+       "kind": "Hydrophones",
+       "standard": "ghg",
+       "options": [
+        {
+         "id": "ghg",
+         "name": "GHG",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "kdb",
+         "name": "KDB",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-kdb"
+        },
+        {
+         "id": "ghg-balkon",
+         "name": "GHG-Balkon",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-ghg-balkon"
+        }
+       ]
+      },
+      {
+       "kind": "Radar detectors",
+       "standard": null,
+       "options": [
+        {
+         "id": "fumb-1-metox",
+         "name": "FuMB 1 \"Metox\"",
+         "price": [
+          3500,
+          5250,
+          7000
+         ],
+         "project": "research-fumb-1-metox"
+        },
+        {
+         "id": "fumb-10-borkum",
+         "name": "FuMB 10 \"Borkum\"",
+         "price": [
+          7000,
+          10500,
+          14000
+         ],
+         "project": "research-fumb-10-borkum"
+        },
+        {
+         "id": "fumb-7-naxos-i",
+         "name": "FuMB 7 \"Naxos I\"",
+         "price": [
+          14000,
+          21000,
+          28000
+         ],
+         "project": "research-fumb-7-naxos-i"
+        },
+        {
+         "id": "fumb-26-tunis",
+         "name": "FuMB 26 \"Tunis\"",
+         "price": [
+          21000,
+          31500,
+          42000
+         ],
+         "project": "research-fumb-26-tunis"
+        }
+       ]
+      },
+      {
+       "kind": "Batteries",
+       "standard": null,
+       "options": [
+        {
+         "id": "accumulators-i",
+         "name": "Accumulators I",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-accumulators-i"
+        },
+        {
+         "id": "accumulators-ii",
+         "name": "Accumulators II",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-accumulators-ii"
+        },
+        {
+         "id": "accumulators-iii",
+         "name": "Accumulators III",
+         "price": [
+          24000,
+          36000,
+          48000
+         ],
+         "project": "research-accumulators-iii"
+        }
+       ]
+      },
+      {
+       "kind": "Conning towers",
+       "standard": "turm-iid",
+       "options": [
+        {
+         "id": "turm-iid",
+         "name": "Turm IID",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "type-viib",
+     "name": "Type VIIB",
+     "torpedoes": 14,
+     "slots": [
+      {
+       "kind": "Hydrophones",
+       "standard": "ghg",
+       "options": [
+        {
+         "id": "ghg",
+         "name": "GHG",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "kdb",
+         "name": "KDB",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-kdb"
+        },
+        {
+         "id": "ghg-balkon",
+         "name": "GHG-Balkon",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-ghg-balkon"
+        }
+       ]
+      },
+      {
+       "kind": "Radar detectors",
+       "standard": null,
+       "options": [
+        {
+         "id": "fumb-1-metox",
+         "name": "FuMB 1 \"Metox\"",
+         "price": [
+          3500,
+          5250,
+          7000
+         ],
+         "project": "research-fumb-1-metox"
+        },
+        {
+         "id": "fumb-10-borkum",
+         "name": "FuMB 10 \"Borkum\"",
+         "price": [
+          7000,
+          10500,
+          14000
+         ],
+         "project": "research-fumb-10-borkum"
+        },
+        {
+         "id": "fumb-7-naxos-i",
+         "name": "FuMB 7 \"Naxos I\"",
+         "price": [
+          14000,
+          21000,
+          28000
+         ],
+         "project": "research-fumb-7-naxos-i"
+        },
+        {
+         "id": "fumb-26-tunis",
+         "name": "FuMB 26 \"Tunis\"",
+         "price": [
+          21000,
+          31500,
+          42000
+         ],
+         "project": "research-fumb-26-tunis"
+        }
+       ]
+      },
+      {
+       "kind": "Snorkels",
+       "standard": null,
+       "options": [
+        {
+         "id": "snorkel",
+         "name": "Snorkel",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-snorkels"
+        },
+        {
+         "id": "anti-radar-coated-snorkel",
+         "name": "Anti-Radar Coated Snorkel",
+         "price": [
+          12000,
+          18000,
+          24000
+         ],
+         "project": "research-anti-radar-coated-snorkel"
+        }
+       ]
+      },
+      {
+       "kind": "Batteries",
+       "standard": null,
+       "options": [
+        {
+         "id": "accumulators-i",
+         "name": "Accumulators I",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-accumulators-i"
+        },
+        {
+         "id": "accumulators-ii",
+         "name": "Accumulators II",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-accumulators-ii"
+        },
+        {
+         "id": "accumulators-iii",
+         "name": "Accumulators III",
+         "price": [
+          24000,
+          36000,
+          48000
+         ],
+         "project": "research-accumulators-iii"
+        }
+       ]
+      },
+      {
+       "kind": "Conning towers",
+       "standard": "turm-viib",
+       "options": [
+        {
+         "id": "turm-viib",
+         "name": "Turm VIIB",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        }
+       ]
+      },
+      {
+       "kind": "Deck guns",
+       "standard": "artillery-8-8-cm",
+       "options": [
+        {
+         "id": "removed-deck-gun",
+         "name": "Removed deck gun",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "artillery-8-8-cm",
+         "name": "Gun - 8.8 cm",
+         "price": [
+          2000,
+          3000,
+          4000
+         ],
+         "project": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "type-viic",
+     "name": "Type VIIC",
+     "torpedoes": 14,
+     "slots": [
+      {
+       "kind": "Hydrophones",
+       "standard": "ghg",
+       "options": [
+        {
+         "id": "ghg",
+         "name": "GHG",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "kdb",
+         "name": "KDB",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-kdb"
+        },
+        {
+         "id": "ghg-balkon",
+         "name": "GHG-Balkon",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-ghg-balkon"
+        }
+       ]
+      },
+      {
+       "kind": "Radar detectors",
+       "standard": null,
+       "options": [
+        {
+         "id": "fumb-1-metox",
+         "name": "FuMB 1 \"Metox\"",
+         "price": [
+          3500,
+          5250,
+          7000
+         ],
+         "project": "research-fumb-1-metox"
+        },
+        {
+         "id": "fumb-10-borkum",
+         "name": "FuMB 10 \"Borkum\"",
+         "price": [
+          7000,
+          10500,
+          14000
+         ],
+         "project": "research-fumb-10-borkum"
+        },
+        {
+         "id": "fumb-7-naxos-i",
+         "name": "FuMB 7 \"Naxos I\"",
+         "price": [
+          14000,
+          21000,
+          28000
+         ],
+         "project": "research-fumb-7-naxos-i"
+        },
+        {
+         "id": "fumb-26-tunis",
+         "name": "FuMB 26 \"Tunis\"",
+         "price": [
+          21000,
+          31500,
+          42000
+         ],
+         "project": "research-fumb-26-tunis"
+        }
+       ]
+      },
+      {
+       "kind": "Snorkels",
+       "standard": null,
+       "options": [
+        {
+         "id": "snorkel",
+         "name": "Snorkel",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-snorkels"
+        },
+        {
+         "id": "anti-radar-coated-snorkel",
+         "name": "Anti-Radar Coated Snorkel",
+         "price": [
+          12000,
+          18000,
+          24000
+         ],
+         "project": "research-anti-radar-coated-snorkel"
+        }
+       ]
+      },
+      {
+       "kind": "Batteries",
+       "standard": null,
+       "options": [
+        {
+         "id": "accumulators-i",
+         "name": "Accumulators I",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-accumulators-i"
+        },
+        {
+         "id": "accumulators-ii",
+         "name": "Accumulators II",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-accumulators-ii"
+        },
+        {
+         "id": "accumulators-iii",
+         "name": "Accumulators III",
+         "price": [
+          24000,
+          36000,
+          48000
+         ],
+         "project": "research-accumulators-iii"
+        }
+       ]
+      },
+      {
+       "kind": "Conning towers",
+       "standard": "turm-0",
+       "options": [
+        {
+         "id": "turm-0",
+         "name": "Turm 0",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "turm-i",
+         "name": "Turm I",
+         "price": [
+          10000,
+          15000,
+          20000
+         ],
+         "project": "research-turm-i"
+        },
+        {
+         "id": "turm-ii",
+         "name": "Turm II",
+         "price": [
+          18000,
+          27000,
+          36000
+         ],
+         "project": "research-turm-ii"
+        },
+        {
+         "id": "turm-iv",
+         "name": "Turm IV",
+         "price": [
+          30000,
+          45000,
+          60000
+         ],
+         "project": "research-turm-iv"
+        }
+       ]
+      },
+      {
+       "kind": "Deck guns",
+       "standard": "artillery-8-8-cm",
+       "options": [
+        {
+         "id": "removed-deck-gun",
+         "name": "Removed deck gun",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "artillery-8-8-cm",
+         "name": "Gun - 8.8 cm",
+         "price": [
+          2000,
+          3000,
+          4000
+         ],
+         "project": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "type-viic41",
+     "name": "Type VIIC/41",
+     "torpedoes": 14,
+     "slots": [
+      {
+       "kind": "Hydrophones",
+       "standard": "ghg",
+       "options": [
+        {
+         "id": "ghg",
+         "name": "GHG",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "kdb",
+         "name": "KDB",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-kdb"
+        },
+        {
+         "id": "ghg-balkon",
+         "name": "GHG-Balkon",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-ghg-balkon"
+        }
+       ]
+      },
+      {
+       "kind": "Radar detectors",
+       "standard": null,
+       "options": [
+        {
+         "id": "fumb-1-metox",
+         "name": "FuMB 1 \"Metox\"",
+         "price": [
+          3500,
+          5250,
+          7000
+         ],
+         "project": "research-fumb-1-metox"
+        },
+        {
+         "id": "fumb-10-borkum",
+         "name": "FuMB 10 \"Borkum\"",
+         "price": [
+          7000,
+          10500,
+          14000
+         ],
+         "project": "research-fumb-10-borkum"
+        },
+        {
+         "id": "fumb-7-naxos-i",
+         "name": "FuMB 7 \"Naxos I\"",
+         "price": [
+          14000,
+          21000,
+          28000
+         ],
+         "project": "research-fumb-7-naxos-i"
+        },
+        {
+         "id": "fumb-26-tunis",
+         "name": "FuMB 26 \"Tunis\"",
+         "price": [
+          21000,
+          31500,
+          42000
+         ],
+         "project": "research-fumb-26-tunis"
+        }
+       ]
+      },
+      {
+       "kind": "Snorkels",
+       "standard": null,
+       "options": [
+        {
+         "id": "snorkel",
+         "name": "Snorkel",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-snorkels"
+        },
+        {
+         "id": "anti-radar-coated-snorkel",
+         "name": "Anti-Radar Coated Snorkel",
+         "price": [
+          12000,
+          18000,
+          24000
+         ],
+         "project": "research-anti-radar-coated-snorkel"
+        }
+       ]
+      },
+      {
+       "kind": "Batteries",
+       "standard": null,
+       "options": [
+        {
+         "id": "accumulators-i",
+         "name": "Accumulators I",
+         "price": [
+          8000,
+          12000,
+          16000
+         ],
+         "project": "research-accumulators-i"
+        },
+        {
+         "id": "accumulators-ii",
+         "name": "Accumulators II",
+         "price": [
+          16000,
+          24000,
+          32000
+         ],
+         "project": "research-accumulators-ii"
+        },
+        {
+         "id": "accumulators-iii",
+         "name": "Accumulators III",
+         "price": [
+          24000,
+          36000,
+          48000
+         ],
+         "project": "research-accumulators-iii"
+        }
+       ]
+      },
+      {
+       "kind": "Conning towers",
+       "standard": "turm-iv",
+       "options": [
+        {
+         "id": "turm-0",
+         "name": "Turm 0",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "turm-i",
+         "name": "Turm I",
+         "price": [
+          10000,
+          15000,
+          20000
+         ],
+         "project": "research-turm-i"
+        },
+        {
+         "id": "turm-ii",
+         "name": "Turm II",
+         "price": [
+          18000,
+          27000,
+          36000
+         ],
+         "project": "research-turm-ii"
+        },
+        {
+         "id": "turm-iv",
+         "name": "Turm IV",
+         "price": [
+          30000,
+          45000,
+          60000
+         ],
+         "project": "research-turm-iv"
+        }
+       ]
+      },
+      {
+       "kind": "Deck guns",
+       "standard": "artillery-8-8-cm",
+       "options": [
+        {
+         "id": "removed-deck-gun",
+         "name": "Removed deck gun",
+         "price": [
+          0,
+          0,
+          0
+         ],
+         "project": null
+        },
+        {
+         "id": "artillery-8-8-cm",
+         "name": "Gun - 8.8 cm",
+         "price": [
+          2000,
+          3000,
+          4000
+         ],
+         "project": null
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "torpedoes": [
+    {
+     "id": "g7a-torpedo-t1-pi1",
+     "name": "G7a torpedo T1 - Pi1",
+     "price": [
+      200,
+      300,
+      400
+     ],
+     "mass": 1538,
+     "project": null
+    },
+    {
+     "id": "g7a-torpedo-t1-pi1-1",
+     "name": "G7a torpedo T1 - Pi1/v2",
+     "price": [
+      200,
+      300,
+      400
+     ],
+     "mass": 1538,
+     "project": "torpedo-pistol-pi1-1"
+    },
+    {
+     "id": "g7a-torpedo-t1-pi3",
+     "name": "G7a torpedo T1 - Pi3",
+     "price": [
+      200,
+      300,
+      400
+     ],
+     "mass": 1538,
+     "project": "g7e-torpedo-t3-pi2"
+    },
+    {
+     "id": "g7a-torpedo-t1-pi3-fat",
+     "name": "G7a torpedo T1 - Pi3 - FAT",
+     "price": [
+      250,
+      375,
+      500
+     ],
+     "mass": 1538,
+     "project": "torpedo-control-program-fat"
+    },
+    {
+     "id": "g7a-torpedo-t1-pi3-lut",
+     "name": "G7a torpedo T1 - Pi3 - LUT",
+     "price": [
+      250,
+      375,
+      500
+     ],
+     "mass": 1538,
+     "project": "torpedo-control-program-lut"
+    },
+    {
+     "id": "g7e-torpedo-t2-pi1",
+     "name": "G7e torpedo T2 - Pi1",
+     "price": [
+      0,
+      0,
+      0
+     ],
+     "mass": 1608,
+     "project": null
+    },
+    {
+     "id": "g7e-torpedo-t2-pi1-1",
+     "name": "G7e torpedo T2 - Pi1/v2",
+     "price": [
+      0,
+      0,
+      0
+     ],
+     "mass": 1608,
+     "project": "torpedo-pistol-pi1-1"
+    },
+    {
+     "id": "g7e-torpedo-t3-pi2",
+     "name": "G7e torpedo T3 - Pi2",
+     "price": [
+      300,
+      450,
+      600
+     ],
+     "mass": 1608,
+     "project": "g7e-torpedo-t3-pi2"
+    },
+    {
+     "id": "g7e-torpedo-t3-pi2-fat",
+     "name": "G7e torpedo T3 - Pi2 - FAT",
+     "price": [
+      350,
+      525,
+      700
+     ],
+     "mass": 1608,
+     "project": "torpedo-control-program-fat"
+    },
+    {
+     "id": "g7e-torpedo-t3-pi2-lut",
+     "name": "G7e torpedo T3 - Pi2 - LUT",
+     "price": [
+      350,
+      525,
+      700
+     ],
+     "mass": 1608,
+     "project": "torpedo-control-program-lut"
+    },
+    {
+     "id": "g7es-zaunkonig-torpedo-t5-pi4",
+     "name": "G7es \"Zaunkönig\" torpedo T5 - Pi4",
+     "price": [
+      500,
+      750,
+      1000
+     ],
+     "mass": 1495,
+     "project": "g7es-zaunkonig-torpedo-t5"
+    }
+   ],
+   "dates": {
+    "torpedo-pistol-pi1-1": [
+     "Improved torpedo pistols",
+     "1940-10-01"
+    ],
+    "g7e-torpedo-t3-pi2": [
+     "G7e Torpedo (T3)",
+     "1942-01-10"
+    ],
+    "torpedo-control-program-fat": [
+     "Torpedo control program - FAT",
+     "1941-12-01"
+    ],
+    "torpedo-control-program-lut": [
+     "Torpedo control program - LUT",
+     "1943-08-01"
+    ],
+    "g7es-zaunkonig-torpedo-t5": [
+     "G7es \"Zaunkönig\" Torpedo (T5)",
+     "1943-02-01"
+    ],
+    "research-snorkels": [
+     "Snorkels",
+     "1942-07-05"
+    ],
+    "research-anti-radar-coated-snorkel": [
+     "Anti-Radar Coating for Snorkels",
+     "1944-01-10"
+    ],
+    "research-fumb-1-metox": [
+     "Metox Radar Detector (T1)",
+     "1941-08-05"
+    ],
+    "research-fumb-10-borkum": [
+     "Borkum Radar Detector (T2)",
+     "1942-12-10"
+    ],
+    "research-fumb-7-naxos-i": [
+     "Naxos Radar Detector (T3)",
+     "1943-08-01"
+    ],
+    "research-fumb-26-tunis": [
+     "Tunis Radar Detector (T4)",
+     "1944-02-01"
+    ],
+    "research-kdb": [
+     "Hydrophone: KDB (T1)",
+     "1941-07-01"
+    ],
+    "research-ghg-balkon": [
+     "Hydrophone: GHG-Balkon (T2)",
+     "1941-09-05"
+    ],
+    "research-sonar-decoys": [
+     "Sonar decoys",
+     "1941-04-12"
+    ],
+    "research-accumulators-i": [
+     "Accumulators I",
+     "1939-09-05"
+    ],
+    "research-accumulators-ii": [
+     "Accumulators II",
+     "1942-03-05"
+    ],
+    "research-accumulators-iii": [
+     "Accumulators III",
+     "1944-03-05"
+    ],
+    "research-improved-toilets": [
+     "Improved Toilets",
+     "1940-07-01"
+    ],
+    "research-turm-i": [
+     "Armoured Conning Towers (T1)",
+     "1941-08-01"
+    ],
+    "research-turm-ii": [
+     "Armoured Conning Towers (T2)",
+     "1942-04-01"
+    ],
+    "research-turm-iv": [
+     "Armoured Conning Towers (T4)",
+     "1944-02-01"
+    ],
+    "identify-defense-scapa-flow": [
+     "Aerial reconnaissance (Scapa Flow)",
+     "1938-11-05"
+    ],
+    "identify-defense-cardiff": [
+     "Aerial reconnaissance (Cardiff)",
+     "1938-11-05"
+    ],
+    "identify-defense-portsmouth": [
+     "Aerial reconnaissance (Portsmouth)",
+     "1938-11-05"
+    ],
+    "identify-defense-belfast": [
+     "Aerial reconnaissance (Belfast)",
+     "1938-11-05"
+    ],
+    "identify-defense-malta": [
+     "Aerial reconnaissance (Malta)",
+     "1938-11-05"
+    ],
+    "identify-defense-alexandria": [
+     "Aerial reconnaissance (Alexandria)",
+     "1938-11-05"
+    ],
+    "identify-defense-gibraltar": [
+     "Aerial reconnaissance (Gibraltar)",
+     "1938-11-05"
+    ],
+    "locate-military-storage-bergen": [
+     "Military stash (Bergen)",
+     "1940-11-05"
+    ],
+    "locate-military-storage-nantes": [
+     "Military stash (Nantes)",
+     "1941-01-05"
+    ],
+    "send-officer-to-naval-academy": [
+     "Naval academy",
+     "1939-01-01"
+    ],
+    "weather-station-bear-island-fuel-conservation": [
+     "Improving weather forecasts (Bear Island)",
+     "1939-01-01"
+    ],
+    "weather-station-north-labrador-fuel-conservation": [
+     "Improving weather forecasts (North Labrador)",
+     "1939-01-01"
+    ],
+    "ammunition-factory-i": [
+     "Ammunition Production I",
+     "1941-11-05"
+    ],
+    "equipment-production-i": [
+     "Equipment Production I",
+     "1939-08-01"
+    ],
+    "milk-cow-i": [
+     "Milk Cow",
+     "1939-08-01"
+    ],
+    "build-la-rochelle-submarine-pen-1": [
+     "Build: La Rochelle Pens (1)",
+     "1939-01-01"
+    ],
+    "build-la-rochelle-submarine-pen-2": [
+     "Build: La Rochelle Pens (2)",
+     "1939-01-01"
+    ],
+    "build-helgoland-submarine-pen": [
+     "Build: Helgoland Pens",
+     "1939-01-01"
+    ],
+    "build-bergen-submarine-pen": [
+     "Build: Bergen Pens",
+     "1940-06-10"
+    ],
+    "build-brest-submarine-pen-1": [
+     "Build: Brest Pens (1)",
+     "1939-01-01"
+    ],
+    "build-brest-submarine-pen-2": [
+     "Build: Brest Pens (2)",
+     "1939-01-01"
+    ]
+   }
+  },
+  "compare": {
+   "boats": {
+    "name": "Submarines",
+    "at": "u-boats",
+    "rows": [
+     [
+      "Crew",
+      ""
+     ],
+     [
+      "Test depth",
+      "m"
+     ],
+     [
+      "Hull fails below",
+      "m"
+     ],
+     [
+      "Top speed, surface",
+      "km/h"
+     ],
+     [
+      "Top speed, underwater",
+      "km/h"
+     ],
+     [
+      "Fuel tank",
+      "t"
+     ],
+     [
+      "Furthest it can go",
+      "km"
+     ],
+     [
+      "Battery",
+      "Ah"
+     ],
+     [
+      "Torpedoes",
+      ""
+     ],
+     [
+      "Torpedo tubes",
+      ""
+     ],
+     [
+      "Length",
+      "m"
+     ],
+     [
+      "Beam",
+      "m"
+     ],
+     [
+      "Draught",
+      "m"
+     ],
+     [
+      "Displacement",
+      "t"
+     ],
+     [
+      "Hull visibility",
+      ""
+     ],
+     [
+      "Sonar echo",
+      "%"
+     ]
+    ],
+    "items": [
+     {
+      "id": "type-iia",
+      "name": "Type IIA",
+      "pic": "type-iia-side",
+      "v": [
+       14,
+       150.0,
+       200.0,
+       24,
+       18,
+       13.8,
+       5178,
+       9160.0,
+       5,
+       "3 bow",
+       40.9,
+       4.08,
+       3.83,
+       254.0,
+       0.58,
+       55
+      ]
+     },
+     {
+      "id": "type-iid",
+      "name": "Type IID",
+      "pic": "type-iid-side",
+      "v": [
+       14,
+       150.0,
+       200.0,
+       24,
+       18,
+       39,
+       14687,
+       9160.0,
+       5,
+       "3 bow",
+       43.97,
+       4.92,
+       3.93,
+       314.0,
+       0.58,
+       55
+      ]
+     },
+     {
+      "id": "type-viib",
+      "name": "Type VIIB",
+      "pic": "type-viib-side",
+      "v": [
+       20,
+       200.0,
+       250.0,
+       34,
+       18,
+       50,
+       23536,
+       9160.0,
+       14,
+       "4 bow, 1 stern",
+       67.1,
+       6.2,
+       4.74,
+       769.0,
+       0.68,
+       100
+      ]
+     },
+     {
+      "id": "type-viic",
+      "name": "Type VIIC",
+      "pic": "type-viic-side",
+      "v": [
+       20,
+       200.0,
+       250.0,
+       34,
+       18,
+       50,
+       23536,
+       9160.0,
+       14,
+       "4 bow, 1 stern",
+       67.1,
+       6.2,
+       4.74,
+       769.0,
+       0.68,
+       100
+      ]
+     },
+     {
+      "id": "type-viic41",
+      "name": "Type VIIC/41",
+      "pic": "type-viic41-side",
+      "v": [
+       20,
+       250.0,
+       300.0,
+       34,
+       18,
+       50,
+       23536,
+       9160.0,
+       14,
+       "4 bow, 1 stern",
+       67.1,
+       6.2,
+       4.74,
+       769.0,
+       0.68,
+       100
+      ]
+     }
+    ]
+   },
+   "ships": {
+    "name": "Ships",
+    "at": "ships",
+    "rows": [
+     [
+      "Type",
+      ""
+     ],
+     [
+      "Speed",
+      "knots"
+     ],
+     [
+      "Crew",
+      ""
+     ],
+     [
+      "Length",
+      "m"
+     ],
+     [
+      "Beam",
+      "m"
+     ],
+     [
+      "Draught",
+      "m"
+     ],
+     [
+      "Mast height",
+      "m"
+     ],
+     [
+      "Gross tonnage",
+      "GRT"
+     ],
+     [
+      "Standard displacement",
+      "t"
+     ],
+     [
+      "Full displacement",
+      "t"
+     ],
+     [
+      "Range",
+      "km"
+     ],
+     [
+      "Reward",
+      "budget"
+     ],
+     [
+      "Iron Cross points",
+      ""
+     ]
+    ],
+    "items": [
+     {
+      "id": "f-class",
+      "name": "F-class",
+      "pic": "f-class-side",
+      "v": [
+       "Destroyer",
+       35.5,
+       145,
+       100,
+       6.8,
+       3.2,
+       23.8,
+       null,
+       1428,
+       1970,
+       11760,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "e-class",
+      "name": "E-class",
+      "pic": "e-class-side",
+      "v": [
+       "Destroyer",
+       35.5,
+       145,
+       100,
+       6.8,
+       3.2,
+       23.8,
+       null,
+       1428,
+       1970,
+       11760,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "wickes-class",
+      "name": "Wickes/Clemson-class",
+      "pic": "wickes-class-side",
+      "v": [
+       "Destroyer",
+       35.3,
+       146,
+       95.51,
+       9.37,
+       2.74,
+       28.32,
+       1154.0,
+       1154,
+       1247,
+       9100,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "caldwell-class",
+      "name": "Caldwell-class",
+      "pic": "caldwell-class-side",
+      "v": [
+       "Destroyer",
+       30.2,
+       146,
+       95.51,
+       9.37,
+       2.74,
+       28.32,
+       1020.0,
+       1020,
+       1125,
+       9100,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "town-class-type-a-c",
+      "name": "Town-Class",
+      "pic": "town-class-type-a-c-side",
+      "v": [
+       "Destroyer",
+       29.2,
+       146,
+       95.51,
+       9.37,
+       2.74,
+       28.32,
+       1100.0,
+       1100,
+       1217,
+       9100,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "town-class-type-d",
+      "name": "Town-Class Type D",
+      "pic": "town-class-type-d-side",
+      "v": [
+       "Destroyer",
+       30,
+       146,
+       95.51,
+       9.37,
+       2.74,
+       28.32,
+       1020.0,
+       1020,
+       1125,
+       9100,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "tribal-class",
+      "name": "Tribal-class",
+      "pic": "tribal-class-side",
+      "v": [
+       "Destroyer",
+       36.2,
+       220,
+       112,
+       10,
+       3.43,
+       31,
+       1884.0,
+       1884,
+       2560,
+       10600,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "benson-class",
+      "name": "Benson-class",
+      "pic": null,
+      "v": [
+       "Destroyer",
+       33,
+       0,
+       101.5,
+       11,
+       3.6,
+       22.5,
+       1620.0,
+       1620,
+       2474,
+       12000,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "large-freighter-01",
+      "name": "Empire Bell",
+      "pic": "large-freighter-01-side",
+      "v": [
+       "Freighter",
+       10.3,
+       36,
+       101.7,
+       12.25,
+       7.45,
+       21.7,
+       null,
+       5135,
+       10285,
+       31500,
+       1800,
+       4
+      ]
+     },
+     {
+      "id": "large-freighter-02",
+      "name": "Empire Tower",
+      "pic": "large-freighter-02-side",
+      "v": [
+       "Freighter",
+       9.7,
+       41,
+       112.24,
+       13.55,
+       8.47,
+       26.6,
+       null,
+       5260,
+       10910,
+       34000,
+       2400,
+       5
+      ]
+     },
+     {
+      "id": "large-freighter-03",
+      "name": "Empire Explorer",
+      "pic": "large-freighter-03-side",
+      "v": [
+       "Freighter",
+       10,
+       45,
+       123.9,
+       14.84,
+       8.9,
+       29.6,
+       null,
+       5490,
+       11690,
+       35000,
+       3000,
+       6
+      ]
+     },
+     {
+      "id": "liberty",
+      "name": "Liberty",
+      "pic": "liberty-side",
+      "v": [
+       "Freighter",
+       11,
+       140,
+       135.3,
+       17.3,
+       7.2,
+       26.5,
+       null,
+       7274,
+       14474,
+       37000,
+       3600,
+       7
+      ]
+     },
+     {
+      "id": "type-1934",
+      "name": "Type 1934",
+      "pic": "type-1934-side",
+      "v": [
+       "Destroyer",
+       37.8,
+       145,
+       118,
+       11,
+       3.48,
+       33,
+       null,
+       2232,
+       3156,
+       3500,
+       2500,
+       0
+      ]
+     },
+     {
+      "id": "type-iia",
+      "name": "Type IIA",
+      "pic": "type-iia-side",
+      "v": [
+       "Submarine",
+       13,
+       25,
+       42.7,
+       4.081,
+       3.9,
+       5.5,
+       null,
+       279,
+       414,
+       5700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-iib",
+      "name": "Type IIB",
+      "pic": null,
+      "v": [
+       "Submarine",
+       13,
+       25,
+       42.7,
+       4.081,
+       3.9,
+       5.5,
+       null,
+       279,
+       414,
+       5700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-iid",
+      "name": "Type IID",
+      "pic": "type-iid-side",
+      "v": [
+       "Submarine",
+       13,
+       25,
+       42.7,
+       4.081,
+       3.9,
+       5.5,
+       null,
+       279,
+       414,
+       5700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-viib",
+      "name": "Type VIIB",
+      "pic": "type-viib-side",
+      "v": [
+       "Submarine",
+       17.7,
+       52,
+       67.1,
+       6.2,
+       4.74,
+       5.5,
+       null,
+       769,
+       871,
+       15700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-viic",
+      "name": "Type VIIC",
+      "pic": "type-viic-side",
+      "v": [
+       "Submarine",
+       17.7,
+       52,
+       67.1,
+       6.2,
+       4.74,
+       5.5,
+       null,
+       769,
+       871,
+       15700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-viic41",
+      "name": "Type VIIC/41",
+      "pic": "type-viic41-side",
+      "v": [
+       "Submarine",
+       17.7,
+       52,
+       67.1,
+       6.2,
+       4.74,
+       5.5,
+       null,
+       769,
+       871,
+       15700,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-xiv",
+      "name": "Type XIV",
+      "pic": "type-xiv-side",
+      "v": [
+       "Submarine",
+       14.8,
+       52,
+       66,
+       9.6,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "type-b1",
+      "name": "I-15 Class",
+      "pic": "type-b1-side",
+      "v": [
+       "Submarine",
+       23.5,
+       52,
+       108.7,
+       9.3,
+       5.1,
+       0,
+       null,
+       0,
+       0,
+       0,
+       7500,
+       0
+      ]
+     },
+     {
+      "id": "flower-class",
+      "name": "Flower-class",
+      "pic": "flower-class-side",
+      "v": [
+       "Corvette",
+       16,
+       85,
+       62,
+       10,
+       3.5,
+       19,
+       null,
+       940,
+       1300,
+       6482,
+       1600,
+       5
+      ]
+     },
+     {
+      "id": "black-swan-class",
+      "name": "Black Swan-class",
+      "pic": "black-swan-class-side",
+      "v": [
+       "Destroyer",
+       20,
+       30,
+       90,
+       12,
+       3.4,
+       29.7,
+       1350.0,
+       1350,
+       1350,
+       13900,
+       2500,
+       6
+      ]
+     },
+     {
+      "id": "admiral-hipper",
+      "name": "Admiral Hipper",
+      "pic": null,
+      "v": [
+       "Battleship",
+       31.9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       120000,
+       0
+      ]
+     },
+     {
+      "id": "allen-m-sumner-class",
+      "name": "Allen M. Sumner-class",
+      "pic": null,
+      "v": [
+       "Destroyer",
+       34,
+       0,
+       0,
+       0,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "bogue-class",
+      "name": "Bogue-class",
+      "pic": "bogue-class-side",
+      "v": [
+       "Escort Carrier",
+       17.8,
+       300,
+       156,
+       18.4,
+       8.3,
+       34.9,
+       8520.0,
+       8520,
+       14000,
+       48000,
+       7500,
+       20
+      ]
+     },
+     {
+      "id": "casablanca-class",
+      "name": "Casablanca-class",
+      "pic": null,
+      "v": [
+       "Escort Carrier",
+       20,
+       0,
+       0,
+       0,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       7500,
+       20
+      ]
+     },
+     {
+      "id": "gnevny-class",
+      "name": "Gnevny-class",
+      "pic": null,
+      "v": [
+       "Destroyer",
+       38.9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "ms-rio-de-janeiro",
+      "name": "MS Rio de Janeiro",
+      "pic": null,
+      "v": [
+       "Freighter",
+       10,
+       0,
+       0,
+       0,
+       0,
+       0,
+       null,
+       0,
+       0,
+       0,
+       3000,
+       0
+      ]
+     },
+     {
+      "id": "t2",
+      "name": "T2",
+      "pic": "t2-side",
+      "v": [
+       "Tanker",
+       16.2,
+       72,
+       152.5,
+       20.3,
+       7.1,
+       28.8,
+       null,
+       21100,
+       21100,
+       20300,
+       3000,
+       6
+      ]
+     },
+     {
+      "id": "illustrious",
+      "name": "Illustrious",
+      "pic": "illustrious-side",
+      "v": [
+       "Escort Carrier",
+       30.2,
+       380,
+       215,
+       26,
+       7.1,
+       42.55,
+       23000.0,
+       23000,
+       28619,
+       20000,
+       7500,
+       75
+      ]
+     },
+     {
+      "id": "chant",
+      "name": "CHANT",
+      "pic": "chant-side",
+      "v": [
+       "Coaster",
+       7.5,
+       7,
+       45.16,
+       8.23,
+       2.57,
+       18,
+       null,
+       940,
+       1300,
+       1500,
+       1050,
+       4
+      ]
+     },
+     {
+      "id": "lst",
+      "name": "LST",
+      "pic": "lst-side",
+      "v": [
+       "Freighter",
+       17.8,
+       98,
+       116,
+       17.34,
+       4.91,
+       21.5,
+       null,
+       3678,
+       5497,
+       17000,
+       4000,
+       10
+      ]
+     },
+     {
+      "id": "c3",
+      "name": "C3",
+      "pic": "c3-side",
+      "v": [
+       "Freighter",
+       16.5,
+       83,
+       143.67,
+       19.5,
+       7.3,
+       35.85,
+       null,
+       7845,
+       14631,
+       37000,
+       4200,
+       7
+      ]
+     },
+     {
+      "id": "isles",
+      "name": "Isles-class",
+      "pic": "isles-side",
+      "v": [
+       "Trawler",
+       11.9,
+       40,
+       50,
+       8.25,
+       4.3,
+       19.4,
+       554.0,
+       554,
+       554,
+       6482,
+       1400,
+       5
+      ]
+     },
+     {
+      "id": "nelson",
+      "name": "Nelson-class",
+      "pic": "nelson-side",
+      "v": [
+       "Battleship",
+       23.2,
+       370,
+       216.85,
+       32.35,
+       10.55,
+       58.8,
+       33950.0,
+       33950,
+       41250,
+       30600,
+       21000,
+       280
+      ]
+     },
+     {
+      "id": "revenge",
+      "name": "Revenge",
+      "pic": "revenge-side",
+      "v": [
+       "Battleship",
+       23.2,
+       370,
+       216.85,
+       32.35,
+       10.55,
+       58.8,
+       33950.0,
+       33950,
+       41250,
+       30600,
+       21000,
+       280
+      ]
+     },
+     {
+      "id": "royal-oak",
+      "name": "Royal Oak",
+      "pic": "royal-oak-side",
+      "v": [
+       "Battleship",
+       23.2,
+       370,
+       216.85,
+       32.35,
+       10.55,
+       58.8,
+       33950.0,
+       33950,
+       41250,
+       30600,
+       21000,
+       280
+      ]
+     },
+     {
+      "id": "n-a1",
+      "name": "N-A1",
+      "pic": "n-a1-side",
+      "v": [
+       "Coaster",
+       10.3,
+       25,
+       78.65,
+       11.45,
+       3.49,
+       20.7,
+       null,
+       12274,
+       14474,
+       8300,
+       1500,
+       6
+      ]
+     },
+     {
+      "id": "kirov-class",
+      "name": "Kirov-class",
+      "pic": "kirov-class-side",
+      "v": [
+       "Cruiser",
+       35.9,
+       320,
+       190.38,
+       16.22,
+       5.23,
+       34.19,
+       7890.0,
+       7890,
+       9436,
+       6940,
+       2000,
+       30
+      ]
+     },
+     {
+      "id": "hdml",
+      "name": "HDML",
+      "pic": "hdml-side",
+      "v": [
+       "Patrol Boat",
+       41,
+       12,
+       22,
+       5.6,
+       0.94,
+       7.95,
+       55.0,
+       55,
+       55,
+       180,
+       1200,
+       4
+      ]
+     },
+     {
+      "id": "mtb",
+      "name": "MTB",
+      "pic": "mtb-side",
+      "v": [
+       "Fast Attack Craft",
+       41,
+       12,
+       22,
+       5.6,
+       0.94,
+       7.95,
+       55.0,
+       55,
+       55,
+       180,
+       1200,
+       4
+      ]
+     },
+     {
+      "id": "sims-class",
+      "name": "Sims-class",
+      "pic": "sims-class-side",
+      "v": [
+       "Destroyer",
+       37.3,
+       251,
+       106,
+       10.38,
+       2.7,
+       29,
+       1570.0,
+       1570,
+       2293,
+       10450,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "county-class",
+      "name": "County-class",
+      "pic": "county-class-side",
+      "v": [
+       "Cruiser",
+       31.3,
+       460,
+       184,
+       19.48,
+       5.26,
+       50.7,
+       10400.0,
+       10400,
+       14150,
+       15000,
+       2000,
+       30
+      ]
+     },
+     {
+      "id": "river-class",
+      "name": "River-class",
+      "pic": "river-class-side",
+      "v": [
+       "Corvette",
+       20.5,
+       107,
+       92,
+       9.86,
+       3.82,
+       23.22,
+       1390.0,
+       1390,
+       1860,
+       13300,
+       2000,
+       0
+      ]
+     },
+     {
+      "id": "v-class",
+      "name": "V-class",
+      "pic": "v-class-side",
+      "v": [
+       "Destroyer",
+       35.5,
+       134,
+       94.97,
+       9.6,
+       3.6,
+       24.12,
+       1428.0,
+       1428,
+       1970,
+       11760,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "dido-class",
+      "name": "Dido-class",
+      "pic": "dido-class-side",
+      "v": [
+       "Cruiser",
+       32.3,
+       420,
+       156.7,
+       14.36,
+       5.1,
+       39,
+       5700.0,
+       5700,
+       6960,
+       2800,
+       3000,
+       5
+      ]
+     },
+     {
+      "id": "ol-class",
+      "name": "Ol-class",
+      "pic": "ol-class-side",
+      "v": [
+       "Tanker",
+       10.8,
+       43,
+       136,
+       16.94,
+       12,
+       26,
+       null,
+       10800,
+       15600,
+       30370,
+       4000,
+       8
+      ]
+     },
+     {
+      "id": "dale-class",
+      "name": "Dale-class",
+      "pic": "dale-class-side",
+      "v": [
+       "Tanker",
+       13,
+       40,
+       146.8,
+       16,
+       8.46,
+       33.34,
+       null,
+       12000,
+       17486,
+       30370,
+       4000,
+       8
+      ]
+     },
+     {
+      "id": "war-class",
+      "name": "War-class",
+      "pic": "war-class-side",
+      "v": [
+       "Tanker",
+       16.2,
+       40,
+       119.44,
+       13.34,
+       9.55,
+       28.6,
+       null,
+       7000,
+       9400,
+       26000,
+       2750,
+       6
+      ]
+     },
+     {
+      "id": "wave-class",
+      "name": "Wave-class",
+      "pic": "wave-class-side",
+      "v": [
+       "Tanker",
+       15.1,
+       44,
+       144.7,
+       20,
+       10.5,
+       29.8,
+       null,
+       11600,
+       16740,
+       26000,
+       4000,
+       8
+      ]
+     },
+     {
+      "id": "hunt-class",
+      "name": "Hunt-class",
+      "pic": "hunt-class-side",
+      "v": [
+       "Destroyer",
+       27.5,
+       146,
+       85,
+       9.3,
+       2.7,
+       23.57,
+       1020.0,
+       1020,
+       1360,
+       7000,
+       2500,
+       5
+      ]
+     },
+     {
+      "id": "fishing-boat",
+      "name": "Fishing boat",
+      "pic": "fishing-boat-side",
+      "v": [
+       "Fishing Boat",
+       7.5,
+       4,
+       19,
+       7,
+       0.5,
+       9.45,
+       null,
+       940,
+       1300,
+       1000,
+       1050,
+       0
+      ]
+     }
+    ]
+   },
+   "torpedoes": {
+    "name": "Torpedoes",
+    "at": "torpedoes",
+    "rows": [
+     [
+      "Price, easy",
+      ""
+     ],
+     [
+      "Price, medium",
+      ""
+     ],
+     [
+      "Price, hard",
+      ""
+     ],
+     [
+      "Weight",
+      "kg"
+     ],
+     [
+      "Fastest setting",
+      "knots"
+     ],
+     [
+      "Range at that setting",
+      "m"
+     ],
+     [
+      "Longest range",
+      "m"
+     ],
+     [
+      "Speed at longest range",
+      "knots"
+     ],
+     [
+      "Arms after",
+      "m"
+     ],
+     [
+      "Damage",
+      ""
+     ],
+     [
+      "Blast radius",
+      "m"
+     ],
+     [
+      "Contact pistol always works under",
+      "°"
+     ],
+     [
+      "Contact pistol never works over",
+      "°"
+     ],
+     [
+      "Magnetic pistol fails",
+      "%"
+     ],
+     [
+      "Stays maintained",
+      "min"
+     ]
+    ],
+    "items": [
+     {
+      "id": "g7a-torpedo-t1-pi1",
+      "name": "G7a torpedo T1 - Pi1",
+      "pic": null,
+      "v": [
+       200,
+       300,
+       400,
+       1538,
+       44,
+       5000,
+       12000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       40.0,
+       69.0,
+       10,
+       35
+      ]
+     },
+     {
+      "id": "g7a-torpedo-t1-pi1-1",
+      "name": "G7a torpedo T1 - Pi1/v2",
+      "pic": null,
+      "v": [
+       200,
+       300,
+       400,
+       1538,
+       44,
+       5000,
+       12000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       55.0,
+       84.0,
+       12.5,
+       35
+      ]
+     },
+     {
+      "id": "g7a-torpedo-t1-pi3",
+      "name": "G7a torpedo T1 - Pi3",
+      "pic": null,
+      "v": [
+       200,
+       300,
+       400,
+       1538,
+       44,
+       5000,
+       12000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       65.0,
+       86.0,
+       7.5,
+       35
+      ]
+     },
+     {
+      "id": "g7a-torpedo-t1-pi3-fat",
+      "name": "G7a torpedo T1 - Pi3 - FAT",
+      "pic": null,
+      "v": [
+       250,
+       375,
+       500,
+       1538,
+       44,
+       5000,
+       12000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       65.0,
+       86.0,
+       7.5,
+       35
+      ]
+     },
+     {
+      "id": "g7a-torpedo-t1-pi3-lut",
+      "name": "G7a torpedo T1 - Pi3 - LUT",
+      "pic": null,
+      "v": [
+       250,
+       375,
+       500,
+       1538,
+       44,
+       5000,
+       12000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       65.0,
+       86.0,
+       7.5,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t2-pi1",
+      "name": "G7e torpedo T2 - Pi1",
+      "pic": null,
+      "v": [
+       0,
+       0,
+       0,
+       1608,
+       30,
+       5000,
+       5000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       40.0,
+       69.0,
+       10,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t2-pi1-1",
+      "name": "G7e torpedo T2 - Pi1/v2",
+      "pic": null,
+      "v": [
+       0,
+       0,
+       0,
+       1608,
+       30,
+       5000,
+       5000,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       55.0,
+       84.0,
+       12.5,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t3-pi2",
+      "name": "G7e torpedo T3 - Pi2",
+      "pic": null,
+      "v": [
+       300,
+       450,
+       600,
+       1608,
+       30,
+       7500,
+       7500,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       63.0,
+       85.0,
+       8.5,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t3-pi2-fat",
+      "name": "G7e torpedo T3 - Pi2 - FAT",
+      "pic": null,
+      "v": [
+       350,
+       525,
+       700,
+       1608,
+       30,
+       7500,
+       7500,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       63.0,
+       85.0,
+       8.5,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t3-pi2-lut",
+      "name": "G7e torpedo T3 - Pi2 - LUT",
+      "pic": null,
+      "v": [
+       350,
+       525,
+       700,
+       1608,
+       30,
+       7500,
+       7500,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       63.0,
+       85.0,
+       8.5,
+       35
+      ]
+     },
+     {
+      "id": "g7e-torpedo-t3-pi2-prototype",
+      "name": "G7e torpedo T3 prototype - Pi2",
+      "pic": null,
+      "v": [
+       300,
+       450,
+       600,
+       1608,
+       30,
+       7500,
+       7500,
+       30,
+       200.0,
+       "7 to 14",
+       5.8,
+       63.0,
+       85.0,
+       8.5,
+       35
+      ]
+     },
+     {
+      "id": "g7es-zaunkonig-torpedo-t5-pi4",
+      "name": "G7es \"Zaunkönig\" torpedo T5 - Pi4",
+      "pic": null,
+      "v": [
+       500,
+       750,
+       1000,
+       1495,
+       23.8,
+       6500,
+       6500,
+       23.8,
+       200.0,
+       "7 to 14",
+       5.8,
+       65.0,
+       86.0,
+       7.5,
+       35
+      ]
+     },
+     {
+      "id": "g7es-zaunkonig-torpedo-t5-pi4-prototype",
+      "name": "G7es \"Zaunkönig\" torpedo T5 prototype - Pi4",
+      "pic": null,
+      "v": [
+       500,
+       750,
+       1000,
+       1495,
+       23.8,
+       6500,
+       6500,
+       23.8,
+       200.0,
+       "7 to 14",
+       5.8,
+       65.0,
+       86.0,
+       7.5,
+       35
+      ]
+     }
+    ]
+   },
+   "guns": {
+    "name": "Guns",
+    "at": "guns",
+    "rows": [
+     [
+      "Calibre",
+      "mm"
+     ],
+     [
+      "Range",
+      "m"
+     ],
+     [
+      "Magazine",
+      "rounds"
+     ],
+     [
+      "Reload",
+      "s"
+     ]
+    ],
+    "items": [
+     {
+      "id": "artillery-7-6-cm",
+      "name": "Artillery - 7.6 cm",
+      "pic": null,
+      "v": [
+       76.0,
+       10000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-10-cm",
+      "name": "Artillery - 10 cm",
+      "pic": null,
+      "v": [
+       100.0,
+       14000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-10-2-cm",
+      "name": "Artillery - 10.2 cm",
+      "pic": null,
+      "v": [
+       102.0,
+       14000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-12-cm",
+      "name": "Artillery - 12 cm",
+      "pic": null,
+      "v": [
+       120.0,
+       18000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-13-3-cm",
+      "name": "Artillery - 13.3 cm",
+      "pic": null,
+      "v": [
+       133.0,
+       16000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-11-4-cm",
+      "name": "Artillery - 11.4 cm",
+      "pic": null,
+      "v": [
+       114.0,
+       16000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-13-cm",
+      "name": "Artillery - 13 cm",
+      "pic": null,
+      "v": [
+       130.0,
+       18000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-18-cm",
+      "name": "Artillery - 18 cm",
+      "pic": null,
+      "v": [
+       180.0,
+       18000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-20-3-cm",
+      "name": "Artillery - 20.3 cm",
+      "pic": null,
+      "v": [
+       203.0,
+       18000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "artillery-8-8-cm",
+      "name": "Gun - 8.8 cm",
+      "pic": null,
+      "v": [
+       88.0,
+       12000.0,
+       1.0,
+       7.0
+      ]
+     },
+     {
+      "id": "artillery-10-5-cm",
+      "name": "Gun - 10.5 cm",
+      "pic": null,
+      "v": [
+       105.0,
+       14000.0,
+       1.0,
+       7.0
+      ]
+     },
+     {
+      "id": "artillery-40-6-cm",
+      "name": "Artillery - 40.6 cm",
+      "pic": null,
+      "v": [
+       88.0,
+       12000.0,
+       1.0,
+       5.0
+      ]
+     },
+     {
+      "id": "gun-10-2-cm",
+      "name": "Gun 10.2 cm",
+      "pic": null,
+      "v": [
+       102.0,
+       14000.0,
+       1.0,
+       10.0
+      ]
+     },
+     {
+      "id": "11th-year-type-14-cm",
+      "name": "11th Year Type 14 cm",
+      "pic": null,
+      "v": [
+       130.0,
+       18000.0,
+       1.0,
+       8.0
+      ]
+     },
+     {
+      "id": "type-96-dual-2-5-cm",
+      "name": "Type 96 dual 2.5 cm",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "m1919-browning-machine-gun",
+      "name": "M1919 Browning Machine Gun",
+      "pic": null,
+      "v": [
+       7.7,
+       2400.0,
+       250.0,
+       5.0
+      ]
+     },
+     {
+      "id": "m1919-browning-machine-gun-x2",
+      "name": "M1919 Browning Machine Gun x2",
+      "pic": null,
+      "v": [
+       7.7,
+       2400.0,
+       500.0,
+       5.0
+      ]
+     },
+     {
+      "id": "m1919-browning-machine-gun-x4",
+      "name": "M1919 Browning Machine Gun x4",
+      "pic": null,
+      "v": [
+       7.7,
+       2400.0,
+       1000.0,
+       5.0
+      ]
+     },
+     {
+      "id": "mg-1-27-cm",
+      "name": "MG - 1.27 cm",
+      "pic": null,
+      "v": [
+       12.7,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "aagun-4-5-cm",
+      "name": "AAGun - 4.5 cm",
+      "pic": null,
+      "v": [
+       45.0,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "mg-c30",
+      "name": "MG C/30",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       30.0,
+       4.1
+      ]
+     },
+     {
+      "id": "mg-c38-twin",
+      "name": "MG C38 Twin",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       80.0,
+       4.1
+      ]
+     },
+     {
+      "id": "breda-13-2-mm",
+      "name": "Breda 13.2 mm",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       15.0,
+       4.5
+      ]
+     },
+     {
+      "id": "43u",
+      "name": "43U",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       120.0,
+       4.5
+      ]
+     },
+     {
+      "id": "generic-gun-2-0-cm",
+      "name": "Generic Gun - 2.0 cm",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "oerlikon",
+      "name": "Oerlikon",
+      "pic": null,
+      "v": [
+       20.0,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "pompom",
+      "name": "PomPom",
+      "pic": null,
+      "v": [
+       40.0,
+       3000.0,
+       30.0,
+       5.0
+      ]
+     },
+     {
+      "id": "37-mm-sk-c30",
+      "name": "37 mm SK C/30",
+      "pic": null,
+      "v": [
+       37.0,
+       7000.0,
+       1.0,
+       2.0
+      ]
+     },
+     {
+      "id": "37-mm-sk-c30-forward",
+      "name": "37 mm SK C/30",
+      "pic": null,
+      "v": [
+       37.0,
+       7000.0,
+       1.0,
+       2.0
+      ]
+     },
+     {
+      "id": "mg-4-cm",
+      "name": "MG - 4 cm",
+      "pic": null,
+      "v": [
+       40.0,
+       3000.0,
+       30.0,
+       10.0
+      ]
+     },
+     {
+      "id": "qf-3-7-inch-aa-gun",
+      "name": "QF 3.7-inch AA gun",
+      "pic": null,
+      "v": [
+       88.0,
+       5000.0,
+       1.0,
+       3.0
+      ]
+     },
+     {
+      "id": "casemated-emplacement-bl-6-inch-mk-vii",
+      "name": "Casemated Emplacement - BL 6-inch Mk VII",
+      "pic": null,
+      "v": [
+       152.0,
+       13000.0,
+       1.0,
+       7.5
+      ]
+     },
+     {
+      "id": "turret-emplacement-bl-6-inch-mk-vii",
+      "name": "Turret Emplacement - BL 6-inch Mk VII",
+      "pic": null,
+      "v": [
+       152.0,
+       13000.0,
+       1.0,
+       7.5
+      ]
+     },
+     {
+      "id": "barbette-emplacement-bl-6-inch-mk-vii",
+      "name": "Barbette Emplacement - BL 6-inch Mk VII",
+      "pic": null,
+      "v": [
+       152.0,
+       13000.0,
+       1.0,
+       7.5
+      ]
+     }
+    ]
+   }
+  },
   "realism": {
    "full": 28.5,
    "need": 90,

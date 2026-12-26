@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign h = page.data_id | find_row: "holidays" %}{% assign rules = site.data.rules.data %}{% assign ace = site.data.perks.data | where: "id", "ace" | first %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="holidays" id=h.id alt="" %}
+  <dl><div><dt>Lasts</dt><dd>{{ h.days }} days</dd></div><div><dt>Cost</dt><dd>{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</dd></div>
+  <div><dt>From</dt><dd>{% if h.ports.size > 0 %}{{ h.ports | refs: "ports" }}{% else %}Any home port{% endif %}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+<h2>What it gives</h2>
+<ul><li>Officers come back with 100% energy.</li>{% if h.rested_days > 0 %}<li>Fatigue only starts again {{ h.rested_days }} days after it ends.</li>{% else %}<li>Fatigue starts again as soon as it ends.</li>{% endif %}{% if h.discipline > 0 %}<li>Discipline rises during it and for {{ rules.holiday_lasts }} days after.</li>{% endif %}{% if h.fatigue_percent < 0 %}<li>Officers tire {{ h.fatigue_percent | abs }}% slower for {{ rules.holiday_lasts }} days after it.</li>{% endif %}{% if h.xp_percent > 0 %}<li>Every officer gets {{ h.xp_percent }}% more XP, counted from what they earned on the last patrol.</li>{% endif %}{% if h.project_speed_percent > 0 %}<li>Headquarters projects run {{ h.project_speed_percent }}% faster while it lasts.</li>{% endif %}</ul>
+{% if h.price > 0 %}<h2>Paying less</h2>
+<p>The {{ "ace" | ref: "perks" }} skill takes {{ ace.does.holidays }}% off, which makes it {{ h.price | times: 2 | divided_by: 3 | num }}.</p>{% endif %}
+{% include others.html list=site.holidays title="Other holidays" look="photos" kind="holidays" %}
+</div></article>

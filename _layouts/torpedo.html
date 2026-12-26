@@ -19,7 +19,7 @@ layout: default
 <h2>Versions</h2>
 <p>The pistol is what sets off the warhead. Angles are measured from a square hit, so 0° is straight into the side.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Cost</th><th>Project</th><th class="n">Good angle up to</th><th class="n">Bad angle from</th></tr></thead><tbody>
-{% for v in all %}<tr id="{{ v.id }}"><td>{{ v.name }}</td><td class="n">{{ v.price | price }}</td><td>{% if v.project %}{{ v.project | ref: "projects" }}{% elsif v.prototype %}None, prototype{% else %}None, from the start{% endif %}</td><td class="n">{{ v.contact_always | num }}°</td><td class="n">{{ v.contact_never | num }}°</td></tr>
+{% for v in all %}<tr id="{{ v.id }}"><td>{{ v.id | ref: "torpedoes" }}</td><td class="n">{{ v.price | price }}</td><td>{% if v.project %}{{ v.project | ref: "projects" }}{% elsif v.prototype %}None, prototype{% else %}None, from the start{% endif %}</td><td class="n">{{ v.contact_always | num }}°</td><td class="n">{{ v.contact_never | num }}°</td></tr>
 {% endfor %}</tbody></table></div>
 <p>Between the two angles it is random: each torpedo gets its own limit when it is fired.</p>
 <h2>Duds and early explosions</h2>

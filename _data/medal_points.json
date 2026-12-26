@@ -1,0 +1,53 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "what": "Finishing an assignment",
+   "who": "Every officer",
+   "points": "War Badge",
+   "amount": 1
+  },
+  {
+   "what": "Being knocked out",
+   "who": "That officer",
+   "points": "Wound Badge",
+   "amount": 1
+  },
+  {
+   "what": "Helping an allied boat",
+   "who": "The officers sent",
+   "points": "Iron Cross",
+   "amount": 8
+  },
+  {
+   "what": "Boarding a lost ship",
+   "who": "The officers sent",
+   "points": "Iron Cross",
+   "amount": 7
+  },
+  {
+   "what": "Fixing a leak",
+   "who": "The officer who fixed it",
+   "points": "Iron Cross",
+   "amount": 3
+  },
+  {
+   "what": "Treating a wounded man",
+   "who": "The officer who did it",
+   "points": "Iron Cross",
+   "amount": 2
+  },
+  {
+   "what": "Carrying a wounded man",
+   "who": "The officer who did it",
+   "points": "Iron Cross",
+   "amount": 1
+  },
+  {
+   "what": "Calming a sailor down",
+   "who": "The officer who did it",
+   "points": "Iron Cross",
+   "amount": 1
+  }
+ ]
+}

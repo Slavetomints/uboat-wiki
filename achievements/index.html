@@ -1,8 +1,12 @@
 ---
+layout: section
 title: Achievements
-description: "All the achievements in UBOAT and how to get each one."
+description: "Every achievement in UBOAT, each with its own page on how to get it."
+set: achievements
+by: group
+sort: name
+about: how
+look: list
+order: [Sinking ships, Tonnage, Your boat, Campaign objectives, Assignments, Medals, Headquarters, Career, Events, Finishing a campaign]
 ---
-<h1>Achievements</h1>
-<div class="scroll"><table class="data"><thead><tr><th>Achievement</th><th>How</th></tr></thead><tbody>
-{% assign list = site.data.achievements.data | sort: "name" %}{% for a in list %}<tr id="{{ a.id }}"><td>{{ a.name }}</td><td>{{ a.how }}</td></tr>
-{% endfor %}</tbody></table></div>
+<p>Using the developer console turns achievements off for that campaign. The game asks first.</p>

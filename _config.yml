@@ -20,6 +20,14 @@ collections:
   objectives: { output: true, permalink: "/objectives/:name/" }
   guns: { output: true, permalink: "/guns/:name/" }
   projects: { output: true, permalink: "/headquarters/:name/" }
+  achievements: { output: true, permalink: "/achievements/:name/" }
+  medals: { output: true, permalink: "/medals/:name/" }
+  perks: { output: true, permalink: "/crew/rewards/:name/" }
+  holidays: { output: true, permalink: "/crew/holidays/:name/" }
+  sailors: { output: true, permalink: "/crew/sailors/:name/" }
+  reputation: { output: true, permalink: "/headquarters/purchases/:name/" }
+  assignments: { output: true, permalink: "/assignments/:name/" }
+  settings: { output: true, permalink: "/settings/:name/" }
   calculators: { output: true, permalink: "/calculators/:name/" }
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
 defaults:
@@ -37,6 +45,14 @@ defaults:
   - { scope: { type: objectives }, values: { layout: objective } }
   - { scope: { type: guns }, values: { layout: gun } }
   - { scope: { type: projects }, values: { layout: project } }
+  - { scope: { type: achievements }, values: { layout: achievement } }
+  - { scope: { type: medals }, values: { layout: medal } }
+  - { scope: { type: perks }, values: { layout: perk } }
+  - { scope: { type: holidays }, values: { layout: holiday } }
+  - { scope: { type: sailors }, values: { layout: sailor } }
+  - { scope: { type: reputation }, values: { layout: purchase } }
+  - { scope: { type: assignments }, values: { layout: assignment } }
+  - { scope: { type: settings }, values: { layout: setting } }
   - { scope: { type: calculators }, values: { layout: calculator } }
   - { scope: { type: mechanics }, values: { layout: plain } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

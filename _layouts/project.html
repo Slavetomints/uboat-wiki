@@ -9,6 +9,7 @@ layout: default
   <div><dt>Costs</dt><dd><span class="standing">{{ p.reputation }}</span></dd></div>
   <div><dt>Date</dt><dd>{{ p.date | day }}</dd></div>
   {% if p.opens %}<div><dt>Can be picked</dt><dd>{{ p.opens | day }}{% if p.closes %} to {{ p.closes | day }}{% endif %}</dd></div>{% endif %}</dl>
+  {% include calc-links.html kind="project" id=p.id %}
 </aside>
 <div class="prose">
 {% if p.text and p.text != "" %}<blockquote>{{ p.text | paragraphs }}</blockquote>{% endif %}

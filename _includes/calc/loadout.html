@@ -1,0 +1,5 @@
+{% assign l = site.data.calc.data.loadout %}<label>U-boat<select name="boat">{% for b in l.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>Economy setting<select name="economy"><option value="0">Easy</option><option value="1" selected>Medium</option><option value="2">Hard</option></select></label>
+<label class="tick"><input type="checkbox" name="merchant"> Officer with Merchant</label>
+<fieldset class="pick"><legend>Upgrades</legend>{% for k in l.kinds %}<div class="swap" data-kind="{{ k[1] }}"><b>{{ k[1] }}</b><label>Fitted now<select name="{{ k[0] }}-now"></select></label><label>Change to<select name="{{ k[0] }}"></select></label></div>{% endfor %}</fieldset>
+<fieldset class="pick"><legend>Torpedoes to buy</legend>{% for t in l.torpedoes %}<label>{{ t.name }}<input type="number" name="t-{{ t.id }}" value="0" min="0" max="14" inputmode="numeric"></label>{% endfor %}</fieldset>

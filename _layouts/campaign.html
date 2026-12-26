@@ -20,7 +20,7 @@ layout: default
 <h2>Objectives open on day one</h2>
 <p>These can be started from {{ c.port | ref: "ports" }} with this boat on {{ c.date | day }}.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Objective</th><th>Closes</th></tr></thead><tbody>
-{% for o in site.data.objectives.data %}{% if o.ports contains c.port and o.start <= c.date and o.end > c.date %}{% if o.boats == nil or o.boats contains c.boat %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.end | day }}</td></tr>
+{% for o in site.data.objectives.data %}{% if o.ports contains c.port and o.start <= c.date and o.end > c.date %}{% if o.boats == nil or o.boats contains c.boat %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</td></tr>
 {% endif %}{% endif %}{% endfor %}</tbody></table></div>
 {{ content }}
 </div></article>

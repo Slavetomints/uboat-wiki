@@ -1414,6 +1414,14 @@
     1400,
     227
    ],
+   "type-viic41-quarter": [
+    1400,
+    598
+   ],
+   "type-viic41-side": [
+    1400,
+    241
+   ],
    "type-xiv-quarter": [
     1400,
     603
@@ -1469,6 +1477,204 @@
    "wickes-class-side": [
     1400,
     476
+   ]
+  },
+  "assignments": {
+   "escort-duty": [
+    310,
+    200
+   ],
+   "espionage": [
+    310,
+    200
+   ],
+   "landing-a-team": [
+    310,
+    200
+   ],
+   "patrol": [
+    310,
+    200
+   ],
+   "patrol-extra-tonnage-goal": [
+    310,
+    200
+   ],
+   "picking-someone-up": [
+    310,
+    200
+   ],
+   "port-attack": [
+    310,
+    200
+   ],
+   "rendezvous": [
+    310,
+    200
+   ]
+  },
+  "holidays": {
+   "bavarian-village": [
+    599,
+    505
+   ],
+   "bergen": [
+    599,
+    505
+   ],
+   "eagles-nest": [
+    599,
+    505
+   ],
+   "french-campsite": [
+    599,
+    505
+   ],
+   "french-chateau": [
+    599,
+    505
+   ],
+   "german-alps-resort": [
+    599,
+    505
+   ],
+   "kiel": [
+    599,
+    505
+   ],
+   "la-rochelle": [
+    599,
+    505
+   ],
+   "la-spezia": [
+    599,
+    505
+   ],
+   "wilhelmshaven": [
+    599,
+    505
+   ]
+  },
+  "medals": {
+   "german-cross-in-gold": [
+    160,
+    128
+   ],
+   "german-cross-in-silver": [
+    160,
+    128
+   ],
+   "iron-cross-1st-class": [
+    160,
+    128
+   ],
+   "iron-cross-2nd-class": [
+    160,
+    128
+   ],
+   "knights-cross": [
+    160,
+    128
+   ],
+   "knights-cross-with-golden-oak-leaves-swords-and-diamonds": [
+    160,
+    128
+   ],
+   "knights-cross-with-oak-leaves": [
+    160,
+    128
+   ],
+   "knights-cross-with-oak-leaves-and-crossed-swords": [
+    160,
+    128
+   ],
+   "knights-cross-with-oak-leaves-crossed-swords-and-diamonds": [
+    160,
+    128
+   ],
+   "u-boat-front-clasp-in-bronze": [
+    160,
+    128
+   ],
+   "u-boat-front-clasp-in-gold": [
+    160,
+    128
+   ],
+   "u-boat-front-clasp-in-silver": [
+    160,
+    128
+   ],
+   "u-boat-war-badge": [
+    160,
+    128
+   ],
+   "u-boat-war-badge-with-diamonds": [
+    160,
+    128
+   ],
+   "wound-badge-in-black": [
+    160,
+    128
+   ],
+   "wound-badge-in-gold": [
+    160,
+    128
+   ],
+   "wound-badge-in-silver": [
+    160,
+    128
+   ]
+  },
+  "perks": {
+   "a-matter-of-survival": [
+    300,
+    300
+   ],
+   "ace": [
+    300,
+    300
+   ],
+   "bullseye": [
+    300,
+    300
+   ],
+   "daredevil": [
+    300,
+    300
+   ],
+   "quick-loading": [
+    300,
+    300
+   ],
+   "remote-patrols-experience": [
+    300,
+    300
+   ],
+   "silent-run": [
+    300,
+    300
+   ],
+   "tight-packing": [
+    300,
+    300
+   ],
+   "torpedo-crisis-veteran": [
+    300,
+    300
+   ]
+  },
+  "sailors": {
+   "discipline": [
+    300,
+    300
+   ],
+   "diving": [
+    300,
+    300
+   ],
+   "silent-running": [
+    300,
+    300
    ]
   }
  }

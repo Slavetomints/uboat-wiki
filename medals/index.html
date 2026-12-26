@@ -1,0 +1,17 @@
+---
+layout: section
+title: Medals
+description: "Every medal in UBOAT, how many points it takes and what gives them."
+set: medals
+by: points
+art: medals
+look: photos
+order: [Iron Cross, War Badge, Wound Badge, Iron Cross Non Combatant]
+labels: { Iron Cross: Iron Cross points, War Badge: War Badge points, Wound Badge: Wound Badge points, Iron Cross Non Combatant: Iron Cross points for non-combatants }
+---
+<h2 id="where-the-points-come-from">Where the points come from</h2>
+<p>Points are handed out at the end of the assignment. The skipper gets the points for every ship you sink, and so does every officer who took part in the attack. Each ship's page says how many.</p>
+<div class="scroll"><table class="data"><thead><tr><th>What</th><th>Who gets it</th><th>Points</th><th class="n">How many</th></tr></thead><tbody>
+{% for g in site.data.medal_points.data %}<tr><td>{{ g.what }}</td><td>{{ g.who }}</td><td>{{ g.points }}</td><td class="n">{{ g.amount }}</td></tr>
+{% endfor %}{% for x in site.data.assignments.data %}{% if x.cross %}<tr><td>Finishing: {{ x.id | ref: "assignments" }}</td><td>The skipper</td><td>Iron Cross</td><td class="n">{{ x.cross }}</td></tr>
+{% endif %}{% endfor %}</tbody></table></div>

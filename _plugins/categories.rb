@@ -11,6 +11,7 @@ class Categories < Jekyll::Generator
     "achievements" => "Achievements", "aircraft" => "Aircraft", "assignments" => "Assignments", "boats" => "U-boats", "campaigns" => "Campaign starts", "depth_charges" => "Depth charges",
     "difficulty" => "Difficulty settings", "enemy_tech" => "Enemy equipment", "food" => "Food", "gear" => "Upgrades", "guns" => "Guns", "holidays" => "Holidays", "items" => "Items", "levels" => "Crew levels",
     "medals" => "Medals", "objectives" => "Campaign objectives", "perks" => "Perks", "ports" => "Ports", "projects" => "Headquarters projects", "sailors" => "Sailors", "ships" => "Ships", "skills" => "Crew skills",
+    "reputation" => "Reputation purchases", "settings" => "Game settings", "medal_points" => "Medal points",
     "timeline" => "Timeline", "torpedoes" => "Torpedoes"
   }.freeze
 

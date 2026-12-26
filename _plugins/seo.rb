@@ -7,6 +7,8 @@ class Seo < Jekyll::Generator
   priority :lowest
   GAME = "UBOAT"
   PARENT = {
+    "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -39,7 +41,15 @@ class Seo < Jekyll::Generator
     when "projects" then ["#{title}: headquarters project", "#{title} in #{GAME}: #{x['days']} days, #{x['reputation']} reputation, #{x['officer'].join(' or ').downcase}. What it gives and what it needs first."]
     when "enemy" then ["#{title}: range, dates and ships", "#{title} in #{GAME}: #{x['kind'] ? "#{x['kind'].downcase} of the enemy. Range, when each navy gets it and which ships carry it." : "damage #{n.(x['damage'])}, blast radius #{n.(x['blast'])} m.#{' How deep it goes and when it arrives.' if x['max_depth']}"}"]
     when "campaigns" then ["#{title} campaign start", "#{title} in #{GAME}: starts #{Game.date(x['date'])} with #{n.(x['budget'])} budget. #{x['text']}"]
-    when "objectives" then ["#{title}: requirements and rewards", "#{title} in #{GAME}, open #{Game.date(x['start'])} to #{Game.date(x['end'])}. #{x['text']}"]
+    when "objectives" then ["#{title}: requirements and rewards", "#{title} in #{GAME}, open #{Game.date(x["start"])} to #{x["end"] > "1945-05-08" ? "the end of the war" : Game.date(x["end"])}. #{x['text']}"]
+    when "achievements" then ["#{title} achievement", "How to get #{title} in #{GAME}: #{x['how'][0].downcase}#{x['how'][1..]}"]
+    when "medals" then ["#{title}: points needed", "#{title} in #{GAME} takes #{n.(x['amount'])} #{x['points']} points. #{x['text']}"]
+    when "perks" then ["#{title} (reward skill)", "#{title} in #{GAME}: #{x['who'].downcase} get it from a campaign objective. #{x['text']}"]
+    when "holidays" then ["#{title} holiday", "#{title} in #{GAME}: #{x['days']} days, #{x['price'].zero? ? 'free' : "costs #{n.(x['price'])}"}. What it does for the crew and where you can start it."]
+    when "sailors" then ["#{title} (sailor speciality)", "#{title} in #{GAME}: #{x['text']}"]
+    when "reputation" then ["#{title}: reputation purchase", "#{title} in #{GAME} costs #{x['cost']} reputation. #{x['text']}"]
+    when "assignments" then ["#{title}: pay and steps", "#{title} assignments in #{GAME}: pay by difficulty, what you are told to do and how often they come up."]
+    when "settings" then ["#{title}: what the setting does", "#{title} in #{GAME}'s settings. #{x['about'].join(' ')} Choices: #{x['options'].map { |o| o['name'] }.join(', ')}."]
     else [title, nil]
     end
   end
@@ -47,7 +57,8 @@ class Seo < Jekyll::Generator
   def picture(doc)
     set = doc.respond_to?(:collection) ? doc.collection.label : nil
     id = doc.data["data_id"]
-    folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes] }[set] || []
+    folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes],
+                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments] }[set] || []
     id ||= doc.data["data_ids"]&.first
     folders.map { |f| "/assets/img/#{f}/#{id}.webp" }.find { |f| File.exist?(File.join(@site.source, f)) }
   end

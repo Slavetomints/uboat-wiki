@@ -4,257 +4,496 @@
   {
    "id": "gibraltar-passed",
    "name": "Gibraltar Crossed",
-   "how": "Complete the mission of crossing the Strait of Gibraltar."
+   "how": "Complete the mission of crossing the Strait of Gibraltar.",
+   "objective": "pass-gibraltar",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "enigma-recovered",
    "name": "Enigma Recovered",
-   "how": "Complete the mission of retrieving the Enigma from a sunken U-boat."
+   "how": "Complete the mission of retrieving the Enigma from a sunken U-boat.",
+   "objective": "retrieve-enigma-from-sunk-submarine",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "gold-recovered",
    "name": "Gold Recovered",
-   "how": "Complete the mission of retrieving gold from a sunken merchant ship."
+   "how": "Complete the mission of retrieving gold from a sunken merchant ship.",
+   "objective": "recover-gold-from-sunk-ship",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "ace-of-scapa-flow",
    "name": "Ace of Scapa Flow",
-   "how": "Complete the mission of infiltrating Scapa Flow."
+   "how": "Complete the mission of infiltrating Scapa Flow.",
+   "objective": "sink-warships-on-anchor",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "attack-on-aruba",
    "name": "Attack on Aruba",
-   "how": "Complete the mission of attacking Aruba."
+   "how": "Complete the mission of attacking Aruba.",
+   "objective": "attack-on-aruba",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "friends-in-high-places",
    "name": "Friends In High Places",
-   "how": "Complete the mission of rescuing a Kriegsmarine officer from an interned ship."
+   "how": "Complete the mission of rescuing a Kriegsmarine officer from an interned ship.",
+   "objective": "rescue-kriegsmarine-official",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "silent-meteorologist",
    "name": "Silent Meteorologist",
-   "how": "Complete the mission of establishing a weather station in Northern Labrador."
+   "how": "Complete the mission of establishing a weather station in Northern Labrador.",
+   "objective": "weather-station-deployment-north-labrador",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "norwegian-campaign",
    "name": "Norwegian Campaign",
-   "how": "Complete all stages of the Norwegian campaign."
+   "how": "Complete all stages of the Norwegian campaign.",
+   "objective": "operation-weserubung",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "the-happy-time",
    "name": "The Happy Time",
-   "how": "Complete all stages of the campaign objective The Happy Time."
+   "how": "Complete all stages of the campaign objective The Happy Time.",
+   "objective": "the-happy-time",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "operation-drumbeat",
    "name": "Operation Drumbeat",
-   "how": "Complete all stages of the campaign objective Operation Drumbeat."
+   "how": "Complete all stages of the campaign objective Operation Drumbeat.",
+   "objective": "operation-drumbeat",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "battle-of-the-mediterranean",
    "name": "Battle of the Mediterranean",
-   "how": "Complete all stages of the campaign objective Battle of the Mediterranean"
+   "how": "Complete all stages of the campaign objective Battle of the Mediterranean",
+   "objective": "battle-of-the-mediterranean",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "southern-routes",
    "name": "Southern Routes",
-   "how": "Complete all stages of the campaign objective Southern Routes."
+   "how": "Complete all stages of the campaign objective Southern Routes.",
+   "objective": "southern-routes",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "the-last-stand",
    "name": "The Last Stand",
-   "how": "Complete all stages of the campaign objective The Last Stand."
+   "how": "Complete all stages of the campaign objective The Last Stand.",
+   "objective": "battle-of-the-atlantic-iii",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "the-black-pit",
    "name": "The Black Pit",
-   "how": "Complete all stages of the campaign objective The Black Pit."
+   "how": "Complete all stages of the campaign objective The Black Pit.",
+   "objective": "battle-of-the-atlantic-ii",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "tonnage-war",
    "name": "Tonnage War",
-   "how": "Complete all stages of the campaign objective Tonnage War."
+   "how": "Complete all stages of the campaign objective Tonnage War.",
+   "objective": "battle-of-the-atlantic-i",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "arctic-convoys",
    "name": "Arctic Convoys",
-   "how": "Complete all stages of the campaign objective Arctic Convoys."
+   "how": "Complete all stages of the campaign objective Arctic Convoys.",
+   "objective": "arctic-convoys",
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "reputation-is-everything",
    "name": "Reputation is Everything",
-   "how": "Have 10 reputation points."
+   "how": "Have 10 reputation points.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 10
+   }
   },
   {
    "id": "researcher",
    "name": "Researcher",
-   "how": "Research all technologies available in the game during a campaign started on September 1, 1939."
+   "how": "Research all technologies available in the game during a campaign started on September 1, 1939.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "before": "1939-09-05",
+    "projects": [
+     "research-snorkels",
+     "research-anti-radar-coated-snorkel",
+     "research-fumb-1-metox",
+     "research-fumb-10-borkum",
+     "research-fumb-7-naxos-i",
+     "research-fumb-26-tunis",
+     "research-kdb",
+     "research-ghg-balkon",
+     "research-sonar-decoys",
+     "research-accumulators-i",
+     "research-accumulators-ii",
+     "research-accumulators-iii",
+     "research-improved-toilets",
+     "research-turm-i",
+     "research-turm-ii",
+     "research-turm-iv"
+    ]
+   }
   },
   {
    "id": "safe-and-sound",
    "name": "Safe and Sound",
-   "how": "Build all U-boat bunkers in a campaign started before March 1941."
+   "how": "Build all U-boat bunkers in a campaign started before March 1941.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "before": "1941-03-01",
+    "projects": [
+     "build-la-rochelle-submarine-pen-1",
+     "build-la-rochelle-submarine-pen-2",
+     "build-helgoland-submarine-pen",
+     "build-bergen-submarine-pen",
+     "build-brest-submarine-pen-1",
+     "build-brest-submarine-pen-2"
+    ]
+   }
   },
   {
    "id": "15000-grt",
    "name": "15000 GRT",
-   "how": "Sink at least 15000 GRT during a single patrol."
+   "how": "Sink at least 15000 GRT during a single patrol.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 15000
+   }
   },
   {
    "id": "40000-grt",
    "name": "40000 GRT",
-   "how": "Sink at least 40000 GRT during a single patrol."
+   "how": "Sink at least 40000 GRT during a single patrol.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 40000
+   }
   },
   {
    "id": "86700-grt",
    "name": "86700 GRT",
-   "how": "Sink at least 86700 GRT during a single patrol, breaking the historical record set by U-107."
+   "how": "Sink at least 86700 GRT during a single patrol, breaking the historical record set by U-107.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 86700
+   }
   },
   {
    "id": "its-a-waste-of-ammo",
    "name": "It's a Waste of Ammo",
-   "how": "Sink an enemy ship by ramming it."
+   "how": "Sink an enemy ship by ramming it.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "torps-aint-cheap",
    "name": "Torps Ain't Cheap",
-   "how": "Sink an enemy warship using the deck gun or AA gun."
+   "how": "Sink an enemy warship using the deck gun or AA gun.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "noisy-hunter",
    "name": "Noisy Hunter",
-   "how": "Cause a tanker to explode while enemy warships are nearby."
+   "how": "Cause a tanker to explode while enemy warships are nearby.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "within": 8000
+   }
   },
   {
    "id": "battleship-hunter",
    "name": "Battleship Hunter",
-   "how": "Sink an enemy battleship moving with a convoy or a warship task force."
+   "how": "Sink an enemy battleship moving with a convoy or a warship task force.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "carrier-hunter",
    "name": "Carrier Hunter",
-   "how": "Sink a total of 3 aircraft carriers travelling in convoys."
+   "how": "Sink a total of 3 aircraft carriers travelling in convoys.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 3,
+    "anywhere": true
+   }
   },
   {
    "id": "destroyed-destroyers",
    "name": "Destroyed Destroyers",
-   "how": "Sink 30 destroyers."
+   "how": "Sink 30 destroyers.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 30,
+    "anywhere": true
+   }
   },
   {
    "id": "convoy-what-convoy",
    "name": "Convoy? What Convoy?",
-   "how": "Single-handedly sink an entire convoy consisting of at least 10 ships."
+   "how": "Single-handedly sink an entire convoy consisting of at least 10 ships.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "ships": 10
+   }
   },
   {
    "id": "needle-in-a-haystack",
    "name": "Needle In a Haystack",
-   "how": "Sink a cargo ship requested for sinking by command, which is sailing in a convoy of at least 15 ships, without sinking any other ship in the convoy beforehand."
+   "how": "Sink a cargo ship requested for sinking by command, which is sailing in a convoy of at least 15 ships, without sinking any other ship in the convoy beforehand.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "ships": 15
+   }
   },
   {
    "id": "iron-cross-2nd-class",
    "name": "Iron Cross 2nd Class",
-   "how": "Earn the Iron Cross 2nd Class with any officer."
+   "how": "Earn the Iron Cross 2nd Class with any officer.",
+   "objective": null,
+   "medal": "iron-cross-2nd-class",
+   "needs": {}
   },
   {
    "id": "iron-cross-1st-class",
    "name": "Iron Cross 1st Class",
-   "how": "Earn the Iron Cross 1st Class with any officer."
+   "how": "Earn the Iron Cross 1st Class with any officer.",
+   "objective": null,
+   "medal": "iron-cross-1st-class",
+   "needs": {}
   },
   {
    "id": "german-cross-in-gold",
    "name": "German Cross in Gold",
-   "how": "Earn the German Cross in Gold with any officer."
+   "how": "Earn the German Cross in Gold with any officer.",
+   "objective": null,
+   "medal": "german-cross-in-gold",
+   "needs": {}
   },
   {
    "id": "knights-cross",
    "name": "Knight's Cross",
-   "how": "Earn the Knight's Cross with any officer."
+   "how": "Earn the Knight's Cross with any officer.",
+   "objective": null,
+   "medal": "knights-cross",
+   "needs": {}
   },
   {
    "id": "knights-cross-with-oak-leaves",
    "name": "Knight's Cross with Oak Leaves",
-   "how": "Earn the Knight's Cross with Oak Leaves with any officer."
+   "how": "Earn the Knight's Cross with Oak Leaves with any officer.",
+   "objective": null,
+   "medal": "knights-cross-with-oak-leaves",
+   "needs": {}
   },
   {
    "id": "knights-cross-with-oak-leaves-and-crossed-swords",
    "name": "Knight's Cross with Oak Leaves and Crossed Swords",
-   "how": "Earn the Knight's Cross with Oak Leaves and Crossed Swords with any officer."
+   "how": "Earn the Knight's Cross with Oak Leaves and Crossed Swords with any officer.",
+   "objective": null,
+   "medal": "knights-cross-with-oak-leaves-and-crossed-swords",
+   "needs": {}
   },
   {
    "id": "knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
    "name": "Knight's Cross with Oak Leaves, Crossed Swords and Diamonds",
-   "how": "Earn the Knight's Cross with Oak Leaves, Crossed Swords, and Diamonds with any officer."
+   "how": "Earn the Knight's Cross with Oak Leaves, Crossed Swords, and Diamonds with any officer.",
+   "objective": null,
+   "medal": "knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
+   "needs": {}
   },
   {
    "id": "knights-cross-with-golden-oak-leaves-swords-and-diamonds",
    "name": "Knight's Cross with Golden Oak Leaves, Swords, and Diamonds",
-   "how": "Earn the Knight's Cross with Golden Oak Leaves, Crossed Swords, and Diamonds with any officer."
+   "how": "Earn the Knight's Cross with Golden Oak Leaves, Crossed Swords, and Diamonds with any officer.",
+   "objective": null,
+   "medal": "knights-cross-with-golden-oak-leaves-swords-and-diamonds",
+   "needs": {}
   },
   {
    "id": "have-some-potatoes",
    "name": "Have Some Potatoes",
-   "how": "Give bags of potatoes to the shipwrecked on a lifeboat."
+   "how": "Give bags of potatoes to the shipwrecked on a lifeboat.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "u-flak",
    "name": "U-flak",
-   "how": "Shoot down 20 airplanes."
+   "how": "Shoot down 20 airplanes.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 20,
+    "anywhere": true
+   }
   },
   {
    "id": "war-and-peace",
    "name": "War and Peace",
-   "how": "Complete any campaign."
+   "how": "Complete any campaign.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "scuttle": "1945-04-30",
+    "over": "1945-05-08",
+    "km": 3
+   }
   },
   {
    "id": "the-long-haul",
    "name": "The Long Haul",
-   "how": "Complete any campaign starting on September 1, 1939."
+   "how": "Complete any campaign starting on September 1, 1939.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "before": "1939-09-04",
+    "scuttle": "1945-04-30",
+    "over": "1945-05-08",
+    "km": 3
+   }
   },
   {
    "id": "ace-of-the-depths",
    "name": "Ace of the Depths",
-   "how": "Complete any campaign with realism settings over 90%."
+   "how": "Complete any campaign with realism settings over 90%.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 90,
+    "scuttle": "1945-04-30",
+    "over": "1945-05-08",
+    "km": 3
+   }
   },
   {
    "id": "argentinian-escape",
    "name": "Argentinian Escape",
-   "how": "After the war, sink your ship off the coast of Argentina."
+   "how": "After the war, sink your ship off the coast of Argentina.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "south": 52.28,
+    "west": 71.75,
+    "north": 31.74,
+    "east": 55.66,
+    "scuttle": "1945-04-30",
+    "over": "1945-05-08",
+    "km": 3
+   }
   },
   {
    "id": "war-chest",
    "name": "War Chest",
-   "how": "Have a budget of over 1,000,000."
+   "how": "Have a budget of over 1,000,000.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 1000000
+   }
   },
   {
    "id": "multitasking",
    "name": "Multitasking",
-   "how": "Hit three different ships with torpedoes with a maximum of 120 seconds between the first and last hit."
+   "how": "Hit three different ships with torpedoes with a maximum of 120 seconds between the first and last hit.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "ships": 3,
+    "seconds": 120
+   }
   },
   {
    "id": "survivor",
    "name": "Survivor",
-   "how": "Survive a battle during which enemy ships dropped over 100 depth charges on your U-boat."
+   "how": "Survive a battle during which enemy ships dropped over 100 depth charges on your U-boat.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "goal": 100,
+    "within": 1500
+   }
   },
   {
    "id": "fresh-air",
    "name": "Fresh Air...",
-   "how": "Surface for fresh air after your U-boat has sunk to a depth of at least 100 meters with a displacement of -10% or less."
+   "how": "Surface for fresh air after your U-boat has sunk to a depth of at least 100 meters with a displacement of -10% or less.",
+   "objective": null,
+   "medal": null,
+   "needs": {
+    "depth": 95,
+    "displacement": -10
+   }
   },
   {
    "id": "espionage",
    "name": "Espionage",
-   "how": "Transport a spy to enemy territory."
+   "how": "Transport a spy to enemy territory.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "minelayer",
    "name": "Minelayer",
-   "how": "Complete any campaign objective with mine-laying."
+   "how": "Complete any campaign objective with mine-laying.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   },
   {
    "id": "japanese-friends",
    "name": "Japanese Friends",
-   "how": "Meet a Japanese B1-type submarine."
+   "how": "Meet a Japanese B1-type submarine.",
+   "objective": null,
+   "medal": null,
+   "needs": {}
   }
  ]
 }

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign a = page.data_id | find_row: "achievements" %}{% assign n = a.needs %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% if a.objective %}{% include pic.html kind="banners" id=a.objective alt="" %}{% assign o = a.objective | find_row: "objectives" %}{% elsif a.medal %}{% include pic.html kind="medals" id=a.medal alt=page.title %}{% assign m = a.medal | find_row: "medals" %}{% elsif page.pic %}{% assign pk = page.pic | split: "/" %}{% assign pic_kind = pk[0] %}{% assign pic_id = pk[1] %}{% include pic.html kind=pic_kind id=pic_id alt="" %}{% endif %}
+  <dl><div><dt>Kind</dt><dd>{{ page.group }}</dd></div>
+  {% if o %}<div><dt>Objective</dt><dd>{{ o.id | ref: "objectives" }}</dd></div><div><dt>Open</dt><dd>{{ o.start | day }} to {% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</dd></div><div><dt>From</dt><dd>{{ o.ports | refs: "ports" }}</dd></div>
+  {% elsif m %}<div><dt>Medal</dt><dd>{{ m.id | ref: "medals" }}</dd></div><div><dt>Needs</dt><dd>{{ m.amount | num }} Iron Cross points</dd></div>
+  {% else %}{% if n.before %}<div><dt>Campaign start</dt><dd>Before {{ n.before | day }}</dd></div>{% endif %}<div><dt>Counted</dt><dd>{% if n.anywhere %}Over all your campaigns{% elsif page.counted %}{{ page.counted }}{% else %}In one campaign{% endif %}</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+<blockquote><p>{{ a.how }}</p></blockquote>
+{% if o %}<p>You get it when {{ o.id | ref: "objectives" }} is completed{% if o.grt or o.counts %}, so all three stages have to be done{% endif %}.</p>
+{% if o.grt or o.counts %}<h2>What it takes</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Stage</th><th class="n">{% if o.grt %}Tonnage sunk{% elsif o.kind == "InspectMerchantShips" %}Ships inspected{% else %}Assignments completed{% endif %}</th></tr></thead><tbody>{% assign st = "Bronze,Silver,Gold" | split: "," %}{% for s in st %}<tr><td>{{ s }}</td><td class="n">{% if o.grt %}{{ o.grt[forloop.index0] | num }} GRT{% else %}{{ o.counts[forloop.index0] }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% elsif o.steps %}<h2>What it takes</h2>
+<ol>{% for t in o.steps %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
+<h2>Before you start</h2>
+<ul><li>The objective is open from {{ o.start | day }} to {% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}.</li><li>It is given out in {{ o.ports | refs: "ports" }}.</li><li>{% if o.boats %}It needs one of these boats: {{ o.boats | refs: "boats" }}.{% else %}Any boat will do.{% endif %}</li></ul>
+{% elsif m %}<p>One officer with the medal is enough.</p>
+<h2>What it takes</h2>
+<p>The medal needs {{ m.amount | num }} Iron Cross points. {% assign row = nil %}{% for q in site.data.medals.data %}{% if q.points == m.points and q.amount < m.amount %}{% assign row = q %}{% endif %}{% endfor %}{% if row %}The one before it, {{ row.id | ref: "medals" }}, needs {{ row.amount | num }}.{% endif %} Where the points come from is on <a href="{{ '/medals/' | relative_url }}#where-the-points-come-from">Medals</a>.</p>{% endif %}
+{{ content }}
+{% assign kin = site.achievements | where: "group", page.group | sort: "title" %}{% include others.html list=kin title="More like this" %}
+</div></article>

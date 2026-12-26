@@ -15,10 +15,10 @@ sources: { What each setting is worth: [data, code, text], Ace of the Depths: [d
 Realism is the points of every setting added up, divided by {{ r.full }}, and never more than 100%. All settings at their hardest give {{ most }} points, so {{ most | minus: r.full }} of them are spare.
 
 <div class="scroll"><table class="data"><thead><tr><th>Setting</th><th>Points</th><th>What it does</th></tr></thead><tbody>
-{% for s in r.settings %}<tr><td>{{ s.name }}</td><td>{% for o in s.options %}{% if o.points > 0 %}{{ o.name }} {{ o.points }}<br>{% endif %}{% endfor %}</td><td>{{ s.about | escape }}</td></tr>
+{% for s in r.settings %}{% assign row = site.data.settings.data | where: "key", s.id | first %}<tr><td>{% if row %}{{ row.id | ref: "settings" }}{% else %}{{ s.name }}{% endif %}</td><td>{% for o in s.options %}{% if o.points > 0 %}{{ o.name }} {{ o.points }}<br>{% endif %}{% endfor %}</td><td>{{ s.about | escape }}</td></tr>
 {% endfor %}</tbody></table></div>
 
-These settings change nothing in the score: units, save mode, manual item delivery, mission completion, mission types, headquarters, size of convoys, port menu, simulation distance and realism of received messages.
+These settings change nothing in the score: {% assign free = site.data.settings.data | where: "realism", false | map: "id" %}{{ free | refs: "settings" }}.
 
 ## Ace of the Depths
 

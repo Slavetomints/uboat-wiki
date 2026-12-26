@@ -1,0 +1,1188 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "travel-system",
+   "key": "travelSystem",
+   "name": "Travel system",
+   "about": [
+    "Choose how long distance travel will work in the game."
+   ],
+   "options": [
+    {
+     "id": "Dynamic",
+     "name": "Dynamic",
+     "points": 0,
+     "text": "Movement on the map will be faster and will resolve in a similar time scale as battles."
+    },
+    {
+     "id": "Realistic",
+     "name": "Realistic",
+     "points": 3,
+     "text": "Movement on the map will be as in the real life. Very high time compression tools will be available to skip the time needed for travel."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "collision-damage",
+   "key": "collisionDamage",
+   "name": "Collision damage",
+   "about": [
+    "This setting makes ships receive damage from collisions with other ships and the other obstacles. It adds more difficulty to the game and may make ramming a dangerous strategy of NPC ships against your submarine."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 2,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "coordinates-style",
+   "key": "coordinatesType",
+   "name": "Coordinates style",
+   "about": [
+    "Choose a display mode for coordinates displayed in the game."
+   ],
+   "options": [
+    {
+     "id": "Classic",
+     "name": "Classic",
+     "points": 1,
+     "text": "Coordinates will be presented in degrees, minutes and sometimes seconds, for example 46 09 33N 1 09 06W."
+    },
+    {
+     "id": "Decimal",
+     "name": "Decimal",
+     "points": 0,
+     "text": "Coordinates will be displayed with a decimal fraction instead, for example 46.1591N 1.1517W."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "realistic-earth-curvature",
+   "key": "earthCurvature",
+   "name": "Realistic Earth curvature",
+   "about": [
+    "This option ensures that scenes will be rendered on a spherical Earth instead on a plane like it's done usually. This option may have a minor performance impact.",
+    "Note: Some ships may be occluded by the horizon unless a higher observation point is used."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "gameplay-perspective",
+   "key": "gameplayMode",
+   "name": "Gameplay perspective",
+   "about": [
+    "Specify how you would like to play the game."
+   ],
+   "options": [
+    {
+     "id": "Normal",
+     "name": "Normal",
+     "points": 0,
+     "text": "You will play mainly in the section view of your U-boat and you will be able to enter into FPP mode of any officer as you wish. This is the default way to play UBOAT."
+    },
+    {
+     "id": "FPPOnly",
+     "name": "First person only",
+     "points": 1,
+     "text": "The section view will be inaccessible and you will play in FPP as any officer on the boat."
+    },
+    {
+     "id": "CaptainOnly",
+     "name": "Play as skipper",
+     "points": 1,
+     "text": "In this mode, you will play as the skipper in FPP. When you pause the game (space by default), you will enter into orders mode in the section view."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "hide-detection-hint",
+   "key": "hideDetectionHint",
+   "name": "Hide detection hint",
+   "about": [
+    "This setting disables the display of detailed information about your boat's visibility to the enemy. It is strongly recommended to keep this setting disabled until you become more familiar with the game."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 2,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "realistic-bilge",
+   "key": "realisticBilge",
+   "name": "Realistic bilge",
+   "about": [
+    "Use this option to ensure realistic water accumulation in the bilges from sources like the holes for propellers, periscopes located in the hull or rain coming through an open hatch in the conning tower."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "darker-nights",
+   "key": "realisticNights",
+   "name": "Darker nights",
+   "about": [
+    "Use this option to make the nights darker. Use of flashlight and searchlight may be necessary in exterior areas.",
+    "This setting doesn't affect the sight range of AI. Other ships always behave as if the nights are darker."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "expanded-sailor-management",
+   "key": "expandedSchedules",
+   "name": "Expanded sailor management",
+   "about": [
+    "This setting adds new configurable jobs for sailors on the schedules screen: work at the diving planes station, the helmsman station, and cleaning. All of these jobs have underlying mechanics.",
+    "Otherwise, these jobs are not configurable and are purely aesthetical without meaning anything for the gameplay."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "torpedo-flaws",
+   "key": "torpedoFlawsMode",
+   "name": "Torpedo flaws",
+   "about": [
+    "This setting determines how realistic should be the torpedo flaws in the game."
+   ],
+   "options": [
+    {
+     "id": "Realistic",
+     "name": "Realistic",
+     "points": 2,
+     "text": "Torpedo pistols have flaws that match the historic records. If a torpedo with an impact pistol hits the target at a high angle, it most likely won't detonate."
+    },
+    {
+     "id": "SemiRealistic",
+     "name": "Semi-realistic",
+     "points": 1,
+     "text": "Perfect impact angle is rewarded with an almost guaranteed detonation of a torpedo, although sub-optimal hits usually end up in a detonation too - especially if the torpedo is properly maintainted by a trained officer."
+    },
+    {
+     "id": "Basic",
+     "name": "Basic",
+     "points": 0,
+     "text": "Torpedo impact angle is ignored and torpedo duds are determined using a flat chance. This chance is very close to zero, if torpedo is properly maintained by a trained officer."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "hardcore-aiming-mode",
+   "key": "disableAutomaticTorpedoSolutions",
+   "name": "Hardcore aiming mode",
+   "about": [
+    "While having this setting enabled, your crew will never compute torpedo solutions for you. It will be necessary to do this manually in all cases."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 0.5,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "food-management",
+   "key": "foodManagement",
+   "name": "Food management",
+   "about": [
+    "This setting determines, if food management should be present in the game.",
+    "If it's disabled, crew won't require food to function and it won't be possible to restock food in the warehouse."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 0.5,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "disable-torpedo-solution-previews",
+   "key": "disableTorpedoSolutionPreviews",
+   "name": "Disable torpedo solution previews",
+   "about": [
+    "Specify, if torpedo salvo preview should be visible on the map, as well as additional information such as its estimated hit angle.",
+    "It's recommended to leave this setting off, unless you are already an experienced player and want an increased challenge."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "disable-health-bars",
+   "key": "disableHealthBars",
+   "name": "Disable health bars",
+   "about": [
+    "Specify, if ship health and buoyancy bars should appear in the user interface.",
+    "Note: This setting doesn't affect the underlying damage model in any way. If you choose to play with health bars, they only serve as estimation of the overall ship condition."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "detection-feedback",
+   "key": "detectionFeedback",
+   "name": "Detection feedback",
+   "about": [
+    "This setting determines, if there should be a feedback in the user interface, when the enemy is about to detect your U-boat, that gives a short time window to act and prevent the detection."
+   ],
+   "options": [
+    {
+     "id": "Normal",
+     "name": "Normal",
+     "points": 0,
+     "text": "Detection feedback will appear, with normal time to act."
+    },
+    {
+     "id": "Limited",
+     "name": "Limited",
+     "points": 0.25,
+     "text": "Detection feedback will appear, with short time to act."
+    },
+    {
+     "id": "None",
+     "name": "None",
+     "points": 0.5,
+     "text": "There will be no detection feedback."
+    }
+   ],
+   "table": [
+    [
+     "Lookouts and radar",
+     "22 seconds",
+     "10 seconds",
+     "None"
+    ],
+    [
+     "Hydrophone",
+     "14 seconds",
+     "6 seconds",
+     "None"
+    ],
+    [
+     "Sonar",
+     "4 seconds",
+     "2 seconds",
+     "None"
+    ]
+   ],
+   "realism": true
+  },
+  {
+   "id": "mission-selection",
+   "key": "degreeOfFreedom",
+   "name": "Mission selection",
+   "about": [
+    "This setting determines how many mission choices will be offered by the command.",
+    "It's possible to later increase a number of choices by the means of reputation purchases during gameplay."
+   ],
+   "options": [
+    {
+     "id": "High",
+     "name": "3 choices",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "Medium",
+     "name": "2 choices",
+     "points": 0.25,
+     "text": null
+    },
+    {
+     "id": "Low",
+     "name": "No choices",
+     "points": 0.5,
+     "text": null
+    }
+   ],
+   "table": [
+    [
+     "Missions to choose from",
+     "3",
+     "2",
+     "1"
+    ]
+   ],
+   "realism": true
+  },
+  {
+   "id": "contacts-mode",
+   "key": "contactsMode",
+   "name": "Contacts mode",
+   "about": [
+    "This setting determines how contacts are represented in the game."
+   ],
+   "options": [
+    {
+     "id": "ImpreciseContactsAsArcs",
+     "name": "Normal",
+     "points": 0,
+     "text": "Directly observed units are visible on the map. Indirect detections are displayed as arcs and lines outside the sight range."
+    },
+    {
+     "id": "NoAutomaticContacts",
+     "name": "Disabled contact visualizations",
+     "points": 1,
+     "text": "Contacts are not displayed in any form on the map. They are still reported verbally by the officers and listed on the contact list. The map is also always displayed without a revealed circle of sight."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "mission-markers",
+   "key": "missionMarkersMode",
+   "name": "Mission markers",
+   "about": [
+    "This setting determines, if mission targets will be marked, or if it's going to be necessary to manually locate them using available information."
+   ],
+   "options": [
+    {
+     "id": "Always",
+     "name": "All mission targets",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "Limited",
+     "name": "Only well known targets",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "economic-difficulty",
+   "key": "economicDifficulty",
+   "name": "Economic difficulty",
+   "about": [
+    "This setting controls how expensive and sparse various goods are. The higher this setting is, the harder it is to keep a positive balance during resource shortages during the later stages of the war."
+   ],
+   "options": [
+    {
+     "id": "Easy",
+     "name": "Easy",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "Medium",
+     "name": "Medium",
+     "points": 0.5,
+     "text": null
+    },
+    {
+     "id": "Hard",
+     "name": "Hard",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "damage-difficulty",
+   "key": "damageDifficulty",
+   "name": "Damage difficulty",
+   "about": [
+    "This setting determines how hard to manage are potential leaks on your boat. The higher this difficulty level is set, the larger the simulated hull breaches will be on average after receiving damage.",
+    "Note: If you are after realism, we recommend the average setting, but each of these settings may potentially be deemed realistic. There is limited data to support any historical claim regarding  realistic damage. This is because there is an observable bias towards the survivable damage of U-boats in both photographs and also in written records."
+   ],
+   "options": [
+    {
+     "id": "Easy",
+     "name": "Easy",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "Medium",
+     "name": "Medium",
+     "points": 0.5,
+     "text": null
+    },
+    {
+     "id": "Hard",
+     "name": "Hard",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "morale-management-difficulty",
+   "key": "moraleDifficulty",
+   "name": "Morale management difficulty",
+   "about": [
+    "This difficulty setting determines how hard it is to manage crew's discipline over long periods of time, as well as to keep crew's stress at bay during combat situations.",
+    "At high difficulty levels, your initial crew may sometimes not handle stress well enough. Take notes and remove sailors that are not fit for the service until you end up with a crew of sea wolves."
+   ],
+   "options": [
+    {
+     "id": "Normal",
+     "name": "Easy",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "High",
+     "name": "Medium",
+     "points": 0.5,
+     "text": null
+    },
+    {
+     "id": "VeryHigh",
+     "name": "Hard",
+     "points": 1,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "ai-difficulty",
+   "key": "enemyDifficulty",
+   "name": "AI difficulty",
+   "about": [
+    "This setting determines how realistic or how experienced enemy crews will seem to be. It directly translates to the combat difficulty of the game."
+   ],
+   "options": [
+    {
+     "id": "Normal",
+     "name": "Easy",
+     "points": 0,
+     "text": null
+    },
+    {
+     "id": "High",
+     "name": "Medium",
+     "points": 1,
+     "text": null
+    },
+    {
+     "id": "VeryHigh",
+     "name": "Hard",
+     "points": 2,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "periscope-stabilization",
+   "key": "periscopeStabilizationMode",
+   "name": "Periscope stabilization",
+   "about": [
+    "This setting determines, if periscope views should be stabilized."
+   ],
+   "options": [
+    {
+     "id": "On",
+     "name": "Enabled",
+     "points": 0,
+     "text": "Periscopes and UZO are stabilized."
+    },
+    {
+     "id": "OnWithoutAdditionalStabilizationForChronometer",
+     "name": "Enabled (partial)",
+     "points": 0.5,
+     "text": "Periscopes and UZO are stabilized, but extra stabilization with chronometer tool is turned off."
+    },
+    {
+     "id": "Off",
+     "name": "Disabled",
+     "points": 1,
+     "text": "Periscopes and UZO are not stabilized at all. Please note, that with this setting it's going to be almost impossible to make useful observations in certain weathers."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "periscope-magnification",
+   "key": "periscopeFieldOfViewMode",
+   "name": "Periscope magnification",
+   "about": [
+    "This setting determines the available magnification modes for the periscopes and the UZO."
+   ],
+   "options": [
+    {
+     "id": "Extended",
+     "name": "Extended",
+     "points": 0,
+     "text": "This setting prioritizes convenience by providing revised magnification modes that make the periscopes and the UZO easier to use."
+    },
+    {
+     "id": "Realistic",
+     "name": "Realistic",
+     "points": 0.5,
+     "text": "This setting focuses on authenticity by providing only the historically accurate magnification modes."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "sinking-physics",
+   "key": "sinkingPhysicsMode",
+   "name": "Sinking physics",
+   "about": [
+    "This setting determines how fast ships will sink and how often partially sunk wrecks remain afloat, requiring additional torpedo or deck gun hits to sink them completely."
+   ],
+   "options": [
+    {
+     "id": "Quick",
+     "name": "Quick",
+     "points": 0,
+     "text": "This setting attempts to strike a balance between realism and enjoyment. Partially sunk wrecks that require an additional action to sink completely are a rare occurrence. Ships sink faster overall, but the largest ships in the game may still take considerable time to sink entirely."
+    },
+    {
+     "id": "Realistic",
+     "name": "Realistic",
+     "points": 1,
+     "text": "This setting focuses primarily on simulation. Partially sunk wrecks are fairly common, especially for highly compartmentalized ships. Ships also sink more slowly."
+    }
+   ],
+   "table": null,
+   "realism": true
+  },
+  {
+   "id": "sinking-credit-requirements",
+   "key": "sinkingCreditRequirements",
+   "name": "Sinking credit requirements",
+   "about": [
+    "This setting determines the strictness of the requirements to receive a credit for sinking an enemy ship.",
+    "It's possible to confirm that a ship sank by observing the sinking visually, by interacting with its remains on the surface or by having a hydrophone operator working at the station when the wreck is still making noise after sinking."
+   ],
+   "options": [
+    {
+     "id": "Default",
+     "name": "Default",
+     "points": 0,
+     "text": "It's not necessary to confirm sinking to receive a credit for it. It's possible to report seriously damaging a ship to receive 60% of the reward for it and the full reward for sinking it completely."
+    },
+    {
+     "id": "Higher",
+     "name": "Higher",
+     "points": 0.5,
+     "text": "It's a requirement to confirm that the ship sank. It's possible to report damaging the ship for 50% of the reward, while the full reward is granted for sinking it completely."
+    },
+    {
+     "id": "Strict",
+     "name": "Strict",
+     "points": 1,
+     "text": "It's a requirement to confirm that the ship sank. There is no reward for damaging the ship and full reward is granted for sinking it completely."
+    }
+   ],
+   "table": [
+    [
+     "Pay for a badly damaged ship",
+     "60%",
+     "50%",
+     "None"
+    ]
+   ],
+   "realism": true
+  },
+  {
+   "id": "encounters-mode",
+   "key": "encountersMode",
+   "name": "Encounters mode",
+   "about": [
+    "This setting controls how encounters with other ships occur at sea."
+   ],
+   "options": [
+    {
+     "id": "Default",
+     "name": "Default",
+     "points": 1,
+     "text": "Ships are simulated realistically within the game world and finding them is a challenge. Periods without encounters are possible, potentially leading to slower pacing of gameplay."
+    },
+    {
+     "id": "AdditionalEncounters",
+     "name": "Additional encounters",
+     "points": 0.5,
+     "text": "Alongside normally simulated ships, extra encounters are occasionally generated nearby, ensuring a more engaging experience."
+    },
+    {
+     "id": "ManyAdditionalEncounters",
+     "name": "Frequent additional encounters",
+     "points": 0,
+     "text": "Encounters are generated frequently, significantly increasing interactions with other ships and increasing the intensity of gameplay."
+    }
+   ],
+   "table": [
+    [
+     "An extra group after",
+     "Never",
+     "1,800 to 5,500 km",
+     "1,400 to 4,200 km"
+    ]
+   ],
+   "realism": true
+  },
+  {
+   "id": "save-mode",
+   "key": "saveMode",
+   "name": "Save mode",
+   "about": [
+    "Specify, if you would like to play with some restrictions to the save system."
+   ],
+   "options": [
+    {
+     "id": "Normal",
+     "name": "Normal",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "PortsOnly",
+     "name": "Ports only",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "mission-completion",
+   "key": "missionCompletionMode",
+   "name": "Mission completion",
+   "about": [
+    "If automatic mission completion is enabled, game will offer an automated return back to the port after mission objectives are complete.",
+    "It's recommended to use this setting, unless you are looking for a comprehensive experience of submarine commandeering."
+   ],
+   "options": [
+    {
+     "id": "Quick",
+     "name": "Automatic",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "QuickIfEnoughFuel",
+     "name": "Automatic (only, if enough fuel)",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "Normal",
+     "name": "Manual in port",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "mission-types",
+   "key": "missionTypes",
+   "name": "Mission types",
+   "about": [
+    "This setting determines the types of missions prepared by the command."
+   ],
+   "options": [
+    {
+     "id": "Varied",
+     "name": "Varied",
+     "points": null,
+     "text": "The missions will be varied and consist of various activities."
+    },
+    {
+     "id": "MostlyRoutine",
+     "name": "Mostly routine",
+     "points": null,
+     "text": "The missions will be mostly patrols and mine laying assignments, but there will be more varied missions offered at regular intervals."
+    },
+    {
+     "id": "Routine",
+     "name": "Routine",
+     "points": null,
+     "text": "The missions will be almost entirely patrols and mine laying assignments, while other types of missions will be rare. Speculative missions will be removed from the game."
+    }
+   ],
+   "table": [
+    [
+     "Rendezvous with a Japanese submarine",
+     "38%",
+     "11%",
+     "4%"
+    ],
+    [
+     "Escort duty",
+     "37%",
+     "8%",
+     "2.5%"
+    ],
+    [
+     "Port attack",
+     "15%",
+     "5%",
+     "1%"
+    ],
+    [
+     "Landing a spy",
+     "17.5%",
+     "5.5%",
+     "1%"
+    ],
+    [
+     "Minelaying from a campaign objective",
+     "80%",
+     "35%",
+     "15%"
+    ],
+    [
+     "Joining another flotilla from a campaign objective",
+     "80%",
+     "50%",
+     "30%"
+    ],
+    [
+     "Other campaign objective missions",
+     "80%",
+     "24%",
+     "6%"
+    ]
+   ],
+   "realism": false
+  },
+  {
+   "id": "headquarters",
+   "key": "headquartersMode",
+   "name": "Headquarters",
+   "about": [
+    "Select how headquarters will work in the game."
+   ],
+   "options": [
+    {
+     "id": "Default",
+     "name": "Manually managed",
+     "points": null,
+     "text": "You can manage tasks at the headquarters."
+    },
+    {
+     "id": "Mixed",
+     "name": "Semi-Automatic",
+     "points": null,
+     "text": "Headquarters function on their own without player's input and perform research and other tasks at historical dates. It's still possible to unlock a second slot for custom tasks to have a limited impact on the development."
+    },
+    {
+     "id": "Static",
+     "name": "Automatic",
+     "points": null,
+     "text": "Headquarters function on their own without player's input and perform research and other tasks at historical dates."
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "size-of-convoys",
+   "key": "convoySize",
+   "name": "Size of convoys",
+   "about": [
+    "This setting determines the number of ships encountered in convoys. Larger convoys offer a more intense challenge, but may also impact performance and stability of the game on older machines."
+   ],
+   "options": [
+    {
+     "id": "Default",
+     "name": "Default",
+     "points": null,
+     "text": "Low impact on performance."
+    },
+    {
+     "id": "Large",
+     "name": "Large",
+     "points": null,
+     "text": "Medium performance impact."
+    },
+    {
+     "id": "VeryLarge",
+     "name": "Very large",
+     "points": null,
+     "text": "Major performance impact."
+    },
+    {
+     "id": "Enormous",
+     "name": "Enormous",
+     "points": null,
+     "text": "Extreme performance impact (recommended only for machines with at least 32 GB of RAM and a recent CPU)."
+    }
+   ],
+   "table": [
+    [
+     "Merchant ships",
+     "×1",
+     "×1.5",
+     "×2.5",
+     "×4"
+    ],
+    [
+     "Escorts",
+     "×1",
+     "×1.25",
+     "×1.5",
+     "×2"
+    ]
+   ],
+   "realism": false
+  },
+  {
+   "id": "simulation-distance",
+   "key": "simulationDistance",
+   "name": "Simulation distance",
+   "about": [
+    "This setting controls the range at which ships and terrain become visible and fully simulated. Objects within this range interact fully with water physics and have an independent AI.",
+    "Higher settings impact performance and may require a powerful CPU and more RAM.",
+    "Note: The 'Default' setting matches the distance used in previous versions of the game, before this setting was introduced."
+   ],
+   "options": [
+    {
+     "id": "Default",
+     "name": "Default",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "High",
+     "name": "Higher (+35%)",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "Distant",
+     "name": "Maximum (+65%)",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "manual-item-delivery",
+   "key": "manualItemDelivery",
+   "name": "Manual item delivery",
+   "about": [
+    "If you use this option you will have to manually equip an engineer with a spare part and a medic with the first-aid kit."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "port-menu",
+   "key": "portMenuMode",
+   "name": "Port menu",
+   "about": [],
+   "options": [
+    {
+     "id": "Automatic",
+     "name": "Automatic",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "Manual",
+     "name": "Manual",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "Disabled",
+     "name": "Disabled",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "units",
+   "key": "units",
+   "name": "Units",
+   "about": [
+    "Specify a set of measurement units used to display numeric values in the game."
+   ],
+   "options": [
+    {
+     "id": "Metric",
+     "name": "Metric (km, km/h)",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "MetricWithKnots",
+     "name": "Mixed (km, knots)",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "Nautical",
+     "name": "Nautical (nmi, knots)",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "stop-tc-after-receiving-a-minor-message",
+   "key": "stopTimeCompressionOnLowPriorityMessage",
+   "name": "Stop TC after receiving a minor message",
+   "about": [
+    "Specify, if time compression should be stopped after a low priority message is received."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "tutorial-introduction",
+   "key": "introduceTutorial",
+   "name": "Tutorial introduction",
+   "about": [
+    "This setting determines, if the campaign will start with an introduction to the tutorial missions."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "audio-language",
+   "key": "voiceLanguage",
+   "name": "Audio language",
+   "about": [
+    "Characters will speak in this language."
+   ],
+   "options": [
+    {
+     "id": "German",
+     "name": "German",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "English",
+     "name": "English",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  },
+  {
+   "id": "british-date-format",
+   "key": "useAlternativeDateFormat",
+   "name": "British date format",
+   "about": [
+    "This setting determines, if dates appearing in the user interface should use British date format. Restart is recommended for this setting to take a full effect."
+   ],
+   "options": [
+    {
+     "id": "Off",
+     "name": "Off",
+     "points": null,
+     "text": null
+    },
+    {
+     "id": "On",
+     "name": "On",
+     "points": null,
+     "text": null
+    }
+   ],
+   "table": null,
+   "realism": false
+  }
+ ]
+}

@@ -7,7 +7,10 @@
    "who": "The skipper",
    "text": "This skipper is considered to be one of the early war's aces, the best of the best among the u-boat commanders. Everybody in Germany would be honoured to host him and thus all vacations for the crew are 33% cheaper. He is also allowed to send his crew on a vacation to the Eagle's Nest.\nThis renown is passed on also to the new skippers of this u-boat.",
    "objective": "battle-of-the-atlantic-i",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "holidays": 33
+   }
   },
   {
    "id": "torpedo-crisis-veteran",
@@ -15,7 +18,10 @@
    "who": "All engineers",
    "text": "This officer has served during the infamous torpedo crisis that occurred during the Norwegian campaign. Many u-boats have experienced critical failures of launched torpedoes and engineers were receiving more and more complicated recommendations from the torpedo departments of the Navy. While things have now started to improve, this engineer is used to checking literally everything in the boat's torpedoes that he maintains.\nTorpedoes maintained by this officer are less likely to be duds by 20%.\nThis experience is also passed on to the new crew members.",
    "objective": "operation-weserubung",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "duds": -20
+   }
   },
   {
    "id": "daredevil",
@@ -23,7 +29,14 @@
    "who": "The skipper",
    "text": "This skipper has commanded his u-boat during the early war, operating close to enemy shores. He is used to taking risks and striking at well defended areas.\nCommand recognises this and for this reason may sometimes offer him high risk and high reward assignments that require getting very close to enemy ports, similar to the strike at Scapa Flow. This type of assignment will appear only for ports with previously performed aerial reconnaissance.\nThis experience is also passed on to the new skippers of this u-boat by the crew.",
    "objective": "the-happy-time",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "odds": [
+     15,
+     5,
+     1
+    ]
+   }
   },
   {
    "id": "remote-patrols-experience",
@@ -31,7 +44,13 @@
    "who": "All radiomen",
    "text": "Your crew has served on many patrols in very remote areas. They have learned how to fare on their own for long periods of time.\nThese experiences allow this officer to pick up radio transmissions at an extra 10% range and hear propellers of distant groups of ships at 6% higher distance when using a hydrophone.\nThis experience is also passed on to the new crew members.",
    "objective": "battle-of-the-atlantic-ii",
-   "stage": "bronze"
+   "stage": "bronze",
+   "does": {
+    "radio": 10,
+    "loud": 10,
+    "range": 6,
+    "background": -10
+   }
   },
   {
    "id": "bullseye",
@@ -39,7 +58,11 @@
    "who": "All leaders",
    "text": "After executing the Scapa Flow mission and sinking the Royal Oak your crew has earned fame and unparalleled recognition within the Kriegsmarine. Your crew is absolutely aware though of how much of a long shot it was and how lucky they were. There were some mistakes along the way and the enemy could have used them to destroy your u-boat. This time you were lucky, but maybe not next time...\nThis experience has made this officer push himself harder and harder during training exercises. He is 15% faster at computing torpedo courses to engage enemy vessels and if the periscope or UZO is used manually, it's additionally stabilized. These effects are cumulative with the Focus skill.\nThis experience is also passed on to the new crew members.",
    "objective": "sink-warships-on-anchor",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "aim": 15,
+    "steady": 3
+   }
   },
   {
    "id": "a-matter-of-survival",
@@ -47,7 +70,10 @@
    "who": "All engineers",
    "text": "The officer has met the crew that was trapped inside a sunk u-boat. Their dramatic story has caused an obsession in him to be better at his duties and protect his u-boat and colleagues from a similar demise.\nAll repair tasks are executed 10% faster.\nThis experience is also passed on to the new crew members.",
    "objective": "retrieve-enigma-from-sunk-submarine",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "repair": 10
+   }
   },
   {
    "id": "tight-packing",
@@ -55,7 +81,10 @@
    "who": "The skipper",
    "text": "This skipper is proficient at managing the storage area on the boat to fit more goods than usual. The ship's storage gains an additional slot.\nThis experience is also passed on to the new skippers of this u-boat by the crew.",
    "objective": "recover-gold-from-sunk-ship",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "slots": 1
+   }
   },
   {
    "id": "silent-run",
@@ -63,7 +92,10 @@
    "who": "All leaders",
    "text": "The passage of the Gibraltar Strait by your u-boat was a life changing experience to many members of your crew. Some of them became paranoid and sometimes think they hear enemy propellers when in fact it's just some kitchen noises nearby. All in all, this makes them extra careful when they perform their duties.\nWhen this officer is assigned to the command room, all crew related noises are 15% quieter.\nThis experience is also passed on to the new crew members.",
    "objective": "pass-gibraltar",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "noise": -15
+   }
   },
   {
    "id": "quick-loading",
@@ -71,7 +103,11 @@
    "who": "All engineers",
    "text": "This officer has participated in various minelaying operations close to the enemy shores. These were often quick missions performed in a well defended areas.\nThanks to the gained experience, he is now able to load mines and torpedoes 15% faster.\nThis experience is also passed on to the new crew members.",
    "objective": "britain-minelaying",
-   "stage": "gold"
+   "stage": "gold",
+   "does": {
+    "loading": 15,
+    "mechanic": 33
+   }
   }
  ]
 }

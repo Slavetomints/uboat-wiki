@@ -12,5 +12,5 @@ unsettled: [research-improved-toilets] # where it can be fitted is not settled y
 <p>You can start a project before its date. It then runs at {{ rules.early_project_speed | times: 100 | round }}% speed and costs 1 more reputation, plus 1 for every full year it is early.</p>
 <h2>Reputation purchases</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Purchase</th><th>What it does</th><th class="n">Reputation</th><th>Needs</th></tr></thead><tbody>
-{% for p in site.data.reputation.data %}<tr id="{{ p.id }}"><td>{{ p.name }}</td><td>{{ p.text }}</td><td class="n">{{ p.cost }}</td><td>{{ p.needs | refs: "reputation" }}</td></tr>
+{% for p in site.data.reputation.data %}<tr id="{{ p.id }}"><td>{{ p.id | ref: "reputation" }}</td><td>{{ p.text }}</td><td class="n">{{ p.cost }}</td><td>{{ p.needs | refs: "reputation" }}</td></tr>
 {% endfor %}</tbody></table></div>

@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign a = page.data_id | find_row: "assignments" %}{% assign hard = "Easy,Medium,Hard" | split: "," %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="assignments" id=a.id alt="" %}
+  <dl><div><dt>Pays</dt><dd><span class="cash">{{ a.budget[0] | num }}</span> to <span class="cash">{{ a.budget[2] | num }}</span></dd></div>
+  {% if a.cross %}<div><dt>Skipper gets</dt><dd>{{ a.cross }} Iron Cross point{% if a.cross > 1 %}s{% endif %}</dd></div><div><dt>Officers get</dt><dd>1 War Badge point each</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+{{ content }}
+<h2>Pay</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Assignment difficulty</th><th class="n">Budget</th><th class="n">Reputation</th><th class="n">XP</th></tr></thead><tbody>{% for h in hard %}{% assign i = forloop.index0 %}<tr><td>{{ h }}</td><td class="n"><span class="cash">{{ a.budget[i] | num }}</span></td><td class="n">{% if a.reputation[i] > 0 %}{{ a.reputation[i] }}{% else %}None{% endif %}</td><td class="n">{% if a.xp %}{{ a.xp[i] }}{% else %}None{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<p>This difficulty belongs to the assignment, not to your settings.{% if a.reputation[2] == 0 %} The reputation comes from the extra tonnage goal, if it has one.{% endif %}</p>
+{% if a.steps %}<h2>What you are told to do</h2>
+<ol>{% for t in a.steps %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
+{% if a.odds %}<h2>How often it comes up</h2>
+<p>It depends on the {{ "mission-types" | ref: "settings" }} setting. This is the chance each time headquarters makes up a new assignment.</p>
+<table class="data"><thead><tr><th class="n">Varied</th><th class="n">Mostly routine</th><th class="n">Routine</th></tr></thead><tbody><tr>{% for x in a.odds %}<td class="n">{{ x }}%</td>{% endfor %}</tr></tbody></table>{% endif %}
+{% include others.html list=site.assignments title="Other assignments" look="photos" kind="assignments" %}
+</div></article>

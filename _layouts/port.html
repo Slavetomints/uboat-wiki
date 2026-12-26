@@ -26,7 +26,7 @@ layout: default
 {% assign starts = site.data.campaigns.data | where: "port", p.id %}{% if starts.size > 0 %}<h2>Campaign starts here</h2>
 <table class="data"><thead><tr><th>Start</th><th>Date</th><th>Boat</th></tr></thead><tbody>{% for c in starts %}<tr><td>{{ c.id | ref: "campaigns" }}</td><td>{{ c.date | day }}</td><td>{{ c.boat | ref: "boats" }}</td></tr>
 {% endfor %}</tbody></table>{% endif %}
-{% capture rows %}{% for o in site.data.objectives.data %}{% if o.ports contains p.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{{ o.end | day }}</td></tr>
+{% capture rows %}{% for o in site.data.objectives.data %}{% if o.ports contains p.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</td></tr>
 {% endif %}{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<h2>Objectives from here</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Objective</th><th>From</th><th>Until</th></tr></thead><tbody>
 {{ rows }}</tbody></table></div>{% endif %}

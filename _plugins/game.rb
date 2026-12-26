@@ -8,9 +8,10 @@ module Game
   SETS = {
     "boats" => %w[boats dlc_boats], "torpedoes" => %w[torpedoes], "upgrades" => %w[gear], "ships" => %w[ships], "aircraft" => %w[aircraft],
     "enemy" => %w[enemy_tech depth_charges], "crew" => %w[skills], "ports" => %w[ports], "supplies" => %w[items food],
-    "guns" => %w[guns], "projects" => %w[projects], "campaigns" => %w[campaigns], "objectives" => %w[objectives]
+    "guns" => %w[guns], "projects" => %w[projects], "campaigns" => %w[campaigns], "objectives" => %w[objectives],
+    "achievements" => %w[achievements], "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors],
+    "reputation" => %w[reputation], "assignments" => %w[assignments], "settings" => %w[settings]
   }.freeze
-  ON_PAGE = { "reputation" => "/headquarters/" }.freeze
 
   module_function
 
@@ -27,8 +28,6 @@ module Game
   end
 
   def url(site, set, id)
-    return "#{ON_PAGE[set]}##{id}" if ON_PAGE[set]
-
     pages(site)[[set, id]]
   end
 
@@ -80,7 +79,7 @@ module Game
       site = @context.registers[:site]
       if (perk = text[/ Perk - (.+)/, 1])
         id = site.data["perks"]["data"].find { |x| x["name"] == perk }["id"]
-        return %(Skill: <a href="#{site.config['baseurl']}/crew/rewards/##{id}">#{perk}</a>)
+        return "Skill: #{Game.link(site, 'perks', id)}"
       end
       if text.end_with?(" Unlock")
         id = text.delete_suffix(" Unlock").downcase.gsub(/[^a-z0-9]+/, "-")
@@ -171,7 +170,8 @@ module Game
         rows = page.data["from"] ? site.data[page.data["from"]]["data"] : SETS[set].flat_map { |f| site.data[f]["data"] }
         rows = rows.select { |r| r["in_traffic"] } if page.data["only"] == "in_traffic"
         by = page.data["by"]
-        groups = rows.group_by { |r| by && r[by] }
+        docs = (site.collections[set]&.docs || []).to_h { |d| [d.data["data_id"], d] }
+        groups = rows.group_by { |r| by && (r.key?(by) ? r[by] : docs[r["id"]]&.data&.fetch(by, nil)) }
         order = page.data["order"]
         groups = order.map { |o| [o, groups.delete(o)] }.reject { |_, r| r.nil? } + groups.to_a if order
         folder = page.data["art"]
@@ -182,7 +182,7 @@ module Game
             from = Array(folder).find { |f| site.data["art"]["data"].dig(f, file) }
             about = r[page.data["about"]] if page.data["about"]
             about = Game.date(about) if about.to_s.match?(/\A\d{4}-\d\d-\d\d\z/)
-            { "name" => r["name"], "url" => Game.url(site, set, r["id"]), "size" => from && site.data["art"]["data"][from][file],
+            { "id" => r["id"], "name" => docs[r["id"]]&.data&.fetch("title", nil) || r["name"], "url" => Game.url(site, set, r["id"]), "size" => from && site.data["art"]["data"][from][file],
               "img" => from && "/assets/img/#{from}/#{file}.webp", "about" => about, "price" => page.data["priced"] && r["price"] && (r["price"].all?(&:zero?) && r["standard_on"]&.any? ? "Comes fitted" : (Game.price(r["price"]) unless r["price"].all?(&:zero?))) }
           end
           { "label" => (page.data["labels"] || {})[label.to_s] || label, "items" => items }

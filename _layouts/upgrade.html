@@ -11,6 +11,7 @@ layout: default
   <div><dt>Cost</dt><dd>{% if g.standard_on.size > 0 and g.price[1] == 0 %}Comes fitted{% else %}{{ g.price | price }}{% endif %}</dd></div>
   {% if p %}<div><dt>Research date</dt><dd>{{ p.date | day }}</dd></div>{% endif %}
   <div><dt>Fits</dt><dd>{% if g.boats.size == site.data.boats.data.size %}Every U-boat{% else %}{{ g.boats | refs: "boats" }}{% endif %}</dd></div></dl>
+  {% assign on = g.boats[0] %}{% if g.boats contains 'type-viic' %}{% assign on = 'type-viic' %}{% endif %}{% assign cost_now = g.price[1] %}{% include calc-links.html kind="upgrade" id=g.id gear=g.kind price=cost_now boat=on project=g.project %}
 </aside>
 <div class="prose">
 <blockquote>{{ g.text | paragraphs }}</blockquote>
@@ -28,6 +29,8 @@ layout: default
 <div class="scroll"><table class="data"><thead><tr><th>Upgrade</th><th class="n">{% case g.kind %}{% when "Hydrophones" %}Range{% when "Batteries" %}Extra capacity{% when "Snorkels" %}Radar sees it{% else %}Crew protection{% endcase %}</th><th class="n">Cost</th><th>Research date</th><th>Fits</th></tr></thead><tbody>
 {% for d in site.data.gear.data %}{% if d.kind == g.kind %}{% assign dp = nil %}{% if d.project %}{% assign dp = d.project | find_row: "projects" %}{% endif %}<tr{% if d.id == g.id %} class="this"{% endif %}><td>{% if d.id == g.id %}{{ d.name }}{% else %}{{ d.id | ref: "upgrades" }}{% endif %}</td><td class="n">{% case g.kind %}{% when "Hydrophones" %}{{ d.stats.HydrophoneRange | divided_by: 1000 | num }} km{% when "Batteries" %}+{{ d.stats.EnergyCapacityGain | times: 100 | round }}%{% when "Snorkels" %}{{ d.stats.RadarDetectability | times: 100 | round }}%{% else %}{{ d.stats.CrewProtection | times: 100 | round }}%{% endcase %}</td><td class="n">{% if d.price[1] == 0 %}Comes fitted{% else %}{{ d.price | price }}{% endif %}</td><td>{{ dp.date | day }}</td><td>{% if d.boats.size == site.data.boats.data.size %}Every U-boat{% else %}{{ d.boats | refs: "boats" }}{% endif %}</td></tr>
 {% endif %}{% endfor %}</tbody></table></div>{% endif %}
+{% assign rules = site.data.rules.data %}{% if g.price[0] > 0 %}{% assign base = g.price[0] %}{% if base < rules.install_from %}{% assign base = rules.install_from %}{% endif %}{% assign hours = base | times: rules.install_seconds | divided_by: 3600.0 %}<h2>Fitting</h2>
+<p>Fitting it takes {% if hours >= 48 %}{{ hours | divided_by: 24.0 | round: 1 }} days{% else %}{{ hours | round }} hours{% endif %} in port. The part it replaces gives back {{ rules.sell_percent }}% of its own price.</p>{% endif %}
 {% if p %}<h2>Research</h2>
 <p>{{ p.id | ref: "projects" }} takes {{ p.days }} days with one {{ p.officer | join: " or " | downcase }} and costs {{ p.reputation }} reputation.{% if p.needs.size > 0 %} It needs {{ p.needs | refs: "projects" }} first.{% endif %}{% if p.opens %} It can be picked from {{ p.opens | day }}{% if p.closes %} until {{ p.closes | day }}{% endif %}.{% endif %} Before {{ p.date | day }} it is slower and costs more reputation, as on <a href="{{ '/headquarters/#starting-early' | relative_url }}">Headquarters</a>.</p>{% endif %}
 </div></article>

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign m = page.data_id | find_row: "medals" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="medals" id=m.id alt=m.name %}
+  {% assign up = nil %}{% assign down = nil %}{% for q in site.data.medals.data %}{% if q.points == m.points %}{% if q.amount < m.amount %}{% assign down = q %}{% elsif q.amount > m.amount and up == nil %}{% assign up = q %}{% endif %}{% endif %}{% endfor %}
+  <dl><div><dt>Points</dt><dd>{{ m.points | replace: "Iron Cross Non Combatant", "Iron Cross, non-combatant" }}</dd></div><div><dt>Needed</dt><dd>{{ m.amount | num }}</dd></div>
+  {% if down %}<div><dt>Comes after</dt><dd>{{ down.id | ref: "medals" }}</dd></div>{% endif %}{% if up %}<div><dt>Next one up</dt><dd>{{ up.id | ref: "medals" }}</dd></div>{% endif %}
+  {% assign ac = site.data.achievements.data | where: "medal", m.id | first %}{% if ac %}<div><dt>Achievement</dt><dd>{{ ac.id | ref: "achievements" }}</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+<blockquote>{{ m.text | paragraphs }}</blockquote>
+{{ content }}
+{% assign got = site.data.medal_points.data | where: "points", m.points %}{% if got.size > 0 %}<h2>Where the points come from</h2>
+{% if m.points == "Iron Cross" %}<p>Sinking ships pays the most. The skipper gets the ship's points, and so does every officer who took part in the attack.</p>{% endif %}
+<div class="scroll"><table class="data"><thead><tr><th>What</th><th>Who gets it</th><th class="n">Points</th></tr></thead><tbody>{% for g in got %}<tr><td>{{ g.what }}</td><td>{{ g.who }}</td><td class="n">{{ g.amount }}</td></tr>{% endfor %}{% if m.points == "Iron Cross" %}{% for x in site.data.assignments.data %}{% if x.cross %}<tr><td>Finishing: {{ x.id | ref: "assignments" }}</td><td>The skipper</td><td class="n">{{ x.cross }}</td></tr>{% endif %}{% endfor %}{% endif %}</tbody></table></div>
+{% if m.points == "Iron Cross" %}<h2>Ships that pay the most</h2>
+{% assign top = site.data.ships.data | where: "in_traffic", true | where_exp: "s", "s.iron_cross > 0" | sort: "iron_cross" | reverse %}<div class="scroll"><table class="data"><thead><tr><th>Ship</th><th>Type</th><th class="n">Points</th></tr></thead><tbody>{% for s in top limit: 10 %}<tr><td>{{ s.id | ref: "ships" }}</td><td>{{ s.category }}</td><td class="n">{{ s.iron_cross | num }}</td></tr>{% endfor %}</tbody></table></div>
+<p>The rest are on <a href="{{ '/compare/ships/' | relative_url }}">Compare ships</a>.</p>{% endif %}{% endif %}
+{% assign same = "" | split: "" %}{% for d in site.medals %}{% assign q = d.data_id | find_row: "medals" %}{% if q.points == m.points %}{% assign same = same | push: d %}{% endif %}{% endfor %}{% assign same = same | sort: "order" %}{% include others.html list=same title="Others for the same points" look="photos" kind="medals" %}
+</div></article>

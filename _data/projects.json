@@ -454,7 +454,7 @@
   {
    "id": "identify-defense-scapa-flow",
    "file": "Identify Defense - Scapa Flow",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Scapa Flow)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Scapa Flow are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -472,7 +472,7 @@
   {
    "id": "identify-defense-cardiff",
    "file": "Identify Defense - Cardiff",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Cardiff)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Cardiff are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -490,7 +490,7 @@
   {
    "id": "identify-defense-portsmouth",
    "file": "Identify Defense - Portsmouth",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Portsmouth)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Portsmouth are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -508,7 +508,7 @@
   {
    "id": "identify-defense-belfast",
    "file": "Identify Defense - Belfast",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Belfast)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Belfast are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -526,7 +526,7 @@
   {
    "id": "identify-defense-malta",
    "file": "Identify Defense - Malta",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Malta)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Malta are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -544,7 +544,7 @@
   {
    "id": "identify-defense-alexandria",
    "file": "Identify Defense - Alexandria",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Alexandria)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Alexandria are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -562,7 +562,7 @@
   {
    "id": "identify-defense-gibraltar",
    "file": "Identify Defense - Gibraltar",
-   "name": "Aerial reconnaissance",
+   "name": "Aerial reconnaissance (Gibraltar)",
    "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Gibraltar are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
    "days": 8,
    "officer": [
@@ -580,7 +580,7 @@
   {
    "id": "locate-military-storage-bergen",
    "file": "Locate Military Storage - Bergen",
-   "name": "Military stash",
+   "name": "Military stash (Bergen)",
    "text": "Our intel suggests that the Norwegian navy has stashed a large quantity of ammunition near Bergen to prevent it from falling into our hands.\nThere are some leads that would let us narrow down its location.",
    "days": 8,
    "officer": [
@@ -600,7 +600,7 @@
   {
    "id": "locate-military-storage-nantes",
    "file": "Locate Military Storage - Nantes",
-   "name": "Military stash",
+   "name": "Military stash (Nantes)",
    "text": "Our intel suggests that the French navy has stashed a large quantity of ammunition near Nantes to prevent it from falling into our hands.There are some leads that would let us narrow down its location.",
    "days": 8,
    "officer": [
@@ -642,7 +642,7 @@
   {
    "id": "weather-station-bear-island-fuel-conservation",
    "file": "Weather Station Bear Island Fuel Conservation",
-   "name": "Improving weather forecasts",
+   "name": "Improving weather forecasts (Bear Island)",
    "text": "The weather station that we've launched has been providing us with useful data for some time now. We could use that data to provide the u-boats with more useful weather forecasts and allow the navigators to conserve fuel with some appropriate planning.\nIf we were to send one of our engineers to explain what we need to a group of civilian meteorologists working for Kriegsmarine, we could ensure this.",
    "days": 8,
    "officer": [
@@ -664,7 +664,7 @@
   {
    "id": "weather-station-north-labrador-fuel-conservation",
    "file": "Weather Station North Labrador Fuel Conservation",
-   "name": "Improving weather forecasts",
+   "name": "Improving weather forecasts (North Labrador)",
    "text": "The weather station that we've launched has been providing us with useful data for some time now. We could use that data to provide the u-boats with more useful weather forecasts and allow the navigators to conserve fuel with some appropriate planning.\nIf we were to send one of our engineers to explain what we need to a group of civilian meteorologists working for Kriegsmarine, we could ensure this.",
    "days": 8,
    "officer": [
@@ -748,7 +748,7 @@
   {
    "id": "build-la-rochelle-submarine-pen-1",
    "file": "Build La Rochelle Submarine Pen 1",
-   "name": "Build: La Rochelle Pens",
+   "name": "Build: La Rochelle Pens (1)",
    "text": "La Rochelle is an attractive spot to setup a base for our u-boats, but its proximity to British mainland makes it vulnerable to surprise air raids.\nFor this reason, building submarine pens to protect the stationing u-boats should be our top priority.",
    "days": 30,
    "officer": [
@@ -766,7 +766,7 @@
   {
    "id": "build-la-rochelle-submarine-pen-2",
    "file": "Build La Rochelle Submarine Pen 2",
-   "name": "Build: La Rochelle Pens",
+   "name": "Build: La Rochelle Pens (2)",
    "text": "La Rochelle u-boat base could be further developed by adding more pens.\nOne of the locks could be also covered to protect the departing and incoming u-boats from air raids.",
    "days": 30,
    "officer": [
@@ -822,7 +822,7 @@
   {
    "id": "build-brest-submarine-pen-1",
    "file": "Build Brest Submarine Pen 1",
-   "name": "Build: Brest Pens",
+   "name": "Build: Brest Pens (1)",
    "text": "Brest is an attractive spot to setup a base for our u-boats, but its proximity to British mainland makes it vulnerable to surprise air raids.\nFor this reason, building submarine pens to protect the stationing u-boats should be our top priority.",
    "days": 30,
    "officer": [
@@ -840,7 +840,7 @@
   {
    "id": "build-brest-submarine-pen-2",
    "file": "Build Brest Submarine Pen 2",
-   "name": "Build: Brest Pens",
+   "name": "Build: Brest Pens (2)",
    "text": "Brest u-boat base could be further developed by adding more pens.",
    "days": 30,
    "officer": [

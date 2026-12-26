@@ -13,8 +13,6 @@ sources: { Levels: [data, code], Medals: [data, code] }
 
 ## Medals
 
-Iron Cross points come from finished assignments, sunk ships and aircraft shot down. Each ship's page says how many it gives. Every finished assignment gives each officer 1 War Badge point.
+Every medal has its own page, and [Medals](/medals/) shows where the points come from.
 
-<div class="scroll"><table class="data"><thead><tr><th>Medal</th><th>Points</th><th class="n">Needed</th></tr></thead><tbody>
-{% for m in site.data.medals.data %}<tr id="{{ m.id }}"><td>{{ m.name }}</td><td>{{ m.points | replace: "Iron Cross Non Combatant", "Iron Cross, non-combatant" }}</td><td class="n">{{ m.amount | num }}</td></tr>
-{% endfor %}</tbody></table></div>
+<ul class="names">{% for m in site.data.medals.data %}<li>{{ m.id | ref: "medals" }}</li>{% endfor %}</ul>

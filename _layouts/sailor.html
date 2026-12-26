@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign s = page.data_id | find_row: "sailors" %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="sailors" id=s.id alt=s.name %}
+  <dl><div><dt>Who</dt><dd>One sailor per point</dd></div><div><dt>Most that count</dt><dd>{{ rules.sailor_max }}</dd></div><div><dt>Costs</dt><dd>1 crew point</dd></div></dl>
+</aside>
+<div class="prose">
+<blockquote>{{ s.text | paragraphs }}</blockquote>
+{{ content }}
+<h2>By number of sailors</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Sailors with it</th>{% for c in s.counts %}<th class="n">{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for d in s.does %}<tr><td>{{ d[0] }}</td>{% for v in d[1] %}<td class="n">{{ v }}%</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+<p>Wounded sailors don't count, and more than {{ rules.sailor_max }} add nothing.</p>
+<h2>Getting it</h2>
+<p>The crew gets 1 point for every {{ s.crew_xp }} crew XP. Each point gives one sailor a speciality.</p>
+{% include others.html list=site.sailors title="Other specialities" look="skills" kind="sailors" %}
+</div></article>

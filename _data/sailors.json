@@ -4,17 +4,97 @@
   {
    "id": "diving",
    "name": "Diving",
-   "text": "Each sailor with this specialization speeds up the diving process."
+   "text": "Each sailor with this specialization speeds up the diving process.",
+   "counts": [
+    0,
+    1,
+    3,
+    5,
+    10
+   ],
+   "does": [
+    [
+     "Wait before the tanks flood, share of the order",
+     [
+      86,
+      78,
+      62,
+      46,
+      6
+     ]
+    ]
+   ],
+   "crew_xp": 500
   },
   {
    "id": "silent-running",
    "name": "Silent running",
-   "text": "Each sailor with this specialization decreases overall crew-made noise by 5%."
+   "text": "Each sailor with this specialization decreases overall crew-made noise by 5%.",
+   "counts": [
+    0,
+    1,
+    3,
+    5,
+    10
+   ],
+   "does": [
+    [
+     "Crew noise",
+     [
+      100,
+      95,
+      85,
+      75,
+      50
+     ]
+    ]
+   ],
+   "crew_xp": 500
   },
   {
    "id": "discipline",
    "name": "Discipline",
-   "text": "Each sailor with this specialization slows down discipline loss by 5%, fatigue gain rate by 5% and stress build-up by 5%."
+   "text": "Each sailor with this specialization slows down discipline loss by 5%, fatigue gain rate by 5% and stress build-up by 5%.",
+   "counts": [
+    0,
+    1,
+    3,
+    5,
+    10
+   ],
+   "does": [
+    [
+     "Discipline lost",
+     [
+      100,
+      95,
+      85,
+      75,
+      50
+     ]
+    ],
+    [
+     "Stress gained",
+     [
+      100,
+      95,
+      85,
+      75,
+      50
+     ]
+    ],
+    [
+     "Fatigue gained",
+     [
+      100,
+      95,
+      85,
+      75,
+      50
+     ]
+    ]
+   ],
+   "crew_xp": 500
   }
  ]
 }

@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign p = page.data_id | find_row: "reputation" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  <dl><div><dt>Kind</dt><dd>Reputation purchase</dd></div><div><dt>Costs</dt><dd><span class="standing">{{ p.cost }}</span></dd></div>{% if p.needs.size > 0 %}<div><dt>Needs first</dt><dd>{{ p.needs | refs: "reputation" }}</dd></div>{% endif %}
+  {% for q in site.data.reputation.data %}{% if q.needs contains p.id %}<div><dt>Opens up</dt><dd>{{ q.id | ref: "reputation" }}</dd></div>{% endif %}{% endfor %}</dl>
+</aside>
+<div class="prose">
+<blockquote>{{ p.text | paragraphs }}</blockquote>
+{{ content }}
+{% if p.needs.size > 0 %}<h2>What it costs in all</h2>
+{% assign q = p.needs[0] | find_row: "reputation" %}<p>{{ q.id | ref: "reputation" }} comes first and costs {{ q.cost }}, so the two together are {{ q.cost | plus: p.cost }} reputation.</p>{% endif %}
+{% include others.html list=site.reputation title="Other purchases" %}
+</div></article>

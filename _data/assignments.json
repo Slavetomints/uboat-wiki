@@ -18,7 +18,12 @@
     75,
     130,
     200
-   ]
+   ],
+   "steps": [
+    "Reach patrol area.",
+    "Travel the distance inside a marked area"
+   ],
+   "cross": 1
   },
   {
    "id": "patrol-extra-tonnage-goal",
@@ -52,6 +57,18 @@
     75,
     130,
     200
+   ],
+   "steps": [
+    "Wait for the convoy's departure.",
+    "Protect the troopships.",
+    "Leave a direct convoy's vicinity.",
+    "Return to port."
+   ],
+   "cross": 2,
+   "odds": [
+    37,
+    8,
+    2.5
    ]
   },
   {
@@ -71,6 +88,83 @@
     75,
     150,
     225
+   ],
+   "steps": [
+    "Transport the spy to specified coordinates.",
+    "Remain undetected.",
+    "Land operative on designated shoreline.",
+    "Leave the area.",
+    "Send report to headquarters.",
+    "Await further instructions to be communicated over the radio."
+   ],
+   "cross": 1,
+   "odds": [
+    17.5,
+    5.5,
+    1
+   ],
+   "places": [
+    {
+     "country": "Ireland",
+     "spots": [
+      "Killala Bay",
+      "Brandon Bay",
+      "Ventry Bay",
+      "Dungarvan Bay",
+      "Clew Bay",
+      "Sligo Bay"
+     ]
+    },
+    {
+     "country": "Iceland",
+     "spots": [
+      "a coast near Seyðisfjörður",
+      "Glettinganes Peninsula",
+      "Langanes Peninsula",
+      "a south-eastern coast of Iceland"
+     ]
+    },
+    {
+     "country": "United Kingdom",
+     "spots": [
+      "a coast near Thames Estuary",
+      "Knoydart Peninsula",
+      "Cape Wrath"
+     ]
+    },
+    {
+     "country": "United States",
+     "spots": [
+      "Hancock Point",
+      "Long Island",
+      "south of Ponte Vedra",
+      "Bay of Fundy"
+     ]
+    },
+    {
+     "country": "Canada",
+     "spots": [
+      "Pointe Sawyer"
+     ]
+    },
+    {
+     "country": "Mauritania",
+     "spots": [
+      "Cap Blanc"
+     ]
+    },
+    {
+     "country": "Algeria",
+     "spots": [
+      "Algerian coast"
+     ]
+    },
+    {
+     "country": "Syria & Lebanon",
+     "spots": [
+      "a beach north of Haifa"
+     ]
+    }
    ]
   },
   {
@@ -90,7 +184,20 @@
     75,
     150,
     225
-   ]
+   ],
+   "steps": [
+    "Reach the port",
+    "Stay undetected in the direct neighbourhood of the port",
+    "Sink 2 corvette-sized or larger ships",
+    "Escape from the port"
+   ],
+   "cross": 1,
+   "odds": [
+    15,
+    5,
+    1
+   ],
+   "sinks": 2
   },
   {
    "id": "landing-a-team",
@@ -109,7 +216,20 @@
     75,
     150,
     225
-   ]
+   ],
+   "steps": [
+    "Wait for departure.",
+    "Reach the destination.",
+    "Keep the embarked squad safe.",
+    "Deploy team to land.",
+    "Wait for the team to complete its mission on land.",
+    "Wait for the team to be spotted back on the coast.",
+    "Embark team back to your U-boat.",
+    "Leave the area."
+   ],
+   "cross": 1,
+   "back_minutes": 25,
+   "pick_up_hours": 4
   },
   {
    "id": "picking-someone-up",
@@ -128,7 +248,18 @@
     75,
     150,
     225
-   ]
+   ],
+   "steps": [
+    "Reach the destination.",
+    "Wait until night.",
+    "Locate light signals on the coast using any observation instrument.",
+    "(Optional) Decode the Morse-encoded message. Consider using the Morse code tool in the left toolbar on the periscope screen.",
+    "Extract target, or leave the area, if the password is wrong.",
+    "Return on the Atlantic.",
+    "Return to port."
+   ],
+   "cross": 1,
+   "trap": 67
   },
   {
    "id": "rendezvous",
@@ -147,7 +278,22 @@
     75,
     150,
     225
-   ]
+   ],
+   "steps": [
+    "Free space for the crates that need to be delivered.",
+    "Enter agreed rendezvous square.",
+    "(Optional) Enter agreed square after the agreed date.",
+    "Rendezvous with a Japanese submarine",
+    "Listen for orders."
+   ],
+   "cross": 1,
+   "odds": [
+    38,
+    11,
+    4
+   ],
+   "first": "1942-04-01",
+   "last": "1944-03-25"
   }
  ]
 }
