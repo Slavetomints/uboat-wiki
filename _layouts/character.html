@@ -8,7 +8,7 @@ layout: default
 {% if c.role %}<div><dt>Role</dt><dd>{{ c.role }}</dd></div>{% endif %}
 {% if c.job %}<div><dt>Job</dt><dd>{{ c.job | ref: "characters" }}</dd></div>{% endif %}
 {% if c.skill %}<div><dt>Class</dt><dd>{{ c.skill | ref: "crew" }}</dd></div>{% endif %}
-{% if c.port %}<div><dt>Port</dt><dd>{{ c.port | ref: "ports" }}</dd></div>{% elsif c.place %}<div><dt>Port</dt><dd>{{ c.place }}</dd></div>{% endif %}
+{% if c.port %}<div><dt>Port</dt><dd>{{ c.port | ref: "ports" }}</dd></div>{% elsif c.ports.size > 0 %}<div><dt>{% if c.ports.size > 1 %}Ports{% else %}Port{% endif %}</dt><dd>{{ c.ports | refs: "ports" }}</dd></div>{% elsif c.place %}<div><dt>Port</dt><dd>{{ c.place }}</dd></div>{% endif %}
 {% if c.born %}<div><dt>Born</dt><dd>{{ c.born | day }}</dd></div>{% elsif c.kind != "staff" %}<div><dt>Age</dt><dd>Random, 20 to 52</dd></div>{% endif %}
 {% if c.age %}<div><dt>Age at the start</dt><dd>{{ c.age }}</dd></div>{% endif %}
 {% if c.wears.size > 0 %}<div><dt>Wears</dt><dd>{{ c.wears | join: ", " }}</dd></div>{% endif %}</dl></aside>{% endunless %}
@@ -30,15 +30,15 @@ layout: default
 <h2>Emblem</h2>
 <p>For {{ e.cost | num }} the painter puts the emblem {{ e.id | ref: "emblems" }} on the conning tower. The boat has to be docked. The emblem stays unlocked after that, and the painter is gone. A player who already has the emblem never meets the painter.</p>
 {% include pic.html kind="emblems" id=e.id alt=e.name %}
-{% when "staff" %}{% assign j = c.job | find_row: "jobs" %}<p><b>{{ c.name }}</b> is {% if c.job == "operations-officer" %}an{% else %}a{% endif %} {% assign jn = j.name | downcase %}{{ j.id | ref: "characters", jn }} in <i>UBOAT</i>{% if c.port %}, stationed in the {{ c.port | ref: "ports" }}{% elsif c.place %}, stationed in the {{ c.place }}, which belongs to the expansion {{ "type-ix-distant-coasts" | ref: "addons" }}{% else %}, who works in these flotilla headquarters: {{ c.ports | refs: "ports" }}{% endif %}.</p>
+{% when "staff" %}{% assign j = c.job | find_row: "jobs" %}<p><b>{{ c.name }}</b> is {% if c.job == "operations-officer" %}an{% else %}a{% endif %} {% assign jn = j.name | downcase %}{{ j.id | ref: "characters", jn }} in <i>UBOAT</i>{% if c.unused %} who is in the game files but never appears. In the {{ "port-of-marseille" | ref: "ports" }}, where the name belongs, the headquarters has the staff of the {{ "la-spezia-port" | ref: "ports" }} instead{% elsif c.place %}, stationed in the {{ c.place }}, which belongs to the expansion {{ "type-ix-distant-coasts" | ref: "addons" }}{% elsif c.ports.size > 1 %}, stationed in {% for q in c.ports %}the {{ q | ref: "ports" }}{% unless forloop.last %} and {% endunless %}{% endfor %}{% else %}, stationed in the {{ c.ports[0] | ref: "ports" }}{% endif %}.</p>
 <h2>Introduction</h2>
-<p>This is what the character says at the first meeting.</p>
-<blockquote>{{ c.text }}</blockquote>
+{% for t in c.talk %}<p>{% if c.unused %}These words were written for the job in the {{ t.port | ref: "ports" }}.{% elsif c.talk.size > 1 %}At the first meeting in the {{ t.port | ref: "ports" }} the character says:{% else %}This is what the character says at the first meeting.{% endif %}{% if t.says %} The introduction gives the name {{ t.says }}, while the name tag says {{ c.name }}.{% endif %}</p>
+<blockquote>{{ t.text }}</blockquote>{% endfor %}
 {% endcase %}
 {{ content }}
 {% if c.hello %}{% if c.asks.size > 0 %}<h2>What can be asked</h2>
 <ul>{% for a in c.asks %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}
 {% assign who = site.data.characters.data | where: "job", c.id %}<h2>Where</h2>
-{% if who.size > 0 %}<div class="scroll"><table class="data"><thead><tr><th>Port</th><th>Name</th></tr></thead><tbody>{% for w in who %}<tr><td>{% if w.port %}{{ w.port | ref: "ports" }}{% elsif w.ports %}{{ w.ports | refs: "ports" }}{% else %}{{ w.place }}{% endif %}</td><td>{{ w.id | ref: "characters" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
-{% unless who.size > 0 and c.id != "driver" %}<p>{% if who.size > 0 %}All ports with a driver: {% endif %}{{ c.ports | refs: "ports" }}.</p>{% endunless %}{% endif %}
+{% if who.size > 0 %}<div class="scroll"><table class="data"><thead><tr><th>Port</th><th>Name</th></tr></thead><tbody>{% for w in who %}<tr><td>{% if w.unused %}Not used{% elsif w.ports.size > 0 %}{{ w.ports | refs: "ports" }}{% else %}{{ w.place }}{% endif %}</td><td>{{ w.id | ref: "characters" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+{% endif %}
 </div></article>

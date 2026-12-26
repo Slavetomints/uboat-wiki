@@ -1,0 +1,277 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "first": [
+   {
+    "step": "Meet the captain."
+   },
+   {
+    "step": "Leave the baggage at your bunk."
+   },
+   {
+    "step": "Open the map in the control room."
+   },
+   {
+    "step": "Set destination."
+   },
+   {
+    "step": "Add a second destination."
+   },
+   {
+    "step": "Add a third destination."
+   },
+   {
+    "step": "Add a fourth destination."
+   },
+   {
+    "step": "Find and discipline sailors that don't do their duties."
+   },
+   {
+    "step": "Restock food in the galley."
+   },
+   {
+    "step": "Read the message from BdU."
+   },
+   {
+    "step": "Reach the destination."
+   },
+   {
+    "step": "(Optional) Turn on the searchlight."
+   },
+   {
+    "step": "Find the wreck."
+   },
+   {
+    "step": "Approach the wreck."
+   },
+   {
+    "step": "Search the cargo floating on the surface (0/0)"
+   },
+   {
+    "step": "Equip the character with a diving suit."
+   },
+   {
+    "step": "Send a diver."
+   },
+   {
+    "step": "Pull up the radar from the wreck."
+   },
+   {
+    "step": "Transport the radar to the main storage room."
+   },
+   {
+    "step": "Transport the radar to the main storage room."
+   },
+   {
+    "step": "Meet the captain."
+   },
+   {
+    "step": "Cut the rope with the diver."
+   },
+   {
+    "step": "Flood the ballast tanks and dive."
+   },
+   {
+    "step": "Escape from the destroyer."
+   },
+   {
+    "step": "Evacuate the compartment."
+   },
+   {
+    "step": "Take replacement parts."
+   },
+   {
+    "step": "Repair the hatch."
+   },
+   {
+    "step": "Turn on the pump."
+   },
+   {
+    "step": "Blow the ballast tanks and surface."
+   },
+   {
+    "step": "Put on the breathing apparatus."
+   },
+   {
+    "step": "Open the flooded compartment."
+   },
+   {
+    "step": "Repair the hole in the pressure hull."
+   },
+   {
+    "step": "Repair the air compressor."
+   },
+   {
+    "step": "Renew air reserves."
+   },
+   {
+    "step": "Repair electric engines."
+   },
+   {
+    "step": "Shoot down the aircraft."
+   },
+   {
+    "step": "Detect the nearby aircraft carrier."
+   },
+   {
+    "step": "Attack the carrier."
+   },
+   {
+    "step": "Sink the carrier."
+   },
+   {
+    "step": "Escape from the escort."
+   },
+   {
+    "step": "Reach the port."
+   },
+   {
+    "step": "Assign Kohler to the targeting sight."
+   }
+  ],
+  "first_order": "Before noon on September 1, the transport vessel \"Falcon\" left port in Edinburgh. We have information that a radar technology prototype had been loaded onto it. We have reasons to think that the ship was sunk on its original course on the North Sea as a result of sabotage. Your task is to find the wreckage, retrieve the equipment and if possible avoid being detected by the British units. We cannot be linked to the sabotage or attempts to seize the radar.",
+  "diversion": {
+   "goals": [
+    "Travel to [port].",
+    "Draw attention of port defenses."
+   ],
+   "order": "Our spy [name] communicated to us that his target in [port] is heavily guarded. His mission is top priority for us and has to be aided at all costs. Your order is to prepare any kind of diversion near the port to draw port defenses attention.",
+   "done": "We successfully drawn port defenses attention as ordered."
+  },
+  "events": [
+   {
+    "name": "Burned scrambled eggs",
+    "text": "Several sailors have complained about meals prepared by [name]. The boat’s cook shakes with fear aware of the purpose of my visit. After all, he wasted a large part of the rations. What punishment would be appropriate for him?",
+    "choices": [
+     {
+      "name": "Warning",
+      "effect": [
+       "No effect."
+      ]
+     },
+     {
+      "name": "Toilet cleaning",
+      "effect": [
+       "[name] will clean the toilets. During this time he will be unavailable.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     },
+     {
+      "name": "Arrest",
+      "effect": [
+       "[name] will be placed in the brig. He won't be available during this time.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     },
+     {
+      "name": "Execution",
+      "effect": [
+       "[name] will be executed.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Sleeping sailor",
+    "text": "It looks like [name] decided to take a nap while on his duty. We should react to such a blatant lack of discipline. What punishment would be appropriate for him?",
+    "choices": [
+     {
+      "name": "Warning",
+      "effect": [
+       "No effect."
+      ]
+     },
+     {
+      "name": "Toilet cleaning",
+      "effect": [
+       "[name] will clean the toilets. During this time he will be unavailable.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     },
+     {
+      "name": "Arrest",
+      "effect": [
+       "[name] will be placed in the brig. He won't be available during this time.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     },
+     {
+      "name": "Execution",
+      "effect": [
+       "[name] will be executed.",
+       "Discipline grows by a percentage that is not filled in."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Tuberculosis",
+    "text": "Skipper! Maybe I am not a doctor, but I recognize tuberculosis without a shadow of a doubt. [name] requires medical attention, we need to be on our toes so that the disease does not spread.",
+    "choices": [
+     {
+      "name": "Damn it!",
+      "effect": [
+       "[name] becomes ill with tuberculosis.",
+       "Send a medic to start treatment."
+      ]
+     }
+    ]
+   }
+  ],
+  "heatstroke": "As the diesel engines rumble at full power beneath the sweltering deck, the stale air inside the U-boat thickens with heat and fumes. Crew member [name] collapses, drenched in sweat. The boat's medic rushes over - it's heatstroke.",
+  "bugs": "Officer [name] reports an unpleasant problem. The cargo ship that resupplied us was recently loaded in tropical regions and apparently wasn’t properly fumigated, as the cargo we received was infested with cockroaches. They’ve now swarmed the entire ship.",
+  "photo": "War correspondent asks [officer], if he would like to pose him for a photo at [place].",
+  "skills": [
+   {
+    "name": "Determined",
+    "text": "This officer likes living and always finds a way to survive hardship. When he is rendered unconscious on the deck or conning tower, he usually manages to get inside the boat, instead of falling overboard. The bleedout time for this officer is also increased by 50%."
+   },
+   {
+    "name": "French Speaker",
+    "text": "This officer can communicate fluently in French. It may be useful during off-boat missions."
+   },
+   {
+    "name": "Inspections",
+    "text": "This engineer is able to carry out inspections of equipment on board to prevent random malfunctions from occurring during combat situations."
+   }
+  ],
+  "officers": [
+   "Klaus Graf",
+   "Hilbert Kohler",
+   "Adam Neumann",
+   "Felix West",
+   "Leo Loris",
+   "Hans Sommer"
+  ],
+  "tags": [
+   {
+    "name": "Wolfgang Mayer",
+    "job": "Recruitment"
+   },
+   {
+    "name": "Hans Fischer",
+    "job": "Warehouse"
+   },
+   {
+    "name": "Erich Kuhn",
+    "job": "Warehouse"
+   }
+  ],
+  "beta": [
+   {
+    "name": "Beta version",
+    "text": "Welcome to the test version of UBOAT! Remember that the version of the game before you is not final and can be significantly different from the final version. At your disposal are two modes - Tutorial and Sandbox. In the full game both modes will be combined into one. At this phase, the game is definitely not without errors, so we ask you to report them on a specially separated Steam subforum (link). In addition, we are waiting for suggestions to the game, the balance of the game, your observations and any opinions that will help us to make the game better. Thank you for participating in the tests. Have fun, Deep Water Studio"
+   },
+   {
+    "name": "Sandbox mode",
+    "text": "Sandbox mode has just been launched - you can do whatever you like and choose the entertainment that you like best. You can hunt for cargo ships near Great Britain, intercept nearby radio transmissions or follow orders from headquarters. Keep in mind that the beta version lacks the possibility to save the game."
+   },
+   {
+    "name": "The end",
+    "text": "Unfortunately, we have to stop here. You will be able to learn about the fate of the crew in one of the upcoming updates. If you wish to keep playing, we suggest you choose Sandbox mode from the main menu. After completing this tutorial you should be ready for the challenges of managing your submarine on your own. We hope you have enjoyed the game. Remember to report to us all your suggestions for improvement and encountered problems. Thank you for your time, Deep Water Studio"
+   }
+  ],
+  "plane": "Boeing B-17 Flying Fortress"
+ }
+}

@@ -1218,103 +1218,105 @@
    "emblem": "hearts-and-torpedo"
   },
   {
+   "id": "klaus-schmid",
+   "name": "Klaus Schmid",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "operations-officer",
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Commander. I'm Korvettenkapitän Klaus Schmid, First Admiral Staff Officer for FdU West. I'll be handling your operational briefings and grid allocations in the Atlantic on behalf of the BdU. Is your boat ready for sea?",
+     "says": null
+    }
+   ]
+  },
+  {
    "id": "walter-brennicke",
    "name": "Walter Brennicke",
    "kind": "staff",
    "born": null,
    "wears": [],
    "job": "flotilla-commander",
-   "port": "la-rochelle-port",
-   "place": "La Rochelle Port",
-   "text": "Ah, you must be our new arrival. I'm Fregattenkapitän Walter Brennicke, commander of this flotilla. I've read your file - the Kriegsmarine needs capable men, and I expect you to prove yourself worthy of the boat we're entrusting to you."
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Ah, you must be our new arrival. I'm Fregattenkapitän Walter Brennicke, commander of this flotilla. I've read your file - the Kriegsmarine needs capable men, and I expect you to prove yourself worthy of the boat we're entrusting to you.",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "wilhelm-hartmann",
-   "name": "Wilhelm Hartmann",
+   "id": "ernst-hallenbach",
+   "name": "Ernst Hallenbach",
    "kind": "staff",
    "born": null,
    "wears": [],
-   "job": "flotilla-commander",
-   "port": "wilhelmshaven-port",
-   "place": "Wilhelmshaven Port",
-   "text": "So, you're the new commander. I'm Fregattenkapitän Wilhelm Hartmann, in charge of this flotilla. Your record looks promising - now let's see if you can live up to it. Take good care of the boat we're assigning to you."
+   "job": "supply-officer",
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "georg-hermann",
-   "name": "Georg Hermann",
+   "id": "martin-kessler",
+   "name": "Martin Kessler",
    "kind": "staff",
    "born": null,
    "wears": [],
-   "job": "flotilla-commander",
-   "port": "bergen-port",
-   "place": "Bergen Port",
-   "text": "Ah, a fresh face. I'm Fregattenkapitän Georg Hermann, commander of this flotilla. I've gone over your service record - the Kriegsmarine expects results, and so do I. Show me you deserve the boat we're placing under your command."
+   "job": "flotilla-adjutant",
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "alfred-lindemann",
-   "name": "Alfred Lindemann",
+   "id": "friedrich-amsberg",
+   "name": "Friedrich Amsberg",
    "kind": "staff",
    "born": null,
    "wears": [],
-   "job": "flotilla-commander",
-   "port": "port-of-brest",
-   "place": "Port of Brest",
-   "text": "You must be our newest arrival. Fregattenkapitän Alfred Lindemann - I command this flotilla. I've reviewed your file and it speaks well of you. Now prove that it wasn't exaggerated - starting with the boat we're entrusting to you."
-  },
-  {
-   "id": "theodor-roth",
-   "name": "Theodor Roth",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "flotilla-commander",
-   "port": "port-of-kiel",
-   "place": "Port of Kiel",
-   "text": "Welcome, Commander. I'm Fregattenkapitän Theodor Roth, commanding this flotilla. I've had a look at your papers - you seem capable enough on paper. Let's see how you handle the boat we're putting at your disposal."
-  },
-  {
-   "id": "paul-meyer",
-   "name": "Paul Meyer",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "flotilla-commander",
-   "port": "port-of-narvik",
-   "place": "Port of Narvik",
-   "text": "So you've made it here. I'm Fregattenkapitän Paul Meyer, flotilla commander. I've seen your file - the Kriegsmarine needs officers who deliver, and I trust you won't disappoint. Take care of the boat we're giving you."
-  },
-  {
-   "id": "helmut-wolf",
-   "name": "Helmut Wolf",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "flotilla-commander",
-   "port": "la-spezia-port",
-   "place": "La Spezia Port",
-   "text": "Ah, our new arrival. I'm Fregattenkapitän Helmut Wolf, commander of this flotilla. Your file has crossed my desk - the Kriegsmarine has high expectations, and so do I. Prove yourself worthy of the boat under your command."
-  },
-  {
-   "id": "joachim-schuster",
-   "name": "Joachim Schuster",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "flotilla-commander",
-   "port": "port-of-marseille",
-   "place": "Port of Marseille",
-   "text": "You must be the new commander. I'm Fregattenkapitän Joachim Schuster, in command of this flotilla. I've read through your record - the Kriegsmarine needs dependable men, and I expect nothing less. I run a tight operation here - I trust you'll fit right in."
-  },
-  {
-   "id": "johann-zimmermann",
-   "name": "Johann Zimmermann",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "flotilla-commander",
-   "port": null,
-   "place": "Port of Penang",
-   "text": "Ah, you've arrived at last. I'm Fregattenkapitän Johann Zimmermann, commander of this flotilla. I've reviewed your service record - the Kriegsmarine doesn't send men this far without good reason. I look forward to seeing what you can do."
+   "job": "harbor-captain",
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
   },
   {
    "id": "harald-teske",
@@ -1323,31 +1325,98 @@
    "born": null,
    "wears": [],
    "job": "driver",
-   "port": "la-rochelle-port",
-   "place": "La Rochelle Port",
-   "text": "Commander? I'm Harald Teske, your driver. I'll take you wherever you need to go."
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-rochelle-port",
+     "text": "Commander? I'm Harald Teske, your driver. I'll take you wherever you need to go.",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "erwin-klein",
-   "name": "Erwin Klein",
+   "id": "alfred-lindemann",
+   "name": "Alfred Lindemann",
    "kind": "staff",
    "born": null,
    "wears": [],
-   "job": "driver",
-   "port": "wilhelmshaven-port",
-   "place": "Wilhelmshaven Port",
-   "text": "Commander? Erwin Klein, your assigned driver. Wherever you need to be, I'll get you there."
+   "job": "flotilla-commander",
+   "ports": [
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brest",
+     "text": "You must be our newest arrival. Fregattenkapitän Alfred Lindemann - I command this flotilla. I've reviewed your file and it speaks well of you. Now prove that it wasn't exaggerated - starting with the boat we're entrusting to you.",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "edmund-sommer",
-   "name": "Edmund Sommer",
+   "id": "rolf-reuter",
+   "name": "Rolf Reuter",
    "kind": "staff",
    "born": null,
    "wears": [],
-   "job": "driver",
-   "port": "bergen-port",
-   "place": "Bergen Port",
-   "text": "Commander? Edmund Sommer, at your service. I'll have you where you need to be in no time."
+   "job": "supply-officer",
+   "ports": [
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brest",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "wilhelm-kraus",
+   "name": "Wilhelm Kraus",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brest",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "walter-klein",
+   "name": "Walter Klein",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brest",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
   },
   {
    "id": "heinrich-schuster",
@@ -1356,9 +1425,219 @@
    "born": null,
    "wears": [],
    "job": "driver",
-   "port": "port-of-brest",
-   "place": "Port of Brest",
-   "text": "Commander? Heinrich Schuster, your driver. Just say the word and I'll take you wherever you need."
+   "ports": [
+    "port-of-brest"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brest",
+     "text": "Commander? Heinrich Schuster, your driver. Just say the word and I'll take you wherever you need.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "hans-weiss",
+   "name": "Hans Weiss",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "operations-officer",
+   "ports": [
+    "port-of-kiel",
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Commander. I am Korvettenkapitän Hans Weiss, liaison officer from the BdU Operations Staff. I will be handling your operational briefings and grid allocations in the Atlantic on behalf of BdU. Is your boat ready for sea?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "wilhelm-hartmann",
+   "name": "Wilhelm Hartmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "wilhelmshaven-port",
+     "text": "So, you're the new commander. I'm Fregattenkapitän Wilhelm Hartmann, in charge of this flotilla. Your record looks promising - now let's see if you can live up to it. Take good care of the boat we're assigning to you.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "richard-haas",
+   "name": "Richard Haas",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "wilhelmshaven-port",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "alfred-hoffmann",
+   "name": "Alfred Hoffmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "wilhelmshaven-port",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "horst-graf",
+   "name": "Horst Graf",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "wilhelmshaven-port",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "erwin-klein",
+   "name": "Erwin Klein",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "wilhelmshaven-port",
+     "text": "Commander? Erwin Klein, your assigned driver. Wherever you need to be, I'll get you there.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "theodor-roth",
+   "name": "Theodor Roth",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [
+    "port-of-kiel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Welcome, Commander. I'm Fregattenkapitän Theodor Roth, commanding this flotilla. I've had a look at your papers - you seem capable enough on paper. Let's see how you handle the boat we're putting at your disposal.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "leopold-koch",
+   "name": "Leopold Koch",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [
+    "port-of-kiel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "erich-scholz",
+   "name": "Erich Scholz",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "port-of-kiel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "berthold-berger",
+   "name": "Berthold Berger",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-kiel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
   },
   {
    "id": "wilhelm-kramer",
@@ -1367,108 +1646,18 @@
    "born": null,
    "wears": [],
    "job": "driver",
-   "port": "port-of-kiel",
-   "place": "Port of Kiel",
-   "text": "Commander? I'm Wilhelm Krämer, your driver. I know this area well - wherever you need to go, leave it to me."
-  },
-  {
-   "id": "konrad-hahn",
-   "name": "Konrad Hahn",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-narvik",
-   "place": "Port of Narvik",
-   "text": "Commander? Konrad Hahn, your driver. Ready to take you wherever you need to go."
-  },
-  {
-   "id": "oskar-baumann",
-   "name": "Oskar Baumann",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "la-spezia-port",
-   "place": "La Spezia Port",
-   "text": "Commander? Oskar Baumann, reporting as your driver. I'll get you wherever you need to be."
-  },
-  {
-   "id": "heinz-kraus",
-   "name": "Heinz Kraus",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-marseille",
-   "place": "Port of Marseille",
-   "text": "Commander? Heinz Kraus, your driver here. Point me in the right direction and I'll have you there."
-  },
-  {
-   "id": "albrecht-berger",
-   "name": "Albrecht Berger",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": null,
-   "place": "Port of Penang",
-   "text": "Commander? Albrecht Berger, your driver. Long way from home, but I know my way around. I'll take you wherever you need."
-  },
-  {
-   "id": "franz-weber",
-   "name": "Franz Weber",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "salamis-naval-base",
-   "place": "Salamis Naval Base",
-   "text": "Commander? Franz Weber, your driver. I'm ready to take you wherever you need to go."
-  },
-  {
-   "id": "bernhard-braun",
-   "name": "Bernhard Braun",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-dunkirk",
-   "place": "Port of Dunkirk",
-   "text": "Commander? Bernhard Braun, at your disposal. I'll drive you wherever you need."
-  },
-  {
-   "id": "erich-hoffmann",
-   "name": "Erich Hoffmann",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-brunsbuttel",
-   "place": "Port of Brunsbuttel",
-   "text": "Commander? Erich Hoffmann, your driver. Wherever you need to go, I'll have you there."
-  },
-  {
-   "id": "manfred-haas",
-   "name": "Manfred Haas",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-tunis",
-   "place": "Port of Tunis",
-   "text": "Commander? Manfred Haas, your driver. Tell me where and I'll get you there."
-  },
-  {
-   "id": "ludwig-meyer",
-   "name": "Ludwig Meyer",
-   "kind": "staff",
-   "born": null,
-   "wears": [],
-   "job": "driver",
-   "port": "port-of-tobruk",
-   "place": "Port of Tobruk",
-   "text": "Commander? Ludwig Meyer, your driver. I'll take you wherever you need to go."
+   "ports": [
+    "port-of-kiel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-kiel",
+     "text": "Commander? I'm Wilhelm Krämer, your driver. I know this area well - wherever you need to go, leave it to me.",
+     "says": null
+    }
+   ]
   },
   {
    "id": "ulrich-reuter",
@@ -1477,30 +1666,732 @@
    "born": null,
    "wears": [],
    "job": "operations-officer",
-   "port": null,
    "ports": [
     "bergen-port",
-    "la-spezia-port",
-    "port-of-marseille",
     "port-of-narvik"
    ],
-   "text": "Commander. I'm Korvettenkapitän Ulrich Reuter, First Admiral Staff Officer for FdU Norway. I'll be handling your operational briefings and grid allocations in the Arctic on behalf of the BdU. Is your boat ready for sea?"
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Commander. I'm Korvettenkapitän Ulrich Reuter, First Admiral Staff Officer for FdU Norway. I'll be handling your operational briefings and grid allocations in the Arctic on behalf of the BdU. Is your boat ready for sea?",
+     "says": null
+    }
+   ]
   },
   {
-   "id": "klaus-schmid",
-   "name": "Klaus Schmid",
+   "id": "georg-hermann",
+   "name": "Georg Hermann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [
+    "bergen-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Ah, a fresh face. I'm Fregattenkapitän Georg Hermann, commander of this flotilla. I've gone over your service record - the Kriegsmarine expects results, and so do I. Show me you deserve the boat we're placing under your command.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "gunther-weber",
+   "name": "Günther Weber",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [
+    "bergen-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "ulrich-kruger",
+   "name": "Ulrich Krüger",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "bergen-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "oskar-schneider",
+   "name": "Oskar Schneider",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "bergen-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "edmund-sommer",
+   "name": "Edmund Sommer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "bergen-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "bergen-port",
+     "text": "Commander? Edmund Sommer, at your service. I'll have you where you need to be in no time.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "paul-meyer",
+   "name": "Paul Meyer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [
+    "port-of-narvik"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-narvik",
+     "text": "So you've made it here. I'm Fregattenkapitän Paul Meyer, flotilla commander. I've seen your file - the Kriegsmarine needs officers who deliver, and I trust you won't disappoint. Take care of the boat we're giving you.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "joachim-hartmann",
+   "name": "Joachim Hartmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [
+    "port-of-narvik"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-narvik",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "viktor-kaiser",
+   "name": "Viktor Kaiser",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "port-of-narvik"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-narvik",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "kurt-schwarz",
+   "name": "Kurt Schwarz",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-narvik"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-narvik",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "konrad-hahn",
+   "name": "Konrad Hahn",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-narvik"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-narvik",
+     "text": "Commander? Konrad Hahn, your driver. Ready to take you wherever you need to go.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "gottfried-wagner",
+   "name": "Gottfried Wagner",
    "kind": "staff",
    "born": null,
    "wears": [],
    "job": "operations-officer",
-   "port": null,
    "ports": [
-    "la-rochelle-port",
-    "port-of-brest",
-    "port-of-kiel",
-    "wilhelmshaven-port"
+    "la-spezia-port",
+    "port-of-marseille"
    ],
-   "text": "Commander. I'm Korvettenkapitän Klaus Schmid, First Admiral Staff Officer for FdU West. I'll be handling your operational briefings and grid allocations in the Atlantic on behalf of the BdU. Is your boat ready for sea?"
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Commander. I'm Korvettenkapitän Ulrich Reuter, First Admiral Staff Officer for FdU Norway. I'll be handling your operational briefings and grid allocations in the Arctic on behalf of the BdU. Is your boat ready for sea?",
+     "says": "Ulrich Reuter"
+    }
+   ]
+  },
+  {
+   "id": "helmut-wolf",
+   "name": "Helmut Wolf",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Ah, our new arrival. I'm Fregattenkapitän Helmut Wolf, commander of this flotilla. Your file has crossed my desk - the Kriegsmarine has high expectations, and so do I. Prove yourself worthy of the boat under your command.",
+     "says": null
+    },
+    {
+     "port": "port-of-marseille",
+     "text": "You must be the new commander. I'm Fregattenkapitän Joachim Schuster, in command of this flotilla. I've read through your record - the Kriegsmarine needs dependable men, and I expect nothing less. I run a tight operation here - I trust you'll fit right in.",
+     "says": "Joachim Schuster"
+    }
+   ]
+  },
+  {
+   "id": "ulrich-peters",
+   "name": "Ulrich Peters",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "franz-haas",
+   "name": "Franz Haas",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "horst-kramer",
+   "name": "Horst Krämer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "la-spezia-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "oskar-baumann",
+   "name": "Oskar Baumann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "la-spezia-port"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "la-spezia-port",
+     "text": "Commander? Oskar Baumann, reporting as your driver. I'll get you wherever you need to be.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "joachim-schuster",
+   "name": "Joachim Schuster",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [],
+   "place": null,
+   "unused": true,
+   "talk": [
+    {
+     "port": "port-of-marseille",
+     "text": "You must be the new commander. I'm Fregattenkapitän Joachim Schuster, in command of this flotilla. I've read through your record - the Kriegsmarine needs dependable men, and I expect nothing less. I run a tight operation here - I trust you'll fit right in.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "johann-meyer",
+   "name": "Johann Meyer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [],
+   "place": null,
+   "unused": true,
+   "talk": [
+    {
+     "port": "port-of-marseille",
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "heinz-becker",
+   "name": "Heinz Becker",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [],
+   "place": null,
+   "unused": true,
+   "talk": [
+    {
+     "port": "port-of-marseille",
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "johann-frank",
+   "name": "Johann Frank",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-marseille"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-marseille",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "heinz-kraus",
+   "name": "Heinz Kraus",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-marseille"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-marseille",
+     "text": "Commander? Heinz Kraus, your driver here. Point me in the right direction and I'll have you there.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "johann-zimmermann",
+   "name": "Johann Zimmermann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-commander",
+   "ports": [],
+   "place": "Port of Penang",
+   "unused": false,
+   "talk": [
+    {
+     "port": null,
+     "text": "Ah, you've arrived at last. I'm Fregattenkapitän Johann Zimmermann, commander of this flotilla. I've reviewed your service record - the Kriegsmarine doesn't send men this far without good reason. I look forward to seeing what you can do.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "reinhard-fuchs",
+   "name": "Reinhard Fuchs",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "supply-officer",
+   "ports": [],
+   "place": "Port of Penang",
+   "unused": false,
+   "talk": [
+    {
+     "port": null,
+     "text": "Welcome, Commander. I'm the flotilla quartermaster. I'm responsible for supplies, ammunition, and technical equipment for your boat. Just tell me what you require.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "heinrich-schroder",
+   "name": "Heinrich Schröder",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "flotilla-adjutant",
+   "ports": [],
+   "place": "Port of Penang",
+   "unused": false,
+   "talk": [
+    {
+     "port": null,
+     "text": "Welcome, Commander. I am the flotilla adjutant. I handle personnel matters, transfers, and the composition of your crew. If you need reinforcements or adjustments, just let me know.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "oskar-schumacher",
+   "name": "Oskar Schumacher",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [],
+   "place": "Port of Penang",
+   "unused": false,
+   "talk": [
+    {
+     "port": null,
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "albrecht-berger",
+   "name": "Albrecht Berger",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [],
+   "place": "Port of Penang",
+   "unused": false,
+   "talk": [
+    {
+     "port": null,
+     "text": "Commander? Albrecht Berger, your driver. Long way from home, but I know my way around. I'll take you wherever you need.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "berthold-koch",
+   "name": "Berthold Koch",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "salamis-naval-base"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "salamis-naval-base",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "franz-weber",
+   "name": "Franz Weber",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "salamis-naval-base"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "salamis-naval-base",
+     "text": "Commander? Franz Weber, your driver. I'm ready to take you wherever you need to go.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "georg-graf",
+   "name": "Georg Graf",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-dunkirk"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-dunkirk",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "bernhard-braun",
+   "name": "Bernhard Braun",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-dunkirk"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-dunkirk",
+     "text": "Commander? Bernhard Braun, at your disposal. I'll drive you wherever you need.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "albrecht-lehmann",
+   "name": "Albrecht Lehmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-brunsbuttel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brunsbuttel",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "erich-hoffmann",
+   "name": "Erich Hoffmann",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-brunsbuttel"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-brunsbuttel",
+     "text": "Commander? Erich Hoffmann, your driver. Wherever you need to go, I'll have you there.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "alfred-jager",
+   "name": "Alfred Jäger",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-tunis"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-tunis",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "manfred-haas",
+   "name": "Manfred Haas",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-tunis"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-tunis",
+     "text": "Commander? Manfred Haas, your driver. Tell me where and I'll get you there.",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "klaus-konig",
+   "name": "Klaus König",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "harbor-captain",
+   "ports": [
+    "port-of-tobruk"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-tobruk",
+     "text": "Commander, welcome to this base. I'm Port Captain here. Whatever your boat needs, I can arrange it. That's what I'm here for. Now then, what can I do for you?",
+     "says": null
+    }
+   ]
+  },
+  {
+   "id": "ludwig-meyer",
+   "name": "Ludwig Meyer",
+   "kind": "staff",
+   "born": null,
+   "wears": [],
+   "job": "driver",
+   "ports": [
+    "port-of-tobruk"
+   ],
+   "place": null,
+   "unused": false,
+   "talk": [
+    {
+     "port": "port-of-tobruk",
+     "text": "Commander? Ludwig Meyer, your driver. I'll take you wherever you need to go.",
+     "says": null
+    }
+   ]
   }
  ]
 }

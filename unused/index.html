@@ -1,0 +1,58 @@
+---
+title: Unused content
+names: [cut content, removed content, leftovers, beta, backer demo, Falcon, heatstroke, French Speaker, B-17, Klaus Graf]
+description: "What is in the files of UBOAT but never appears in the game: an older first campaign, a mission, events, skills and names."
+sources: { All: [text, code, data] }
+---
+{% assign u = site.data.unused.data %}<article class="entry"><h1>{{ page.title }}</h1>
+<div class="prose">
+<p><b>Unused content</b> is material in the files of <i>UBOAT</i> that a player never meets in the game. Most of it is left over from the test versions before the release in early access. It consists of texts, names and in some cases working events that nothing in the game starts. This article covers the base game.</p>
+
+<h2>The first campaign</h2>
+<p>The test versions had a scripted opening with the name "Beginnings", numbered as the first campaign. Its objectives and its order from headquarters are still in the text files, together with names for the wreck, a British destroyer and an aircraft carrier. The present game teaches the same things in the separate missions of the <a href="{{ '/tutorial/' | relative_url }}">tutorial</a>.</p>
+<p>The boat was sent to the wreck of the freighter <i>Falcon</i> in the first days of the war to recover a radar prototype. The order read:</p>
+<blockquote>{{ u.first_order }}</blockquote>
+<p>The {{ u.first.size }} objectives follow in the order of the file, which may not be exactly the order in which they were played. They lead from the wreck to an escape from a destroyer, the repair of a flooded boat and an attack on an aircraft carrier.</p>
+<ol>{% for s in u.first %}<li>{{ s.step }}</li>{% endfor %}</ol>
+<p>The officer Kohler in the last objective is Hilbert Kohler, one of the unused <a href="#officers">officers</a>.</p>
+
+<h2>Diversion mission</h2>
+<p>A mission called "Diversion" was to support an agent in an enemy port. The order, the {{ u.diversion.goals.size }} objectives and the closing report exist as texts, but the game has no mission that uses them. The order read:</p>
+<blockquote>{{ u.diversion.order }}</blockquote>
+<p>The objectives were "{{ u.diversion.goals | join: '" and "' }}" and the report at the end was "{{ u.diversion.done }}"</p>
+
+<h2>Events</h2>
+<h3>Heatstroke</h3>
+<p>The heatstroke event is complete, but it is missing from the list from which the game draws its <a href="{{ '/random-events/' | relative_url }}">random events</a>, and nothing else starts it. An officer other than the skipper would have been injured and put to bed.</p>
+<blockquote>{{ u.heatstroke }}</blockquote>
+<h3>Older crew events</h3>
+<p>Three events about the crew are older versions that are no longer in the list either. The game still has a tuberculosis event, {{ "tuberculosis" | ref: "random_events" }}, with a new text. In the older ones the skipper chose a punishment, up to execution.</p>
+{% for e in u.events %}<h4>{{ e.name }}</h4>
+<blockquote>{{ e.text }}</blockquote>
+<div class="scroll"><table class="data"><thead><tr><th>Answer</th><th>Effect according to the text</th></tr></thead><tbody>{% for c in e.choices %}<tr><td>{{ c.name }}</td><td>{{ c.effect | join: " " }}</td></tr>{% endfor %}</tbody></table></div>
+{% endfor %}
+<h3>A photo for the war correspondent</h3>
+<p>The {{ "war-correspondent" | ref: "modifiers" }} was once to ask for pictures of the crew. The question is written, but never asked.</p>
+<blockquote>{{ u.photo }}</blockquote>
+
+<h2>Skills</h2>
+<p>Three <a href="{{ '/crew/' | relative_url }}">officer skills</a> have a name and a description, but no entry among the skills an officer can learn.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Skill</th><th>Description in the game files</th></tr></thead><tbody>{% for s in u.skills %}<tr><td>{{ s.name }}</td><td>{{ s.text }}</td></tr>{% endfor %}</tbody></table></div>
+
+<h2 id="officers">Officers and port staff</h2>
+<p>The files contain a group of default officers: {{ u.officers | join: ", " }}. They are meant for a boat without officers of its own, and every <a href="{{ '/campaigns/' | relative_url }}">campaign start</a> has its own.</p>
+<p>The flotilla headquarters in the {{ "port-of-marseille" | ref: "ports" }} was given its own staff, {% assign ms = site.data.characters.data | where: "unused", true %}{% for m in ms %}{{ m.id | ref: "characters" }}{% unless forloop.last %}, {% endunless %}{% endfor %}, but the port shows the staff of the {{ "la-spezia-port" | ref: "ports" }}. The flotilla commander there still introduces himself as Joachim Schuster.</p>
+<p>Three more name tags belong to jobs that no longer exist in the ports.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Name</th><th>Job on the tag</th></tr></thead><tbody>{% for s in u.tags %}<tr><td>{{ s.name }}</td><td>{{ s.job }}</td></tr>{% endfor %}</tbody></table></div>
+
+<h2>Aircraft</h2>
+<p>The text files name the {{ u.plane }}, an American bomber that also hunted submarines. No <a href="{{ '/aircraft/' | relative_url }}">aircraft</a> of that name is in the game's list of units.</p>
+
+<h2>Messages of the test version</h2>
+<p>The files keep three messages that were shown to players of the test version.</p>
+{% for b in u.beta %}<h3>{{ b.name }}</h3>
+<blockquote>{{ b.text }}</blockquote>
+{% endfor %}
+<h2>See also</h2>
+<ul><li><a href="{{ '/uboat/' | relative_url }}">UBOAT (video game)</a></li><li><a href="{{ '/versions/' | relative_url }}">Game versions</a></li></ul>
+</div></article>
