@@ -1,0 +1,462 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "count": 73,
+  "groups": [
+   {
+    "name": "Campaign and money",
+    "commands": [
+     {
+      "name": "Budget",
+      "usage": "[amount]",
+      "text": "Adds money. Without an amount it adds 10,000. A negative amount takes money away."
+     },
+     {
+      "name": "Reputation",
+      "usage": "amount",
+      "text": "Adds reputation points."
+     },
+     {
+      "name": "ShipUpgradePoints",
+      "usage": "amount",
+      "text": "Adds points for boat upgrades. <code>ShipUpgradePoints Info</code> prints the current number."
+     },
+     {
+      "name": "CrewXP",
+      "usage": "amount",
+      "text": "Adds experience points that the crew shares."
+     },
+     {
+      "name": "OffDuty",
+      "usage": "days",
+      "text": "Adds days off duty."
+     },
+     {
+      "name": "StartTask",
+      "usage": "name",
+      "text": "Starts a project at headquarters."
+     },
+     {
+      "name": "Task",
+      "usage": "Finish name",
+      "text": "Starts a project at headquarters and completes it at once."
+     },
+     {
+      "name": "Campaign",
+      "usage": "Start name",
+      "text": "Starts an assignment for a campaign objective from La Rochelle. <code>Campaign Stage name number</code> sets how far the objective has come."
+     },
+     {
+      "name": "Mission",
+      "usage": "Stage number",
+      "text": "Jumps to a stage of the current mission. With a plus sign, as in <code>+1</code>, it goes that many stages forward. <code>Mission Start name</code> starts a mission at sea, or a random one without a name. <code>Mission Summary</code> fills a patrol with sunk ships and shows its summary, in port only."
+     },
+     {
+      "name": "CrewMission",
+      "usage": "Start [name]",
+      "text": "Starts an event among the crew. Without a name the game picks one."
+     },
+     {
+      "name": "Rebase",
+      "usage": "port",
+      "text": "Moves the boat and its flotilla to a friendly port."
+     },
+     {
+      "name": "SimulateProgress",
+      "usage": "",
+      "text": "Adds five sunk freighters of 6,000 GRT to the career. In port without an assignment it also makes up a patrol that is ready to be reported."
+     },
+     {
+      "name": "InspectionStats",
+      "usage": "",
+      "text": "Counts a random ship as inspected for the objective Southern Routes."
+     }
+    ]
+   },
+   {
+    "name": "Time, place and weather",
+    "commands": [
+     {
+      "name": "Skip",
+      "usage": "number [unit]",
+      "text": "Skips time. The unit is <code>seconds</code>, <code>minutes</code>, <code>hours</code> or <code>days</code>, and days if it is left out."
+     },
+     {
+      "name": "Teleport",
+      "usage": "latitude longitude",
+      "text": "Moves the boat to a position. Without numbers, and with the map open, it moves the boat to the mouse pointer."
+     },
+     {
+      "name": "Weather",
+      "usage": "[kind]",
+      "text": "Changes the weather to <code>Foggy</code>, <code>Fog</code>, <code>Campaign</code>, <code>Calm</code>, <code>SunnyWaves</code>, <code>Cloudy</code> or <code>Storm</code>. It is <code>Fog</code> if the kind is left out. Any other word brings the normal weather back."
+     },
+     {
+      "name": "WeatherUpdate",
+      "usage": "",
+      "text": "Refreshes the reflections of the sky."
+     },
+     {
+      "name": "Tide",
+      "usage": "number",
+      "text": "Fixes the tide. <code>Tide Info</code> prints the lowest tide possible at the boat, and any other word brings the normal tide back."
+     }
+    ]
+   },
+   {
+    "name": "The boat",
+    "commands": [
+     {
+      "name": "Install",
+      "usage": "item",
+      "text": "Fits a piece of equipment into the first slot that takes it."
+     },
+     {
+      "name": "Dive",
+      "usage": "",
+      "text": "Puts the boat at periscope depth at once, with its ballast tanks full."
+     },
+     {
+      "name": "MakePlayerUndetectable",
+      "usage": "",
+      "text": "Hides the boat from sight, hydrophones, sonar and radar detectors."
+     },
+     {
+      "name": "AddSightRange",
+      "usage": "amount",
+      "text": "Lengthens the range of the lookout posts."
+     },
+     {
+      "name": "FloodBallastTanks",
+      "usage": "",
+      "text": "Fills the ballast tanks to 90%."
+     },
+     {
+      "name": "Damage",
+      "usage": "[device]",
+      "text": "Damages a device of the boat. Without a name it damages the device under the mouse pointer, or a random one."
+     },
+     {
+      "name": "Leak",
+      "usage": "",
+      "text": "Damages a random device that can leak."
+     },
+     {
+      "name": "Flaw",
+      "usage": "",
+      "text": "Gives a random device on board a flaw."
+     },
+     {
+      "name": "UsabilityFlaw",
+      "usage": "[device]",
+      "text": "Gives a device a flaw that makes it work worse. Without a name it picks one at random."
+     }
+    ]
+   },
+   {
+    "name": "The crew",
+    "commands": [
+     {
+      "name": "XP",
+      "usage": "[name] amount",
+      "text": "Gives a crew member experience points. Without a name they go to the selected person, or to every officer if nobody is selected."
+     },
+     {
+      "name": "Wound",
+      "usage": "[name]",
+      "text": "Wounds a crew member, at random without a name. <code>Wound All</code> wounds everybody except the first person of the crew."
+     },
+     {
+      "name": "Kill",
+      "usage": "[name]",
+      "text": "Kills a crew member, at random without a name."
+     },
+     {
+      "name": "Infect",
+      "usage": "",
+      "text": "Makes a random crew member ill."
+     },
+     {
+      "name": "Trauma",
+      "usage": "[name]",
+      "text": "Gives a crew member full trauma. Without a name it raises the stress on board to the maximum."
+     },
+     {
+      "name": "TightPacking",
+      "usage": "",
+      "text": "Teaches the skipper the skill Tight packing."
+     },
+     {
+      "name": "AddCaptives",
+      "usage": "number",
+      "text": "Brings captured Allied sailors on board."
+     },
+     {
+      "name": "CrewOnDeck",
+      "usage": "",
+      "text": "Places the crew on deck as they stand when the boat surrenders."
+     },
+     {
+      "name": "Voice",
+      "usage": "",
+      "text": "Makes the commander say the line for a damage report."
+     },
+     {
+      "name": "Animation",
+      "usage": "ReadReport",
+      "text": "Makes the selected person read a sheet of paper."
+     },
+     {
+      "name": "RefreshPortraits",
+      "usage": "",
+      "text": "Draws the portraits of the crew again."
+     }
+    ]
+   },
+   {
+    "name": "Ships and contacts",
+    "commands": [
+     {
+      "name": "Detect",
+      "usage": "number",
+      "text": "Shows the nearest unknown groups on the map. <code>Detect All</code> shows every group, and <code>Constantly</code> after the number repeats the command without end."
+     },
+     {
+      "name": "Spawn",
+      "usage": "[kind] [route] [distance] [Spotted]",
+      "text": "Makes a group appear in front of the boat. The kind is <code>Warships</code>, <code>Convoy</code>, <code>Transport</code>, <code>Submarine</code> or the name of one ship. With <code>Spotted</code> it is already on the map. <code>Spawn CoastalPatrol</code> calls a British coastal patrol."
+     },
+     {
+      "name": "SpawnAdditionalEncounter",
+      "usage": "",
+      "text": "Tries to make a chance encounter appear within sight."
+     },
+     {
+      "name": "AircraftAttack",
+      "usage": "",
+      "text": "Tries to start an air attack."
+     },
+     {
+      "name": "Wolfpack",
+      "usage": "",
+      "text": "Reports the nearest convoy that no wolfpack is after to headquarters."
+     },
+     {
+      "name": "Scenario",
+      "usage": "name",
+      "text": "Sets up a scene. The names are in the next section."
+     },
+     {
+      "name": "IdentifyPortDefenses",
+      "usage": "",
+      "text": "Shows the mines, nets and guns of every port."
+     },
+     {
+      "name": "DrawGroupRoutes",
+      "usage": "[route]",
+      "text": "Draws the route of the selected group on the map. With nothing selected it draws the routes of all groups, or of those with the word in their name."
+     },
+     {
+      "name": "EntityInfo",
+      "usage": "name",
+      "text": "Prints the values of the nearest unit with this name."
+     }
+    ]
+   },
+   {
+    "name": "Damage to a target",
+    "commands": [
+     {
+      "name": "Torpedo",
+      "usage": "[name]",
+      "text": "Launches a G7a at the target from 270 metres away. With a name it takes a unit whose name contains the word."
+     },
+     {
+      "name": "Bomb",
+      "usage": "",
+      "text": "Drops a 40 lb bomb on the target. If the target is 5 metres deep or more, it drops a Mark VII depth charge instead."
+     },
+     {
+      "name": "Explosives",
+      "usage": "",
+      "text": "Sets off a demolition charge under the target after two seconds."
+     },
+     {
+      "name": "Explode",
+      "usage": "",
+      "text": "Blows up a compartment of the target that holds ammunition."
+     },
+     {
+      "name": "Flames",
+      "usage": "",
+      "text": "Sets the target on fire."
+     },
+     {
+      "name": "Break",
+      "usage": "",
+      "text": "Breaks the hull of the target in two."
+     },
+     {
+      "name": "FloodBow",
+      "usage": "",
+      "text": "Fills the foremost dry compartment of the target to 90%."
+     },
+     {
+      "name": "FloodStern",
+      "usage": "",
+      "text": "Fills the rearmost dry compartment of the target to 90%."
+     },
+     {
+      "name": "Travel",
+      "usage": "power turn",
+      "text": "Makes the target sail with this engine power and this turn."
+     }
+    ]
+   },
+   {
+    "name": "Tests of the studio",
+    "commands": [
+     {
+      "name": "TorpedoTest",
+      "usage": "[ship] [torpedoes]",
+      "text": "Makes 16 ships appear and launches torpedoes at each. It is one torpedo and Liberty ships if nothing is given."
+     },
+     {
+      "name": "ShellTest",
+      "usage": "[ship] [shells] [shell]",
+      "text": "Makes 16 ships appear and fires shells into each."
+     },
+     {
+      "name": "HullBreakTest",
+      "usage": "[ship] [torpedoes]",
+      "text": "Makes 16 ships appear and hits each where its hull can break."
+     },
+     {
+      "name": "DamageTest",
+      "usage": "",
+      "text": "Makes 45 Large Freighters appear and hits each in a different place."
+     },
+     {
+      "name": "PerformanceTest",
+      "usage": "",
+      "text": "Makes a convoy of 120 Liberty ships appear in sunny weather with waves."
+     },
+     {
+      "name": "LaRochelleStressTest",
+      "usage": "",
+      "text": "Moves the boat in and out of La Rochelle until Escape is pressed."
+     },
+     {
+      "name": "GroupsStressTest",
+      "usage": "",
+      "text": "Moves the boat from group to group until Escape is pressed."
+     },
+     {
+      "name": "LeakDetection",
+      "usage": "",
+      "text": "Saves, loads and saves again under the names Leak Detection and Leak Detection 2."
+     },
+     {
+      "name": "Memory",
+      "usage": "Profile",
+      "text": "Prints how much memory the game uses. The other words are <code>TextureStats</code>, <code>Collect</code> and <code>LogNullResourceReferents</code>."
+     },
+     {
+      "name": "Print",
+      "usage": "ExecutionQueue",
+      "text": "Prints the queue of tasks that the game is working through."
+     },
+     {
+      "name": "LoopedExceptionTest",
+      "usage": "",
+      "text": "Causes an error in every frame."
+     },
+     {
+      "name": "Compensate",
+      "usage": "",
+      "text": "Moves the origin of the 3D scene to the boat."
+     },
+     {
+      "name": "Broadphase",
+      "usage": "size",
+      "text": "Rebuilds the regions that the game uses to find collisions."
+     },
+     {
+      "name": "ElevationEdit",
+      "usage": "[Stop]",
+      "text": "Turns the editor for the height of the terrain on or off."
+     },
+     {
+      "name": "CopyConvoyPath",
+      "usage": "",
+      "text": "Copies the lines drawn on the map near the mouse pointer to the clipboard as a convoy route."
+     },
+     {
+      "name": "CopyHarborDefensePatrolPaths",
+      "usage": "",
+      "text": "Copies the lines drawn on the visible part of the map to the clipboard as patrol routes."
+     },
+     {
+      "name": "ResetAchievements",
+      "usage": "",
+      "text": "Deletes all Steam achievements and statistics of the game."
+     }
+    ]
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "Convoy Attack",
+    "text": "A convoy from Liverpool appears near the boat in the Atlantic and is already on the map."
+   },
+   {
+    "name": "Wolfpack Attack",
+    "text": "A convoy and four other U-boats appear for a wolfpack attack."
+   },
+   {
+    "name": "Freighter Inspection",
+    "text": "A freighter under a neutral flag appears next to the boat. The name of another ship can follow."
+   },
+   {
+    "name": "Tanker Inspection",
+    "text": "A tanker under a neutral flag appears next to the boat. The name of another ship can follow."
+   },
+   {
+    "name": "Freighter Flammable Cargo",
+    "text": "A Liberty ship loaded with coal appears next to the boat."
+   },
+   {
+    "name": "Freighter Explosive Cargo",
+    "text": "A Liberty ship loaded with shells appears next to the boat."
+   },
+   {
+    "name": "Freighter Iron Ore",
+    "text": "A Liberty ship loaded with iron ore appears next to the boat."
+   },
+   {
+    "name": "Warship vs Merchant",
+    "text": "A German freighter and a British F-class destroyer appear."
+   },
+   {
+    "name": "Indirect Detection",
+    "text": "A British convoy appears a little outside sight."
+   },
+   {
+    "name": "Random Encounter",
+    "text": "A British convoy appears close to the boat."
+   },
+   {
+    "name": "Random Encounter 2",
+    "text": "A British convoy appears on a course that passes the boat."
+   },
+   {
+    "name": "Random Encounter 3",
+    "text": "The same convoy with most of its ships missing."
+   },
+   {
+    "name": "Convoy Turns Back",
+    "text": "A British convoy appears close to the boat and turns around."
+   }
+  ]
+ }
+}

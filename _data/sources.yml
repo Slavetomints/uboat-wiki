@@ -1,6 +1,8 @@
 kinds:
   data: { text: "UBOAT game data files, build BUILD. Deep Water Studio." }
   code: { text: "UBOAT game code, build BUILD. Deep Water Studio." }
+  launcher: { text: "UBOAT Launcher, build BUILD. Deep Water Studio." }
+  template: { text: "Unity mod template that comes with UBOAT build BUILD. Deep Water Studio." }
   text: { text: "UBOAT in-game text, build BUILD. Deep Water Studio." }
   art: { text: "Pictures from UBOAT, build BUILD. Deep Water Studio." }
   sums: { text: "Worked out for this wiki from the numbers in UBOAT build BUILD." }

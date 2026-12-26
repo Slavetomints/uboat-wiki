@@ -1,0 +1,458 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "read": "2026-12-26",
+  "mods": [
+   {
+    "id": "1921222481",
+    "name": "Grey wolves texture pack",
+    "now": 65637,
+    "ever": 102476,
+    "created": "2019-11-26",
+    "updated": "2026-04-25",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1921222481"
+   },
+   {
+    "id": "1974532797",
+    "name": "Authentic Goods",
+    "now": 54976,
+    "ever": 90865,
+    "created": "2020-01-20",
+    "updated": "2020-01-24",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1974532797"
+   },
+   {
+    "id": "2682323593",
+    "name": "Enhanced Identification Book",
+    "now": 49008,
+    "ever": 78460,
+    "created": "2021-12-14",
+    "updated": "2024-08-15",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2682323593"
+   },
+   {
+    "id": "2374336654",
+    "name": "Custom Actions",
+    "now": 33601,
+    "ever": 66472,
+    "created": "2021-01-26",
+    "updated": "2026-12-13",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2374336654"
+   },
+   {
+    "id": "2397616976",
+    "name": "Historical Flags and Identification Booklet",
+    "now": 40720,
+    "ever": 66156,
+    "created": "2021-02-16",
+    "updated": "2024-09-01",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2397616976"
+   },
+   {
+    "id": "2114304535",
+    "name": "U-Boat Expanded",
+    "now": 33274,
+    "ever": 64463,
+    "created": "2020-05-31",
+    "updated": "2026-07-03",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2114304535"
+   },
+   {
+    "id": "2405515122",
+    "name": "Enhanced BdU Convoys Reports",
+    "now": 30803,
+    "ever": 57396,
+    "created": "2021-02-23",
+    "updated": "2024-09-02",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2405515122"
+   },
+   {
+    "id": "2898164268",
+    "name": "Shared Bundles for Entities",
+    "now": 35613,
+    "ever": 50848,
+    "created": "2022-12-06",
+    "updated": "2026-09-26",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2898164268"
+   },
+   {
+    "id": "2876807388",
+    "name": "Community Patch",
+    "now": 31142,
+    "ever": 48965,
+    "created": "2022-10-18",
+    "updated": "2024-09-01",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2876807388"
+   },
+   {
+    "id": "2282199115",
+    "name": "TDC MOD (TVh-Re/S3)",
+    "now": 20954,
+    "ever": 45498,
+    "created": "2020-11-09",
+    "updated": "2022-10-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2282199115"
+   },
+   {
+    "id": "1923181457",
+    "name": "More Radio Music",
+    "now": 23672,
+    "ever": 44688,
+    "created": "2019-11-28",
+    "updated": "2023-07-21",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923181457"
+   },
+   {
+    "id": "2892964674",
+    "name": "German Aircraft Bundle",
+    "now": 29365,
+    "ever": 43844,
+    "created": "2022-11-25",
+    "updated": "2026-06-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2892964674"
+   },
+   {
+    "id": "2283105437",
+    "name": "Compass Navigation",
+    "now": 19040,
+    "ever": 41917,
+    "created": "2020-11-10",
+    "updated": "2020-11-11",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2283105437"
+   },
+   {
+    "id": "2814772283",
+    "name": "Realistic Uniforms",
+    "now": 22573,
+    "ever": 41477,
+    "created": "2022-05-30",
+    "updated": "2022-06-12",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2814772283"
+   },
+   {
+    "id": "2894542870",
+    "name": "Allied Aircraft Bundle",
+    "now": 26860,
+    "ever": 40351,
+    "created": "2022-11-28",
+    "updated": "2026-06-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2894542870"
+   },
+   {
+    "id": "2070639610",
+    "name": "Realistic Diesel Exhaust Smoke",
+    "now": 18462,
+    "ever": 40289,
+    "created": "2020-04-22",
+    "updated": "2020-11-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2070639610"
+   },
+   {
+    "id": "1924669263",
+    "name": "Expanded Ship Names (End of Support)",
+    "now": 16334,
+    "ever": 39071,
+    "created": "2019-11-30",
+    "updated": "2023-02-15",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1924669263"
+   },
+   {
+    "id": "2900026771",
+    "name": "Ship-Bundle (Beta WIP)",
+    "now": 25818,
+    "ever": 37788,
+    "created": "2022-12-10",
+    "updated": "2026-09-26",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2900026771"
+   },
+   {
+    "id": "2148395762",
+    "name": "Slot Machine - Add extra slots to your sub",
+    "now": 20893,
+    "ever": 36752,
+    "created": "2020-06-30",
+    "updated": "2024-08-09",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2148395762"
+   },
+   {
+    "id": "2381662603",
+    "name": "Expanded Crew",
+    "now": 16191,
+    "ever": 34772,
+    "created": "2021-02-02",
+    "updated": "2026-10-27",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2381662603"
+   },
+   {
+    "id": "2583804915",
+    "name": "Functional RDF antenna",
+    "now": 16150,
+    "ever": 33974,
+    "created": "2021-08-24",
+    "updated": "2024-08-15",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2583804915"
+   },
+   {
+    "id": "2610703637",
+    "name": "Emblems Expanded",
+    "now": 14891,
+    "ever": 33031,
+    "created": "2021-09-25",
+    "updated": "2026-10-17",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2610703637"
+   },
+   {
+    "id": "1923146588",
+    "name": "Großdeutscher Rundfunk",
+    "now": 16996,
+    "ever": 32943,
+    "created": "2019-11-28",
+    "updated": "2026-04-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923146588"
+   },
+   {
+    "id": "1981227802",
+    "name": "Historical loading screens (2024.1)",
+    "now": 17760,
+    "ever": 32318,
+    "created": "2020-01-27",
+    "updated": "2022-11-21",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1981227802"
+   },
+   {
+    "id": "1932294137",
+    "name": "Expanded Ports (End of Support)",
+    "now": 13165,
+    "ever": 32308,
+    "created": "2019-12-08",
+    "updated": "2023-10-24",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1932294137"
+   },
+   {
+    "id": "1979224350",
+    "name": "Authentic Vacations",
+    "now": 14363,
+    "ever": 29705,
+    "created": "2020-01-25",
+    "updated": "2020-02-22",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1979224350"
+   },
+   {
+    "id": "3342143865",
+    "name": "World War Radio",
+    "now": 22529,
+    "ever": 29383,
+    "created": "2024-10-03",
+    "updated": "2026-06-29",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3342143865"
+   },
+   {
+    "id": "2930842099",
+    "name": "Sounds Of War",
+    "now": 18635,
+    "ever": 27232,
+    "created": "2023-02-09",
+    "updated": "2025-01-28",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2930842099"
+   },
+   {
+    "id": "1959088935",
+    "name": "Expanded Convoys and Shipping Lanes (End of Support)",
+    "now": 10474,
+    "ever": 26220,
+    "created": "2020-01-04",
+    "updated": "2023-02-15",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1959088935"
+   },
+   {
+    "id": "2799737002",
+    "name": "Sinking Physics Overhaul",
+    "now": 12753,
+    "ever": 26141,
+    "created": "2022-04-25",
+    "updated": "2023-07-26",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2799737002"
+   },
+   {
+    "id": "1949871543",
+    "name": "Instant Research",
+    "now": 11777,
+    "ever": 26136,
+    "created": "2019-12-28",
+    "updated": "2020-02-05",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1949871543"
+   },
+   {
+    "id": "2815913471",
+    "name": "Realistic VIIC Exterior & Camouflage Skins",
+    "now": 11090,
+    "ever": 25782,
+    "created": "2022-06-02",
+    "updated": "2022-10-20",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2815913471"
+   },
+   {
+    "id": "2421790822",
+    "name": "Iron Coffins",
+    "now": 8951,
+    "ever": 23298,
+    "created": "2021-03-11",
+    "updated": "2026-12-21",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2421790822"
+   },
+   {
+    "id": "3444429409",
+    "name": "Realistic Uniforms Revival",
+    "now": 17375,
+    "ever": 22903,
+    "created": "2025-03-14",
+    "updated": "2026-10-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3444429409"
+   },
+   {
+    "id": "2353831033",
+    "name": "Improved Cargo Drops",
+    "now": 10875,
+    "ever": 22747,
+    "created": "2021-01-07",
+    "updated": "2026-10-27",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2353831033"
+   },
+   {
+    "id": "2290280091",
+    "name": "Sinking Physics Overhaul (Use SPO 2022.1)",
+    "now": 7888,
+    "ever": 22051,
+    "created": "2020-11-17",
+    "updated": "2021-07-01",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2290280091"
+   },
+   {
+    "id": "3266615017",
+    "name": "Sinking Physics Overhaul 2",
+    "now": 11243,
+    "ever": 21783,
+    "created": "2024-06-12",
+    "updated": "2024-08-10",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3266615017"
+   },
+   {
+    "id": "3729673507",
+    "name": "Nose Down",
+    "now": 19820,
+    "ever": 21253,
+    "created": "2026-05-20",
+    "updated": "2026-12-22",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3729673507"
+   },
+   {
+    "id": "1991452964",
+    "name": "Dark SFX",
+    "now": 8360,
+    "ever": 20782,
+    "created": "2020-02-08",
+    "updated": "2020-02-20",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1991452964"
+   },
+   {
+    "id": "3073626885",
+    "name": "Breathe Easier",
+    "now": 12910,
+    "ever": 20127,
+    "created": "2023-11-05",
+    "updated": "2026-05-02",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3073626885"
+   },
+   {
+    "id": "2692155819",
+    "name": "More Officers on Board",
+    "now": 9777,
+    "ever": 19607,
+    "created": "2021-12-24",
+    "updated": "2023-01-25",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2692155819"
+   },
+   {
+    "id": "3270955106",
+    "name": "Bearings for Map Tools - 1.0",
+    "now": 13272,
+    "ever": 19600,
+    "created": "2024-06-19",
+    "updated": "2024-08-03",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3270955106"
+   },
+   {
+    "id": "3265904990",
+    "name": "Bigger Crew Limit",
+    "now": 12963,
+    "ever": 19109,
+    "created": "2024-06-11",
+    "updated": "2026-06-16",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3265904990"
+   },
+   {
+    "id": "1945302521",
+    "name": "Crew Name Diversity",
+    "now": 8791,
+    "ever": 18963,
+    "created": "2019-12-24",
+    "updated": "2021-02-02",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1945302521"
+   },
+   {
+    "id": "2311498494",
+    "name": "Easier resupply",
+    "now": 9472,
+    "ever": 18829,
+    "created": "2020-12-06",
+    "updated": "2024-08-14",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2311498494"
+   },
+   {
+    "id": "2586566270",
+    "name": "Device Energy Management",
+    "now": 5954,
+    "ever": 18603,
+    "created": "2021-08-27",
+    "updated": "2023-01-18",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2586566270"
+   },
+   {
+    "id": "3247807531",
+    "name": "Kitchen Capacity Adjusted",
+    "now": 12544,
+    "ever": 17980,
+    "created": "2024-05-16",
+    "updated": "2026-04-17",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3247807531"
+   },
+   {
+    "id": "2303529052",
+    "name": "Improved Ballast Control",
+    "now": 6653,
+    "ever": 17268,
+    "created": "2020-11-29",
+    "updated": "2021-02-11",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2303529052"
+   },
+   {
+    "id": "3419126557",
+    "name": "Das Book",
+    "now": 12892,
+    "ever": 17218,
+    "created": "2025-02-01",
+    "updated": "2025-03-08",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3419126557"
+   },
+   {
+    "id": "2331494749",
+    "name": "Expanded Radio Messages [Audio]",
+    "now": 6672,
+    "ever": 16767,
+    "created": "2020-12-23",
+    "updated": "2025-11-22",
+    "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2331494749"
+   }
+  ]
+ }
+}

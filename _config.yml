@@ -4,6 +4,7 @@ game_build: "24913406"
 studio_url: https://store.steampowered.com/app/494840/ # the studio's own domains are parked or dead
 steam_url: https://store.steampowered.com/app/494840/
 reddit_url: https://www.reddit.com/r/uboatgame/
+discord_url: https://discord.gg/KvEfvdQ # the invite in the game's own launcher
 dlc_url: https://store.steampowered.com/app/3985670/
 repo_url: https://github.com/Slavetomints/uboat-wiki
 collections:

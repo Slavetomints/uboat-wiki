@@ -1,0 +1,67 @@
+# what each of the most subscribed mods does, in this wiki's words. The numbers are in workshop.json
+- name: Overhauls and the world
+  mods:
+    "2114304535": Rebuilds the traffic at sea from historical data and adds patrols, news reports, messages and officer skills. It is unfinished by its author's own account, and it needs several of the mods listed under Files for other mods.
+    "2900026771": Adds about 70 ships. Not every navy uses all of them. It works alone and is also needed by U-Boat Expanded.
+    "1924669263": Gave every country a longer list of historical ship names. Its author has stopped updating it.
+    "1932294137": Made ports change hands over the course of the war. Its author has stopped updating it.
+    "1959088935": Added historical convoys and shipping lanes. Its author has stopped updating it.
+    "2405515122": Simulates radio reports from headquarters about convoys that other U-boats have found. The game got a similar feature of its own in version 2022.1.
+    "2876807388": Fixes several rare errors of the game.
+- name: Damage, diving and realism
+  mods:
+    "2421790822": Changes flooding, air pressure, leaks and the use of air on board. It works with the Type VII only, and it needs Custom Actions. Its author calls it a first alpha version.
+    "2303529052": Changed the control of the ballast tanks. It is now a part of Iron Coffins, and the two do not work together.
+    "3729673507": Makes the boat tilt when it dives, by the angles of the German diving regulations.
+    "2799737002": Changed how ships flood and sink in version 2022.1. The studio has since replaced the damage system of the game.
+    "2290280091": The version of the same mod for the game before 2022.1.
+    "3266615017": The second version of the same mod. Its author says that it does not work since version 2025.1.
+    "2070639610": Adds smoke to the diesel engines when they start or run hard. The enemy can see the smoke.
+    "3073626885": Makes the air on board last longer. It is made for the crews of Bigger Crew Limit.
+    "2586566270": Gave more devices on board a use of electricity. A newer version has a page of its own on the Workshop.
+- name: Crew
+  mods:
+    "2381662603": Raises the limit of sailors on board to 30. It works with saves that already exist.
+    "3265904990": Raises the limit of sailors to 22 on Type II, 30 on Type VII and 35 on Type IX boats, and that of officers to nine. It needs a new campaign.
+    "2692155819": Raises the limit of officers to twelve, bought with reputation at headquarters.
+    "1945302521": Adds about 250 first names and 2,000 surnames for the crew.
+    "2814772283": Gives the uniforms of the crew historical colours and textures. Its author has stopped working on it.
+    "3444429409": Changes uniforms, caps, badges and shoulder boards. It is a new mod by another author, inspired by Realistic Uniforms.
+    "1979224350": Changes the holidays of the crew and doubles what they cost.
+- name: Supplies and equipment
+  mods:
+    "2148395762": Adds slots to the storage rooms, so that weight is the limit.
+    "3247807531": Lets each of the four slots of the galley hold 100 items. It needs a new campaign.
+    "2311498494": Makes ports restock the torpedo type that they have least of, and gives them 40 torpedo slots. It needs a new campaign.
+    "2353831033": Adds scrap metal, spare parts, medical kits, coffee and ammunition to what sunken ships leave behind.
+    "1949871543": Takes the requirements away from research, so that every technology can be tried at once. It needs a new campaign.
+- name: Aiming, tools and interface
+  mods:
+    "2282199115": Adds a model of the torpedo data computer T.Vh.Re.S3 that is worked by hand. It was praised by the studio in 2020.
+    "2682323593": Replaces the identification book of the periscope and the UZO.
+    "2283105437": Adds a gyrocompass to the controls, on which a new course can be set.
+    "3270955106": Shows the bearing of lines drawn on the map.
+    "3419126557": Adds a book of tables and charts for aiming and navigation.
+    "2583804915": Raises and lowers the direction finder antenna on the conning tower.
+- name: Looks
+  mods:
+    "1921222481": Adds historical flags, caps, uniforms and medals.
+    "1974532797": Gives food and other supplies new icons, some of them of brands of the time.
+    "2397616976": Adds ensigns and flags of more than 75 countries and territories, with a booklet to identify them.
+    "2610703637": Adds more than 350 emblems of real U-boats.
+    "2815913471": Repaints the hull and the conning towers of the Type VIIC.
+    "1981227802": Adds 60 historical photographs as loading screens.
+- name: Sound and radio
+  mods:
+    "1923181457": Adds songs of the period to the radio. It needs a new campaign.
+    "1923146588": Adds German radio from 1939 to 1943. It needs a new campaign.
+    "3342143865": Adds more than 3,500 radio recordings.
+    "2331494749": Adds radio news broadcasts on their historical dates.
+    "2930842099": Changes the sounds of explosions and weapons.
+    "1991452964": Changes the sounds of the game to louder ones with more bass.
+- name: Files for other mods
+  mods:
+    "2374336654": Lets mods add actions of their own for the crew. Iron Coffins needs it.
+    "2898164268": Holds textures, effects and sounds for the aircraft and ship mods.
+    "2892964674": Holds models of German aircraft.
+    "2894542870": Holds models of Allied aircraft.

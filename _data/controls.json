@@ -1,0 +1,809 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "console": "`",
+  "groups": [
+   {
+    "name": "Hotkeys",
+    "rows": [
+     {
+      "name": "Select character 1",
+      "keys": [
+       "1"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 2",
+      "keys": [
+       "2"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 3",
+      "keys": [
+       "3"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 4",
+      "keys": [
+       "4"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 5",
+      "keys": [
+       "5"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 6",
+      "keys": [
+       "6"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 7",
+      "keys": [
+       "7"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 8",
+      "keys": [
+       "8"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Select character 9",
+      "keys": [
+       "9"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Decrease interface size",
+      "keys": [
+       "Page Down"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Increase interface size",
+      "keys": [
+       "Page Up"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open journal",
+      "keys": [
+       "J"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open chronometer tool",
+      "keys": [
+       "F7"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open rudder tool",
+      "keys": [
+       "F6"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open compass tool",
+      "keys": [
+       "G"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open depth meter",
+      "keys": [
+       "F5"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Open telegraph",
+      "keys": [
+       "F4"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Decrease engines gear",
+      "keys": [
+       "-",
+       "Num -"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Increase engines gear",
+      "keys": [
+       "+",
+       "=",
+       "Num +"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Quick load",
+      "keys": [
+       "F9"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Quick save",
+      "keys": [
+       "F8"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Pause",
+      "keys": [
+       "Space"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Realtime",
+      "keys": [],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "View",
+    "rows": [
+     {
+      "name": "Toggle map",
+      "keys": [
+       "M"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Switch to FPP",
+      "keys": [
+       "F1"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Switch to orbit view",
+      "keys": [
+       "F3"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Switch to section view",
+      "keys": [
+       "F2"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Zoom in",
+      "keys": [
+       "Mouse wheel"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Zoom out",
+      "keys": [
+       "Mouse wheel"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Right",
+      "keys": [
+       "D"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Left",
+      "keys": [
+       "A"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Forward",
+      "keys": [
+       "W"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Backward",
+      "keys": [
+       "S"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "Free camera mode",
+    "rows": [
+     {
+      "name": "Toggle on/off",
+      "keys": [
+       "N"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Increase elevation",
+      "keys": [
+       "Page Up",
+       "R"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Decrease elevation",
+      "keys": [
+       "Page Down",
+       "F"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "First Person Perspective",
+    "rows": [
+     {
+      "name": "Binoculars",
+      "keys": [
+       "B"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Flashlight",
+      "keys": [
+       "F"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Management screen",
+      "keys": [
+       "Tab"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Display interface",
+      "keys": [
+       "Left Alt",
+       "Right Alt"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Sprint",
+      "keys": [
+       "Left Shift"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Right",
+      "keys": [
+       "D"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Left",
+      "keys": [
+       "A"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Forward",
+      "keys": [
+       "W"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Backward",
+      "keys": [
+       "S"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "Periscope",
+    "rows": [
+     {
+      "name": "Extend periscope",
+      "keys": [
+       "."
+      ],
+      "pad": []
+     },
+     {
+      "name": "Lower periscope",
+      "keys": [
+       ","
+      ],
+      "pad": []
+     },
+     {
+      "name": "Center horizontally",
+      "keys": [
+       "C"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Center vertically",
+      "keys": [
+       "V"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Switch zoom factor",
+      "keys": [
+       "Right mouse button"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Stadimeter - Down",
+      "keys": [
+       "Q"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Stadimeter - Up",
+      "keys": [
+       "E"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Right",
+      "keys": [
+       "D"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Left",
+      "keys": [
+       "A"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Up",
+      "keys": [
+       "W"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Down",
+      "keys": [
+       "S"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "Hydrophone",
+    "rows": [
+     {
+      "name": "Bearing - Left",
+      "keys": [
+       "A"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Bearing - Right",
+      "keys": [
+       "D"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Cutoff frequency - Left",
+      "keys": [],
+      "pad": []
+     },
+     {
+      "name": "Cutoff frequency - Right",
+      "keys": [],
+      "pad": []
+     },
+     {
+      "name": "Volume - Left",
+      "keys": [],
+      "pad": []
+     },
+     {
+      "name": "Volume - Right",
+      "keys": [],
+      "pad": []
+     },
+     {
+      "name": "Routine hydrophone check",
+      "keys": [
+       "H"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "Gunnery",
+    "rows": [
+     {
+      "name": "Next ammunition",
+      "keys": [
+       "."
+      ],
+      "pad": []
+     },
+     {
+      "name": "Previous ammunition",
+      "keys": [
+       ","
+      ],
+      "pad": []
+     },
+     {
+      "name": "Fire",
+      "keys": [
+       "Left mouse button"
+      ],
+      "pad": [
+       "A"
+      ]
+     },
+     {
+      "name": "Zoom",
+      "keys": [
+       "Right mouse button"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Reload",
+      "keys": [
+       "R"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Right",
+      "keys": [
+       "D",
+       "Mouse left and right"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Left",
+      "keys": [
+       "A",
+       "Mouse left and right"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Up",
+      "keys": [
+       "W",
+       "Mouse up and down"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Rotate - Down",
+      "keys": [
+       "S",
+       "Mouse up and down"
+      ],
+      "pad": []
+     }
+    ]
+   },
+   {
+    "name": "Miscellaneous",
+    "rows": [
+     {
+      "name": "Bug reporting tool",
+      "keys": [
+       "F11"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Toggle cheat console",
+      "keys": [
+       "`"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Capture screenshot",
+      "keys": [
+       "F10"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Action queueing mode",
+      "keys": [
+       "Left Ctrl",
+       "Right Ctrl"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Interact",
+      "keys": [
+       "E",
+       "Left mouse button"
+      ],
+      "pad": [
+       "A"
+      ]
+     },
+     {
+      "name": "Show hidden activators",
+      "keys": [
+       "Left Alt"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Swap postprocessing",
+      "keys": [
+       "]"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression",
+      "keys": [
+       "Middle mouse button"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression 1",
+      "keys": [
+       "K"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression 2",
+      "keys": [
+       "L"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression 3",
+      "keys": [
+       "{"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression 4",
+      "keys": [
+       ";"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Time compression 5",
+      "keys": [
+       "'"
+      ],
+      "pad": []
+     },
+     {
+      "name": "Toggle UI",
+      "keys": [
+       "U"
+      ],
+      "pad": []
+     }
+    ]
+   }
+  ],
+  "unnamed": [
+   {
+    "name": "Action - Activate",
+    "keys": [
+     "Right mouse button"
+    ],
+    "pad": [
+     "X"
+    ]
+   },
+   {
+    "name": "Action - Next",
+    "keys": [
+     "Down arrow",
+     "Q"
+    ],
+    "pad": [
+     "B"
+    ]
+   },
+   {
+    "name": "Action - Previous",
+    "keys": [
+     "Up arrow",
+     "Q"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Ally Command",
+    "keys": [
+     "Left mouse button"
+    ],
+    "pad": [
+     "X"
+    ]
+   },
+   {
+    "name": "Cancel",
+    "keys": [
+     "Esc"
+    ],
+    "pad": [
+     "B"
+    ]
+   },
+   {
+    "name": "Confirmation",
+    "keys": [
+     "Enter"
+    ],
+    "pad": [
+     "A"
+    ]
+   },
+   {
+    "name": "Context Menu",
+    "keys": [
+     "Right mouse button"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Control",
+    "keys": [
+     "Left Ctrl",
+     "Right Ctrl"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Edit Route",
+    "keys": [
+     "Left Shift",
+     "Right Shift"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Escape",
+    "keys": [
+     "Esc"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Exit",
+    "keys": [
+     "Esc"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Left Stick Click",
+    "keys": [],
+    "pad": [
+     "Left stick press"
+    ]
+   },
+   {
+    "name": "Mouse Click",
+    "keys": [
+     "Right mouse button"
+    ],
+    "pad": []
+   },
+   {
+    "name": "Set Route",
+    "keys": [
+     "Right mouse button"
+    ],
+    "pad": [
+     "A"
+    ]
+   },
+   {
+    "name": "Stop Interaction",
+    "keys": [
+     "Esc"
+    ],
+    "pad": []
+   },
+   {
+    "name": "StorageUI - Drop X",
+    "keys": [],
+    "pad": [
+     "X"
+    ]
+   },
+   {
+    "name": "StorageUI - Special Action",
+    "keys": [
+     "Right mouse button"
+    ],
+    "pad": [
+     "Y"
+    ]
+   },
+   {
+    "name": "Swap",
+    "keys": [],
+    "pad": [
+     "RB"
+    ]
+   },
+   {
+    "name": "Swap Control UI",
+    "keys": [],
+    "pad": [
+     "Y"
+    ]
+   }
+  ]
+ }
+}

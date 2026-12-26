@@ -1,0 +1,113 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "date": "2017-06-22",
+   "title": "Development update",
+   "text": "The studio moves most of the game’s data to spreadsheets, partly so that players can change it.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4249665521684613411"
+  },
+  {
+   "date": "2019-07-14",
+   "title": "Update B122 coming to speakers in submarines near you!",
+   "text": "Mods can contain sound and picture files and data sheets that override those of the game.",
+   "link": "https://store.steampowered.com/news/app/494840/view/2436927798959856710"
+  },
+  {
+   "date": "2019-11-20",
+   "title": "Version B125 hits testing branch",
+   "text": "Full modding support on the testing branch, with two mods by the studio: UBOAT Inspector and the port of Saint-Nazaire. The Steam Workshop is hidden to other players.",
+   "link": "https://store.steampowered.com/news/app/494840/view/2468465044713536726"
+  },
+  {
+   "date": "2019-12-28",
+   "title": "B125 released!",
+   "text": "The Steam Workshop opens to everybody.",
+   "link": "https://store.steampowered.com/news/app/494840/view/2592316573878696853"
+  },
+  {
+   "date": "2020-02-14",
+   "title": "Version B126 is released!",
+   "text": "Several data sheets follow the normal rules for mods, and countries added by mods appear in saves that already exist. The bug report tool warns when mods are on.",
+   "link": "https://store.steampowered.com/news/app/494840/view/3183419193831535149"
+  },
+  {
+   "date": "2021-06-23",
+   "title": "Update: B129 Preview 9",
+   "text": "Mods with scripts are compiled again after every update of the game.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4032392655060668871"
+  },
+  {
+   "date": "2021-08-25",
+   "title": "Update: B129 Preview 23",
+   "text": "The Unity template is updated for the new version.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4022264629334350177"
+  },
+  {
+   "date": "2021-12-29",
+   "title": "Update: B131 Hotfix 1",
+   "text": "Ship routes and other spawners from mods are loaded into campaigns that are already running.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4224938027321574291"
+  },
+  {
+   "date": "2022-10-27",
+   "title": "Update 2022.1: Patch 10",
+   "text": "A mod marked for 2022.1 also counts as up to date on the patches of 2022.1.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4706851091174042836"
+  },
+  {
+   "date": "2022-11-30",
+   "title": "Update 2022.1: Patch 17",
+   "text": "Changed holidays show up in saves that already exist.",
+   "link": "https://store.steampowered.com/news/app/494840/view/4979322040013219858"
+  },
+  {
+   "date": "2024-07-31",
+   "title": "2024.1 (Preview 27)",
+   "text": "The clothes of the crew can be added to in a data sheet.",
+   "link": "https://store.steampowered.com/news/app/494840/view/5963413728332293010"
+  },
+  {
+   "date": "2024-08-04",
+   "title": "2024.1 Patch 3",
+   "text": "The Unity template is updated for the full release, with new shaders and missing libraries.",
+   "link": "https://store.steampowered.com/news/app/494840/view/5963413728347214554"
+  },
+  {
+   "date": "2024-08-25",
+   "title": "2024.1 Patch 11",
+   "text": "Changed values of equipment and ships reach saves that already exist, for everything that appears from then on.",
+   "link": "https://store.steampowered.com/news/app/494840/view/5875595438698919304"
+  },
+  {
+   "date": "2024-09-14",
+   "title": "2024.1 Patch 14",
+   "text": "Mods can give the binoculars their own picture.",
+   "link": "https://store.steampowered.com/news/app/494840/view/6250522009520713723"
+  },
+  {
+   "date": "2024-09-26",
+   "title": "2024.1 Patch 15",
+   "text": "Errors in the scripts of a mod are written to the log.",
+   "link": "https://store.steampowered.com/news/app/494840/view/6339469370183244168"
+  },
+  {
+   "date": "2024-11-10",
+   "title": "2024.1 Patch 20",
+   "text": "Two more libraries are available to scripts.",
+   "link": "https://store.steampowered.com/news/app/494840/view/6148070194801700107"
+  },
+  {
+   "date": "2025-05-28",
+   "title": "Development blog: Update 2025.2, Type IX: Distant Coasts DLC",
+   "text": "The studio works with a modder from the community on better tools.",
+   "link": "https://store.steampowered.com/news/app/494840/view/1800991756283790"
+  },
+  {
+   "date": "2026-04-17",
+   "title": "Type IX: Distant Coasts is out now - Update 2026.1 launches alongside!",
+   "text": "Tools that unpack any object of the game into a modding project, announced for one to two weeks after version 2026.1.",
+   "link": "https://store.steampowered.com/news/app/494840/view/1830163047260779"
+  }
+ ]
+}

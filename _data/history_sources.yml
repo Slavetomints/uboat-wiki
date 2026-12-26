@@ -386,3 +386,5 @@ wp-bl6: { text: "BL 6-inch Mk VII naval gun. Wikipedia, read 26 December 2026.",
 wp-cruiser-rules: { text: "Cruiser rules. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Cruiser_rules" }
 wp-unrestricted: { text: "Unrestricted submarine warfare. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Unrestricted_submarine_warfare" }
 wp-london-1936: { text: "Second London Naval Treaty. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Second_London_Naval_Treaty" }
+ws-hub: { text: "UBOAT on the Steam Workshop, with the pages of the mods named here. Steam, read 26 December 2026.", link: "https://steamcommunity.com/app/494840/workshop/" }
+discord: { text: "UBOAT community server. Discord, read 26 December 2026.", link: "https://discord.gg/KvEfvdQ" }
