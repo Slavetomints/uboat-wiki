@@ -8,3 +8,4 @@ art: campaign-unit
 look: photos
 about: date
 ---
+{% assign all = site.data.campaigns.data | sort: "date" %}<p>A <b>campaign start</b> is a real U-boat with a date, a home port and a crew with which a campaign can begin. The game has {{ all.size }} of them, from {{ all.first.date | day }} to {{ all.last.date | day }}. Each one sets the type of boat, the first budget and the projects that headquarters has already finished. After the start, the campaign no longer follows the history of the boat.</p>

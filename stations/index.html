@@ -4,7 +4,7 @@ names: [station list, rooms, devices, posts]
 description: "Every station in UBOAT: what each device on the boat does, who works there, what extra sailors add, power, noise, health and repairs."
 ---
 <h1>{{ page.title }}</h1>
-<p><a href="{{ '/interiors/' | relative_url }}">Submarine interiors</a> shows where each one is.</p>
+<p><b>Stations</b> are the places and devices on a U-boat where the crew works, rests or stores things. The wiki lists {{ site.data.stations.data.size }} of them. The player assigns officers to them. At many stations sailors can help, which makes the work faster. <a href="{{ '/interiors/' | relative_url }}">Submarine interiors</a> shows where each one is.</p>
 {% assign groups = site.data.stations.data | map: "group" | uniq %}{% for g in groups %}<h2>{{ g }}</h2>
 <ul class="cards sights">{% for s in site.data.stations.data %}{% if s.group == g %}{% assign wh = s.id | art: "stations" %}<li id="{{ s.id }}"><a href="{{ '/stations/' | append: s.id | append: '/' | relative_url }}"><span class="art">{% if wh %}<img src="{{ '/assets/img/stations/' | append: s.id | append: '.webp' | relative_url }}" alt="" width="{{ wh[0] }}" height="{{ wh[1] }}" loading="lazy">{% endif %}</span><span class="name">{{ s.name }}</span></a></li>{% endif %}{% endfor %}</ul>
 {% endfor %}

@@ -10,4 +10,5 @@ art: torpedoes
 look: store
 priced: true
 ---
+<p><b>Torpedoes</b> are the main weapon of a U-boat. <i>UBOAT</i> has {{ site.data.torpedoes.data.size }} versions of four models. The G7a is driven by steam. It is fast and has a long range, but leaves a trail of bubbles. The G7e models are electric and leave no trail. The Zaunkönig steers itself towards the noise of propellers. The versions of a model differ in their pistol, which sets off the warhead, and in their steering. Every version has its own chance of a <a href="{{ '/how-it-works/torpedo-duds/' | relative_url }}">dud</a>.</p>
 <ul class="names">{% assign all = site.torpedoes | where_exp: "d", "d.model" | sort: "url" %}{% for d in all %}<li><a href="{{ d.url | relative_url }}">Every {{ d.title }}</a></li>{% endfor %}</ul>

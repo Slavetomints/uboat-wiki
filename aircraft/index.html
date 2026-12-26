@@ -7,3 +7,4 @@ sort: name
 art: renders
 look: ships models
 ---
+{% assign all = site.data.aircraft.data | sort: "speed_kn" %}<p><i>UBOAT</i> has {{ all.size }} types of <b>aircraft</b>, all flown by Germany's enemies. They search for U-boats by eye and later with <a href="{{ '/enemy-equipment/radar/' | relative_url }}">radar</a>, and attack with bombs, depth charges and machine guns. The slowest is the {{ all.first.name }} at {{ all.first.speed_kn }} knots and the fastest the {{ all.last.name }} at {{ all.last.speed_kn }} knots. A U-boat can shoot back with its anti-aircraft guns, and every aircraft shot down adds to the budget.</p>

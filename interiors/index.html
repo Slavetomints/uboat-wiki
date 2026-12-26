@@ -4,6 +4,7 @@ names: [interior, cutaway, layout, rooms, inside]
 description: "Cutaways of every U-boat in UBOAT with all stations, bunks, tubes and storage marked, and the size of each room."
 ---
 <h1>{{ page.title }}</h1>
+<p>The <b>interior</b> of each U-boat in <i>UBOAT</i> is modelled room by room, and the player sees it as a cutaway from the side. The pages below show the cutaway of each boat from both sides, with its stations, bunks, torpedo tubes and storage marked. The table lists the rooms in which every station stands.</p>
 <ul class="cards insides">{% for b in site.data.boats.data %}{% assign pic = b.id | append: "-port" %}{% assign wh = pic | art: "interiors" %}<li id="{{ b.id }}"><a href="{{ '/interiors/' | append: b.id | append: '/' | relative_url }}"><span class="art">{% if wh %}<img src="{{ '/assets/img/interiors/' | append: pic | append: '.webp' | relative_url }}" alt="" width="{{ wh[0] }}" height="{{ wh[1] }}" loading="lazy">{% endif %}</span><span class="name">{{ b.name }}</span></a></li>{% endfor %}</ul>
 <h2>What is on which boat</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Station</th>{% for b in site.data.boats.data %}<th>{{ b.name }}</th>{% endfor %}</tr></thead><tbody>

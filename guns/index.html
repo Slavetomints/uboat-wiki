@@ -3,6 +3,7 @@ title: Guns
 description: "Every gun in UBOAT by size: deck artillery, anti-aircraft guns and machine guns of ships, aircraft and coast batteries."
 ---
 <h1>Guns</h1>
+{% assign far = site.data.guns.data | sort: "range" %}<p>The <b>guns</b> in <i>UBOAT</i> are carried by U-boats, ships, aircraft and coastal batteries. There are {{ far.size }}, from machine guns to the main guns of battleships. Their longest range lies between {{ far.first.range | divided_by: 1000.0 | num }} and {{ far.last.range | divided_by: 1000.0 | num }} km. The names are the ones in the game's files, and a few do not match the calibre that the game uses for the gun. How hits are worked out is described under <a href="{{ '/how-it-works/gunnery/' | relative_url }}">gunnery</a>.</p>
 <p><a href="{{ '/compare/guns/' | relative_url }}">Compare guns</a></p>
 {% assign bands = "0-30|Up to 30 mm,30-60|30 to 60 mm,60-500|Over 60 mm" | split: "," %}{% assign all = site.data.guns.data | sort: "calibre" %}{% for b in bands %}{% assign x = b | split: "|" %}{% assign r = x[0] | split: "-" %}{% assign lo = r[0] | plus: 0 %}{% assign hi = r[1] | plus: 0 %}<h2>{{ x[1] }}</h2>
 <ul class="names">{% for g in all %}{% if g.calibre > lo and g.calibre <= hi %}<li>{{ g.id | ref: "guns" }}</li>{% endif %}{% endfor %}</ul>

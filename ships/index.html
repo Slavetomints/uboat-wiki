@@ -10,4 +10,5 @@ order: [Freighter, Tanker, Coaster, Trawler, Fishing Boat, Corvette, Destroyer, 
 labels: { Freighter: Freighters, Tanker: Tankers, Coaster: Coasters, Trawler: Trawlers, Fishing Boat: Fishing boats, Corvette: Corvettes, Destroyer: Destroyers, Cruiser: Cruisers, Battleship: Battleships, Escort Carrier: Carriers, Submarine: Submarines, Patrol Boat: Patrol boats, Fast Attack Craft: Fast attack craft }
 look: ships
 ---
+{% assign all = site.data.ships.data %}{% assign mil = all | where: "military", true %}<p><i>UBOAT</i> has {{ all.size }} classes of <b>ships</b>. {{ mil.size }} of them are warships, and the rest are merchant and fishing vessels. Each class has its own model, speed, guns and tonnage. Sinking a ship adds to the budget, and each class has its own reward.</p>
 <p><a href="{{ "/compare/ships/" | relative_url }}">Compare all ships in one table</a>. <a href="{{ "/calculators/ship-identifier/" | relative_url }}">Identify a ship you can see</a>. <a href="{{ "/ships/rare/" | relative_url }}">Which ones are outside normal traffic</a></p>

@@ -6,3 +6,4 @@ set: boats
 art: boats
 look: boats
 ---
+{% assign all = site.data.boats.data %}<p>The <b>U-boats</b> that the player can command in <i>UBOAT</i> are the {% for b in all %}{% if forloop.last %} and {% elsif forloop.first == false %}, {% endif %}{{ b.name }}{% endfor %}. The Type II is a small coastal boat with {{ all.first.crew }} men and three bow tubes. The Type VII is the most common U-boat of the war, with {{ all.last.crew }} men, four bow tubes and one stern tube. Three versions of the larger Type IX come with the add-on <a href="{{ '/add-ons/type-ix-distant-coasts/' | relative_url }}">Type IX: Distant Coasts</a>. A campaign start gives the first boat, and the others are unlocked with boat upgrade points.</p>

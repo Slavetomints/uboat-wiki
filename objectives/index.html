@@ -7,3 +7,4 @@ art: banners
 look: photos
 about: start
 ---
+<p><b>Campaign objectives</b> are the long-term goals of a campaign. Each one is open between two dates and pays budget, reputation or skills when it is done. {% assign staged = 0 %}{% for o in site.data.objectives.data %}{% if o.grt %}{% assign staged = staged | plus: 1 %}{% endif %}{% endfor %}In {{ staged }} of the {{ site.data.objectives.data.size }} objectives the boat has to sink a certain tonnage in one part of the sea, with a bronze, a silver and a gold stage. The others ask for inspections of merchant ships, minelaying, patrols or a single mission. Some objectives cannot be taken with a Type II boat.</p>
