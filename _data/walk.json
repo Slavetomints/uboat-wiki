@@ -6,6 +6,51 @@
   "diver_xp": 50,
   "strait_km": 30,
   "strait_far_km": 60,
+  "asg": {
+   "escort_first": [
+    [
+     10,
+     34
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     5,
+     14
+    ]
+   ],
+   "escort_next": [
+    [
+     19,
+     48
+    ],
+    [
+     12,
+     26
+    ],
+    [
+     10,
+     22
+    ]
+   ],
+   "escort_quiet_min": 55,
+   "escort_done_km": 80,
+   "spy_land_km": 30,
+   "spy_seen_km": 20,
+   "spy_away_km": 30,
+   "meet_kmh": 14,
+   "meet_extra_days": 3,
+   "meet_crates": [
+    2,
+    4
+   ],
+   "pick_start_km": 25,
+   "pick_hunt_min": 20,
+   "pick_leave_km": 30,
+   "pick_away_km": 1000
+  },
   "gold_need": 100,
   "gold_guard_km": 10,
   "gold_leave_min": 6,

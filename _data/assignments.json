@@ -61,8 +61,7 @@
    "steps": [
     "Wait for the convoy's departure.",
     "Protect the troopships.",
-    "Leave a direct convoy's vicinity.",
-    "Return to port."
+    "Leave a direct convoy's vicinity."
    ],
    "cross": 2,
    "odds": [
@@ -282,7 +281,6 @@
    "steps": [
     "Free space for the crates that need to be delivered.",
     "Enter agreed rendezvous square.",
-    "(Optional) Enter agreed square after the agreed date.",
     "Rendezvous with a Japanese submarine",
     "Listen for orders."
    ],

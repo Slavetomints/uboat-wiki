@@ -12,7 +12,7 @@ layout: default
 {{ content }}
 <h2>Pay</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Assignment difficulty</th><th class="n">Budget</th><th class="n">Reputation</th><th class="n">XP</th></tr></thead><tbody>{% for h in hard %}{% assign i = forloop.index0 %}<tr><td>{{ h }}</td><td class="n"><span class="cash">{{ a.budget[i] | num }}</span></td><td class="n">{% if a.reputation[i] > 0 %}{{ a.reputation[i] }}{% else %}None{% endif %}</td><td class="n">{% if a.xp %}{{ a.xp[i] }}{% else %}None{% endif %}</td></tr>{% endfor %}</tbody></table></div>
-<p>This difficulty belongs to the assignment, not to your settings.{% if a.reputation[2] == 0 %} The reputation comes from the extra tonnage goal, if it has one.{% endif %}</p>
+<p>This difficulty belongs to the assignment, not to your settings.{% if a.id == "patrol" %} The reputation comes from the extra tonnage goal, if it has one.{% endif %}</p>
 {% if a.steps %}<h2>What you are told to do</h2>
 <ol>{% for t in a.steps %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
 {% if a.odds %}<h2>How often it comes up</h2>
