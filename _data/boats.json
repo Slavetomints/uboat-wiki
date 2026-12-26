@@ -7,6 +7,7 @@
    "name": "Type IIA",
    "crew": 14,
    "crush": 200.0,
+   "gauge": 198,
    "screen": {
     "Displacement": "254 tons",
     "Power": "690 hp",
@@ -60,6 +61,7 @@
    "name": "Type IID",
    "crew": 14,
    "crush": 200.0,
+   "gauge": 198,
    "screen": {
     "Displacement": "314 tons",
     "Power": "690 hp",
@@ -114,6 +116,7 @@
    "name": "Type VIIB",
    "crew": 20,
    "crush": 250.0,
+   "gauge": 248,
    "screen": {
     "Displacement": "769 tons",
     "Power": "3200 hp",
@@ -170,6 +173,7 @@
    "name": "Type VIIC",
    "crew": 20,
    "crush": 250.0,
+   "gauge": 248,
    "screen": {
     "Displacement": "769 tons",
     "Power": "3200 hp",
@@ -232,6 +236,7 @@
    "name": "Type VIIC/41",
    "crew": 20,
    "crush": 300.0,
+   "gauge": 298,
    "screen": {
     "Displacement": "769 tons",
     "Power": "3200 hp",

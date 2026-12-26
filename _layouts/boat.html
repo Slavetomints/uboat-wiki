@@ -6,7 +6,7 @@ layout: default
 <aside class="sheet" aria-label="Facts">
   {% include pic.html kind="boats" id=b.id alt=b.name %}
   <dl>{% assign rows = "Displacement,Power,Speed,Range,Test depth,Length,Beam,Draught,Tubes,Torpedoes,Deck gun" | split: "," %}{% for r in rows %}{% if b.screen[r] %}<div><dt>{{ r }}</dt><dd>{{ b.screen[r] | replace: ",", "." }}</dd></div>{% endif %}{% endfor %}
-  <div><dt>Hull fails below</dt><dd>{{ b.crush | num }} meters</dd></div>
+  <div><dt>Hull fails below</dt><dd>{{ b.gauge }} meters</dd></div>
   <div><dt>Diesels</dt><dd>{{ b.diesels | replace: " x ", " × " }}</dd></div><div><dt>Motors</dt><dd>{{ b.motors | replace: " x ", " × " }}</dd></div>
   <div><dt>Conning tower</dt><dd>{{ b.tower }}</dd></div></dl>
   {% include calc-links.html kind="boat" id=b.id %}
@@ -16,7 +16,7 @@ layout: default
 <p>The size and speed figures are the ones on the game's own boat screen.</p>
 <h2>Depth</h2>
 {% depth_gauge page.data_id %}
-<p>Below {{ b.crush | num }} m a {{ rules.crush_seconds }} second countdown starts. A boat still below {{ b.crush | num }} m at the end of it is destroyed. Coming back up stops the countdown.</p>
+{% assign fl = site.data.calc.data.flood.boats | where: "id", b.id | first %}<p>The hull limit is {{ b.crush | num }} m, which your depth gauge shows as {{ b.gauge }} m. Below it a {{ rules.crush_seconds }} second countdown starts. A boat still below the limit at the end of it is destroyed. Coming back up stops the countdown. Pipes and hatches can start leaking on their own from about {{ fl.leaks_from }} m.</p>
 {% depth_scale page.data_id %}
 <h2>Getting one</h2>
 {% assign prev = nil %}{% for x in site.data.boats.data %}{% if x.id == b.id %}{% break %}{% endif %}{% assign prev = x %}{% endfor %}

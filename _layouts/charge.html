@@ -13,5 +13,5 @@ layout: default
 {{ content }}
 {% if c.max_depth %}{% assign grow = c.max_depth | divided_by: rules.charge_growth_depth | plus: 1 %}<h2>Reach</h2>
 <p>At its deepest the blast radius is {{ c.blast | times: grow | round }} m, so it can hurt a boat down to {{ c.blast | times: grow | plus: c.max_depth | round }} m. All types next to each other are on <a href="{{ '/enemy-equipment/depth-charges/' | relative_url }}">Depth charges</a>.</p>
-<table class="data"><thead><tr><th>Boat</th><th class="n">Hull fails below</th></tr></thead><tbody>{% for b in site.data.boats.data %}<tr><td>{{ b.id | ref: "boats" }}</td><td class="n">{{ b.crush | num }} m</td></tr>{% endfor %}</tbody></table>{% endif %}
+<table class="data"><thead><tr><th>Boat</th><th class="n">Hull fails below</th></tr></thead><tbody>{% for b in site.data.boats.data %}<tr><td>{{ b.id | ref: "boats" }}</td><td class="n">{{ b.gauge }} m</td></tr>{% endfor %}</tbody></table>{% endif %}
 </div></article>

@@ -157,6 +157,28 @@ const calcs = {
     }
     return crew ? facts([['Officers', crew], ['Skill points', `${spent} of ${points}`, over ? 'Some picks are not possible' : '']]) + out : '<p class="note">Pick a class for at least one officer.</p>';
   },
+  depth() {
+    const W = D.flood, b = by(W.boats, F.boat.value), d = num('depth'), m = num('minutes'); if (d === null || m === null) return '<p class="note">Fill in the depth and the time.</p>';
+    const ticks = d < W.shallow ? 0 : m * 60 / W.tick, chance = p => { const over = 1 + Math.max(0, d - p.y) * W.per_m - p.atm; return over > 0 ? Math.min(1, (over * W.scale * (1 - p.tough)) ** 3) : 0; }, any = list => 1 - list.reduce((a, p) => a * (1 - chance(p)) ** ticks, 1);
+    const leaks = b.parts.filter(p => p.leaks), odds = any(leaks), left = b.gauge - d, st = W.stress.findLast(s => d >= s.below), say = x => x === 0 ? 'None' : pct(x);
+    return facts([['Hull', left < 0 ? `Fails after ${W.crush_seconds} s` : `${fmt(left)} m left`, `Limit ${b.gauge} m on your gauge`], ['Pressure outside', `${fmt(1 + d * W.per_m, 1)} atm`], ['Chance of a leak', say(odds), odds ? `in ${fmt(m)} minutes, one or more` : `Starts at about ${b.leaks_from} m`], ['Stress', !st ? 'No effect' : st.times > 1 ? `Grows ×${st.times}` : 'Grows', st && st.times > 1 ? 'compared with 25 to 100 m' : '']])
+      + table(['Depth charge', 'In use from', 'Reaches', 'At this depth'], W.charges.map(c => [c.name, c.date.slice(0, 4), `${c.to} m`, d <= c.to ? 'Can hurt you' : 'Out of reach']))
+      + (odds ? table(['Part', 'Chance to break in that time'], [...new Set(b.parts.map(p => p.name))].map(n => { const l = b.parts.filter(p => p.name === n); return [l.length > 1 ? `${n} (${l.length})` : n, say(any(l))]; })) : '');
+  },
+  flooding() {
+    const W = D.flood, b = by(W.boats, F.boat.value), q = new URLSearchParams(location.search);
+    if (form.dataset.of !== b.id) { const old = F.room.value || q.get('room'); F.room.replaceChildren(...b.rooms.map(r => new Option(r.name, r.id))); if (b.rooms.some(r => r.id === old)) F.room.value = old; form.dataset.of = b.id; }
+    const R = by(b.rooms, F.room.value), d = num('depth'), small = num('small') ?? 0, big = num('big') ?? 0, engineer = F.who.value === 'engineer'; for (const k of ['handyman', 'survival']) F[k].parentElement.hidden = !engineer;
+    if (d === null || !(small + big)) return '<p class="note">Fill in the depth and at least one leak.</p>';
+    const size = small * W.small + big * W.big, k = W.open * W.damage[+F.damage.value] * (F.plugged.checked ? W.plugged : 1) * size, flow = (deep, air) => Math.max(0, 1 + deep * W.per_m + W.extra - air) * k * 1000, pump = deep => F.pump.checked && R.pump ? W.pump * R.pump * Math.max(0, 1 - deep / R.pump_to) : 0;
+    const most = R.m3 * (1 - 1 / (1 + d * W.per_m)); let w = 0, half = Infinity, end = Infinity, t = 0; const DT = 1, LONG = 6 * 3600;
+    const step = () => { const air = R.m3 / (R.m3 - w); w = Math.min(most, Math.max(0, w + (flow(d, air) - pump(d)) * DT / 1000)); t += DT; };
+    const speed = W[F.who.value] * (engineer && F.handyman.checked ? W.handyman : 1) * (engineer && F.survival.checked ? W.survival : 1) * (F.alarm.checked ? W.alarm : 1), fix = W.repair / speed; let wet = null;
+    while (t < LONG) { step(); if (wet === null && t >= fix) wet = w; if (half === Infinity && w >= R.m3 / 2) half = t; if (end === Infinity && w >= most * .98) end = t; }
+    const into = flow(d, 1), out = pump(d); let hold = null; if (F.pump.checked && R.pump) { let a = 0, z = R.pump_to; for (let i = 0; i < 40; i++) { const x = (a + z) / 2; pump(x) >= flow(x, 1) ? a = x : z = x; } hold = pump(0) >= flow(0, 1) ? a : 0; }
+    const say = s => s === Infinity ? 'Never' : s < 3600 ? clock(s) : time(s / 3600);
+    return facts([['Water coming in', `${fmt(into * 60)} l/min`, small + big > 1 ? `from ${small + big} leaks together` : ''], ['Pump takes out', `${fmt(out * 60)} l/min`, !R.pump ? 'Not connected to this compartment' : F.pump.checked && !out ? `Stops at ${fmt(R.pump_to)} m` : ''], hold === null ? null : ['Pump keeps up down to', hold ? `${fmt(hold)} m` : 'No depth'], out >= into ? ['Water level', 'Stays dry', 'The pump keeps up'] : ['Half full in', say(half)], out >= into ? null : ['Stops filling in', say(end), end === Infinity ? '' : `${fmt(most / R.m3 * 100)}% full, the rest is squeezed air`], ['One repair takes', clock(fix), out >= into ? '' : `${fmt(wet * 1000)} l come in meanwhile`], small + big > 1 ? ['All repairs, one person', clock(fix * (small + big)), `${small + big} replacement parts`] : null]);
+  },
   loadout() {
     const L = D.loadout, b = by(L.boats, F.boat.value), e = +F.economy.value, off = F.merchant.checked ? 1 - L.merchant : 1, buy = p => Math.ceil(p[e] * off), sell = p => Math.ceil(p[e] * L.sell), root = form.dataset.root;
     const q = new URLSearchParams(location.search), fresh = form.dataset.of !== b.id, rows = []; let cost = 0, hours = 0; const wait = [];

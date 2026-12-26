@@ -1005,6 +1005,670 @@
     }
    }
   },
+  "flood": {
+   "tick": 4.0,
+   "shallow": 100.0,
+   "scale": 0.014,
+   "per_m": 0.1,
+   "extra": 0.5,
+   "open": 0.0034999999999999996,
+   "small": 1.0,
+   "big": 15.0,
+   "damage": [
+    0.35,
+    0.6,
+    1.0
+   ],
+   "plugged": 0.2,
+   "pump": 60.0,
+   "repair": 60.0,
+   "engineer": 1.0,
+   "other": 0.33333,
+   "sailor": 1.0,
+   "handyman": 1.25,
+   "survival": 1.1,
+   "alarm": 1.05,
+   "crush_seconds": 40,
+   "stress": [
+    {
+     "below": 25,
+     "times": 1
+    },
+    {
+     "below": 100,
+     "times": 2
+    },
+    {
+     "below": 150,
+     "times": 3
+    },
+    {
+     "below": 200,
+     "times": 4
+    },
+    {
+     "below": 250,
+     "times": 5
+    },
+    {
+     "below": 300,
+     "times": 6
+    }
+   ],
+   "charges": [
+    {
+     "name": "Mark VII Depth Charge",
+     "date": "1939-08-01",
+     "to": 198
+    },
+    {
+     "name": "Mark VII Heavy Depth Charge",
+     "date": "1942-01-01",
+     "to": 275
+    },
+    {
+     "name": "Mark VII Upgraded Depth Charge",
+     "date": "1943-01-01",
+     "to": 341
+    }
+   ],
+   "boats": [
+    {
+     "id": "type-iia",
+     "name": "Type IIA",
+     "crush": 200.0,
+     "gauge": 198,
+     "leaks_from": 110,
+     "parts": [
+      {
+       "name": "Bow torpedo tubes",
+       "y": -0.15,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Pipe",
+       "y": -0.91,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pump",
+       "y": -2.49,
+       "atm": 12.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Evacuation hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Loading hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      }
+     ],
+     "rooms": [
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "m3": 117,
+       "pump": 1.0,
+       "pump_to": 180.0
+      },
+      {
+       "id": "bow-torpedo-room",
+       "name": "Bow Torpedo Room",
+       "m3": 69,
+       "pump": 0,
+       "pump_to": 0
+      },
+      {
+       "id": "conning-tower-interior",
+       "name": "Conning Tower",
+       "m3": 9,
+       "pump": 0,
+       "pump_to": 0
+      },
+      {
+       "id": "engine-room",
+       "name": "Engine Room",
+       "m3": 56,
+       "pump": 0,
+       "pump_to": 0
+      }
+     ]
+    },
+    {
+     "id": "type-iid",
+     "name": "Type IID",
+     "crush": 200.0,
+     "gauge": 198,
+     "leaks_from": 110,
+     "parts": [
+      {
+       "name": "Pipe",
+       "y": -0.91,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Bow torpedo tubes",
+       "y": -0.15,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Loading hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Evacuation hatch",
+       "y": 1.86,
+       "atm": 12.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pump",
+       "y": -2.49,
+       "atm": 12.0,
+       "tough": 0.8,
+       "leaks": false
+      }
+     ],
+     "rooms": [
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "m3": 117,
+       "pump": 1.0,
+       "pump_to": 180.0
+      },
+      {
+       "id": "bow-torpedo-room",
+       "name": "Bow Torpedo Room",
+       "m3": 69,
+       "pump": 0,
+       "pump_to": 0
+      },
+      {
+       "id": "conning-tower-interior",
+       "name": "Conning Tower",
+       "m3": 9,
+       "pump": 0,
+       "pump_to": 0
+      },
+      {
+       "id": "engine-room",
+       "name": "Engine Room",
+       "m3": 56,
+       "pump": 0,
+       "pump_to": 0
+      }
+     ]
+    },
+    {
+     "id": "type-viib",
+     "name": "Type VIIB",
+     "crush": 250.0,
+     "gauge": 248,
+     "leaks_from": 140,
+     "parts": [
+      {
+       "name": "Stern torpedo tube",
+       "y": 1.08,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.63,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Evacuation hatch",
+       "y": 2.52,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Exterior hatch",
+       "y": 5.08,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Bow torpedo tubes",
+       "y": 0.43,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Pipe",
+       "y": -1.24,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.48,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.46,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pump",
+       "y": -1.81,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      }
+     ],
+     "rooms": [
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "m3": 39,
+       "pump": 1.0,
+       "pump_to": 180.0
+      },
+      {
+       "id": "bow-torpedo-room",
+       "name": "Bow Torpedo Room",
+       "m3": 69,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "stern-torpedo-room",
+       "name": "Stern Torpedo Room",
+       "m3": 56,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "battery-room-no-1",
+       "name": "Battery Room No. 1",
+       "m3": 22,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "battery-room-no-2",
+       "name": "Battery Room No. 2",
+       "m3": 59,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "engine-room",
+       "name": "Engine Room",
+       "m3": 78,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "galley",
+       "name": "Galley",
+       "m3": 9,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "conning-tower-interior",
+       "name": "Conning Tower",
+       "m3": 9,
+       "pump": 0,
+       "pump_to": 0
+      }
+     ]
+    },
+    {
+     "id": "type-viic",
+     "name": "Type VIIC",
+     "crush": 250.0,
+     "gauge": 248,
+     "leaks_from": 140,
+     "parts": [
+      {
+       "name": "Stern torpedo tube",
+       "y": 1.08,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.63,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Evacuation hatch",
+       "y": 2.52,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Exterior hatch",
+       "y": 5.08,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Bow torpedo tubes",
+       "y": 0.43,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Pipe",
+       "y": -1.24,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.48,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.46,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pump",
+       "y": -1.81,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      }
+     ],
+     "rooms": [
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "m3": 39,
+       "pump": 1.0,
+       "pump_to": 180.0
+      },
+      {
+       "id": "bow-torpedo-room",
+       "name": "Bow Torpedo Room",
+       "m3": 69,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "stern-torpedo-room",
+       "name": "Stern Torpedo Room",
+       "m3": 56,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "battery-room-no-1",
+       "name": "Battery Room No. 1",
+       "m3": 22,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "battery-room-no-2",
+       "name": "Battery Room No. 2",
+       "m3": 59,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "engine-room",
+       "name": "Engine Room",
+       "m3": 78,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "galley",
+       "name": "Galley",
+       "m3": 9,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "conning-tower-interior",
+       "name": "Conning Tower",
+       "m3": 9,
+       "pump": 0,
+       "pump_to": 0
+      }
+     ]
+    },
+    {
+     "id": "type-viic41",
+     "name": "Type VIIC/41",
+     "crush": 300.0,
+     "gauge": 298,
+     "leaks_from": 140,
+     "parts": [
+      {
+       "name": "Stern torpedo tube",
+       "y": 1.08,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.63,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Evacuation hatch",
+       "y": 2.52,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Exterior hatch",
+       "y": 5.08,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Bow torpedo tubes",
+       "y": 0.43,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      },
+      {
+       "name": "Pipe",
+       "y": -1.24,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.48,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Torpedo loading hatch",
+       "y": 2.46,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pipe",
+       "y": -0.57,
+       "atm": 15.0,
+       "tough": 0.7,
+       "leaks": true
+      },
+      {
+       "name": "Pump",
+       "y": -1.81,
+       "atm": 15.0,
+       "tough": 0.8,
+       "leaks": false
+      }
+     ],
+     "rooms": [
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "m3": 39,
+       "pump": 1.0,
+       "pump_to": 180.0
+      },
+      {
+       "id": "bow-torpedo-room",
+       "name": "Bow Torpedo Room",
+       "m3": 69,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "stern-torpedo-room",
+       "name": "Stern Torpedo Room",
+       "m3": 56,
+       "pump": 0.75,
+       "pump_to": 90.0
+      },
+      {
+       "id": "battery-room-no-1",
+       "name": "Battery Room No. 1",
+       "m3": 22,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "battery-room-no-2",
+       "name": "Battery Room No. 2",
+       "m3": 59,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "engine-room",
+       "name": "Engine Room",
+       "m3": 78,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "galley",
+       "name": "Galley",
+       "m3": 9,
+       "pump": 0.25,
+       "pump_to": 30.0
+      },
+      {
+       "id": "conning-tower-interior",
+       "name": "Conning Tower",
+       "m3": 9,
+       "pump": 0,
+       "pump_to": 0
+      }
+     ]
+    }
+   ]
+  },
   "loadout": {
    "merchant": 0.25,
    "sell": 0.75,
@@ -2332,7 +2996,7 @@
       "v": [
        14,
        150.0,
-       200.0,
+       198,
        24,
        18,
        13.8,
@@ -2355,7 +3019,7 @@
       "v": [
        14,
        150.0,
-       200.0,
+       198,
        24,
        18,
        39,
@@ -2378,7 +3042,7 @@
       "v": [
        20,
        200.0,
-       250.0,
+       248,
        34,
        18,
        50,
@@ -2401,7 +3065,7 @@
       "v": [
        20,
        200.0,
-       250.0,
+       248,
        34,
        18,
        50,
@@ -2424,7 +3088,7 @@
       "v": [
        20,
        250.0,
-       300.0,
+       298,
        34,
        18,
        50,

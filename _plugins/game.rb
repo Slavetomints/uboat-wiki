@@ -112,13 +112,13 @@ module Game
       reach = charges.map { |c| c["max_depth"] + c["blast"] * (1 + c["max_depth"] / rules["charge_growth_depth"].to_f) }
       @floor = (reach.max / STEP).ceil * STEP
       lines = (0..@floor).step(STEP).map { |d| %(<i style="top:#{at(d)}"><b>#{d}</b></i>) }.join
-      limits = boat ? limit(boat["screen"]["Test depth"].to_i, "Test depth") + limit(boat["crush"].round, "Hull fails", "fail") : ""
+      limits = boat ? limit(boat["screen"]["Test depth"].to_i, "Test depth") + limit(boat["gauge"].round, "Hull fails", "fail") : ""
       bars = charges.zip(reach).map do |c, r|
         max = c["max_depth"]
         %(<span class="charge"><em>#{c['british_from'][0, 4]}</em><i class="goes" style="height:#{at(max)}"><b>#{max.round}</b></i><i class="blast" style="top:#{at(max)};height:#{at(r - max)}"></i></span>)
       end.join
       words = charges.zip(reach).map { |c, r| "From #{c['british_from'][0, 4]} depth charges go off down to #{c['max_depth'].round} m and their blast reaches #{r.round} m." }
-      words.unshift("#{boat['name']}: test depth #{boat['screen']['Test depth'].to_i} m, hull fails below #{boat['crush'].round} m.") if boat
+      words.unshift("#{boat['name']}: test depth #{boat['screen']['Test depth'].to_i} m, hull fails below #{boat['gauge'].round} m.") if boat
       size = boat && site.data["art"]["data"]["boat-outlines"][boat["id"]]
       long = boat && boat["screen"]["Length"].tr(",", ".").to_f
       drawing = size ? %(<img class="boat" src="#{site.config['baseurl']}/assets/img/boat-outlines/#{boat['id']}.webp" alt="" width="#{size[0]}" height="#{size[1]}" style="width:calc(var(--tall) * #{(long / @floor).round(4)})">) : ""
@@ -141,7 +141,7 @@ module Game
       face = boat["name"].start_with?("Type II") ? "ii" : "vii"
       per = rules["gauge_#{face}"]
       test = boat["screen"]["Test depth"].to_i
-      crush = boat["crush"].round
+      crush = boat["gauge"].round
       charges = site.data["depth_charges"]["data"].select { |c| c["british_from"] }.sort_by { |c| c["british_from"] }
       rows = [row("Hull limit, #{crush} m", "below", crush, "Below it", "Holds", test > crush)]
       charges.each do |c|

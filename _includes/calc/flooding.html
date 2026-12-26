@@ -1,0 +1,12 @@
+{% assign f = site.data.calc.data.flood %}<label>U-boat<select name="boat">{% for b in f.boats %}<option value="{{ b.id }}"{% if b.id == "type-viic" %} selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label>
+<label>Compartment<select name="room"></select></label>
+<label>Depth on your gauge, m<input type="number" name="depth" value="60" min="0" max="350" step="5" inputmode="numeric"></label>
+<label>Leaking pipes and hatches<input type="number" name="small" value="1" min="0" max="9" inputmode="numeric"></label>
+<label>Holes in the hull<input type="number" name="big" value="0" min="0" max="9" inputmode="numeric"></label>
+<label>Damage difficulty<select name="damage"><option value="0">Easy</option><option value="1" selected>Medium</option><option value="2">Hard</option></select></label>
+<label>Who repairs<select name="who"><option value="engineer">Engineer</option><option value="sailor">Sailor</option><option value="other">Leader or radioman</option></select></label>
+<label class="tick"><input type="checkbox" name="plugged"> Someone blocks each leak</label>
+<label class="tick"><input type="checkbox" name="pump" checked> Trim pump on</label>
+<label class="tick"><input type="checkbox" name="handyman"> Handyman</label>
+<label class="tick"><input type="checkbox" name="survival"> A Matter of Survival</label>
+<label class="tick"><input type="checkbox" name="alarm"> Alarm on</label>

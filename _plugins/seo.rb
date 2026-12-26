@@ -30,7 +30,7 @@ class Seo < Jekyll::Generator
     x = Game.row(@site, set, doc.data["data_id"] || doc.data["data_ids"]&.first)
     n = Game.method(:number)
     case set
-    when "boats" then ["#{title}: depth, upgrades and stats", "#{title} in #{GAME}: test depth #{x['screen']['Test depth']}, hull fails below #{n.(x['crush'])} m, #{x['screen']['Torpedoes']} torpedoes. Upgrades it can take, and how to get it."]
+    when "boats" then ["#{title}: depth, upgrades and stats", "#{title} in #{GAME}: test depth #{x['screen']['Test depth']}, hull fails below #{n.(x['gauge'])} m, #{x['screen']['Torpedoes']} torpedoes. Upgrades it can take, and how to get it."]
     when "upgrades" then ["#{title}: price, research and stats", "#{title} in #{GAME}: costs #{n.(x['price'][1])} on medium economy. #{x['text']}"]
     when "ships" then ["#{title}: speed, tonnage and reward", "#{title} (#{x['category'].downcase}) in #{GAME}: #{n.(x['speed_kn'])} knots, #{"draught #{n.(x['draught'])} m, " if x['draught'].to_f.positive?}pays #{n.(x['reward'])} when sunk.#{' Guns, sonar and who builds it.' if x['in_traffic']}"]
     when "aircraft" then ["#{title}: speed, range and weapons", "#{title} in #{GAME}: #{n.(x['speed_kn'])} knots, range #{n.(x['range_km'])} km, pays #{n.(x['reward'])} when shot down. Bombs, depth charges and radar."]
