@@ -229,6 +229,59 @@
    "radio_km": 600,
    "dive_m": 120,
    "gear_wait": 0.5
+  },
+  "events": {
+   "min_days": 5.6,
+   "max_days": 11,
+   "days_out": 4,
+   "mold_percent": 15,
+   "mold_discipline": 25,
+   "food_min": 30,
+   "lost_percent": 50,
+   "refund": 1.5,
+   "gift_days": 10,
+   "brawl_discipline": 35,
+   "misdeed_discipline": 25,
+   "court_xp": 300,
+   "court_days": [
+    28,
+    34
+   ],
+   "views_percent": 25,
+   "tb_officer_percent": 10,
+   "tb_xp": 200,
+   "tb_days": [
+    280,
+    379
+   ],
+   "news_xp": 50,
+   "news_crew_xp": 150,
+   "news_long_days": 50,
+   "report_pay": 150,
+   "report_quiet_days": 2,
+   "smoke_hours": 4,
+   "wreck_km": 2.5,
+   "wreck_squares": [
+    "AB",
+    "AC",
+    "AE",
+    "AF",
+    "AK",
+    "AL",
+    "AM",
+    "AN",
+    "BD",
+    "BE",
+    "BF",
+    "CE",
+    "CF",
+    "CG",
+    "CH",
+    "CJ",
+    "CN",
+    "CO",
+    "CP"
+   ]
   }
  }
 }

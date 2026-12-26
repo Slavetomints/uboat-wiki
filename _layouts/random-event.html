@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign e = page.data_id | find_row: "random_events" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<div class="prose">
+{{ content }}
+<h2>How likely it is</h2>
+<p>The event has a weight of {{ e.weight }} in the draw{% if e.id == "black-smoke" %} at full strain, and less the less the engines are strained{% endif %}. The weights of all events are listed on <a href="{{ '/random-events/' | relative_url }}">Random events</a>.</p>
+{% include others.html list=site.random_events title="Other random events" %}
+</div></article>

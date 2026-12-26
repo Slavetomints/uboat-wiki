@@ -1,0 +1,13 @@
+---
+layout: section
+title: Random events
+names: [crew events, happenings, incidents]
+description: "The ten random events that can happen at sea in UBOAT, how often they come and how likely each one is."
+---
+{% assign ev = site.data.rules.data.events %}<p>A <b>random event</b> in <i>UBOAT</i> is something that happens to the boat or its crew on a patrol without the player starting it. Most of them play out as a short scene on board with one or two choices.</p>
+<h2>How often they come</h2>
+<p>The game draws an event every {{ ev.min_days }} to {{ ev.max_days }} days on Realistic travel, the default. Nothing is drawn in port, during the <a href="{{ '/tutorial/' | relative_url }}">tutorial</a> or while the boat has no assignment. If none of the events can happen at that moment, the draw comes up empty.</p>
+<p>The same event does not come twice during one assignment. In most cases it also stays away for the next one or two.</p>
+<h2>Events</h2>
+<p>An event with twice the weight of another is twice as likely to be drawn, as long as both can happen.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Event</th><th class="n">Weight</th><th>Needs</th></tr></thead><tbody>{% for e in site.data.random_events.data %}<tr><td>{{ e.id | ref: "random_events" }}</td><td class="n">{% if e.id == "black-smoke" %}0 to {% endif %}{{ e.weight }}</td><td>{% case e.id %}{% when "personal-message" %}More than {{ ev.days_out }} days at sea{% when "mold" %}More than {{ ev.days_out }} days at sea, more than {{ ev.food_min }} units of one food{% when "provisions-issue" %}More than {{ ev.days_out }} days at sea, more than {{ ev.food_min }} units of one bought food{% when "gift" %}A medal for the skipper after the last assignment, less than {{ ev.gift_days }} days at sea{% when "brawl" %}A fit skipper{% when "misdeed" %}A fit skipper{% when "tuberculosis" %}A fit skipper and a free lower bunk{% when "black-smoke" %}Strained diesel engines{% when "status-report" %}More than {{ ev.days_out }} days at sea, no message sent for {{ ev.report_quiet_days }} days{% when "wreckage" %}A moving boat, a clear view and one of the {{ ev.wreck_squares.size }} squares where it can happen{% endcase %}</td></tr>{% endfor %}</tbody></table></div>

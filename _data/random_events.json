@@ -1,0 +1,55 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "personal-message",
+   "name": "Personal message",
+   "weight": 1
+  },
+  {
+   "id": "mold",
+   "name": "Mold",
+   "weight": 0.5
+  },
+  {
+   "id": "provisions-issue",
+   "name": "Provisions issue",
+   "weight": 0.5
+  },
+  {
+   "id": "gift",
+   "name": "Gift",
+   "weight": 2
+  },
+  {
+   "id": "brawl",
+   "name": "Brawl",
+   "weight": 0.5
+  },
+  {
+   "id": "misdeed",
+   "name": "Misdeed",
+   "weight": 1
+  },
+  {
+   "id": "tuberculosis",
+   "name": "Tuberculosis",
+   "weight": 0.5
+  },
+  {
+   "id": "black-smoke",
+   "name": "Black smoke",
+   "weight": 12
+  },
+  {
+   "id": "status-report",
+   "name": "Status report",
+   "weight": 1
+  },
+  {
+   "id": "wreckage",
+   "name": "Wreckage",
+   "weight": 1
+  }
+ ]
+}

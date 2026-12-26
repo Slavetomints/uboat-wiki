@@ -9,7 +9,7 @@ class Wiki < Jekyll::Generator
   KINDS = { "boats" => "U-boat", "torpedoes" => "Torpedo", "upgrades" => "Upgrade", "ships" => "Ship", "aircraft" => "Aircraft", "enemy" => "Enemy equipment", "crew" => "Skill",
             "ports" => "Port", "supplies" => "Supplies", "guns" => "Gun", "projects" => "Project", "campaigns" => "Campaign start", "objectives" => "Objective", "calculators" => "Calculator", "mechanics" => "How it works",
             "achievements" => "Achievement", "medals" => "Medal", "perks" => "Reward skill", "holidays" => "Holiday", "sailors" => "Sailor speciality", "reputation" => "Reputation purchase",
-            "assignments" => "Assignment", "trainings" => "Tutorial mission", "settings" => "Game setting", "stations" => "Station", "interiors" => "Submarine interior", "events" => "Event" }.freeze
+            "assignments" => "Assignment", "trainings" => "Tutorial mission", "random_events" => "Random event", "settings" => "Game setting", "stations" => "Station", "interiors" => "Submarine interior", "events" => "Event" }.freeze
   SITE = %w[/about/ /sitemap/ /search/ /versions/ /changes/ /categories/ /data/ /privacy/].freeze
 
   def generate(site)
