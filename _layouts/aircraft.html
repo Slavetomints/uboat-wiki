@@ -13,6 +13,7 @@ layout: default
   {% include calc-links.html kind="aircraft" id=s.id %}
 </aside>
 <div class="prose">
+{% include model.html id=s.id alt=s.name %}
 {{ content }}
 {% include weapons.html x=s %}
 {% capture rows %}{% for r in site.data.enemy_tech.data %}{% if r.kind == "Aircraft radar" %}{% for i in r.issued %}{% for b in s.built %}{% if b.name == i.country %}<tr><td>{{ r.id | ref: "enemy" }}</td><td>{{ i.country }}</td><td>{{ i.date | day }}</td><td class="n">{{ r.radar_range | divided_by: 1000 | num }} km</td><td>{{ r.heard_by | refs: "upgrades" }}</td></tr>

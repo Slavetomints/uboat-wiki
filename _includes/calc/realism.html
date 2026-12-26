@@ -1,0 +1,4 @@
+{% assign r = site.data.calc.data.realism %}<label>Start from<select id="simulation">{% for p in r.presets.simulation %}<option value="{{ p.id }}"{% if p.id == "Balanced" %} selected{% endif %}>{{ p.name }}</option>{% endfor %}</select></label>
+<label>Crew management<select id="crew-level">{% for p in r.presets.crew %}<option value="{{ p.id }}"{% if p.id == "Balanced" %} selected{% endif %}>{{ p.name }}</option>{% endfor %}</select></label>
+{% for s in r.settings %}<label>{{ s.name }}<select name="{{ s.id }}">{% for o in s.options %}<option value="{{ o.id }}"{% if s.id == "economicDifficulty" and o.id == "Medium" %} selected{% endif %}>{{ o.name }}</option>{% endfor %}</select></label>
+{% endfor %}

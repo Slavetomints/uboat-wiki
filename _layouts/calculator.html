@@ -2,8 +2,9 @@
 layout: default
 ---
 <article class="entry wide"><h1>{{ page.title }}</h1>
-<form class="calc" id="calc" data-calc="{{ page.calc }}" onsubmit="return false">{% include calc/{{ page.calc }}.html %}</form>
-<div class="answer" id="answer" aria-live="polite"><noscript><p class="note">The calculator needs JavaScript. The formulas and tables below work without it.</p></noscript></div>
+{% capture box %}<div class="answer" id="answer" aria-live="polite"><noscript><p class="note">The calculator needs JavaScript. The formulas and tables below work without it.</p></noscript></div>{% endcapture %}{% if page.pinned %}{{ box }}{% endif %}
+<form class="calc" id="calc" data-calc="{{ page.calc }}" data-root="{{ '/' | relative_url }}" onsubmit="return false">{% include calc/{{ page.calc }}.html %}</form>
+{% if page.pinned %}<div id="more"></div>{% else %}{{ box }}{% endif %}
 <p class="share hint" hidden><button type="button" class="btn" id="share">Copy link to this result</button></p>
 <div class="prose">{{ content }}</div></article>
 <script type="application/json" id="calc-data">{ {% for k in page.uses %}{{ k | jsonify }}: {{ site.data.calc.data[k] | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} }</script>

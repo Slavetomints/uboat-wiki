@@ -1,0 +1,5 @@
+{% assign L = site.data.calc.data.looks %}<label>Funnels<select name="funnels"><option value="">Can't tell</option><option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+<label>Type<select name="type"><option value="">Any</option>{% assign cats = L | map: "category" | uniq | sort %}{% for c in cats %}<option>{{ c }}</option>{% endfor %}</select></label>
+<label>Flag<select name="flag"><option value="">Any</option>{% capture all %}{% for s in L %}{% for f in s.flags %}{{ f[1] }}~{{ f[0] }}|{% endfor %}{% endfor %}{% endcapture %}{% assign all = all | split: "|" | uniq | sort %}{% for f in all %}{% assign p = f | split: "~" %}<option value="{{ p[1] }}">{{ p[0] }}</option>{% endfor %}</select></label>
+<label>Length (m), if you have it<input type="number" name="metres" min="5" max="400" step="1" inputmode="numeric"></label>
+<label>Length can be off by<select name="off"><option value="10">10%</option><option value="20" selected>20%</option><option value="35">35%</option></select></label>

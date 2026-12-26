@@ -11,7 +11,7 @@
 <label>Sky<select name="sky">{% for x in d.sky %}<option value="{{ forloop.index0 }}">{{ x.name }}</option>{% endfor %}</select></label>
 <label>Fog<select name="fog">{% for x in d.fog %}<option value="{{ forloop.index0 }}">{{ x.name }}</option>{% endfor %}</select></label>
 <label>Sea state<select name="sea"><option value="4">4 or lower</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8 or higher</option></select></label>
-<label>Enemies setting<select name="hard"><option value="0">Normal</option><option value="1" selected>High</option><option value="2">Very high</option></select></label>
+<label>AI difficulty<select name="hard"><option value="0">Easy</option><option value="1" selected>Medium</option><option value="2">Hard</option></select></label>
 <label class="tick"><input type="checkbox" name="silent"> Silent run</label>
 <label class="tick"><input type="checkbox" name="vent" checked> Ventilation running</label>
 <label class="tick"><input type="checkbox" name="alarmed"> It is alarmed</label>

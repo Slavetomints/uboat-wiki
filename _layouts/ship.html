@@ -20,6 +20,7 @@ layout: default
   {% include calc-links.html kind="ship" id=s.id %}
 </aside>
 <div class="prose">
+{% include model.html id=s.id alt=s.name %}
 {% unless s.in_traffic %}<p>Convoys, lone ships and patrols never pick this class.</p>{% endunless %}
 {{ content }}
 {% include weapons.html x=s %}

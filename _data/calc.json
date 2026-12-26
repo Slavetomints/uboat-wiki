@@ -1,6 +1,1971 @@
 {
  "game_build": "24913406",
  "data": {
+  "realism": {
+   "full": 28.5,
+   "need": 90,
+   "settings": [
+    {
+     "id": "travelSystem",
+     "name": "Travel system",
+     "about": "Choose how long distance travel will work in the game.",
+     "options": [
+      {
+       "id": "Dynamic",
+       "name": "Dynamic",
+       "points": 0
+      },
+      {
+       "id": "Realistic",
+       "name": "Realistic",
+       "points": 3
+      }
+     ]
+    },
+    {
+     "id": "collisionDamage",
+     "name": "Collision damage",
+     "about": "This setting makes ships receive damage from collisions with other ships and the other obstacles. It adds more difficulty to the game and may make ramming a dangerous strategy of NPC ships against your submarine.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 2
+      }
+     ]
+    },
+    {
+     "id": "coordinatesType",
+     "name": "Coordinates style",
+     "about": "Choose a display mode for coordinates displayed in the game.",
+     "options": [
+      {
+       "id": "Classic",
+       "name": "Classic",
+       "points": 1
+      },
+      {
+       "id": "Decimal",
+       "name": "Decimal",
+       "points": 0
+      }
+     ]
+    },
+    {
+     "id": "earthCurvature",
+     "name": "Realistic Earth curvature",
+     "about": "This option ensures that scenes will be rendered on a spherical Earth instead on a plane like it's done usually. This option may have a minor performance impact.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "gameplayMode",
+     "name": "Gameplay perspective",
+     "about": "Specify how you would like to play the game.",
+     "options": [
+      {
+       "id": "Normal",
+       "name": "Normal",
+       "points": 0
+      },
+      {
+       "id": "FPPOnly",
+       "name": "First person only",
+       "points": 1
+      },
+      {
+       "id": "CaptainOnly",
+       "name": "Play as skipper",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "hideDetectionHint",
+     "name": "Hide detection hint",
+     "about": "This setting disables the display of detailed information about your boat's visibility to the enemy. It is strongly recommended to keep this setting disabled until you become more familiar with the game.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 2
+      }
+     ]
+    },
+    {
+     "id": "realisticBilge",
+     "name": "Realistic bilge",
+     "about": "Use this option to ensure realistic water accumulation in the bilges from sources like the holes for propellers, periscopes located in the hull or rain coming through an open hatch in the conning tower.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "realisticNights",
+     "name": "Darker nights",
+     "about": "Use this option to make the nights darker. Use of flashlight and searchlight may be necessary in exterior areas.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "expandedSchedules",
+     "name": "Expanded sailor management",
+     "about": "This setting adds new configurable jobs for sailors on the schedules screen: work at the diving planes station, the helmsman station, and cleaning. All of these jobs have underlying mechanics.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "torpedoFlawsMode",
+     "name": "Torpedo flaws",
+     "about": "This setting determines how realistic should be the torpedo flaws in the game.",
+     "options": [
+      {
+       "id": "Realistic",
+       "name": "Realistic",
+       "points": 2
+      },
+      {
+       "id": "SemiRealistic",
+       "name": "Semi-realistic",
+       "points": 1
+      },
+      {
+       "id": "Basic",
+       "name": "Basic",
+       "points": 0
+      }
+     ]
+    },
+    {
+     "id": "disableAutomaticTorpedoSolutions",
+     "name": "Hardcore aiming mode",
+     "about": "While having this setting enabled, your crew will never compute torpedo solutions for you. It will be necessary to do this manually in all cases.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 0.5
+      }
+     ]
+    },
+    {
+     "id": "foodManagement",
+     "name": "Food management",
+     "about": "This setting determines, if food management should be present in the game.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 0.5
+      }
+     ]
+    },
+    {
+     "id": "disableTorpedoSolutionPreviews",
+     "name": "Disable torpedo solution previews",
+     "about": "Specify, if torpedo salvo preview should be visible on the map, as well as additional information such as its estimated hit angle.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "disableHealthBars",
+     "name": "Disable health bars",
+     "about": "Specify, if ship health and buoyancy bars should appear in the user interface.",
+     "options": [
+      {
+       "id": "Off",
+       "name": "Off",
+       "points": 0
+      },
+      {
+       "id": "On",
+       "name": "On",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "detectionFeedback",
+     "name": "Detection feedback",
+     "about": "This setting determines, if there should be a feedback in the user interface, when the enemy is about to detect your U-boat, that gives a short time window to act and prevent the detection.",
+     "options": [
+      {
+       "id": "Normal",
+       "name": "Normal",
+       "points": 0
+      },
+      {
+       "id": "Limited",
+       "name": "Limited",
+       "points": 0.25
+      },
+      {
+       "id": "None",
+       "name": "None",
+       "points": 0.5
+      }
+     ]
+    },
+    {
+     "id": "degreeOfFreedom",
+     "name": "Mission selection",
+     "about": "This setting determines how many mission choices will be offered by the command.",
+     "options": [
+      {
+       "id": "High",
+       "name": "3 choices",
+       "points": 0
+      },
+      {
+       "id": "Medium",
+       "name": "2 choices",
+       "points": 0.25
+      },
+      {
+       "id": "Low",
+       "name": "No choices",
+       "points": 0.5
+      }
+     ]
+    },
+    {
+     "id": "contactsMode",
+     "name": "Contacts mode",
+     "about": "This setting determines how contacts are represented in the game.",
+     "options": [
+      {
+       "id": "ImpreciseContactsAsArcs",
+       "name": "Normal",
+       "points": 0
+      },
+      {
+       "id": "NoAutomaticContacts",
+       "name": "Disabled contact visualizations",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "missionMarkersMode",
+     "name": "Mission markers",
+     "about": "This setting determines, if mission targets will be marked, or if it's going to be necessary to manually locate them using available information.",
+     "options": [
+      {
+       "id": "Always",
+       "name": "All mission targets",
+       "points": 0
+      },
+      {
+       "id": "Limited",
+       "name": "Only well known targets",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "economicDifficulty",
+     "name": "Economic difficulty",
+     "about": "This setting controls how expensive and sparse various goods are. The higher this setting is, the harder it is to keep a positive balance during resource shortages during the later stages of the war.",
+     "options": [
+      {
+       "id": "Easy",
+       "name": "Easy",
+       "points": 0
+      },
+      {
+       "id": "Medium",
+       "name": "Medium",
+       "points": 0.5
+      },
+      {
+       "id": "Hard",
+       "name": "Hard",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "damageDifficulty",
+     "name": "Damage difficulty",
+     "about": "This setting determines how hard to manage are potential leaks on your boat. The higher this difficulty level is set, the larger the simulated hull breaches will be on average after receiving damage.",
+     "options": [
+      {
+       "id": "Easy",
+       "name": "Easy",
+       "points": 0
+      },
+      {
+       "id": "Medium",
+       "name": "Medium",
+       "points": 0.5
+      },
+      {
+       "id": "Hard",
+       "name": "Hard",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "moraleDifficulty",
+     "name": "Morale management difficulty",
+     "about": "This difficulty setting determines how hard it is to manage crew's discipline over long periods of time, as well as to keep crew's stress at bay during combat situations.",
+     "options": [
+      {
+       "id": "Normal",
+       "name": "Easy",
+       "points": 0
+      },
+      {
+       "id": "High",
+       "name": "Medium",
+       "points": 0.5
+      },
+      {
+       "id": "VeryHigh",
+       "name": "Hard",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "enemyDifficulty",
+     "name": "AI difficulty",
+     "about": "This setting determines how realistic or how experienced enemy crews will seem to be. It directly translates to the combat difficulty of the game.",
+     "options": [
+      {
+       "id": "Normal",
+       "name": "Easy",
+       "points": 0
+      },
+      {
+       "id": "High",
+       "name": "Medium",
+       "points": 1
+      },
+      {
+       "id": "VeryHigh",
+       "name": "Hard",
+       "points": 2
+      }
+     ]
+    },
+    {
+     "id": "periscopeStabilizationMode",
+     "name": "Periscope stabilization",
+     "about": "This setting determines, if periscope views should be stabilized.",
+     "options": [
+      {
+       "id": "On",
+       "name": "Enabled",
+       "points": 0
+      },
+      {
+       "id": "OnWithoutAdditionalStabilizationForChronometer",
+       "name": "Enabled (partial)",
+       "points": 0.5
+      },
+      {
+       "id": "Off",
+       "name": "Disabled",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "periscopeFieldOfViewMode",
+     "name": "Periscope magnification",
+     "about": "This setting determines the available magnification modes for the periscopes and the UZO.",
+     "options": [
+      {
+       "id": "Extended",
+       "name": "Extended",
+       "points": 0
+      },
+      {
+       "id": "Realistic",
+       "name": "Realistic",
+       "points": 0.5
+      }
+     ]
+    },
+    {
+     "id": "sinkingPhysicsMode",
+     "name": "Sinking physics",
+     "about": "This setting determines how fast ships will sink and how often partially sunk wrecks remain afloat, requiring additional torpedo or deck gun hits to sink them completely.",
+     "options": [
+      {
+       "id": "Quick",
+       "name": "Quick",
+       "points": 0
+      },
+      {
+       "id": "Realistic",
+       "name": "Realistic",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "sinkingCreditRequirements",
+     "name": "Sinking credit requirements",
+     "about": "This setting determines the strictness of the requirements to receive a credit for sinking an enemy ship.",
+     "options": [
+      {
+       "id": "Default",
+       "name": "Default",
+       "points": 0
+      },
+      {
+       "id": "Higher",
+       "name": "Higher",
+       "points": 0.5
+      },
+      {
+       "id": "Strict",
+       "name": "Strict",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "encountersMode",
+     "name": "Encounters mode",
+     "about": "This setting controls how encounters with other ships occur at sea.",
+     "options": [
+      {
+       "id": "Default",
+       "name": "Default",
+       "points": 1
+      },
+      {
+       "id": "AdditionalEncounters",
+       "name": "Additional encounters",
+       "points": 0.5
+      },
+      {
+       "id": "ManyAdditionalEncounters",
+       "name": "Frequent additional encounters",
+       "points": 0
+      }
+     ]
+    }
+   ],
+   "presets": {
+    "simulation": [
+     {
+      "id": "Entertaining",
+      "name": "Entertaining",
+      "set": {
+       "travelSystem": "Realistic",
+       "collisionDamage": "Off",
+       "coordinatesType": "Decimal",
+       "disableAutomaticTorpedoSolutions": "Off",
+       "earthCurvature": "On",
+       "enemyDifficulty": "Normal",
+       "hideDetectionHint": "Off",
+       "torpedoFlawsMode": "Basic",
+       "realisticBilge": "Off",
+       "realisticNights": "Off",
+       "damageDifficulty": "Easy",
+       "disableTorpedoSolutionPreviews": "Off",
+       "disableHealthBars": "Off",
+       "missionMarkersMode": "Always",
+       "contactsMode": "ImpreciseContactsAsArcs",
+       "periscopeStabilizationMode": "On",
+       "periscopeFieldOfViewMode": "Extended",
+       "sinkingPhysicsMode": "Quick",
+       "sinkingCreditRequirements": "Default",
+       "encountersMode": "ManyAdditionalEncounters",
+       "detectionFeedback": "Normal"
+      }
+     },
+     {
+      "id": "Balanced",
+      "name": "Balanced",
+      "set": {
+       "travelSystem": "Realistic",
+       "collisionDamage": "On",
+       "coordinatesType": "Decimal",
+       "disableAutomaticTorpedoSolutions": "Off",
+       "earthCurvature": "On",
+       "enemyDifficulty": "High",
+       "hideDetectionHint": "Off",
+       "torpedoFlawsMode": "SemiRealistic",
+       "realisticBilge": "Off",
+       "realisticNights": "Off",
+       "damageDifficulty": "Medium",
+       "disableTorpedoSolutionPreviews": "Off",
+       "disableHealthBars": "Off",
+       "missionMarkersMode": "Limited",
+       "contactsMode": "ImpreciseContactsAsArcs",
+       "periscopeStabilizationMode": "On",
+       "periscopeFieldOfViewMode": "Extended",
+       "sinkingPhysicsMode": "Quick",
+       "sinkingCreditRequirements": "Default",
+       "encountersMode": "AdditionalEncounters",
+       "detectionFeedback": "Normal"
+      }
+     },
+     {
+      "id": "Realistic",
+      "name": "Hardcore",
+      "set": {
+       "travelSystem": "Realistic",
+       "collisionDamage": "On",
+       "coordinatesType": "Classic",
+       "disableAutomaticTorpedoSolutions": "On",
+       "earthCurvature": "On",
+       "enemyDifficulty": "VeryHigh",
+       "hideDetectionHint": "On",
+       "torpedoFlawsMode": "Realistic",
+       "realisticBilge": "On",
+       "realisticNights": "On",
+       "damageDifficulty": "Hard",
+       "disableTorpedoSolutionPreviews": "On",
+       "disableHealthBars": "On",
+       "missionMarkersMode": "Limited",
+       "contactsMode": "NoAutomaticContacts",
+       "periscopeStabilizationMode": "Off",
+       "periscopeFieldOfViewMode": "Realistic",
+       "sinkingPhysicsMode": "Realistic",
+       "sinkingCreditRequirements": "Higher",
+       "encountersMode": "AdditionalEncounters",
+       "detectionFeedback": "None"
+      }
+     }
+    ],
+    "crew": [
+     {
+      "id": "Automated",
+      "name": "Minimal",
+      "set": {
+       "expandedSchedules": "Off",
+       "foodManagement": "Off",
+       "moraleDifficulty": "Normal"
+      }
+     },
+     {
+      "id": "Balanced",
+      "name": "Intermediate",
+      "set": {
+       "expandedSchedules": "Off",
+       "foodManagement": "Off",
+       "moraleDifficulty": "High"
+      }
+     },
+     {
+      "id": "Expert",
+      "name": "Expert",
+      "set": {
+       "expandedSchedules": "On",
+       "foodManagement": "On",
+       "moraleDifficulty": "VeryHigh"
+      }
+     }
+    ]
+   }
+  },
+  "looks": [
+   {
+    "id": "f-class",
+    "name": "F-class",
+    "category": "Destroyer",
+    "length": 100,
+    "mast": 23.8,
+    "grt": "1350 - 1428",
+    "tons": 1428,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     386
+    ]
+   },
+   {
+    "id": "e-class",
+    "name": "E-class",
+    "category": "Destroyer",
+    "length": 100,
+    "mast": 23.8,
+    "grt": "1350 - 1428",
+    "tons": 1428,
+    "funnels": 2,
+    "recognised_as": "F-Class",
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     386
+    ]
+   },
+   {
+    "id": "wickes-class",
+    "name": "Wickes/Clemson-class",
+    "category": "Destroyer",
+    "length": 95.51,
+    "mast": 28.32,
+    "grt": "1154",
+    "tons": 1154,
+    "funnels": 4,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     476
+    ]
+   },
+   {
+    "id": "caldwell-class",
+    "name": "Caldwell-class",
+    "category": "Destroyer",
+    "length": 95.51,
+    "mast": 28.32,
+    "grt": "1020",
+    "tons": 1020,
+    "funnels": 4,
+    "recognised_as": null,
+    "flags": [
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     476
+    ]
+   },
+   {
+    "id": "town-class-type-a-c",
+    "name": "Town-Class",
+    "category": "Destroyer",
+    "length": 95.51,
+    "mast": 28.32,
+    "grt": "1100",
+    "tons": 1100,
+    "funnels": 4,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "USSR",
+      "USSR"
+     ]
+    ],
+    "pic": [
+     1400,
+     476
+    ]
+   },
+   {
+    "id": "town-class-type-d",
+    "name": "Town-Class Type D",
+    "category": "Destroyer",
+    "length": 95.51,
+    "mast": 28.32,
+    "grt": "1020",
+    "tons": 1020,
+    "funnels": 4,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     476
+    ]
+   },
+   {
+    "id": "tribal-class",
+    "name": "Tribal-class",
+    "category": "Destroyer",
+    "length": 112,
+    "mast": 31,
+    "grt": "1884",
+    "tons": 1884,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     432
+    ]
+   },
+   {
+    "id": "large-freighter-01",
+    "name": "Empire Bell",
+    "category": "Freighter",
+    "length": 101.7,
+    "mast": 21.7,
+    "grt": "2600 - 3400",
+    "tons": 5135,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "AR",
+      "Argentine"
+     ],
+     [
+      "BE",
+      "Belgium"
+     ],
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "DE",
+      "German Reich"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "GR",
+      "Greece"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "IT",
+      "Italy"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PA",
+      "Panama"
+     ],
+     [
+      "PL",
+      "Poland"
+     ],
+     [
+      "PT",
+      "Portugal"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "ES",
+      "Spain"
+     ],
+     [
+      "SE",
+      "Sweden"
+     ],
+     [
+      "CH",
+      "Switzerland"
+     ],
+     [
+      "USSR",
+      "USSR"
+     ],
+     [
+      "VFR",
+      "Vichy France"
+     ]
+    ],
+    "pic": [
+     1400,
+     402
+    ]
+   },
+   {
+    "id": "large-freighter-02",
+    "name": "Empire Tower",
+    "category": "Freighter",
+    "length": 112.24,
+    "mast": 26.6,
+    "grt": "4000 - 4700",
+    "tons": 5260,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "AR",
+      "Argentine"
+     ],
+     [
+      "BE",
+      "Belgium"
+     ],
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "DE",
+      "German Reich"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "GR",
+      "Greece"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "IT",
+      "Italy"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PA",
+      "Panama"
+     ],
+     [
+      "PL",
+      "Poland"
+     ],
+     [
+      "PT",
+      "Portugal"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "ES",
+      "Spain"
+     ],
+     [
+      "SE",
+      "Sweden"
+     ],
+     [
+      "CH",
+      "Switzerland"
+     ],
+     [
+      "USSR",
+      "USSR"
+     ],
+     [
+      "VFR",
+      "Vichy France"
+     ]
+    ],
+    "pic": [
+     1400,
+     433
+    ]
+   },
+   {
+    "id": "large-freighter-03",
+    "name": "Empire Explorer",
+    "category": "Freighter",
+    "length": 123.9,
+    "mast": 29.6,
+    "grt": "5600 - 6300",
+    "tons": 5490,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "AR",
+      "Argentine"
+     ],
+     [
+      "BE",
+      "Belgium"
+     ],
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "DE",
+      "German Reich"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "GR",
+      "Greece"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "IT",
+      "Italy"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PA",
+      "Panama"
+     ],
+     [
+      "PL",
+      "Poland"
+     ],
+     [
+      "PT",
+      "Portugal"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "ES",
+      "Spain"
+     ],
+     [
+      "SE",
+      "Sweden"
+     ],
+     [
+      "CH",
+      "Switzerland"
+     ],
+     [
+      "USSR",
+      "USSR"
+     ],
+     [
+      "VFR",
+      "Vichy France"
+     ]
+    ],
+    "pic": [
+     1400,
+     457
+    ]
+   },
+   {
+    "id": "liberty",
+    "name": "Liberty",
+    "category": "Freighter",
+    "length": 135.3,
+    "mast": 26.5,
+    "grt": "7176 - 7244",
+    "tons": 7274,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     350
+    ]
+   },
+   {
+    "id": "type-1934",
+    "name": "Type 1934",
+    "category": "Destroyer",
+    "length": 118,
+    "mast": 33,
+    "grt": null,
+    "tons": 2232,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "DE",
+      "German Reich"
+     ]
+    ],
+    "pic": [
+     1400,
+     401
+    ]
+   },
+   {
+    "id": "type-viib",
+    "name": "Type VIIB",
+    "category": "Submarine",
+    "length": 67.1,
+    "mast": 5.5,
+    "grt": null,
+    "tons": 769,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "DE",
+      "German Reich"
+     ]
+    ],
+    "pic": [
+     1400,
+     227
+    ]
+   },
+   {
+    "id": "type-viic",
+    "name": "Type VIIC",
+    "category": "Submarine",
+    "length": 67.1,
+    "mast": 5.5,
+    "grt": null,
+    "tons": 769,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "DE",
+      "German Reich"
+     ]
+    ],
+    "pic": [
+     1400,
+     227
+    ]
+   },
+   {
+    "id": "type-b1",
+    "name": "I-15 Class",
+    "category": "Submarine",
+    "length": 108.7,
+    "mast": 0,
+    "grt": null,
+    "tons": 0,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "JP",
+      "Japan"
+     ]
+    ],
+    "pic": [
+     1400,
+     199
+    ]
+   },
+   {
+    "id": "flower-class",
+    "name": "Flower-class",
+    "category": "Corvette",
+    "length": 62,
+    "mast": 19,
+    "grt": "925 - 1015",
+    "tons": 940,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "BE",
+      "Belgium"
+     ],
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "GR",
+      "Greece"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     506
+    ]
+   },
+   {
+    "id": "black-swan-class",
+    "name": "Black Swan-class",
+    "category": "Destroyer",
+    "length": 90,
+    "mast": 29.7,
+    "grt": "1350",
+    "tons": 1350,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     509
+    ]
+   },
+   {
+    "id": "bogue-class",
+    "name": "Bogue-class",
+    "category": "Escort Carrier",
+    "length": 156,
+    "mast": 34.9,
+    "grt": "8520",
+    "tons": 8520,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     395
+    ]
+   },
+   {
+    "id": "t2",
+    "name": "T2",
+    "category": "Tanker",
+    "length": 152.5,
+    "mast": 28.8,
+    "grt": "10100 - 10200",
+    "tons": 21100,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     331
+    ]
+   },
+   {
+    "id": "illustrious",
+    "name": "Illustrious",
+    "category": "Escort Carrier",
+    "length": 215,
+    "mast": 42.55,
+    "grt": "23000",
+    "tons": 23000,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     325
+    ]
+   },
+   {
+    "id": "chant",
+    "name": "CHANT",
+    "category": "Coaster",
+    "length": 45.16,
+    "mast": 18,
+    "grt": "360 - 420",
+    "tons": 940,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     636
+    ]
+   },
+   {
+    "id": "lst",
+    "name": "LST",
+    "category": "Freighter",
+    "length": 116,
+    "mast": 21.5,
+    "grt": "4500 - 5000",
+    "tons": 3678,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     335
+    ]
+   },
+   {
+    "id": "c3",
+    "name": "C3",
+    "category": "Freighter",
+    "length": 143.67,
+    "mast": 35.85,
+    "grt": "7750 - 7850",
+    "tons": 7845,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     423
+    ]
+   },
+   {
+    "id": "isles",
+    "name": "Isles-class",
+    "category": "Trawler",
+    "length": 50,
+    "mast": 19.4,
+    "grt": "554",
+    "tons": 554,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     667
+    ]
+   },
+   {
+    "id": "nelson",
+    "name": "Nelson-class",
+    "category": "Battleship",
+    "length": 216.85,
+    "mast": 58.8,
+    "grt": "33950",
+    "tons": 33950,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     451
+    ]
+   },
+   {
+    "id": "royal-oak",
+    "name": "Royal Oak",
+    "category": "Battleship",
+    "length": 216.85,
+    "mast": 58.8,
+    "grt": "33950",
+    "tons": 33950,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     420
+    ]
+   },
+   {
+    "id": "n-a1",
+    "name": "N-A1",
+    "category": "Coaster",
+    "length": 78.65,
+    "mast": 20.7,
+    "grt": "2230 - 2260",
+    "tons": 12274,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PL",
+      "Poland"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "SE",
+      "Sweden"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     451
+    ]
+   },
+   {
+    "id": "kirov-class",
+    "name": "Kirov-class",
+    "category": "Cruiser",
+    "length": 190.38,
+    "mast": 34.19,
+    "grt": "7890",
+    "tons": 7890,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "USSR",
+      "USSR"
+     ]
+    ],
+    "pic": [
+     1400,
+     294
+    ]
+   },
+   {
+    "id": "hdml",
+    "name": "HDML",
+    "category": "Patrol Boat",
+    "length": 22,
+    "mast": 7.95,
+    "grt": "55",
+    "tons": 55,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     659
+    ]
+   },
+   {
+    "id": "mtb",
+    "name": "MTB",
+    "category": "Fast Attack Craft",
+    "length": 22,
+    "mast": 7.95,
+    "grt": "55",
+    "tons": 55,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     568
+    ]
+   },
+   {
+    "id": "sims-class",
+    "name": "Sims-class",
+    "category": "Destroyer",
+    "length": 106,
+    "mast": 29,
+    "grt": "1570",
+    "tons": 1570,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "USA",
+      "USA"
+     ]
+    ],
+    "pic": [
+     1400,
+     435
+    ]
+   },
+   {
+    "id": "county-class",
+    "name": "County-class",
+    "category": "Cruiser",
+    "length": 184,
+    "mast": 50.7,
+    "grt": "10400",
+    "tons": 10400,
+    "funnels": 3,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     428
+    ]
+   },
+   {
+    "id": "river-class",
+    "name": "River-class",
+    "category": "Corvette",
+    "length": 92,
+    "mast": 23.22,
+    "grt": "1390",
+    "tons": 1390,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ]
+    ],
+    "pic": [
+     1400,
+     418
+    ]
+   },
+   {
+    "id": "v-class",
+    "name": "V-class",
+    "category": "Destroyer",
+    "length": 94.97,
+    "mast": 24.12,
+    "grt": "1428",
+    "tons": 1428,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     411
+    ]
+   },
+   {
+    "id": "dido-class",
+    "name": "Dido-class",
+    "category": "Cruiser",
+    "length": 156.7,
+    "mast": 39,
+    "grt": "5700",
+    "tons": 5700,
+    "funnels": 2,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     403
+    ]
+   },
+   {
+    "id": "ol-class",
+    "name": "Ol-class",
+    "category": "Tanker",
+    "length": 136,
+    "mast": 26,
+    "grt": "9100 - 9800",
+    "tons": 10800,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     393
+    ]
+   },
+   {
+    "id": "dale-class",
+    "name": "Dale-class",
+    "category": "Tanker",
+    "length": 146.8,
+    "mast": 33.34,
+    "grt": "11000 - 12000",
+    "tons": 12000,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     400
+    ]
+   },
+   {
+    "id": "war-class",
+    "name": "War-class",
+    "category": "Tanker",
+    "length": 119.44,
+    "mast": 28.6,
+    "grt": "6000 - 6500",
+    "tons": 7000,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     449
+    ]
+   },
+   {
+    "id": "wave-class",
+    "name": "Wave-class",
+    "category": "Tanker",
+    "length": 144.7,
+    "mast": 29.8,
+    "grt": "11800 - 12400",
+    "tons": 11600,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "GB",
+      "Great Britain"
+     ]
+    ],
+    "pic": [
+     1400,
+     391
+    ]
+   },
+   {
+    "id": "hunt-class",
+    "name": "Hunt-class",
+    "category": "Destroyer",
+    "length": 85,
+    "mast": 23.57,
+    "grt": "1020",
+    "tons": 1020,
+    "funnels": 1,
+    "recognised_as": null,
+    "flags": [
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PL",
+      "Poland"
+     ]
+    ],
+    "pic": [
+     1400,
+     456
+    ]
+   },
+   {
+    "id": "fishing-boat",
+    "name": "Fishing boat",
+    "category": "Fishing Boat",
+    "length": 19,
+    "mast": 9.45,
+    "grt": null,
+    "tons": 940,
+    "funnels": 0,
+    "recognised_as": null,
+    "flags": [
+     [
+      "AR",
+      "Argentine"
+     ],
+     [
+      "CA",
+      "Canada"
+     ],
+     [
+      "FR",
+      "France"
+     ],
+     [
+      "FFR",
+      "Free France"
+     ],
+     [
+      "DE",
+      "German Reich"
+     ],
+     [
+      "GB",
+      "Great Britain"
+     ],
+     [
+      "GR",
+      "Greece"
+     ],
+     [
+      "IS",
+      "Iceland"
+     ],
+     [
+      "IT",
+      "Italy"
+     ],
+     [
+      "NL",
+      "Netherlands"
+     ],
+     [
+      "Neutral",
+      "Neutral"
+     ],
+     [
+      "NO",
+      "Norway"
+     ],
+     [
+      "PT",
+      "Portugal"
+     ],
+     [
+      "IE",
+      "Republic of Ireland"
+     ],
+     [
+      "ES",
+      "Spain"
+     ],
+     [
+      "SE",
+      "Sweden"
+     ],
+     [
+      "USA",
+      "USA"
+     ],
+     [
+      "USSR",
+      "USSR"
+     ],
+     [
+      "VFR",
+      "Vichy France"
+     ]
+    ],
+    "pic": [
+     1321,
+     900
+    ]
+   }
+  ],
   "boats": [
    {
     "id": "type-iia",

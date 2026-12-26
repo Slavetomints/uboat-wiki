@@ -84,6 +84,19 @@ const calcs = {
     return facts([['Direct hits on one wing', say(hits(by(G.small, F.ammo.value)))], ['Real shells in a magazine', fmt(Math.floor(g.magazine / g.every)), `${g.magazine} if you aim yourself`], ['One magazine lasts', `${fmt(burst, 1)} s`, `${fmt(g.reload, 1)} s to reload`]])
       + table(['Aircraft', ...G.small.map(x => `${x.name} hits`)], G.planes.map(p => [p.name, ...G.small.map(x => { const d = x.damage / p.guard; return say([Math.ceil(G.wing / (2 * d)), Math.ceil(G.wing / d)]); })]), G.planes.indexOf(a));
   },
+  identify() {
+    const len = num('metres'), off = +F.off.value / 100, hit = D.looks.filter(s => (F.funnels.value === '' || s.funnels === +F.funnels.value) && (!F.type.value || s.category === F.type.value) && (!F.flag.value || s.flags.some(f => f[0] === F.flag.value)) && (len === null || Math.abs(s.length - len) <= len * off));
+    if (len !== null) hit.sort((a, b) => Math.abs(a.length - len) - Math.abs(b.length - len)); else hit.sort((a, b) => a.length - b.length);
+    if (!hit.length) return '<p class="note">No ship matches all of that. Set one of them back to any.</p>';
+    const at = form.dataset.root;
+    return `<p class="note">${hit.length} ${hit.length === 1 ? 'ship matches' : 'ships match'}</p><ul class="cards ships models found">${hit.map(s => `<li><a href="${at}ships/${s.id}/"><span class="art">${s.pic ? `<img src="${at}assets/img/renders/${s.id}-side.webp" alt="" width="${s.pic[0]}" height="${s.pic[1]}" loading="lazy">` : ''}</span><span class="name">${s.name}</span><span class="about">${s.category}, ${s.funnels ? `${s.funnels} funnel${s.funnels > 1 ? 's' : ''}` : 'no funnel'}</span><span class="about">${s.grt ? `${s.grt.replace(' - ', ' to ')} GRT` : `${s.tons ? `${fmt(s.tons)} t` : 'Tonnage not in the files'}`}, ${fmt(s.length)} m long${s.mast ? `, mast ${fmt(s.mast, 1)} m` : ''}</span></a></li>`).join('')}</ul>`;
+  },
+  realism() {
+    const R = D.realism, got = R.settings.map(s => ({ s, p: s.options.find(o => o.id === F[s.id].value).points, top: Math.max(...s.options.map(o => o.points)) })), sum = got.reduce((a, x) => a + x.p, 0), score = p => Math.round(Math.min(1, p / R.full) * 100), me = score(sum);
+    const enough = [...Array(200).keys()].map(i => i / 4).find(p => score(p) >= R.need), left = got.filter(x => x.p < x.top).sort((a, b) => (b.top - b.p) - (a.top - a.p));
+    document.getElementById('more').innerHTML = left.length ? table(['Points you are leaving out', 'You get', 'Most it gives'], left.map(x => [x.s.name, fmt(x.p, 2), fmt(x.top, 2)])) : '';
+    return facts([['Realism', `${me}%`], ['Ace of the Depths', me >= R.need ? 'Yes' : 'No', me >= R.need ? `${fmt(sum - enough, 2)} points to spare` : `${fmt(enough - sum, 2)} points short of ${R.need}%`], ['Points', `${fmt(sum, 2)} of ${R.full}`]]);
+  },
   intercept() {
     const d = num('distance'), v = (num('speed') ?? 0) * 1.852, s = (num('own') ?? 0) * 1.852, b = num('bearing'), c = num('course');
     if (d === null || b === null || c === null) return '<p class="note">Fill in the bearing, distance and course.</p>';
@@ -159,6 +172,8 @@ function address() {
 }
 const boat = F.boat, crew = F.crew;
 boat?.addEventListener('change', () => { if (crew) crew.value = by(D.boats, boat.value).crew; });
+const level = (id, list) => { const i = document.getElementById(id); if (!i) return; const put = () => { for (const [k, v] of Object.entries(D.realism.presets[list].find(p => p.id === i.value)?.set ?? {})) F[k].value = v; }; i.addEventListener('change', put); if (!location.search) put(); };
+level('simulation', 'simulation'); level('crew-level', 'crew');
 read();
 if (crew && !new URLSearchParams(location.search).has('crew')) crew.value = by(D.boats, boat.value).crew;
 run();

@@ -1052,6 +1052,424 @@
     270,
     272
    ]
+  },
+  "renders": {
+   "black-swan-class-quarter": [
+    1170,
+    900
+   ],
+   "black-swan-class-side": [
+    1400,
+    509
+   ],
+   "bogue-class-quarter": [
+    1400,
+    805
+   ],
+   "bogue-class-side": [
+    1400,
+    395
+   ],
+   "bristol-beaufighter-mk-x-quarter": [
+    1400,
+    684
+   ],
+   "bristol-beaufighter-mk-x-side": [
+    1400,
+    422
+   ],
+   "bristol-beaufighter-quarter": [
+    1400,
+    684
+   ],
+   "bristol-beaufighter-side": [
+    1400,
+    422
+   ],
+   "bristol-beaufort-quarter": [
+    1400,
+    698
+   ],
+   "bristol-beaufort-side": [
+    1400,
+    397
+   ],
+   "c3-quarter": [
+    1195,
+    900
+   ],
+   "c3-side": [
+    1400,
+    423
+   ],
+   "caldwell-class-quarter": [
+    1276,
+    900
+   ],
+   "caldwell-class-side": [
+    1400,
+    476
+   ],
+   "chant-quarter": [
+    1031,
+    900
+   ],
+   "chant-side": [
+    1400,
+    636
+   ],
+   "county-class-quarter": [
+    1166,
+    900
+   ],
+   "county-class-side": [
+    1400,
+    428
+   ],
+   "dale-class-quarter": [
+    1302,
+    900
+   ],
+   "dale-class-side": [
+    1400,
+    400
+   ],
+   "dido-class-quarter": [
+    1363,
+    900
+   ],
+   "dido-class-side": [
+    1400,
+    403
+   ],
+   "e-class-quarter": [
+    1259,
+    900
+   ],
+   "e-class-side": [
+    1400,
+    386
+   ],
+   "f-class-quarter": [
+    1259,
+    900
+   ],
+   "f-class-side": [
+    1400,
+    386
+   ],
+   "fairey-fulmar-quarter": [
+    1400,
+    734
+   ],
+   "fairey-fulmar-side": [
+    1400,
+    423
+   ],
+   "fishing-boat-quarter": [
+    783,
+    900
+   ],
+   "fishing-boat-side": [
+    1321,
+    900
+   ],
+   "flower-class-quarter": [
+    1261,
+    900
+   ],
+   "flower-class-side": [
+    1400,
+    506
+   ],
+   "hdml-quarter": [
+    1019,
+    900
+   ],
+   "hdml-side": [
+    1400,
+    659
+   ],
+   "hunt-class-quarter": [
+    1324,
+    900
+   ],
+   "hunt-class-side": [
+    1400,
+    456
+   ],
+   "illustrious-quarter": [
+    1400,
+    697
+   ],
+   "illustrious-side": [
+    1400,
+    325
+   ],
+   "isles-quarter": [
+    1034,
+    900
+   ],
+   "isles-side": [
+    1400,
+    667
+   ],
+   "kirov-class-quarter": [
+    1400,
+    805
+   ],
+   "kirov-class-side": [
+    1400,
+    294
+   ],
+   "large-freighter-01-quarter": [
+    1345,
+    900
+   ],
+   "large-freighter-01-side": [
+    1400,
+    402
+   ],
+   "large-freighter-02-quarter": [
+    1243,
+    900
+   ],
+   "large-freighter-02-side": [
+    1400,
+    433
+   ],
+   "large-freighter-03-quarter": [
+    1228,
+    900
+   ],
+   "large-freighter-03-side": [
+    1400,
+    457
+   ],
+   "liberty-quarter": [
+    1400,
+    885
+   ],
+   "liberty-side": [
+    1400,
+    350
+   ],
+   "lst-quarter": [
+    1400,
+    849
+   ],
+   "lst-side": [
+    1400,
+    335
+   ],
+   "mtb-quarter": [
+    1239,
+    900
+   ],
+   "mtb-side": [
+    1400,
+    568
+   ],
+   "n-a1-quarter": [
+    1123,
+    900
+   ],
+   "n-a1-side": [
+    1400,
+    451
+   ],
+   "nelson-quarter": [
+    1111,
+    900
+   ],
+   "nelson-side": [
+    1400,
+    451
+   ],
+   "ol-class-quarter": [
+    1358,
+    900
+   ],
+   "ol-class-side": [
+    1400,
+    393
+   ],
+   "revenge-quarter": [
+    1111,
+    900
+   ],
+   "revenge-side": [
+    1400,
+    451
+   ],
+   "river-class-quarter": [
+    1400,
+    881
+   ],
+   "river-class-side": [
+    1400,
+    418
+   ],
+   "royal-oak-quarter": [
+    1242,
+    900
+   ],
+   "royal-oak-side": [
+    1400,
+    420
+   ],
+   "short-sunderland-quarter": [
+    1400,
+    714
+   ],
+   "short-sunderland-side": [
+    1400,
+    476
+   ],
+   "sims-class-quarter": [
+    1397,
+    900
+   ],
+   "sims-class-side": [
+    1400,
+    435
+   ],
+   "t2-quarter": [
+    1400,
+    838
+   ],
+   "t2-side": [
+    1400,
+    331
+   ],
+   "town-class-type-a-c-quarter": [
+    1276,
+    900
+   ],
+   "town-class-type-a-c-side": [
+    1400,
+    476
+   ],
+   "town-class-type-d-quarter": [
+    1276,
+    900
+   ],
+   "town-class-type-d-side": [
+    1400,
+    476
+   ],
+   "tribal-class-quarter": [
+    1346,
+    900
+   ],
+   "tribal-class-side": [
+    1400,
+    432
+   ],
+   "type-1934-quarter": [
+    1400,
+    869
+   ],
+   "type-1934-side": [
+    1400,
+    401
+   ],
+   "type-b1-quarter": [
+    1400,
+    664
+   ],
+   "type-b1-side": [
+    1400,
+    199
+   ],
+   "type-iia-quarter": [
+    1400,
+    668
+   ],
+   "type-iia-side": [
+    1400,
+    328
+   ],
+   "type-iid-quarter": [
+    1400,
+    690
+   ],
+   "type-iid-side": [
+    1400,
+    305
+   ],
+   "type-viib-quarter": [
+    1400,
+    595
+   ],
+   "type-viib-side": [
+    1400,
+    227
+   ],
+   "type-viic-quarter": [
+    1400,
+    595
+   ],
+   "type-viic-side": [
+    1400,
+    227
+   ],
+   "type-xiv-quarter": [
+    1400,
+    603
+   ],
+   "type-xiv-side": [
+    1400,
+    281
+   ],
+   "v-class-quarter": [
+    1400,
+    884
+   ],
+   "v-class-side": [
+    1400,
+    411
+   ],
+   "vickers-wellington-mk-xiii-quarter": [
+    1400,
+    659
+   ],
+   "vickers-wellington-mk-xiii-side": [
+    1400,
+    449
+   ],
+   "vickers-wellington-mk-xiv-quarter": [
+    1400,
+    661
+   ],
+   "vickers-wellington-mk-xiv-side": [
+    1400,
+    458
+   ],
+   "war-class-quarter": [
+    1178,
+    900
+   ],
+   "war-class-side": [
+    1400,
+    449
+   ],
+   "wave-class-quarter": [
+    1400,
+    835
+   ],
+   "wave-class-side": [
+    1400,
+    391
+   ],
+   "wickes-class-quarter": [
+    1276,
+    900
+   ],
+   "wickes-class-side": [
+    1400,
+    476
+   ]
   }
  }
 }

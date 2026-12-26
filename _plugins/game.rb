@@ -178,11 +178,12 @@ module Game
         page.data["entries"] = groups.map do |label, list|
           list = list.sort_by { |r| r["name"].downcase } if page.data["sort"] == "name"
           items = list.map do |r|
-            from = Array(folder).find { |f| site.data["art"]["data"].dig(f, r["id"]) }
+            file = folder == "renders" ? "#{r["id"]}-quarter" : r["id"]
+            from = Array(folder).find { |f| site.data["art"]["data"].dig(f, file) }
             about = r[page.data["about"]] if page.data["about"]
             about = Game.date(about) if about.to_s.match?(/\A\d{4}-\d\d-\d\d\z/)
-            { "name" => r["name"], "url" => Game.url(site, set, r["id"]), "size" => from && site.data["art"]["data"][from][r["id"]],
-              "img" => from && "/assets/img/#{from}/#{r['id']}.webp", "about" => about, "price" => page.data["priced"] && r["price"] && (r["price"].all?(&:zero?) && r["standard_on"]&.any? ? "Comes fitted" : (Game.price(r["price"]) unless r["price"].all?(&:zero?))) }
+            { "name" => r["name"], "url" => Game.url(site, set, r["id"]), "size" => from && site.data["art"]["data"][from][file],
+              "img" => from && "/assets/img/#{from}/#{file}.webp", "about" => about, "price" => page.data["priced"] && r["price"] && (r["price"].all?(&:zero?) && r["standard_on"]&.any? ? "Comes fitted" : (Game.price(r["price"]) unless r["price"].all?(&:zero?))) }
           end
           { "label" => (page.data["labels"] || {})[label.to_s] || label, "items" => items }
         end

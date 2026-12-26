@@ -12,6 +12,7 @@ layout: default
   {% include calc-links.html kind="boat" id=b.id %}
 </aside>
 <div class="prose">
+{% include model.html id=b.id alt=b.name %}
 <p>The size and speed figures are the ones on the game's own boat screen.</p>
 <h2>Depth</h2>
 {% depth_gauge page.data_id %}

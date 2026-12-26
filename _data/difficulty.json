@@ -5,9 +5,9 @@
    "id": "enemies",
    "name": "Enemies",
    "columns": [
-    "Normal",
-    "High",
-    "Very high"
+    "Easy",
+    "Medium",
+    "Hard"
    ],
    "rows": [
     {

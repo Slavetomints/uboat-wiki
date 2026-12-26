@@ -4,7 +4,7 @@ names: [Balanced, realism, settings]
 description: "What the enemy, economy and damage settings change in UBOAT, in numbers."
 sources: { All: [data, code] }
 ---
-This wiki leads with the middle column, which is what Balanced uses.
+This wiki leads with the middle column, which is what Balanced uses for the enemy and damage. The [Realism calculator](/calculators/realism/) shows what each setting adds to your realism percentage.
 
 ## Enemies
 
