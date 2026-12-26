@@ -1,0 +1,1654 @@
+{
+ "wp-u-48": [
+  {
+   "date": "5 September 1939",
+   "ship": "Royal Sceptre",
+   "country": "United Kingdom",
+   "tons": "4,853",
+   "result": "Sunk"
+  },
+  {
+   "date": "8 September 1939",
+   "ship": "Winkleigh",
+   "country": "United Kingdom",
+   "tons": "5,055",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 September 1939",
+   "ship": "Firby",
+   "country": "Canada",
+   "tons": "4,869",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 October 1939",
+   "ship": "Emile Miguet",
+   "country": "France",
+   "tons": "14,115",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 October 1939",
+   "ship": "Heronspool",
+   "country": "United Kingdom",
+   "tons": "5,202",
+   "result": "Sunk"
+  },
+  {
+   "date": "13 October 1939",
+   "ship": "Louisiane",
+   "country": "France",
+   "tons": "6,903",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 October 1939",
+   "ship": "Sneaton",
+   "country": "United Kingdom",
+   "tons": "3,677",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 October 1939",
+   "ship": "Clan Chisholm",
+   "country": "United Kingdom",
+   "tons": "7,256",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 November 1939",
+   "ship": "Gustaf E. Reuter",
+   "country": "Sweden",
+   "tons": "6,336",
+   "result": "Sunk"
+  },
+  {
+   "date": "8 December 1939",
+   "ship": "Brandon",
+   "country": "United Kingdom",
+   "tons": "6,668",
+   "result": "Sunk"
+  },
+  {
+   "date": "9 December 1939",
+   "ship": "San Alberto",
+   "country": "United Kingdom",
+   "tons": "7,397",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 December 1939",
+   "ship": "Germaine",
+   "country": "Greece",
+   "tons": "5,217",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 February 1940",
+   "ship": "Burgerdijk",
+   "country": "Netherlands",
+   "tons": "6,853",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 February 1940",
+   "ship": "Sultan Star",
+   "country": "United Kingdom",
+   "tons": "12,306",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 February 1940",
+   "ship": "Den Haag",
+   "country": "Netherlands",
+   "tons": "8,971",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 February 1940",
+   "ship": "Wilja",
+   "country": "Finland",
+   "tons": "3,396",
+   "result": "Sunk"
+  },
+  {
+   "date": "6 June 1940",
+   "ship": "Stancor",
+   "country": "United Kingdom",
+   "tons": "798",
+   "result": "Sunk"
+  },
+  {
+   "date": "6 June 1940",
+   "ship": "Frances Massey",
+   "country": "United Kingdom",
+   "tons": "4,212",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 June 1940",
+   "ship": "Eros",
+   "country": "United Kingdom",
+   "tons": "5,888",
+   "result": "Damaged"
+  },
+  {
+   "date": "11 June 1940",
+   "ship": "Violando N Goulandris",
+   "country": "Greece",
+   "tons": "3,598",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 June 1940",
+   "ship": "Tudor",
+   "country": "Norway",
+   "tons": "6,607",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 June 1940",
+   "ship": "Baron Loudoun",
+   "country": "United Kingdom",
+   "tons": "3,164",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 June 1940",
+   "ship": "British Monarch",
+   "country": "United Kingdom",
+   "tons": "5,661",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 June 1940",
+   "ship": "Moordrecht",
+   "country": "Netherlands",
+   "tons": "7,493",
+   "result": "Sunk"
+  },
+  {
+   "date": "16 August 1940",
+   "ship": "Hedrun",
+   "country": "Sweden",
+   "tons": "2,325",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 August 1940",
+   "ship": "Ville de Gand",
+   "country": "Belgium",
+   "tons": "7,590",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 August 1940",
+   "ship": "La Brea",
+   "country": "United Kingdom",
+   "tons": "6,665",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 August 1940",
+   "ship": "Empire Merlin",
+   "country": "United Kingdom",
+   "tons": "5,763",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 August 1940",
+   "ship": "Athelcrest",
+   "country": "United Kingdom",
+   "tons": "6,825",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 September 1940",
+   "ship": "Alexandros",
+   "country": "Greece",
+   "tons": "4,343",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 September 1940",
+   "ship": "HMS Dundee",
+   "country": "Royal Navy",
+   "tons": "1,060",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 September 1940",
+   "ship": "Empire Volunteer",
+   "country": "United Kingdom",
+   "tons": "5,319",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 / 18 September 1940",
+   "ship": "City of Benares",
+   "country": "United Kingdom",
+   "tons": "11,081",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 / 18 September 1940",
+   "ship": "Marina",
+   "country": "United Kingdom",
+   "tons": "5,088",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 September 1940",
+   "ship": "Magdalena",
+   "country": "United Kingdom",
+   "tons": "3,118",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 September 1940",
+   "ship": "Blairangus",
+   "country": "United Kingdom",
+   "tons": "4,409",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 September 1940",
+   "ship": "Broompark",
+   "country": "United Kingdom",
+   "tons": "5,136",
+   "result": "Damaged"
+  },
+  {
+   "date": "11 October 1940",
+   "ship": "Brandanger",
+   "country": "Norway",
+   "tons": "4,624",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 October 1940",
+   "ship": "Port Gisborne",
+   "country": "United Kingdom",
+   "tons": "8,390",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 October 1940",
+   "ship": "Davanger",
+   "country": "Norway",
+   "tons": "7,102",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 October 1940",
+   "ship": "Languedoc",
+   "country": "United Kingdom",
+   "tons": "9,512",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 October 1940",
+   "ship": "Scoresby",
+   "country": "United Kingdom",
+   "tons": "3,843",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 October 1940",
+   "ship": "Sandend",
+   "country": "United Kingdom",
+   "tons": "3,612",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 October 1940",
+   "ship": "Shirak",
+   "country": "United Kingdom",
+   "tons": "6,023",
+   "result": "Sunk"
+  },
+  {
+   "date": "1 February 1941",
+   "ship": "Nicolaos Angelos",
+   "country": "Greece",
+   "tons": "4,351",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 February 1941",
+   "ship": "Nailsea Lass",
+   "country": "United Kingdom",
+   "tons": "4,289",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 March 1941",
+   "ship": "Germanic",
+   "country": "United Kingdom",
+   "tons": "5,352",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 March 1941",
+   "ship": "Limbourg",
+   "country": "Belgium",
+   "tons": "2,483",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 March 1941",
+   "ship": "Hylton",
+   "country": "United Kingdom",
+   "tons": "5,197",
+   "result": "Sunk"
+  },
+  {
+   "date": "2 April 1941",
+   "ship": "Beaverdale",
+   "country": "United Kingdom",
+   "tons": "9,957",
+   "result": "Sunk"
+  },
+  {
+   "date": "3 June 1941",
+   "ship": "Inversuir",
+   "country": "United Kingdom",
+   "tons": "9,456",
+   "result": "Damaged"
+  },
+  {
+   "date": "5 June 1941",
+   "ship": "Wellfield",
+   "country": "United Kingdom",
+   "tons": "6,054",
+   "result": "Sunk"
+  },
+  {
+   "date": "6 June 1941",
+   "ship": "Tregarthen",
+   "country": "United Kingdom",
+   "tons": "5,201",
+   "result": "Sunk"
+  },
+  {
+   "date": "8 June 1941",
+   "ship": "Pendrecht",
+   "country": "Netherlands",
+   "tons": "10,746",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 June 1941",
+   "ship": "Empire Dew",
+   "country": "United Kingdom",
+   "tons": "7,005",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-47": [
+  {
+   "date": "5 September 1939",
+   "ship": "Bosnia",
+   "country": "United Kingdom",
+   "tons": "2,407",
+   "result": "Sunk"
+  },
+  {
+   "date": "6 September 1939",
+   "ship": "Rio Claro",
+   "country": "United Kingdom",
+   "tons": "4,086",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 September 1939",
+   "ship": "Gartavon",
+   "country": "United Kingdom",
+   "tons": "1,777",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 October 1939",
+   "ship": "HMS Royal Oak",
+   "country": "Royal Navy",
+   "tons": "29,150",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 November 1939",
+   "ship": "HMS Norfolk",
+   "country": "Royal Navy",
+   "tons": "10,035",
+   "result": "Claimed, but missed"
+  },
+  {
+   "date": "5 December 1939",
+   "ship": "Navasota",
+   "country": "United Kingdom",
+   "tons": "8,795",
+   "result": "Sunk"
+  },
+  {
+   "date": "6 December 1939",
+   "ship": "Britta",
+   "country": "Norway",
+   "tons": "6,214",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 December 1939",
+   "ship": "Tajandoen",
+   "country": "Netherlands",
+   "tons": "8,159",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 March 1940",
+   "ship": "Britta",
+   "country": "Denmark",
+   "tons": "1,146",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 June 1940",
+   "ship": "Balmoralwood",
+   "country": "United Kingdom",
+   "tons": "5,834",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 June 1940",
+   "ship": "San Fernando",
+   "country": "United Kingdom",
+   "tons": "13,056",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 June 1940",
+   "ship": "Cathrine",
+   "country": "Panama",
+   "tons": "1,885",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 June 1940",
+   "ship": "Lenda",
+   "country": "Norway",
+   "tons": "4,005",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 June 1940",
+   "ship": "Leticia",
+   "country": "Netherlands",
+   "tons": "2,580",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 June 1940",
+   "ship": "Empire Toucan",
+   "country": "United Kingdom",
+   "tons": "4,127",
+   "result": "Sunk"
+  },
+  {
+   "date": "30 June 1940",
+   "ship": "Georgios Kyriakides",
+   "country": "Greece",
+   "tons": "4,201",
+   "result": "Sunk"
+  },
+  {
+   "date": "2 July 1940",
+   "ship": "Arandora Star",
+   "country": "United Kingdom",
+   "tons": "15,501",
+   "result": "Sunk"
+  },
+  {
+   "date": "2 September 1940",
+   "ship": "Ville de Mons",
+   "country": "Belgium",
+   "tons": "7,463",
+   "result": "Sunk"
+  },
+  {
+   "date": "4 September 1940",
+   "ship": "Titan",
+   "country": "United Kingdom",
+   "tons": "9,035",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 September 1940",
+   "ship": "Neptunian",
+   "country": "United Kingdom",
+   "tons": "5,155",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 September 1940",
+   "ship": "José de Larrinaga",
+   "country": "United Kingdom",
+   "tons": "5,303",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 September 1940",
+   "ship": "Gro",
+   "country": "Norway",
+   "tons": "4,211",
+   "result": "Sunk"
+  },
+  {
+   "date": "9 September 1940",
+   "ship": "Possidon",
+   "country": "Greece",
+   "tons": "3,840",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 September 1940",
+   "ship": "Elmbank",
+   "country": "United Kingdom",
+   "tons": "5,156",
+   "result": "Damaged"
+  },
+  {
+   "date": "19 October 1940",
+   "ship": "Uganda",
+   "country": "United Kingdom",
+   "tons": "4,966",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 October 1940",
+   "ship": "Shirak",
+   "country": "United Kingdom",
+   "tons": "6,023",
+   "result": "Damaged"
+  },
+  {
+   "date": "19 October 1940",
+   "ship": "Wandby",
+   "country": "United Kingdom",
+   "tons": "4,947",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 October 1940",
+   "ship": "La Estancia",
+   "country": "United Kingdom",
+   "tons": "5,185",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 October 1940",
+   "ship": "Whitford Point",
+   "country": "United Kingdom",
+   "tons": "5,026",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 October 1940",
+   "ship": "Athelmonarch",
+   "country": "United Kingdom",
+   "tons": "8,995",
+   "result": "Damaged"
+  },
+  {
+   "date": "8 November 1940",
+   "ship": "Gonçalo Velho",
+   "country": "Portugal",
+   "tons": "1,595",
+   "result": "Damaged"
+  },
+  {
+   "date": "2 December 1940",
+   "ship": "Ville d'Arlon",
+   "country": "Belgium",
+   "tons": "7,555",
+   "result": "Sunk"
+  },
+  {
+   "date": "2 December 1940",
+   "ship": "Conch",
+   "country": "United Kingdom",
+   "tons": "8,376",
+   "result": "Damaged"
+  },
+  {
+   "date": "2 December 1940",
+   "ship": "Dunsley",
+   "country": "United Kingdom",
+   "tons": "3,862",
+   "result": "Damaged"
+  },
+  {
+   "date": "26 February 1941",
+   "ship": "Kasongo",
+   "country": "Belgium",
+   "tons": "5,254",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 February 1941",
+   "ship": "Diala",
+   "country": "United Kingdom",
+   "tons": "8,106",
+   "result": "Damaged"
+  },
+  {
+   "date": "26 February 1941",
+   "ship": "Rydboholm",
+   "country": "Sweden",
+   "tons": "3,197",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 February 1941",
+   "ship": "Borgland",
+   "country": "Norway",
+   "tons": "3,636",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 February 1941",
+   "ship": "Holmlea",
+   "country": "United Kingdom",
+   "tons": "4,223",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 March 1941",
+   "ship": "Terje Viken",
+   "country": "United Kingdom",
+   "tons": "20,638",
+   "result": "Damaged"
+  }
+ ],
+ "wp-u-4": [
+  {
+   "date": "22 September 1939",
+   "ship": "Martti Ragnar",
+   "country": "Finland",
+   "tons": "2,262",
+   "result": "Sunk"
+  },
+  {
+   "date": "23 September 1939",
+   "ship": "Walma",
+   "country": "Finland",
+   "tons": "1,361",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 September 1939",
+   "ship": "Gertrud Bratt",
+   "country": "Sweden",
+   "tons": "1,510",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 April 1940",
+   "ship": "HMS Thistle",
+   "country": "Royal Navy",
+   "tons": "1,090",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-137": [
+  {
+   "date": "26 September 1940",
+   "ship": "Ashantian",
+   "country": "United Kingdom",
+   "tons": "4,917",
+   "result": "Damaged"
+  },
+  {
+   "date": "26 September 1940",
+   "ship": "Manchester Brigade",
+   "country": "United Kingdom",
+   "tons": "6,042",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 September 1940",
+   "ship": "Stratford",
+   "country": "United Kingdom",
+   "tons": "4,753",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 October 1940",
+   "ship": "HMS Cheshire",
+   "country": "Royal Navy",
+   "tons": "10,552",
+   "result": "Damaged"
+  },
+  {
+   "date": "13 November 1940",
+   "ship": "Cape St. Andrew",
+   "country": "United Kingdom",
+   "tons": "5,094",
+   "result": "Sunk"
+  },
+  {
+   "date": "16 November 1940",
+   "ship": "Planter",
+   "country": "United Kingdom",
+   "tons": "5,887",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 November 1940",
+   "ship": "Saint Germain",
+   "country": "United Kingdom",
+   "tons": "1,044",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 November 1940",
+   "ship": "Veronica",
+   "country": "Sweden",
+   "tons": "1,316",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-138": [
+  {
+   "date": "20 September 1940",
+   "ship": "Boka",
+   "country": "Panama",
+   "tons": "5,560",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 September 1940",
+   "ship": "City of Simla",
+   "country": "United Kingdom",
+   "tons": "10,138",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 September 1940",
+   "ship": "New Sevilla",
+   "country": "United Kingdom",
+   "tons": "13,801",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 September 1940",
+   "ship": "Empire Adventure",
+   "country": "United Kingdom",
+   "tons": "5,145",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 October 1940",
+   "ship": "Bonheuer",
+   "country": "United Kingdom",
+   "tons": "5,327",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 October 1940",
+   "ship": "British Glory",
+   "country": "United Kingdom",
+   "tons": "6,993",
+   "result": "Damaged"
+  },
+  {
+   "date": "15 May 1941",
+   "ship": "Javanese Prince",
+   "country": "United Kingdom",
+   "tons": "8,593",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-96": [
+  {
+   "date": "11 December 1940",
+   "ship": "Rotorua",
+   "country": "United Kingdom",
+   "tons": "10,890",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 December 1940",
+   "ship": "Towa",
+   "country": "Netherlands",
+   "tons": "5,419",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 December 1940",
+   "ship": "Macedonier",
+   "country": "Belgium",
+   "tons": "5,227",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 December 1940",
+   "ship": "Stureholm",
+   "country": "Sweden",
+   "tons": "4,575",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 December 1940",
+   "ship": "Empire Razorbill",
+   "country": "United Kingdom",
+   "tons": "5,118",
+   "result": "Damaged"
+  },
+  {
+   "date": "14 December 1940",
+   "ship": "Western Prince",
+   "country": "United Kingdom",
+   "tons": "10,926",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 December 1940",
+   "ship": "Pendrecht",
+   "country": "Netherlands",
+   "tons": "10,746",
+   "result": "Damaged"
+  },
+  {
+   "date": "16 January 1941",
+   "ship": "Oropesa",
+   "country": "United Kingdom",
+   "tons": "14,118",
+   "result": "Sunk"
+  },
+  {
+   "date": "17 January 1941",
+   "ship": "Almeda Star",
+   "country": "United Kingdom",
+   "tons": "14,936",
+   "result": "Sunk"
+  },
+  {
+   "date": "13 February 1941",
+   "ship": "Arthur F. Corwin",
+   "country": "United Kingdom",
+   "tons": "10,516",
+   "result": "Sunk"
+  },
+  {
+   "date": "13 February 1941",
+   "ship": "Clea",
+   "country": "United Kingdom",
+   "tons": "7,987",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 February 1941",
+   "ship": "Black Osprey",
+   "country": "United Kingdom",
+   "tons": "5,589",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 February 1941",
+   "ship": "Scottish Standard",
+   "country": "United Kingdom",
+   "tons": "6,999",
+   "result": "Sunk"
+  },
+  {
+   "date": "23 February 1941",
+   "ship": "Anglo-Peruvian",
+   "country": "United Kingdom",
+   "tons": "5,457",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 February 1941",
+   "ship": "Linaria",
+   "country": "United Kingdom",
+   "tons": "3,385",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 February 1941",
+   "ship": "Sirikishna",
+   "country": "United Kingdom",
+   "tons": "5,458",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 April 1941",
+   "ship": "Caledonia",
+   "country": "Norway",
+   "tons": "9,892",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 April 1941",
+   "ship": "Oilfield",
+   "country": "United Kingdom",
+   "tons": "8,516",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 April 1941",
+   "ship": "Port Hardy",
+   "country": "United Kingdom",
+   "tons": "8,897",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 May 1941",
+   "ship": "Empire Ridge",
+   "country": "United Kingdom",
+   "tons": "2,922",
+   "result": "Sunk"
+  },
+  {
+   "date": "5 July 1941",
+   "ship": "Anselm",
+   "country": "United Kingdom",
+   "tons": "5,954",
+   "result": "Sunk"
+  },
+  {
+   "date": "31 October 1941",
+   "ship": "Bennekom",
+   "country": "Netherlands",
+   "tons": "5,998",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 February 1942",
+   "ship": "Empire Seal",
+   "country": "United Kingdom",
+   "tons": "7,965",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 February 1942",
+   "ship": "Lake Osweya",
+   "country": "United States",
+   "tons": "2,398",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 February 1942",
+   "ship": "Kars",
+   "country": "United Kingdom",
+   "tons": "8,888",
+   "result": "Total loss"
+  },
+  {
+   "date": "22 February 1942",
+   "ship": "Torungen",
+   "country": "Norway",
+   "tons": "1,948",
+   "result": "Sunk"
+  },
+  {
+   "date": "9 March 1942",
+   "ship": "Tyr",
+   "country": "Norway",
+   "tons": "4,265",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 September 1942",
+   "ship": "Elisabeth van Belgie",
+   "country": "Belgium",
+   "tons": "4,241",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 September 1942",
+   "ship": "F.J. Wolfe",
+   "country": "United Kingdom",
+   "tons": "12,190",
+   "result": "Damaged"
+  },
+  {
+   "date": "10 September 1942",
+   "ship": "Sveve",
+   "country": "Norway",
+   "tons": "6,313",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 September 1942",
+   "ship": "Delães",
+   "country": "Portugal",
+   "tons": "415",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 September 1942",
+   "ship": "New York",
+   "country": "United Kingdom",
+   "tons": "4,989",
+   "result": "Damaged"
+  }
+ ],
+ "wp-u-552": [
+  {
+   "date": "1 March 1941",
+   "ship": "Cadillac",
+   "country": "United Kingdom",
+   "tons": "12,062",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 March 1941",
+   "ship": "Reykjaborg",
+   "country": "Iceland",
+   "tons": "687",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 April 1941",
+   "ship": "Commander Horton",
+   "country": "United Kingdom",
+   "tons": "227",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 April 1941",
+   "ship": "Beacon Grange",
+   "country": "United Kingdom",
+   "tons": "10,119",
+   "result": "Sunk"
+  },
+  {
+   "date": "28 April 1941",
+   "ship": "Capulet",
+   "country": "United Kingdom",
+   "tons": "8,190",
+   "result": "Damaged"
+  },
+  {
+   "date": "1 May 1941",
+   "ship": "Nerissa",
+   "country": "United Kingdom",
+   "tons": "5,583",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 June 1941",
+   "ship": "Ainderby",
+   "country": "United Kingdom",
+   "tons": "4,860",
+   "result": "Sunk"
+  },
+  {
+   "date": "12 June 1941",
+   "ship": "Chinese Prince",
+   "country": "United Kingdom",
+   "tons": "8,593",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 June 1941",
+   "ship": "Norfolk",
+   "country": "United Kingdom",
+   "tons": "10,948",
+   "result": "Sunk"
+  },
+  {
+   "date": "23 August 1941",
+   "ship": "Spind",
+   "country": "Norway",
+   "tons": "2,129",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 September 1941",
+   "ship": "T.J. Williams",
+   "country": "United Kingdom",
+   "tons": "8,212",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 September 1941",
+   "ship": "Pink Star",
+   "country": "Panama",
+   "tons": "4,150",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 September 1941",
+   "ship": "Barbaro",
+   "country": "Norway",
+   "tons": "6,325",
+   "result": "Sunk"
+  },
+  {
+   "date": "31 October 1941",
+   "ship": "USS Reuben James",
+   "country": "United States Navy",
+   "tons": "1,190",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 January 1942",
+   "ship": "Dayrose",
+   "country": "United Kingdom",
+   "tons": "4,113",
+   "result": "Sunk"
+  },
+  {
+   "date": "18 January 1942",
+   "ship": "Frances Salman",
+   "country": "United States",
+   "tons": "2,609",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 January 1942",
+   "ship": "Maro",
+   "country": "Greece",
+   "tons": "3,838",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 March 1942",
+   "ship": "Ocana",
+   "country": "Netherlands",
+   "tons": "6,256",
+   "result": "Sunk"
+  },
+  {
+   "date": "3 April 1942",
+   "ship": "David H. Atwater",
+   "country": "United States",
+   "tons": "2,438",
+   "result": "Sunk"
+  },
+  {
+   "date": "4 April 1942",
+   "ship": "Byron D. Benson",
+   "country": "United States",
+   "tons": "7,953",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 April 1942",
+   "ship": "British Splendour",
+   "country": "United Kingdom",
+   "tons": "7,138",
+   "result": "Sunk"
+  },
+  {
+   "date": "7 April 1942",
+   "ship": "Lancing",
+   "country": "Norway",
+   "tons": "7,866",
+   "result": "Sunk"
+  },
+  {
+   "date": "9 April 1942",
+   "ship": "Atlas",
+   "country": "United States",
+   "tons": "7,137",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 April 1942",
+   "ship": "Tarnaulipas",
+   "country": "United States",
+   "tons": "6,943",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 June 1942",
+   "ship": "City of Oxford",
+   "country": "United Kingdom",
+   "tons": "2,759",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 June 1942",
+   "ship": "Etrib",
+   "country": "United Kingdom",
+   "tons": "1,943",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 June 1942",
+   "ship": "Pelayo",
+   "country": "United Kingdom",
+   "tons": "1,346",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 June 1942",
+   "ship": "Slemdal",
+   "country": "Norway",
+   "tons": "7,374",
+   "result": "Sunk"
+  },
+  {
+   "date": "15 June 1942",
+   "ship": "Thurso",
+   "country": "United Kingdom",
+   "tons": "2,436",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 July 1942",
+   "ship": "British Merit",
+   "country": "United Kingdom",
+   "tons": "8,093",
+   "result": "Damaged"
+  },
+  {
+   "date": "25 July 1942",
+   "ship": "Broompark",
+   "country": "United Kingdom",
+   "tons": "5,136",
+   "result": "Sunk"
+  },
+  {
+   "date": "3 August 1942",
+   "ship": "G.S. Walden",
+   "country": "United Kingdom",
+   "tons": "10,627",
+   "result": "Damaged"
+  },
+  {
+   "date": "3 August 1942",
+   "ship": "Lochatrine",
+   "country": "United Kingdom",
+   "tons": "9,419",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 September 1942",
+   "ship": "HMS Alouette",
+   "country": "Royal Navy",
+   "tons": "520",
+   "result": "Sunk"
+  },
+  {
+   "date": "3 December 1942",
+   "ship": "Wallsend",
+   "country": "United Kingdom",
+   "tons": "3,157",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-564": [
+  {
+   "date": "27 June 1941",
+   "ship": "Kongsgaard",
+   "country": "Norway",
+   "tons": "9,467",
+   "result": "Damaged"
+  },
+  {
+   "date": "27 June 1941",
+   "ship": "Maasdam",
+   "country": "Netherlands",
+   "tons": "8,812",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 June 1941",
+   "ship": "Malaya II",
+   "country": "United Kingdom",
+   "tons": "8,651",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 June 1941",
+   "ship": "Hekla",
+   "country": "Iceland",
+   "tons": "1,215",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 August 1941",
+   "ship": "Clonlara",
+   "country": "Ireland",
+   "tons": "1,203",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 August 1941",
+   "ship": "Empire Oak",
+   "country": "United Kingdom",
+   "tons": "484",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 August 1941",
+   "ship": "HMS Zinnia",
+   "country": "Royal Navy",
+   "tons": "900",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 October 1941",
+   "ship": "Alhama",
+   "country": "United Kingdom",
+   "tons": "1,352",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 October 1941",
+   "ship": "Ariosto",
+   "country": "United Kingdom",
+   "tons": "2,176",
+   "result": "Sunk"
+  },
+  {
+   "date": "24 October 1941",
+   "ship": "Carsbreck",
+   "country": "United Kingdom",
+   "tons": "3,670",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 February 1942",
+   "ship": "Victolite",
+   "country": "Canada",
+   "tons": "11,410",
+   "result": "Sunk"
+  },
+  {
+   "date": "16 February 1942",
+   "ship": "Opalia",
+   "country": "United Kingdom",
+   "tons": "6,195",
+   "result": "Damaged"
+  },
+  {
+   "date": "3 May 1942",
+   "ship": "Ocean Venus",
+   "country": "United Kingdom",
+   "tons": "7,174",
+   "result": "Sunk"
+  },
+  {
+   "date": "4 May 1942",
+   "ship": "Eclipse",
+   "country": "United Kingdom",
+   "tons": "9,767",
+   "result": "Damaged"
+  },
+  {
+   "date": "5 May 1942",
+   "ship": "Delisle",
+   "country": "United States",
+   "tons": "3,478",
+   "result": "Damaged"
+  },
+  {
+   "date": "8 May 1942",
+   "ship": "Ohioan",
+   "country": "United States",
+   "tons": "6,078",
+   "result": "Sunk"
+  },
+  {
+   "date": "9 May 1942",
+   "ship": "Lubrafol",
+   "country": "Panama",
+   "tons": "7,138",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 May 1942",
+   "ship": "Potrero del Llano",
+   "country": "Mexico",
+   "tons": "4,000",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 July 1942",
+   "ship": "Empire Hawksbill",
+   "country": "United Kingdom",
+   "tons": "5,724",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 July 1942",
+   "ship": "Lavington Court",
+   "country": "United Kingdom",
+   "tons": "5,372",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 August 1942",
+   "ship": "British Consul",
+   "country": "United Kingdom",
+   "tons": "6,940",
+   "result": "Sunk"
+  },
+  {
+   "date": "19 August 1942",
+   "ship": "Empire Cloud",
+   "country": "United Kingdom",
+   "tons": "5,969",
+   "result": "Sunk"
+  },
+  {
+   "date": "30 August 1942",
+   "ship": "Vardaas",
+   "country": "Norway",
+   "tons": "8,176",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-559": [
+  {
+   "date": "19 August 1941",
+   "ship": "Alva",
+   "country": "United Kingdom",
+   "tons": "1,584",
+   "result": "Sunk"
+  },
+  {
+   "date": "27 November 1941",
+   "ship": "HMAS Parramatta",
+   "country": "Royal Australian Navy",
+   "tons": "1,060",
+   "result": "Sunk"
+  },
+  {
+   "date": "23 December 1941",
+   "ship": "Shuntien",
+   "country": "United Kingdom",
+   "tons": "3,059",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 December 1941",
+   "ship": "Warszawa",
+   "country": "Poland",
+   "tons": "2,487",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 June 1942",
+   "ship": "Athene",
+   "country": "Norway",
+   "tons": "4,681",
+   "result": "Sunk"
+  },
+  {
+   "date": "10 June 1942",
+   "ship": "Brambleleaf",
+   "country": "United Kingdom",
+   "tons": "5,917",
+   "result": "Total loss"
+  },
+  {
+   "date": "12 October 1942",
+   "ship": "Bringhi",
+   "country": "Egypt",
+   "tons": "200",
+   "result": "Total loss"
+  }
+ ],
+ "wp-u-606": [
+  {
+   "date": "28 October 1942",
+   "ship": "Kosmos II",
+   "country": "Norway",
+   "tons": "16,966",
+   "result": "Damaged"
+  },
+  {
+   "date": "28 October 1942",
+   "ship": "Gurney E. Newlin",
+   "country": "United States",
+   "tons": "8,225",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 February 1943",
+   "ship": "Chattanooga City",
+   "country": "United States",
+   "tons": "5,687",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 February 1943",
+   "ship": "Empire Redshank",
+   "country": "United Kingdom",
+   "tons": "6,615",
+   "result": "Sunk"
+  },
+  {
+   "date": "22 February 1943",
+   "ship": "Expositor",
+   "country": "United States",
+   "tons": "4,959",
+   "result": "Damaged"
+  }
+ ],
+ "wp-u-616": [
+  {
+   "date": "9 October 1943",
+   "ship": "USS Buck",
+   "country": "United States Navy",
+   "tons": "1,570",
+   "result": "Sunk"
+  },
+  {
+   "date": "11 October 1943",
+   "ship": "HMS LCT-553",
+   "country": "Royal Navy",
+   "tons": "611",
+   "result": "Sunk"
+  },
+  {
+   "date": "14 May 1944",
+   "ship": "Fort Fidler",
+   "country": "United Kingdom",
+   "tons": "7,127",
+   "result": "Damaged"
+  },
+  {
+   "date": "14 May 1944",
+   "ship": "G S Walden",
+   "country": "United Kingdom",
+   "tons": "10,627",
+   "result": "Damaged"
+  }
+ ],
+ "wp-u-764": [
+  {
+   "date": "15 June 1944",
+   "ship": "HMS Blackwood",
+   "country": "Royal Navy",
+   "tons": "1,085",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 August 1944",
+   "ship": "Coral",
+   "country": "United Kingdom",
+   "tons": "638",
+   "result": "Sunk"
+  },
+  {
+   "date": "25 August 1944",
+   "ship": "HMS LCT-1074",
+   "country": "Royal Navy",
+   "tons": "611",
+   "result": "Sunk"
+  }
+ ],
+ "wp-u-995": [
+  {
+   "date": "5 December 1944",
+   "ship": "Proletarij",
+   "country": "Soviet Union",
+   "tons": "1,123",
+   "result": "Sunk"
+  },
+  {
+   "date": "21 December 1944",
+   "ship": "Reshitel'nyj",
+   "country": "Soviet Union",
+   "tons": "20",
+   "result": "Sunk"
+  },
+  {
+   "date": "26 December 1944",
+   "ship": "RT-52 Som",
+   "country": "Soviet Union",
+   "tons": "417",
+   "result": "Sunk"
+  },
+  {
+   "date": "29 December 1944",
+   "ship": "T-883 (No 37)",
+   "country": "Soviet Navy",
+   "tons": "633",
+   "result": "Sunk"
+  },
+  {
+   "date": "2 March 1945",
+   "ship": "BO-224",
+   "country": "Soviet Navy",
+   "tons": "105",
+   "result": "Sunk"
+  },
+  {
+   "date": "20 March 1945",
+   "ship": "Horace Bushnell",
+   "country": "United States",
+   "tons": "7,176",
+   "result": "Total loss"
+  }
+ ],
+ "wp-u-1172": [
+  {
+   "date": "15 January 1945",
+   "ship": "HMS Thane",
+   "country": "Royal Navy",
+   "tons": "11,400",
+   "result": "Total loss"
+  },
+  {
+   "date": "15 January 1945",
+   "ship": "Spinanger",
+   "country": "Norway",
+   "tons": "7,429",
+   "result": "Damaged"
+  },
+  {
+   "date": "23 January 1945",
+   "ship": "Vigsnes",
+   "country": "Norway",
+   "tons": "1,599",
+   "result": "Sunk"
+  }
+ ]
+}

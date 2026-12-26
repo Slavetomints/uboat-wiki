@@ -1,0 +1,18 @@
+---
+title: The game and history
+description: "How historically accurate UBOAT is: dates, ranges, weapons, crews and events in the game next to the real ones, with sources."
+names: [historical accuracy, realism, history, real life]
+---
+{% assign no = 0 %}{% assign partly = 0 %}{% assign yes = 0 %}{% assign unclear = 0 %}
+{% for h in site.data.history_pages %}{% for f in h.facts %}{% case f.same %}{% when "no" %}{% assign no = no | plus: 1 %}{% when "partly" %}{% assign partly = partly | plus: 1 %}{% when "yes" %}{% assign yes = yes | plus: 1 %}{% else %}{% assign unclear = unclear | plus: 1 %}{% endcase %}{% endfor %}{% endfor %}
+<h1>The game and history</h1>
+<p><b><i>UBOAT</i></b> is set in the real Battle of the Atlantic and takes its boats, weapons, ports and many of its missions from history. This page compares {{ no | plus: partly | plus: yes | plus: unclear }} details of the game with historical sources. {{ yes }} of them agree, {{ partly }} agree in part and {{ no }} differ. For {{ unclear }} the sources disagree or are missing.</p>
+<p>The dates of projects in the game are the days from which research has no extra cost or delay. The boat gets the new equipment some time after that.</p>
+<p>The game's side comes from its files and the other side from the sources at the end of the page. Each linked page tells more of the story.</p>
+{% assign groups = "boats:U-boats|campaigns:Campaign starts|upgrades:Upgrades|torpedoes:Torpedoes|supplies:Supplies|guns:Guns|enemy:Enemy equipment|ships:Ships|aircraft:Aircraft|ports:Ports|objectives:Campaign objectives|assignments:Assignments|events:News and radio messages|medals:Medals|holidays:Holidays|mechanics:How it works" | split: "|" %}
+{% for g in groups %}{% assign part = g | split: ":" %}{% assign pages = site.data.history_pages | where: "set", part[0] | sort_natural: "title" %}{% assign some = pages | map: "facts" | first %}{% if some %}
+<h2>{{ part[1] }}</h2>
+<div class="scroll"><table class="data compared all"><thead><tr><th>Page</th><th></th><th>In the game</th><th>In history</th><th>Same</th></tr></thead><tbody>
+{% for h in pages %}{% assign row = nil %}{% if h.data_id %}{% assign row = h.data_id | find_row: h.set %}{% endif %}{% for f in h.facts %}<tr>{% if forloop.first %}<td rowspan="{{ h.facts.size }}"><a href="{{ h.url | relative_url }}">{{ h.title }}</a></td>{% endif %}<td>{{ f.what | fill }}</td><td>{{ f.game | fill }}</td><td>{{ f.real | fill }}<!--src:{{ f.src | join: " " }}--></td><td>{{ f.same | capitalize }}</td></tr>
+{% endfor %}{% endfor %}</tbody></table></div>
+{% endif %}{% endfor %}

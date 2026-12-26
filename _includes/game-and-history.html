@@ -1,0 +1,10 @@
+{% if page.data_id %}{% assign row = page.data_id | find_row: page.history.set %}{% endif %}{% if page.history.sunk %}
+<h3>Ships it hit</h3>
+<div class="scroll"><table class="data"><thead><tr><th>Date</th><th>Ship</th><th>Country</th><th class="n">Tonnage</th><th>Result</th></tr></thead><tbody>
+{% for s in site.data.history_ships[page.history.sunk] %}<tr><td>{{ s.date }}</td><td><i>{{ s.ship }}</i></td><td>{{ s.country }}</td><td class="n">{{ s.tons }}</td><td>{{ s.result }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Merchant ships are given in gross register tons, warships in tons of displacement.<!--src:{{ page.history.sunk }}--></p>
+{% endif %}{% if page.history.facts.size > 0 %}<h2>The game and history</h2>
+<div class="scroll"><table class="data compared"><thead><tr><th></th><th>In the game</th><th>In history</th><th>Same</th></tr></thead><tbody>
+{% for f in page.history.facts %}<tr><td>{{ f.what | fill }}</td><td>{{ f.game | fill }}</td><td>{{ f.real | fill }}<!--src:{{ f.src | join: " " }}--></td><td>{{ f.same | capitalize }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}

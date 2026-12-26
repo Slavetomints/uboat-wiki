@@ -1,2 +1,2 @@
-{% assign mine = include.list | where_exp: "d", "d.url != page.url" %}{% if mine.size > 0 %}<h2>{{ include.title }}</h2>
+{% assign mine = include.list | where_exp: "d", "d.url != page.url" %}{% if mine.size > 0 %}<!--history--><h2>{{ include.title }}</h2>
 <ul class="{% if include.look %}cards {{ include.look }}{% else %}sitelist{% endif %}">{% for d in mine %}<li><a href="{{ d.url | relative_url }}">{% if include.look %}<span class="art">{% include pic.html kind=include.kind id=d.data_id alt="" %}</span><span class="name">{{ d.title }}</span>{% else %}{{ d.title }}{% endif %}</a></li>{% endfor %}</ul>{% endif %}

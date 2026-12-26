@@ -5,14 +5,8 @@ kinds:
   art: { text: "Pictures from UBOAT, build BUILD. Deep Water Studio." }
   sums: { text: "Worked out for this wiki from the numbers in UBOAT build BUILD." }
   steam-dlc: { text: "UBOAT - Type IX: Distant Coasts on Steam. Deep Water Studio.", link: dlc_url }
-  uboatnet-viic: { text: "Type VIIC. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/types/viic.htm" }
-  uboatnet-u96: { text: "U-96. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/boats/u96.htm" }
-  uboatnet-laconia: { text: "The Laconia Incident. Gudmundur Helgason, uboat.net, 1997.", link: "https://uboat.net/ops/laconia.htm" }
   avalon-doenitz: { text: "Judgment: Doenitz. International Military Tribunal, Nuremberg, 1946. The Avalon Project, Yale Law School.", link: "https://avalon.law.yale.edu/imt/juddoeni.asp" }
   wikipedia-laconia: { text: "Laconia incident. Wikipedia.", link: "https://en.wikipedia.org/wiki/Laconia_incident" }
-  uboatnet-athenia: { text: "Athenia (British Steam passenger ship). uboat.net.", link: "https://uboat.net/allies/merchants/ship/1.html" }
-  uboatnet-drumbeat: { text: "Operation Drumbeat. Guðmundur Helgason, uboat.net.", link: "https://uboat.net/ops/drumbeat.htm" }
-  uboatnet-regenbogen: { text: "Operation Regenbogen. uboat.net.", link: "https://uboat.net/fates/scuttled.htm" }
   wikipedia-regenbogen: { text: "Operation Regenbogen (U-boat). Wikipedia.", link: "https://en.wikipedia.org/wiki/Operation_Regenbogen_(U-boat)" }
   senate-war: { text: "About Declarations of War by Congress. United States Senate.", link: "https://www.senate.gov/about/powers-procedures/declarations-of-war.htm" }
   wikipedia-us-germany: { text: "United States declaration of war on Germany (1941). Wikipedia.", link: "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Germany_(1941)" }
