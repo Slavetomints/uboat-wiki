@@ -1,0 +1,14 @@
+---
+layout: section
+title: Assignment modifiers
+names: [assignment extras, mission modifiers, intelligence]
+description: "The eight modifiers that can come with an assignment in UBOAT, how likely each one is and what it pays."
+---
+{% assign s = site.data.rules.data.modifiers %}<p>An <b>assignment modifier</b> in <i>UBOAT</i> is an extra condition or task that comes with an <a href="{{ '/assignments/' | relative_url }}">assignment</a>. It is part of the assignment from the moment that headquarters offers it, and an assignment has at most one.</p>
+<p>Only assignments that headquarters makes up at random can have a modifier. Those that belong to a <a href="{{ '/objectives/' | relative_url }}">campaign objective</a> have none.</p>
+<h2>Weights</h2>
+<p>The modifier is drawn at random. One with twice the weight of another is twice as likely, as long as both are possible. The weight can depend on the difficulty of the assignment.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Modifier</th><th class="n">Easy</th><th class="n">Medium</th><th class="n">Hard</th><th>Comes with</th><th>Pays</th></tr></thead><tbody>{% for m in site.data.modifiers.data %}<tr><td>{% if m.id == "nothing" %}No modifier{% else %}{{ m.id | ref: "modifiers" }}{% endif %}</td>{% for w in m.weights %}<td class="n">{{ w }}</td>{% endfor %}{% case m.id %}{% when "war-correspondent" %}<td>Patrol</td><td><span class="cash">{{ s.story_pay | num }}</span> and {{ s.story_reputation }} reputation point</td>{% when "experimental-torpedoes" %}<td>Any, during a torpedo project</td><td><span class="cash">{{ s.test_pay | num }}</span> and a faster project</td>{% when "battleship-sighting" %}<td>Patrol, port attack</td><td>Nothing extra</td>{% else %}<td>Any</td><td>Nothing extra</td>{% endcase %}</tr>{% endfor %}</tbody></table></div>
+<h2>Chances on a patrol</h2>
+<p>For a patrol, while there is no torpedo project that could bring experimental torpedoes, the weights give these chances:</p>
+<div class="scroll"><table class="data"><thead><tr><th>Modifier</th><th class="n">Easy</th><th class="n">Medium</th><th class="n">Hard</th></tr></thead><tbody>{% for m in site.data.modifiers.data %}{% if m.chance %}<tr><td>{% if m.id == "nothing" %}No modifier{% else %}{{ m.id | ref: "modifiers" }}{% endif %}</td>{% for w in m.chance %}<td class="n">{{ w }}%</td>{% endfor %}</tr>{% endif %}{% endfor %}</tbody></table></div>

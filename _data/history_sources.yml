@@ -103,6 +103,8 @@ uboataces-hydro: { text: "Hydrophones. uboataces.com.", link: "https://uboataces
 uboataces-torp: { text: "Wooden torpedoes. uboataces.com.", link: "https://www.uboataces.com/articles-wooden-torpedoes.shtml" }
 wp-dc: { text: "Depth charge. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Depth_charge" }
 wp-bold: { text: "Bold (decoy). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Bold_(decoy)" }
+dhm-pk: { text: "Kapitänleutnant Karl Thurmann auf der U-Bootbrücke. LeMO, Deutsches Historisches Museum. In German, read 26 December 2026.", link: "https://www.dhm.de/lemo/bestand/objekt/LG000866" }
+wp-buchheim: { text: "Lothar-Günther Buchheim. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Lothar-G%C3%BCnther_Buchheim" }
 wp-g7a: { text: "G7a torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7a_torpedo" }
 wp-g7e: { text: "G7e torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7e_torpedo" }
 wp-g7es: { text: "G7es torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7es_torpedo" }

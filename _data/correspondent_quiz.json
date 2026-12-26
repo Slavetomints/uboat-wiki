@@ -1,0 +1,239 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "question": "The correspondent seems to be confused about something. Suddenly, he reaches out and asks the officer, why there is a second periscope in the control room?",
+   "right": "This periscope is better for spotting aircraft and for navigation.",
+   "wrong": [
+    "This periscope is used to calculate torpedo solutions."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent explains to the officer that he wants to tell the public a bit how well engineered u-boats are. He doesn't want to confuse his readers  though. He asks the officer, if he could explain him exactly how u-boats dive to match all the basic facts which he already knows.",
+   "right": "There are several ballast tanks on board that are flooded from the front to back during a normal dive.",
+   "wrong": [
+    "U-boats have neutral buoyancy and can simply use dive planes to move vertically."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent asks the officer, what the compressed air stored on the boat is used for",
+   "right": "The most important usage is to blow the ballast from the ballast tanks.",
+   "wrong": [
+    "It helps to replenish breathable air during long periods under water."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent chats a bit with the officer and mentions that the last meal was really tasty. Out of curiosity he asks, where the food is stored on the ship?",
+   "right": "It's near the toilet.",
+   "wrong": [
+    "It's in the officer's room."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent mentions that recently there was a calm night, perfect for observing the starry sky. He wonders how the U-boat's crew keep track of its location, especially with so much time spent underwater.",
+   "right": "Navigator uses a sextant with an artificial horizon to measure celestial angles.",
+   "wrong": [
+    "U-boats rely entirely on sonar to determine their location."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent notices the crew adjusting the trim of the U-boat. He's heard some sailors mention that before and asks the officer, \"What's this 'trim' business I keep hearing?\"",
+   "right": "It's about balancing the submarine by adjusting the water levels in tanks fore and aft, making sure the boat is level in the water.",
+   "wrong": [
+    "The \"trim\" is a nickname for the ship's barber."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent mentions that he has read that torpedo tubes need to be flooded before launching. He wonders why?",
+   "right": "We flood the tubes to equalize the pressure inside and outside the boat before opening the outer doors. This prevents a huge rush of water into the boat.",
+   "wrong": [
+    "Flooding the tubes helps cool down the torpedoes before we launch them."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent asks \"I overheard some of the crew talking about a 'GHG'. Sounds technical – what exactly is that?\"",
+   "right": "The GHG is our hydrophone – it's basically underwater listening equipment. We use it to detect enemy ships and other underwater sounds.",
+   "wrong": [
+    "The GHG is a device that measures the buildup of carbon dioxide in the air, to make sure it stays at safe levels."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent asks \"I heard you have some sort of mechanical calculator for firing torpedoes – seems like an advanced technology! So, how does that thing actually work?\"",
+   "right": "It uses information about the target's speed, angle, and distance to calculate a firing solution for our torpedoes.",
+   "wrong": [
+    "It generates a random numbers for us – we just have to hope for a lucky hit!"
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent asks \"Loading those torpedoes must be quite the task. Once they're loaded, I imagine there's some way to flood the tube with water before launch?\"",
+   "right": "There are special valves to flood the torpedo tube from the sea, equalizing pressure before we open the outer door.",
+   "wrong": [
+    "We use buckets of water and a lot of elbow grease to fill the tubes. It's good exercise!"
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent and the officer talk how preparations to launch a torpedo look like. \"Fascinating! But once you fire, how does a torpedo actually leave the tube?\"",
+   "right": "Compressed air blasts the torpedo out of the tube, and then its own propellers take over.",
+   "wrong": [
+    "Torpedoes have propellers with which they leave the tubes."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent and the officer discuss the pressure resistance of the U-boat's hull. the correspondent is fascinated with this topic and asks how the pressure increases with depth.",
+   "right": "For every 10 meters you go down, the pressure increases by about one atmosphere.",
+   "wrong": [
+    "For every 50 meters you go down, the pressure increases by about one atmosphere."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent and the officer talk about the engines on the ship. \"It always feels more powerful when the diesels kick in. But tell me, why exactly do you switch to electric engines underwater?\"",
+   "right": "We use the electric motors underwater because they don't need air from the surface to run.",
+   "wrong": [
+    "We use the electric motors mostly for stealth. Diesels are too loud and enemy hydrophones would hear them for miles."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent is clearly thinking hard about something. When you approach he asks \"I understand how you dive the boat, but what about resurfacing? Sounds like there's more to it than just reversing the process.\"",
+   "right": "To surface, we use compressed air to blow the water out of our ballast tanks, which makes the boat lighter and lets us rise.",
+   "wrong": [
+    "To surface, we use the dive planes angled upwards, and the electric motors at full speed - the boat powers its way to the top."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent has seen officers using telegraphs on the boat and wonders \"Fascinating how those orders come down—all those buzzers and levers! How exactly does it work?\"",
+   "right": "The captain uses the telegraph to order a speed. Down in the engine room, there's a matching telegraph that shows the same order, so the engineers know what to do.",
+   "wrong": [
+    "The telegraph is connected to the engines. Different positions on the telegraph order different revolutions per minute."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent was lately spending a lot of time in the torpedo room. When the officer approaches he asks for a minute and asks a question. \"Amazing how far our weapons have come. Your crew has mentioned that the torpedoes you use have magnetic detonators. How do they work?\"",
+   "right": "Magnetic detonators sense the disturbance in Earth's magnetic field caused by a large metal ship, triggering the explosion directly underneath the hull.",
+   "wrong": [
+    "Magnetic detonators use a simple sonar, pinging the ship's hull to determine the optimal moment to explode."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent is repeatedly impressed by how the torpedoes seem to find their target almost as if guided by an unseen hand. Curious, he asks the officer how this is even possible.",
+   "right": "For a successful hit, the course, speed, and distance of the target ship must be determined, and from these values a torpedo course must be calculated. Only on this basis can the torpedo hit its target.",
+   "wrong": [
+    "The torpedo only needs to be fired within a certain engagement zone. From that point on, it finds its target on its own."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent was allowed to go up to the conning tower for a short time. During that time, a ship was indeed sighted on the horizon. Shortly afterwards it was determined that it was a freighter of the Empire Bell class._x000D__x000D__x000D__x000D__x000D__x000D__x000D__x000D__x000D_\\nAt first this remained a mystery to him, as he could only see a plume of smoke and several masts. He asked the officer how it was possible to clearly identify a ship at such a distance.",
+   "right": "Every submarine carries a recognition manual with silhouettes and identifying features of all known ship types and classes. This allows ships to be clearly identified even at great distances.",
+   "wrong": [
+    "Officers receive special training that enables them to recognize ship designs even at great distances based on only a few distinguishing features."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "During one of his rounds, the correspondent took a closer look at the torpedoes and noticed that they all look identical on the outside. He knows that there are contact and magnetic pistols. Since he does not know the purpose of the different detonators, he asks the officer about the reason for this.",
+   "right": "Magnetic pistols react to the magnetic field altered by the ship’s hull and trigger the detonation when passing through this field.",
+   "wrong": [
+    "Magnetic pistols are attracted by the metal of the target ship and thereby trigger the detonation."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent had previously informed himself thoroughly and studied documents about various attack tactics. During this he repeatedly came across the wolfpack tactic. Since he could not find any further information about it, he asks the officer.",
+   "right": "A submarine reports a sighted convoy, does not attack at first, and maintains contact. It continuously reports the position until additional submarines have been guided to the area and the convoy is attacked together.",
+   "wrong": [
+    "A submarine reports a convoy, attacks it, and withdraws as soon as no primary weapons remain available, allowing the next submarine to continue the attack."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent has wondered since the beginning of his time on board why a submarine spends most of its journey traveling on the surface. He asks the officer why we move like a ship on the surface and not, as the name “submarine” might suggest, remain underwater permanently.",
+   "right": "When submerged, a submarine only has a limited supply of oxygen and limited energy reserves, which is why longer journeys are mostly conducted on the surface. Diesel engines are required for greater range, and these require oxygen.",
+   "wrong": [
+    "If the boat remained submerged permanently, there would be a risk that the crew would suffer from decompression sickness and become unfit for duty."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "Today the correspondent stood on the conning tower and looked through binoculars. Since he could see nothing but water and the horizon and had no reference point, he asks the officer how far one can actually see.",
+   "right": "The visible range is limited by the curvature of the Earth. With an eye height of about 5 meters above sea level, it is about 4.7 nautical miles in good weather conditions, which corresponds to roughly 8.7 kilometers.",
+   "wrong": [
+    "The visible range is generally 6 kilometers, regardless of external conditions."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "Listening rounds, again and again listening rounds. Several times a day the order is given to conduct a listening round. the correspondent does not understand this. The weather is good, yet the boat repeatedly dives. the correspondent does not understand the reason for this and asks the officer.",
+   "right": "With the hydrophone we monitor the surroundings, because with it we can hear many times farther than we can actually see.",
+   "wrong": [
+    "We use it to check whether an enemy submarine is following us."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent observes that bearings are repeatedly taken and recorded even though the target is not continuously visible. He asks the officer what these bearings are used for.",
+   "right": "Bearings are used to determine the course and direction of movement of a target. Through several bearings it becomes possible to determine whether and in which direction the target is moving.",
+   "wrong": [
+    "Bearings are used to determine the size and type of the target vessel."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent notices that the batteries on board must be charged at regular intervals. He asks the officer why these batteries are so important for the operation of the submarine and why they must be recharged repeatedly.",
+   "right": "When submerged, the submarine is powered exclusively by batteries. These discharge during operation and must be regularly recharged by the diesel engines to ensure continued operation.",
+   "wrong": [
+    "The batteries are mainly needed for lighting and crew comfort."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent notices that the engines on board often do not run at full power. He asks the officer why engine power is often deliberately reduced.",
+   "right": "We use the electric motors underwater because they don't need air from the surface to run.",
+   "wrong": [
+    "We use the electric motors mostly for stealth. Diesels are too loud and enemy hydrophones would hear them for miles.",
+    "A reduced engine output lowers noise and preserves the machinery. This decreases the probability of detection, reduces wear on the engines, and saves diesel fuel at the same time.",
+    "The engines are throttled to protect the crew from excessive heat inside the boat."
+   ],
+   "mixed": true
+  },
+  {
+   "question": "The correspondent notices that the boat is ventilated regularly even though we are on the open sea. He asks the officer why this is necessary.",
+   "right": "“Through the operation of the engines and the presence of the crew, the air quality inside the boat deteriorates. Regular ventilation is necessary to remove stale air and bring in fresh oxygen.”",
+   "wrong": [
+    "Ventilation is mainly used to equalize the air pressure inside the boat so that instruments and machinery operate reliably."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent notices that great emphasis is placed on silence on board and that even small noises are avoided. He asks the officer why noise is so critical on a submarine.",
+   "right": "Sounds travel very far underwater and can be detected by enemy listening devices. Any unnecessary noise increases the risk of being discovered.",
+   "wrong": [
+    "Noise disturbs the concentration and rest periods of the crew."
+   ],
+   "mixed": false
+  },
+  {
+   "question": "The correspondent notices that fixed watch schedules are maintained on the boat even when no enemy is in sight. He asks the officer why this watch system is still strictly followed.",
+   "right": "Fixed watch schedules ensure the boat’s constant readiness for action, allow continuous monitoring of the surroundings and the technical systems, and maintain the crew’s efficiency.",
+   "wrong": [
+    "The fixed watch schedules serve to keep the crew occupied and prevent boredom on the boat."
+   ],
+   "mixed": false
+  }
+ ]
+}

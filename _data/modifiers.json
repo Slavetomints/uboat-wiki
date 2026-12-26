@@ -1,0 +1,127 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "war-correspondent",
+   "name": "War Correspondent",
+   "weights": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "chance": [
+    3.7,
+    2.7,
+    2.1
+   ]
+  },
+  {
+   "id": "experimental-torpedoes",
+   "name": "Experimental Torpedoes",
+   "weights": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "chance": null
+  },
+  {
+   "id": "battleship-sighting",
+   "name": "Battleship sighting",
+   "weights": [
+    0,
+    0.5,
+    1
+   ],
+   "chance": [
+    0,
+    8.9,
+    14.1
+   ]
+  },
+  {
+   "id": "aircraft-activity",
+   "name": "Aircraft Activity",
+   "weights": [
+    0,
+    0.5,
+    1
+   ],
+   "chance": [
+    0,
+    8.9,
+    14.1
+   ]
+  },
+  {
+   "id": "warship-activity",
+   "name": "Warship Activity",
+   "weights": [
+    0,
+    0.5,
+    1
+   ],
+   "chance": [
+    0,
+    8.9,
+    14.1
+   ]
+  },
+  {
+   "id": "foggy-weather",
+   "name": "Foggy weather",
+   "weights": [
+    0.65,
+    0.65,
+    0.65
+   ],
+   "chance": [
+    15.9,
+    11.6,
+    9.2
+   ]
+  },
+  {
+   "id": "strong-winds",
+   "name": "Strong winds",
+   "weights": [
+    0.65,
+    0.65,
+    0.65
+   ],
+   "chance": [
+    15.9,
+    11.6,
+    9.2
+   ]
+  },
+  {
+   "id": "calm-weather",
+   "name": "Calm weather",
+   "weights": [
+    0.65,
+    0.65,
+    0.65
+   ],
+   "chance": [
+    15.9,
+    11.6,
+    9.2
+   ]
+  },
+  {
+   "id": "nothing",
+   "name": "Nothing",
+   "weights": [
+    2,
+    2,
+    2
+   ],
+   "chance": [
+    48.8,
+    35.7,
+    28.2
+   ]
+  }
+ ]
+}

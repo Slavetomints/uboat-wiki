@@ -8,7 +8,7 @@ class Seo < Jekyll::Generator
   GAME = "UBOAT"
   PARENT = {
     "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
-    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "trainings" => ["Tutorial", "/tutorial/"], "random_events" => ["Random events", "/random-events/"], "side_missions" => ["Side missions", "/side-missions/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "trainings" => ["Tutorial", "/tutorial/"], "random_events" => ["Random events", "/random-events/"], "side_missions" => ["Side missions", "/side-missions/"], "modifiers" => ["Assignment modifiers", "/assignment-modifiers/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -49,6 +49,7 @@ class Seo < Jekyll::Generator
     when "sailors" then ["#{title} (sailor speciality)", "#{title} in #{GAME}: #{x['text']}"]
     when "reputation" then ["#{title}: reputation purchase", "#{title} in #{GAME} costs #{x['cost']} reputation. #{x['text']}"]
     when "assignments" then ["#{title}: pay and steps", "#{title} assignments in #{GAME}: pay by difficulty, what you are told to do and how often they come up."]
+    when "modifiers" then ["#{title} (assignment modifier)", "#{title}, an assignment modifier in #{GAME}: what it changes, how likely it is and what it pays."]
     when "side_missions" then ["#{title} (side mission)", "#{title}, a side mission in #{GAME}: when headquarters sends it, a walkthrough and what it pays."]
     when "random_events" then ["#{title} (random event)", "#{title}, a random event at sea in #{GAME}: when it can happen, what the choices do and how likely it is."]
     when "trainings" then ["#{title}: walkthrough", "#{title}, tutorial mission #{x['number']} of #{GAME}: every step, what it teaches and what is different while it runs."]

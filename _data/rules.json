@@ -356,6 +356,36 @@
      ]
     }
    ]
+  },
+  "modifiers": {
+   "story_pay": 1000,
+   "story_reputation": 1,
+   "story_reports": 22000,
+   "story_points": 2,
+   "story_answer": 20,
+   "story_answers": 5,
+   "story_first": 45,
+   "ask_percent": 4.2,
+   "work_depth": 15,
+   "test_pay": 5000,
+   "test_loaded": 6,
+   "test_hits": 4,
+   "plane_hours": [
+    6.5,
+    5.3
+   ],
+   "ship_hours": [
+    18,
+    14.9
+   ],
+   "ship_start": [
+    8,
+    12
+   ],
+   "wind_up": 50,
+   "wind_down": 55,
+   "build_up_hours": 2,
+   "group": 5
   }
  }
 }

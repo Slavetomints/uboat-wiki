@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign m = page.data_id | find_row: "modifiers" %}{% assign hard = "Easy,Medium,Hard" | split: "," %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<div class="prose">
+{{ content }}
+<h2>How likely it is</h2>
+{% if m.chance %}<p>These are the chances for a patrol that headquarters makes up, if there is no torpedo project that could bring {{ "experimental-torpedoes" | ref: "modifiers" }}:</p>
+<table class="data"><thead><tr>{% for h in hard %}<th class="n">{{ h }}</th>{% endfor %}</tr></thead><tbody><tr>{% for x in m.chance %}<td class="n">{{ x }}%</td>{% endfor %}</tr></tbody></table>{% else %}<p>It has a weight of {{ m.weights[0] }} in the draw. The weights of all modifiers are listed on <a href="{{ '/assignment-modifiers/' | relative_url }}">Assignment modifiers</a>.</p>{% endif %}
+{% include others.html list=site.modifiers title="Other assignment modifiers" %}
+</div></article>
