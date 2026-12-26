@@ -1,0 +1,35 @@
+title: UBOAT Wiki
+description: Unofficial stats and reference for UBOAT, the submarine simulator by Deep Water Studio.
+game_build: "24913406"
+studio_url: https://store.steampowered.com/app/494840/ # the studio's own domains are parked or dead
+steam_url: https://store.steampowered.com/app/494840/
+dlc_url: https://store.steampowered.com/app/3985670/
+repo_url: https://github.com/Slavetomints/uboat-wiki
+collections:
+  boats: { output: true, permalink: "/u-boats/:name/" }
+  torpedoes: { output: true, permalink: "/torpedoes/:name/" }
+  upgrades: { output: true, permalink: "/upgrades/:name/" }
+  ships: { output: true, permalink: "/ships/:name/" }
+  aircraft: { output: true, permalink: "/aircraft/:name/" }
+  enemy: { output: true, permalink: "/enemy-equipment/:name/" }
+  crew: { output: true, permalink: "/crew/:name/" }
+  ports: { output: true, permalink: "/ports/:name/" }
+  supplies: { output: true, permalink: "/supplies/:name/" }
+  campaigns: { output: true, permalink: "/campaigns/:name/" }
+  objectives: { output: true, permalink: "/objectives/:name/" }
+  mechanics: { output: true, permalink: "/how-it-works/:name/" }
+defaults:
+  - { scope: { path: "" }, values: { layout: default } }
+  - { scope: { type: boats }, values: { layout: boat } }
+  - { scope: { type: torpedoes }, values: { layout: torpedo } }
+  - { scope: { type: upgrades }, values: { layout: upgrade } }
+  - { scope: { type: ships }, values: { layout: ship } }
+  - { scope: { type: aircraft }, values: { layout: aircraft } }
+  - { scope: { type: enemy }, values: { layout: plain } }
+  - { scope: { type: crew }, values: { layout: skill } }
+  - { scope: { type: ports }, values: { layout: port } }
+  - { scope: { type: supplies }, values: { layout: item } }
+  - { scope: { type: campaigns }, values: { layout: campaign } }
+  - { scope: { type: objectives }, values: { layout: objective } }
+  - { scope: { type: mechanics }, values: { layout: plain } }
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

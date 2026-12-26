@@ -1,0 +1,11 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+# local progress page, never published
+/progress.html
+/_data/progress.yml
+/_data/wip/
+/_layouts/progress.html
+/assets/wip/
+/data-tables.html
