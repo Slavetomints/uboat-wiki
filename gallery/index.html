@@ -1,0 +1,11 @@
+---
+title: Gallery
+names: [pictures, images, art, icons, screenshots, textures]
+description: "All pictures from the files of UBOAT: ships, artwork, icons, flags, map symbols, sights and star maps."
+sources: { All: [data] }
+---
+<article class="entry gallery"><h1>{{ page.title }}</h1>
+<p>The gallery holds the pictures in the files of <i>UBOAT</i>, sorted by what they show. It leaves out fonts, empty pictures and the surface textures of the 3D models. The pictures belong to Deep Water Studio.</p>
+<ul class="shots wide">{% for i in site.data.gallery_index %}{% if i.id == "models" %}{% assign e = site.data.gallery_pages.data.models[8] %}{% assign n = site.data.gallery_pages.data.models.size %}{% elsif i.id == "artwork" %}{% assign e = site.data.gallery_pages.data.scenes[0] %}{% assign n = nil %}{% else %}{% assign l = site.data.gallery.data[i.id] %}{% assign e = l | where: "name", i.pick | first %}{% assign n = l.size %}{% endif %}{% assign p = e.pics[0] %}<li><div><a href="{{ '/gallery/' | append: i.id | append: '/' | relative_url }}"><img src="{% if p.path %}{{ '/assets/img/' | append: p.path | append: '.webp' | relative_url }}{% else %}{{ '/assets/img/gallery/' | append: p.file | append: '.webp' | relative_url }}{% endif %}" alt="" width="{{ p.w }}" height="{{ p.h }}" loading="lazy"></a></div><span><a href="{{ '/gallery/' | append: i.id | append: '/' | relative_url }}">{{ i.name }}</a>{% if n %}<br><small>{{ n }} entries</small>{% endif %}</span></li>{% endfor %}</ul>
+<p>The <a href="{{ '/interiors/' | relative_url }}">interiors</a> of the U-boats, the <a href="{{ '/map/' | relative_url }}">map</a> and the photographs of real ships are on their own pages.</p>
+</article>

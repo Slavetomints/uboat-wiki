@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="entry gallery"><h1>{{ page.title }}</h1>
+{{ content }}
+{% assign g = page.group %}
+{% if g == "models" %}{% include shots.html list=site.data.gallery_pages.data.models look="wide" %}
+{% elsif g == "artwork" %}{% for s in site.data.gallery_pages.data.artwork %}<h2>{{ s.name }}</h2>{% include shots.html list=s.entries look="wide" %}{% endfor %}<h2>Paintings</h2>{% include shots.html list=site.data.gallery_pages.data.scenes look="wide" %}
+{% else %}<p>The {% assign l = site.data.gallery.data[g] %}{{ l.size }} entries are listed under the names they have in the game files, which can differ from the names shown in the game.</p>
+{% include shots.html list=l look=g %}{% endif %}
+<h2>Other galleries</h2>
+<ul>{% for i in site.data.gallery_index %}{% unless i.id == g %}<li><a href="{{ '/gallery/' | append: i.id | append: '/' | relative_url }}">{{ i.name }}</a></li>{% endunless %}{% endfor %}</ul>
+</article>

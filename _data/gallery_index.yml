@@ -1,0 +1,11 @@
+- { id: models, name: "Ships and equipment" }
+- { id: artwork, name: "Artwork" }
+- { id: skills, pick: "Radioman", name: "Skill icons" }
+- { id: notifications, pick: "Crush Depth", name: "Notification icons" }
+- { id: map-symbols, pick: "Aircraft New", name: "Map symbols" }
+- { id: silhouettes, pick: "Liberty", name: "Ship silhouettes" }
+- { id: flags, pick: "Germany", name: "Flags" }
+- { id: commands, pick: "Talk", name: "Command icons" }
+- { id: items, pick: "Enigma Machine", name: "Item, room and torpedo icons" }
+- { id: sights-and-sky, pick: "MoonPhase4", name: "Sights, weather and sky" }
+- { id: other, pick: "Fire", name: "Other interface graphics" }

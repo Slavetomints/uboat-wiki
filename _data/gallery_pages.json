@@ -1,0 +1,3743 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "models": [
+   {
+    "name": "37 mm SK C/30",
+    "set": "guns",
+    "id": "37-mm-sk-c30",
+    "pics": [
+     {
+      "path": "renders/eq-37-mm-sk-c30-quarter",
+      "w": 1070,
+      "h": 734,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-37-mm-sk-c30-side",
+      "w": 1070,
+      "h": 515,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Barbette Emplacement - BL 6-inch Mk VII",
+    "set": "guns",
+    "id": "barbette-emplacement-bl-6-inch-mk-vii",
+    "pics": [
+     {
+      "path": "renders/eq-barbette-emplacement-bl-6-inch-mk-vii-quarter",
+      "w": 1070,
+      "h": 483,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-barbette-emplacement-bl-6-inch-mk-vii-side",
+      "w": 1070,
+      "h": 211,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Black Swan-class",
+    "set": "ships",
+    "id": "black-swan-class",
+    "pics": [
+     {
+      "path": "renders/black-swan-class-quarter",
+      "w": 1170,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/black-swan-class-side",
+      "w": 1400,
+      "h": 509,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Bogue-class",
+    "set": "ships",
+    "id": "bogue-class",
+    "pics": [
+     {
+      "path": "renders/bogue-class-quarter",
+      "w": 1400,
+      "h": 805,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/bogue-class-side",
+      "w": 1400,
+      "h": 395,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Bristol Beaufighter",
+    "set": "aircraft",
+    "id": "bristol-beaufighter",
+    "pics": [
+     {
+      "path": "renders/bristol-beaufighter-quarter",
+      "w": 1400,
+      "h": 684,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/bristol-beaufighter-side",
+      "w": 1400,
+      "h": 422,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Bristol Beaufighter Mk X",
+    "set": "aircraft",
+    "id": "bristol-beaufighter-mk-x",
+    "pics": [
+     {
+      "path": "renders/bristol-beaufighter-mk-x-quarter",
+      "w": 1400,
+      "h": 684,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/bristol-beaufighter-mk-x-side",
+      "w": 1400,
+      "h": 422,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Bristol Beaufort",
+    "set": "aircraft",
+    "id": "bristol-beaufort",
+    "pics": [
+     {
+      "path": "renders/bristol-beaufort-quarter",
+      "w": 1400,
+      "h": 698,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/bristol-beaufort-side",
+      "w": 1400,
+      "h": 397,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "C3",
+    "set": "ships",
+    "id": "c3",
+    "pics": [
+     {
+      "path": "renders/c3-quarter",
+      "w": 1195,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/c3-side",
+      "w": 1400,
+      "h": 423,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Caldwell-class",
+    "set": "ships",
+    "id": "caldwell-class",
+    "pics": [
+     {
+      "path": "renders/caldwell-class-quarter",
+      "w": 1276,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/caldwell-class-side",
+      "w": 1400,
+      "h": 476,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Casemated Emplacement - BL 6-inch Mk VII",
+    "set": "guns",
+    "id": "casemated-emplacement-bl-6-inch-mk-vii",
+    "pics": [
+     {
+      "path": "renders/eq-casemated-emplacement-bl-6-inch-mk-vii-quarter",
+      "w": 1070,
+      "h": 722,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-casemated-emplacement-bl-6-inch-mk-vii-side",
+      "w": 1070,
+      "h": 352,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "CHANT",
+    "set": "ships",
+    "id": "chant",
+    "pics": [
+     {
+      "path": "renders/chant-quarter",
+      "w": 1031,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/chant-side",
+      "w": 1400,
+      "h": 636,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "County-class",
+    "set": "ships",
+    "id": "county-class",
+    "pics": [
+     {
+      "path": "renders/county-class-quarter",
+      "w": 1166,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/county-class-side",
+      "w": 1400,
+      "h": 428,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Dale-class",
+    "set": "ships",
+    "id": "dale-class",
+    "pics": [
+     {
+      "path": "renders/dale-class-quarter",
+      "w": 1302,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/dale-class-side",
+      "w": 1400,
+      "h": 400,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Dido-class",
+    "set": "ships",
+    "id": "dido-class",
+    "pics": [
+     {
+      "path": "renders/dido-class-quarter",
+      "w": 1363,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/dido-class-side",
+      "w": 1400,
+      "h": 403,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "E-class",
+    "set": "ships",
+    "id": "e-class",
+    "pics": [
+     {
+      "path": "renders/e-class-quarter",
+      "w": 1259,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/e-class-side",
+      "w": 1400,
+      "h": 386,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Empire Bell",
+    "set": "ships",
+    "id": "large-freighter-01",
+    "pics": [
+     {
+      "path": "renders/large-freighter-01-quarter",
+      "w": 1345,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/large-freighter-01-side",
+      "w": 1400,
+      "h": 402,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Empire Explorer",
+    "set": "ships",
+    "id": "large-freighter-03",
+    "pics": [
+     {
+      "path": "renders/large-freighter-03-quarter",
+      "w": 1228,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/large-freighter-03-side",
+      "w": 1400,
+      "h": 457,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Empire Tower",
+    "set": "ships",
+    "id": "large-freighter-02",
+    "pics": [
+     {
+      "path": "renders/large-freighter-02-quarter",
+      "w": 1243,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/large-freighter-02-side",
+      "w": 1400,
+      "h": 433,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "F-class",
+    "set": "ships",
+    "id": "f-class",
+    "pics": [
+     {
+      "path": "renders/f-class-quarter",
+      "w": 1259,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/f-class-side",
+      "w": 1400,
+      "h": 386,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Fairey Fulmar",
+    "set": "aircraft",
+    "id": "fairey-fulmar",
+    "pics": [
+     {
+      "path": "renders/fairey-fulmar-quarter",
+      "w": 1400,
+      "h": 734,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/fairey-fulmar-side",
+      "w": 1400,
+      "h": 423,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Fishing boat",
+    "set": "ships",
+    "id": "fishing-boat",
+    "pics": [
+     {
+      "path": "renders/fishing-boat-quarter",
+      "w": 783,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/fishing-boat-side",
+      "w": 1321,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Flower-class",
+    "set": "ships",
+    "id": "flower-class",
+    "pics": [
+     {
+      "path": "renders/flower-class-quarter",
+      "w": 1261,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/flower-class-side",
+      "w": 1400,
+      "h": 506,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "FuMB 1 ",
+    "set": "upgrades",
+    "id": "fumb-1-metox",
+    "pics": [
+     {
+      "path": "renders/eq-fumb-1-metox-quarter",
+      "w": 301,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-fumb-1-metox-side",
+      "w": 35,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "FuMB 10 \\",
+    "set": "upgrades",
+    "id": "fumb-10-borkum",
+    "pics": [
+     {
+      "path": "renders/eq-fumb-10-borkum-quarter",
+      "w": 407,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-fumb-10-borkum-side",
+      "w": 399,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "FuMB 26 \\",
+    "set": "upgrades",
+    "id": "fumb-26-tunis",
+    "pics": [
+     {
+      "path": "renders/eq-fumb-26-tunis-quarter",
+      "w": 418,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-fumb-26-tunis-side",
+      "w": 248,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "FuMB 7 \\",
+    "set": "upgrades",
+    "id": "fumb-7-naxos-i",
+    "pics": [
+     {
+      "path": "renders/eq-fumb-7-naxos-i-quarter",
+      "w": 472,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-fumb-7-naxos-i-side",
+      "w": 285,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Generic Gun - 2.0 cm",
+    "set": "guns",
+    "id": "generic-gun-2-0-cm",
+    "pics": [
+     {
+      "path": "renders/eq-generic-gun-2-0-cm-quarter",
+      "w": 1070,
+      "h": 745,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-generic-gun-2-0-cm-side",
+      "w": 1070,
+      "h": 441,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "GHG-Balkon",
+    "set": "upgrades",
+    "id": "ghg-balkon",
+    "pics": [
+     {
+      "path": "renders/eq-ghg-balkon-quarter",
+      "w": 1070,
+      "h": 696,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-ghg-balkon-side",
+      "w": 1069,
+      "h": 471,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Gun - 8.8 cm",
+    "set": "upgrades",
+    "id": "artillery-8-8-cm",
+    "pics": [
+     {
+      "path": "renders/eq-artillery-8-8-cm-quarter",
+      "w": 1070,
+      "h": 503,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-artillery-8-8-cm-side",
+      "w": 1070,
+      "h": 389,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "HDML",
+    "set": "ships",
+    "id": "hdml",
+    "pics": [
+     {
+      "path": "renders/hdml-quarter",
+      "w": 1019,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/hdml-side",
+      "w": 1400,
+      "h": 659,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Hedgehog",
+    "set": "enemy",
+    "id": "hedgehog-launcher",
+    "pics": [
+     {
+      "path": "renders/eq-hedgehog-launcher-quarter",
+      "w": 782,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-hedgehog-launcher-side",
+      "w": 950,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Hedgehog",
+    "set": "enemy",
+    "id": "hedgehog-projectile",
+    "pics": [
+     {
+      "path": "renders/eq-hedgehog-projectile-quarter",
+      "w": 351,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-hedgehog-projectile-side",
+      "w": 424,
+      "h": 900,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Hunt-class",
+    "set": "ships",
+    "id": "hunt-class",
+    "pics": [
+     {
+      "path": "renders/hunt-class-quarter",
+      "w": 1324,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/hunt-class-side",
+      "w": 1400,
+      "h": 456,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "I-15 Class",
+    "set": "ships",
+    "id": "type-b1",
+    "pics": [
+     {
+      "path": "renders/type-b1-quarter",
+      "w": 1400,
+      "h": 664,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-b1-side",
+      "w": 1400,
+      "h": 199,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Illustrious",
+    "set": "ships",
+    "id": "illustrious",
+    "pics": [
+     {
+      "path": "renders/illustrious-quarter",
+      "w": 1400,
+      "h": 697,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/illustrious-side",
+      "w": 1400,
+      "h": 325,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Isles-class",
+    "set": "ships",
+    "id": "isles",
+    "pics": [
+     {
+      "path": "renders/isles-quarter",
+      "w": 1034,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/isles-side",
+      "w": 1400,
+      "h": 667,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Kirov-class",
+    "set": "ships",
+    "id": "kirov-class",
+    "pics": [
+     {
+      "path": "renders/kirov-class-quarter",
+      "w": 1400,
+      "h": 805,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/kirov-class-side",
+      "w": 1400,
+      "h": 294,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Liberty",
+    "set": "ships",
+    "id": "liberty",
+    "pics": [
+     {
+      "path": "renders/liberty-quarter",
+      "w": 1400,
+      "h": 885,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/liberty-side",
+      "w": 1400,
+      "h": 350,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "LST",
+    "set": "ships",
+    "id": "lst",
+    "pics": [
+     {
+      "path": "renders/lst-quarter",
+      "w": 1400,
+      "h": 849,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/lst-side",
+      "w": 1400,
+      "h": 335,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Mark VII Depth Charge",
+    "set": "enemy",
+    "id": "mark-vii-depth-charge",
+    "pics": [
+     {
+      "path": "renders/eq-mark-vii-depth-charge-quarter",
+      "w": 1070,
+      "h": 750,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-mark-vii-depth-charge-side",
+      "w": 1070,
+      "h": 485,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Mark VII Heavy Depth Charge",
+    "set": "enemy",
+    "id": "mark-vii-heavy-depth-charge",
+    "pics": [
+     {
+      "path": "renders/eq-mark-vii-heavy-depth-charge-quarter",
+      "w": 1070,
+      "h": 750,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-mark-vii-heavy-depth-charge-side",
+      "w": 1070,
+      "h": 485,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Mark VII Upgraded Depth Charge",
+    "set": "enemy",
+    "id": "mark-vii-upgraded-depth-charge",
+    "pics": [
+     {
+      "path": "renders/eq-mark-vii-upgraded-depth-charge-quarter",
+      "w": 1070,
+      "h": 750,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-mark-vii-upgraded-depth-charge-side",
+      "w": 1070,
+      "h": 485,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "MTB",
+    "set": "ships",
+    "id": "mtb",
+    "pics": [
+     {
+      "path": "renders/mtb-quarter",
+      "w": 1239,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/mtb-side",
+      "w": 1400,
+      "h": 568,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "N-A1",
+    "set": "ships",
+    "id": "n-a1",
+    "pics": [
+     {
+      "path": "renders/n-a1-quarter",
+      "w": 1123,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/n-a1-side",
+      "w": 1400,
+      "h": 451,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Nelson-class",
+    "set": "ships",
+    "id": "nelson",
+    "pics": [
+     {
+      "path": "renders/nelson-quarter",
+      "w": 1111,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/nelson-side",
+      "w": 1400,
+      "h": 451,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Ol-class",
+    "set": "ships",
+    "id": "ol-class",
+    "pics": [
+     {
+      "path": "renders/ol-class-quarter",
+      "w": 1358,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/ol-class-side",
+      "w": 1400,
+      "h": 393,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Revenge",
+    "set": "ships",
+    "id": "revenge",
+    "pics": [
+     {
+      "path": "renders/revenge-quarter",
+      "w": 1111,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/revenge-side",
+      "w": 1400,
+      "h": 451,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "River-class",
+    "set": "ships",
+    "id": "river-class",
+    "pics": [
+     {
+      "path": "renders/river-class-quarter",
+      "w": 1400,
+      "h": 881,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/river-class-side",
+      "w": 1400,
+      "h": 418,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Royal Oak",
+    "set": "ships",
+    "id": "royal-oak",
+    "pics": [
+     {
+      "path": "renders/royal-oak-quarter",
+      "w": 1242,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/royal-oak-side",
+      "w": 1400,
+      "h": 420,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Short Sunderland",
+    "set": "aircraft",
+    "id": "short-sunderland",
+    "pics": [
+     {
+      "path": "renders/short-sunderland-quarter",
+      "w": 1400,
+      "h": 714,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/short-sunderland-side",
+      "w": 1400,
+      "h": 476,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Sims-class",
+    "set": "ships",
+    "id": "sims-class",
+    "pics": [
+     {
+      "path": "renders/sims-class-quarter",
+      "w": 1397,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/sims-class-side",
+      "w": 1400,
+      "h": 435,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "T2",
+    "set": "ships",
+    "id": "t2",
+    "pics": [
+     {
+      "path": "renders/t2-quarter",
+      "w": 1400,
+      "h": 838,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/t2-side",
+      "w": 1400,
+      "h": 331,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Town-Class",
+    "set": "ships",
+    "id": "town-class-type-a-c",
+    "pics": [
+     {
+      "path": "renders/town-class-type-a-c-quarter",
+      "w": 1276,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/town-class-type-a-c-side",
+      "w": 1400,
+      "h": 476,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Town-Class Type D",
+    "set": "ships",
+    "id": "town-class-type-d",
+    "pics": [
+     {
+      "path": "renders/town-class-type-d-quarter",
+      "w": 1276,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/town-class-type-d-side",
+      "w": 1400,
+      "h": 476,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Tribal-class",
+    "set": "ships",
+    "id": "tribal-class",
+    "pics": [
+     {
+      "path": "renders/tribal-class-quarter",
+      "w": 1346,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/tribal-class-side",
+      "w": 1400,
+      "h": 432,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Turm 0",
+    "set": "upgrades",
+    "id": "turm-0",
+    "pics": [
+     {
+      "path": "renders/eq-turm-0-quarter",
+      "w": 981,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-turm-0-side",
+      "w": 1068,
+      "h": 493,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Turret Emplacement - BL 6-inch Mk VII",
+    "set": "guns",
+    "id": "turret-emplacement-bl-6-inch-mk-vii",
+    "pics": [
+     {
+      "path": "renders/eq-turret-emplacement-bl-6-inch-mk-vii-quarter",
+      "w": 1070,
+      "h": 647,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/eq-turret-emplacement-bl-6-inch-mk-vii-side",
+      "w": 1070,
+      "h": 348,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type 1934",
+    "set": "ships",
+    "id": "type-1934",
+    "pics": [
+     {
+      "path": "renders/type-1934-quarter",
+      "w": 1400,
+      "h": 869,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-1934-side",
+      "w": 1400,
+      "h": 401,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type IIA",
+    "set": "boats",
+    "id": "type-iia",
+    "pics": [
+     {
+      "path": "renders/type-iia-quarter",
+      "w": 1400,
+      "h": 668,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-iia-side",
+      "w": 1400,
+      "h": 328,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type IID",
+    "set": "boats",
+    "id": "type-iid",
+    "pics": [
+     {
+      "path": "renders/type-iid-quarter",
+      "w": 1400,
+      "h": 690,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-iid-side",
+      "w": 1400,
+      "h": 305,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type VIIB",
+    "set": "boats",
+    "id": "type-viib",
+    "pics": [
+     {
+      "path": "renders/type-viib-quarter",
+      "w": 1400,
+      "h": 595,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-viib-side",
+      "w": 1400,
+      "h": 227,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type VIIC",
+    "set": "boats",
+    "id": "type-viic",
+    "pics": [
+     {
+      "path": "renders/type-viic-quarter",
+      "w": 1400,
+      "h": 595,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-viic-side",
+      "w": 1400,
+      "h": 227,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type VIIC/41",
+    "set": "boats",
+    "id": "type-viic41",
+    "pics": [
+     {
+      "path": "renders/type-viic41-quarter",
+      "w": 1400,
+      "h": 598,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-viic41-side",
+      "w": 1400,
+      "h": 241,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Type XIV",
+    "set": "ships",
+    "id": "type-xiv",
+    "pics": [
+     {
+      "path": "renders/type-xiv-quarter",
+      "w": 1400,
+      "h": 603,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/type-xiv-side",
+      "w": 1400,
+      "h": 281,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "V-class",
+    "set": "ships",
+    "id": "v-class",
+    "pics": [
+     {
+      "path": "renders/v-class-quarter",
+      "w": 1400,
+      "h": 884,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/v-class-side",
+      "w": 1400,
+      "h": 411,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Vickers Wellington Mk XIII",
+    "set": "aircraft",
+    "id": "vickers-wellington-mk-xiii",
+    "pics": [
+     {
+      "path": "renders/vickers-wellington-mk-xiii-quarter",
+      "w": 1400,
+      "h": 659,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/vickers-wellington-mk-xiii-side",
+      "w": 1400,
+      "h": 449,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Vickers Wellington Mk XIV",
+    "set": "aircraft",
+    "id": "vickers-wellington-mk-xiv",
+    "pics": [
+     {
+      "path": "renders/vickers-wellington-mk-xiv-quarter",
+      "w": 1400,
+      "h": 661,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/vickers-wellington-mk-xiv-side",
+      "w": 1400,
+      "h": 458,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "War-class",
+    "set": "ships",
+    "id": "war-class",
+    "pics": [
+     {
+      "path": "renders/war-class-quarter",
+      "w": 1178,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/war-class-side",
+      "w": 1400,
+      "h": 449,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Wave-class",
+    "set": "ships",
+    "id": "wave-class",
+    "pics": [
+     {
+      "path": "renders/wave-class-quarter",
+      "w": 1400,
+      "h": 835,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/wave-class-side",
+      "w": 1400,
+      "h": 391,
+      "state": "Side"
+     }
+    ]
+   },
+   {
+    "name": "Wickes/Clemson-class",
+    "set": "ships",
+    "id": "wickes-class",
+    "pics": [
+     {
+      "path": "renders/wickes-class-quarter",
+      "w": 1276,
+      "h": 900,
+      "state": "Three quarters"
+     },
+     {
+      "path": "renders/wickes-class-side",
+      "w": 1400,
+      "h": 476,
+      "state": "Side"
+     }
+    ]
+   }
+  ],
+  "artwork": [
+   {
+    "name": "U-boats",
+    "kind": "boats",
+    "entries": [
+     {
+      "name": "Type IIA",
+      "set": "boats",
+      "id": "type-iia",
+      "pics": [
+       {
+        "path": "boats/type-iia",
+        "w": 552,
+        "h": 791,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Type IID",
+      "set": "boats",
+      "id": "type-iid",
+      "pics": [
+       {
+        "path": "boats/type-iid",
+        "w": 552,
+        "h": 791,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Type VIIB",
+      "set": "boats",
+      "id": "type-viib",
+      "pics": [
+       {
+        "path": "boats/type-viib",
+        "w": 552,
+        "h": 791,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Type VIIC",
+      "set": "boats",
+      "id": "type-viic",
+      "pics": [
+       {
+        "path": "boats/type-viic",
+        "w": 552,
+        "h": 791,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Type VIIC/41",
+      "set": "boats",
+      "id": "type-viic41",
+      "pics": [
+       {
+        "path": "boats/type-viic41",
+        "w": 552,
+        "h": 791,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Campaign starts: the unit",
+    "kind": "campaign-unit",
+    "entries": [
+     {
+      "name": "U-1172",
+      "set": "campaigns",
+      "id": "u-1172",
+      "pics": [
+       {
+        "path": "campaign-unit/u-1172",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-137",
+      "set": "campaigns",
+      "id": "u-137",
+      "pics": [
+       {
+        "path": "campaign-unit/u-137",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-138",
+      "set": "campaigns",
+      "id": "u-138",
+      "pics": [
+       {
+        "path": "campaign-unit/u-138",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-4",
+      "set": "campaigns",
+      "id": "u-4",
+      "pics": [
+       {
+        "path": "campaign-unit/u-4",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-47",
+      "set": "campaigns",
+      "id": "u-47",
+      "pics": [
+       {
+        "path": "campaign-unit/u-47",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-48",
+      "set": "campaigns",
+      "id": "u-48",
+      "pics": [
+       {
+        "path": "campaign-unit/u-48",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-552",
+      "set": "campaigns",
+      "id": "u-552",
+      "pics": [
+       {
+        "path": "campaign-unit/u-552",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-559",
+      "set": "campaigns",
+      "id": "u-559",
+      "pics": [
+       {
+        "path": "campaign-unit/u-559",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-564",
+      "set": "campaigns",
+      "id": "u-564",
+      "pics": [
+       {
+        "path": "campaign-unit/u-564",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-606",
+      "set": "campaigns",
+      "id": "u-606",
+      "pics": [
+       {
+        "path": "campaign-unit/u-606",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-616",
+      "set": "campaigns",
+      "id": "u-616",
+      "pics": [
+       {
+        "path": "campaign-unit/u-616",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-764",
+      "set": "campaigns",
+      "id": "u-764",
+      "pics": [
+       {
+        "path": "campaign-unit/u-764",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-96",
+      "set": "campaigns",
+      "id": "u-96",
+      "pics": [
+       {
+        "path": "campaign-unit/u-96",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-995",
+      "set": "campaigns",
+      "id": "u-995",
+      "pics": [
+       {
+        "path": "campaign-unit/u-995",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Campaign starts: the map",
+    "kind": "campaign-map",
+    "entries": [
+     {
+      "name": "U-1172",
+      "set": "campaigns",
+      "id": "u-1172",
+      "pics": [
+       {
+        "path": "campaign-map/u-1172",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-137",
+      "set": "campaigns",
+      "id": "u-137",
+      "pics": [
+       {
+        "path": "campaign-map/u-137",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-138",
+      "set": "campaigns",
+      "id": "u-138",
+      "pics": [
+       {
+        "path": "campaign-map/u-138",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-4",
+      "set": "campaigns",
+      "id": "u-4",
+      "pics": [
+       {
+        "path": "campaign-map/u-4",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-47",
+      "set": "campaigns",
+      "id": "u-47",
+      "pics": [
+       {
+        "path": "campaign-map/u-47",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-48",
+      "set": "campaigns",
+      "id": "u-48",
+      "pics": [
+       {
+        "path": "campaign-map/u-48",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-552",
+      "set": "campaigns",
+      "id": "u-552",
+      "pics": [
+       {
+        "path": "campaign-map/u-552",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-559",
+      "set": "campaigns",
+      "id": "u-559",
+      "pics": [
+       {
+        "path": "campaign-map/u-559",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-564",
+      "set": "campaigns",
+      "id": "u-564",
+      "pics": [
+       {
+        "path": "campaign-map/u-564",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-606",
+      "set": "campaigns",
+      "id": "u-606",
+      "pics": [
+       {
+        "path": "campaign-map/u-606",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-616",
+      "set": "campaigns",
+      "id": "u-616",
+      "pics": [
+       {
+        "path": "campaign-map/u-616",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-764",
+      "set": "campaigns",
+      "id": "u-764",
+      "pics": [
+       {
+        "path": "campaign-map/u-764",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-96",
+      "set": "campaigns",
+      "id": "u-96",
+      "pics": [
+       {
+        "path": "campaign-map/u-96",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-995",
+      "set": "campaigns",
+      "id": "u-995",
+      "pics": [
+       {
+        "path": "campaign-map/u-995",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Campaign starts: the crew",
+    "kind": "campaign-crew",
+    "entries": [
+     {
+      "name": "U-1172",
+      "set": "campaigns",
+      "id": "u-1172",
+      "pics": [
+       {
+        "path": "campaign-crew/u-1172",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-137",
+      "set": "campaigns",
+      "id": "u-137",
+      "pics": [
+       {
+        "path": "campaign-crew/u-137",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-138",
+      "set": "campaigns",
+      "id": "u-138",
+      "pics": [
+       {
+        "path": "campaign-crew/u-138",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-4",
+      "set": "campaigns",
+      "id": "u-4",
+      "pics": [
+       {
+        "path": "campaign-crew/u-4",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-47",
+      "set": "campaigns",
+      "id": "u-47",
+      "pics": [
+       {
+        "path": "campaign-crew/u-47",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-48",
+      "set": "campaigns",
+      "id": "u-48",
+      "pics": [
+       {
+        "path": "campaign-crew/u-48",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-552",
+      "set": "campaigns",
+      "id": "u-552",
+      "pics": [
+       {
+        "path": "campaign-crew/u-552",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-559",
+      "set": "campaigns",
+      "id": "u-559",
+      "pics": [
+       {
+        "path": "campaign-crew/u-559",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-564",
+      "set": "campaigns",
+      "id": "u-564",
+      "pics": [
+       {
+        "path": "campaign-crew/u-564",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-606",
+      "set": "campaigns",
+      "id": "u-606",
+      "pics": [
+       {
+        "path": "campaign-crew/u-606",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-616",
+      "set": "campaigns",
+      "id": "u-616",
+      "pics": [
+       {
+        "path": "campaign-crew/u-616",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-764",
+      "set": "campaigns",
+      "id": "u-764",
+      "pics": [
+       {
+        "path": "campaign-crew/u-764",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-96",
+      "set": "campaigns",
+      "id": "u-96",
+      "pics": [
+       {
+        "path": "campaign-crew/u-96",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-995",
+      "set": "campaigns",
+      "id": "u-995",
+      "pics": [
+       {
+        "path": "campaign-crew/u-995",
+        "w": 1000,
+        "h": 454,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Campaign objectives",
+    "kind": "banners",
+    "entries": [
+     {
+      "name": "Arctic convoys",
+      "set": "objectives",
+      "id": "arctic-convoys",
+      "pics": [
+       {
+        "path": "banners/arctic-convoys",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Atlantic theater operations",
+      "set": "objectives",
+      "id": "northern-waters-operations",
+      "pics": [
+       {
+        "path": "banners/northern-waters-operations",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Attack on Aruba",
+      "set": "objectives",
+      "id": "attack-on-aruba",
+      "pics": [
+       {
+        "path": "banners/attack-on-aruba",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Attack: Scapa Flow",
+      "set": "objectives",
+      "id": "sink-warships-on-anchor",
+      "pics": [
+       {
+        "path": "banners/sink-warships-on-anchor",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Battle of Gazala",
+      "set": "objectives",
+      "id": "land-team-near-gazala",
+      "pics": [
+       {
+        "path": "banners/land-team-near-gazala",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Battle of the Mediterranean",
+      "set": "objectives",
+      "id": "battle-of-the-mediterranean",
+      "pics": [
+       {
+        "path": "banners/battle-of-the-mediterranean",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Enigma recovery",
+      "set": "objectives",
+      "id": "retrieve-enigma-from-sunk-submarine",
+      "pics": [
+       {
+        "path": "banners/retrieve-enigma-from-sunk-submarine",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "First patrol",
+      "set": "objectives",
+      "id": "first-patrol",
+      "pics": [
+       {
+        "path": "banners/first-patrol",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Gold retaking",
+      "set": "objectives",
+      "id": "recover-gold-from-sunk-ship",
+      "pics": [
+       {
+        "path": "banners/recover-gold-from-sunk-ship",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Join Battle of Arctic",
+      "set": "objectives",
+      "id": "join-battle-of-arctic",
+      "pics": [
+       {
+        "path": "banners/join-battle-of-arctic",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Join French Flotillas",
+      "set": "objectives",
+      "id": "join-french-flotillas",
+      "pics": [
+       {
+        "path": "banners/join-french-flotillas",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Mediterranean operations",
+      "set": "objectives",
+      "id": "mediterranean-operations",
+      "pics": [
+       {
+        "path": "banners/mediterranean-operations",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Minelaying: Africa",
+      "set": "objectives",
+      "id": "african-minelaying",
+      "pics": [
+       {
+        "path": "banners/african-minelaying",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Minelaying: British Isles",
+      "set": "objectives",
+      "id": "britain-minelaying",
+      "pics": [
+       {
+        "path": "banners/britain-minelaying",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Norwegian campaign",
+      "set": "objectives",
+      "id": "operation-weserubung",
+      "pics": [
+       {
+        "path": "banners/operation-weserubung",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Operation Drumbeat",
+      "set": "objectives",
+      "id": "operation-drumbeat",
+      "pics": [
+       {
+        "path": "banners/operation-drumbeat",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Passage through Strait of Gibraltar",
+      "set": "objectives",
+      "id": "pass-gibraltar",
+      "pics": [
+       {
+        "path": "banners/pass-gibraltar",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Rescue of Kriegsmarine official",
+      "set": "objectives",
+      "id": "rescue-kriegsmarine-official",
+      "pics": [
+       {
+        "path": "banners/rescue-kriegsmarine-official",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Southern routes",
+      "set": "objectives",
+      "id": "southern-routes",
+      "pics": [
+       {
+        "path": "banners/southern-routes",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "The Black Pit",
+      "set": "objectives",
+      "id": "battle-of-the-atlantic-ii",
+      "pics": [
+       {
+        "path": "banners/battle-of-the-atlantic-ii",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "The Happy Time",
+      "set": "objectives",
+      "id": "the-happy-time",
+      "pics": [
+       {
+        "path": "banners/the-happy-time",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "The Last Stand",
+      "set": "objectives",
+      "id": "battle-of-the-atlantic-iii",
+      "pics": [
+       {
+        "path": "banners/battle-of-the-atlantic-iii",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Tonnage war",
+      "set": "objectives",
+      "id": "battle-of-the-atlantic-i",
+      "pics": [
+       {
+        "path": "banners/battle-of-the-atlantic-i",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Weather station: North Labrador",
+      "set": "objectives",
+      "id": "weather-station-deployment-north-labrador",
+      "pics": [
+       {
+        "path": "banners/weather-station-deployment-north-labrador",
+        "w": 343,
+        "h": 259,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Assignments",
+    "kind": "assignments",
+    "entries": [
+     {
+      "name": "Escort duty",
+      "set": "assignments",
+      "id": "escort-duty",
+      "pics": [
+       {
+        "path": "assignments/escort-duty",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Espionage",
+      "set": "assignments",
+      "id": "espionage",
+      "pics": [
+       {
+        "path": "assignments/espionage",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Extra tonnage goal",
+      "set": "assignments",
+      "id": "patrol-extra-tonnage-goal",
+      "pics": [
+       {
+        "path": "assignments/patrol-extra-tonnage-goal",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Landing a team",
+      "set": "assignments",
+      "id": "landing-a-team",
+      "pics": [
+       {
+        "path": "assignments/landing-a-team",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Patrol",
+      "set": "assignments",
+      "id": "patrol",
+      "pics": [
+       {
+        "path": "assignments/patrol",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Picking someone up",
+      "set": "assignments",
+      "id": "picking-someone-up",
+      "pics": [
+       {
+        "path": "assignments/picking-someone-up",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Port attack",
+      "set": "assignments",
+      "id": "port-attack",
+      "pics": [
+       {
+        "path": "assignments/port-attack",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Rendezvous",
+      "set": "assignments",
+      "id": "rendezvous",
+      "pics": [
+       {
+        "path": "assignments/rendezvous",
+        "w": 310,
+        "h": 200,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Holidays",
+    "kind": "holidays",
+    "entries": [
+     {
+      "name": "Bavarian Village",
+      "set": "holidays",
+      "id": "bavarian-village",
+      "pics": [
+       {
+        "path": "holidays/bavarian-village",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Bergen",
+      "set": "holidays",
+      "id": "bergen",
+      "pics": [
+       {
+        "path": "holidays/bergen",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "French Campsite",
+      "set": "holidays",
+      "id": "french-campsite",
+      "pics": [
+       {
+        "path": "holidays/french-campsite",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "French Chateau",
+      "set": "holidays",
+      "id": "french-chateau",
+      "pics": [
+       {
+        "path": "holidays/french-chateau",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "German Alps Resort",
+      "set": "holidays",
+      "id": "german-alps-resort",
+      "pics": [
+       {
+        "path": "holidays/german-alps-resort",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Kiel",
+      "set": "holidays",
+      "id": "kiel",
+      "pics": [
+       {
+        "path": "holidays/kiel",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "La Rochelle",
+      "set": "holidays",
+      "id": "la-rochelle",
+      "pics": [
+       {
+        "path": "holidays/la-rochelle",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "La Spezia",
+      "set": "holidays",
+      "id": "la-spezia",
+      "pics": [
+       {
+        "path": "holidays/la-spezia",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "The Eagle's Nest",
+      "set": "holidays",
+      "id": "eagles-nest",
+      "pics": [
+       {
+        "path": "holidays/eagles-nest",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Wilhelmshaven",
+      "set": "holidays",
+      "id": "wilhelmshaven",
+      "pics": [
+       {
+        "path": "holidays/wilhelmshaven",
+        "w": 599,
+        "h": 505,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Stations",
+    "kind": "stations",
+    "entries": [
+     {
+      "name": "Attack periscope",
+      "set": "stations",
+      "id": "attack-periscope",
+      "pics": [
+       {
+        "path": "stations/attack-periscope",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Bridge",
+      "set": "stations",
+      "id": "bridge",
+      "pics": [
+       {
+        "path": "stations/bridge",
+        "w": 640,
+        "h": 461,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Cabinet",
+      "set": "stations",
+      "id": "cabinet",
+      "pics": [
+       {
+        "path": "stations/cabinet",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Cleaning station",
+      "set": "stations",
+      "id": "cleaning-station",
+      "pics": [
+       {
+        "path": "stations/cleaning-station",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Command station",
+      "set": "stations",
+      "id": "command-station",
+      "pics": [
+       {
+        "path": "stations/command-station",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Depth steers station",
+      "set": "stations",
+      "id": "depth-steers-station",
+      "pics": [
+       {
+        "path": "stations/depth-steers-station",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Diesel compressor",
+      "set": "stations",
+      "id": "diesel-compressor",
+      "pics": [
+       {
+        "path": "stations/diesel-compressor",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Diesel engines",
+      "set": "stations",
+      "id": "diesel-engines",
+      "pics": [
+       {
+        "path": "stations/diesel-engines",
+        "w": 640,
+        "h": 461,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Echosounder",
+      "set": "stations",
+      "id": "echosounder",
+      "pics": [
+       {
+        "path": "stations/echosounder",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Electric compressor",
+      "set": "stations",
+      "id": "electric-compressor",
+      "pics": [
+       {
+        "path": "stations/electric-compressor",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Electric engines",
+      "set": "stations",
+      "id": "electric-engines",
+      "pics": [
+       {
+        "path": "stations/electric-engines",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Galley",
+      "set": "stations",
+      "id": "galley",
+      "pics": [
+       {
+        "path": "stations/galley",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Hatches",
+      "set": "stations",
+      "id": "hatches",
+      "pics": [
+       {
+        "path": "stations/hatches",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Helmsman station",
+      "set": "stations",
+      "id": "helmsman-station",
+      "pics": [
+       {
+        "path": "stations/helmsman-station",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Light switch",
+      "set": "stations",
+      "id": "light-switch",
+      "pics": [
+       {
+        "path": "stations/light-switch",
+        "w": 640,
+        "h": 461,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Listening room",
+      "set": "stations",
+      "id": "listening-room",
+      "pics": [
+       {
+        "path": "stations/listening-room",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Mast",
+      "set": "stations",
+      "id": "mast",
+      "pics": [
+       {
+        "path": "stations/mast",
+        "w": 640,
+        "h": 461,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Navigator's station",
+      "set": "stations",
+      "id": "navigators-station",
+      "pics": [
+       {
+        "path": "stations/navigators-station",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Observation periscope",
+      "set": "stations",
+      "id": "observation-periscope",
+      "pics": [
+       {
+        "path": "stations/observation-periscope",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Officer's bunk",
+      "set": "stations",
+      "id": "officers-bunk",
+      "pics": [
+       {
+        "path": "stations/officers-bunk",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Pill thrower",
+      "set": "stations",
+      "id": "pill-thrower",
+      "pics": [
+       {
+        "path": "stations/pill-thrower",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Power distribution board",
+      "set": "stations",
+      "id": "power-distribution-board",
+      "pics": [
+       {
+        "path": "stations/power-distribution-board",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Pump",
+      "set": "stations",
+      "id": "pump",
+      "pics": [
+       {
+        "path": "stations/pump",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Radio room",
+      "set": "stations",
+      "id": "radio-room",
+      "pics": [
+       {
+        "path": "stations/radio-room",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Skipper's bunk",
+      "set": "stations",
+      "id": "skippers-bunk",
+      "pics": [
+       {
+        "path": "stations/skippers-bunk",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Skipper's desk",
+      "set": "stations",
+      "id": "skippers-desk",
+      "pics": [
+       {
+        "path": "stations/skippers-desk",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Snorkel control lever",
+      "set": "stations",
+      "id": "snorkel-control-lever",
+      "pics": [
+       {
+        "path": "stations/snorkel-control-lever",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Storage room",
+      "set": "stations",
+      "id": "storage-room",
+      "pics": [
+       {
+        "path": "stations/storage-room",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Table",
+      "set": "stations",
+      "id": "table",
+      "pics": [
+       {
+        "path": "stations/table",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Toilet",
+      "set": "stations",
+      "id": "toilet",
+      "pics": [
+       {
+        "path": "stations/toilet",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Torpedo calculator",
+      "set": "stations",
+      "id": "torpedo-calculator",
+      "pics": [
+       {
+        "path": "stations/torpedo-calculator",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Torpedo fire control boxes",
+      "set": "stations",
+      "id": "torpedo-fire-control-boxes",
+      "pics": [
+       {
+        "path": "stations/torpedo-fire-control-boxes",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Torpedo launch lever",
+      "set": "stations",
+      "id": "torpedo-launch-lever",
+      "pics": [
+       {
+        "path": "stations/torpedo-launch-lever",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Torpedo tubes",
+      "set": "stations",
+      "id": "torpedo-tubes",
+      "pics": [
+       {
+        "path": "stations/torpedo-tubes",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Valves",
+      "set": "stations",
+      "id": "valves",
+      "pics": [
+       {
+        "path": "stations/valves",
+        "w": 640,
+        "h": 460,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Winch",
+      "set": "stations",
+      "id": "winch",
+      "pics": [
+       {
+        "path": "stations/winch",
+        "w": 640,
+        "h": 461,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Medals",
+    "kind": "medals",
+    "entries": [
+     {
+      "name": "German Cross in Gold",
+      "set": "medals",
+      "id": "german-cross-in-gold",
+      "pics": [
+       {
+        "path": "medals/german-cross-in-gold",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "German Cross in Silver",
+      "set": "medals",
+      "id": "german-cross-in-silver",
+      "pics": [
+       {
+        "path": "medals/german-cross-in-silver",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Iron Cross 1st Class",
+      "set": "medals",
+      "id": "iron-cross-1st-class",
+      "pics": [
+       {
+        "path": "medals/iron-cross-1st-class",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Iron Cross 2nd Class",
+      "set": "medals",
+      "id": "iron-cross-2nd-class",
+      "pics": [
+       {
+        "path": "medals/iron-cross-2nd-class",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Knight's Cross",
+      "set": "medals",
+      "id": "knights-cross",
+      "pics": [
+       {
+        "path": "medals/knights-cross",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Knight's Cross with Golden Oak Leaves, Swords, and Diamonds",
+      "set": "medals",
+      "id": "knights-cross-with-golden-oak-leaves-swords-and-diamonds",
+      "pics": [
+       {
+        "path": "medals/knights-cross-with-golden-oak-leaves-swords-and-diamonds",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Knight's Cross with Oak Leaves",
+      "set": "medals",
+      "id": "knights-cross-with-oak-leaves",
+      "pics": [
+       {
+        "path": "medals/knights-cross-with-oak-leaves",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Knight's Cross with Oak Leaves and Crossed Swords",
+      "set": "medals",
+      "id": "knights-cross-with-oak-leaves-and-crossed-swords",
+      "pics": [
+       {
+        "path": "medals/knights-cross-with-oak-leaves-and-crossed-swords",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Knight's Cross with Oak Leaves, Crossed Swords and Diamonds",
+      "set": "medals",
+      "id": "knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
+      "pics": [
+       {
+        "path": "medals/knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-boat Front Clasp in Bronze",
+      "set": "medals",
+      "id": "u-boat-front-clasp-in-bronze",
+      "pics": [
+       {
+        "path": "medals/u-boat-front-clasp-in-bronze",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-boat Front Clasp in Gold",
+      "set": "medals",
+      "id": "u-boat-front-clasp-in-gold",
+      "pics": [
+       {
+        "path": "medals/u-boat-front-clasp-in-gold",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-boat Front Clasp in Silver",
+      "set": "medals",
+      "id": "u-boat-front-clasp-in-silver",
+      "pics": [
+       {
+        "path": "medals/u-boat-front-clasp-in-silver",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-boat War Badge",
+      "set": "medals",
+      "id": "u-boat-war-badge",
+      "pics": [
+       {
+        "path": "medals/u-boat-war-badge",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "U-boat War Badge with Diamonds",
+      "set": "medals",
+      "id": "u-boat-war-badge-with-diamonds",
+      "pics": [
+       {
+        "path": "medals/u-boat-war-badge-with-diamonds",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Wound Badge in Gold",
+      "set": "medals",
+      "id": "wound-badge-in-gold",
+      "pics": [
+       {
+        "path": "medals/wound-badge-in-gold",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Wounded Badge in Black",
+      "set": "medals",
+      "id": "wound-badge-in-black",
+      "pics": [
+       {
+        "path": "medals/wound-badge-in-black",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Wounded Badge in Silver",
+      "set": "medals",
+      "id": "wound-badge-in-silver",
+      "pics": [
+       {
+        "path": "medals/wound-badge-in-silver",
+        "w": 160,
+        "h": 128,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Emblems",
+    "kind": "emblems",
+    "entries": [
+     {
+      "name": "Anchor and sword",
+      "set": "emblems",
+      "id": "anchor-and-sword",
+      "pics": [
+       {
+        "path": "emblems/anchor-and-sword",
+        "w": 420,
+        "h": 412,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Cat times 3",
+      "set": "emblems",
+      "id": "cat-times-3",
+      "pics": [
+       {
+        "path": "emblems/cat-times-3",
+        "w": 358,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "City key",
+      "set": "emblems",
+      "id": "city-key",
+      "pics": [
+       {
+        "path": "emblems/city-key",
+        "w": 391,
+        "h": 471,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Crocodile",
+      "set": "emblems",
+      "id": "crocodile",
+      "pics": [
+       {
+        "path": "emblems/crocodile",
+        "w": 480,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Devils",
+      "set": "emblems",
+      "id": "devils",
+      "pics": [
+       {
+        "path": "emblems/devils",
+        "w": 480,
+        "h": 286,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Donkey",
+      "set": "emblems",
+      "id": "donkey",
+      "pics": [
+       {
+        "path": "emblems/donkey",
+        "w": 480,
+        "h": 319,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Dwarves",
+      "set": "emblems",
+      "id": "dwarves",
+      "pics": [
+       {
+        "path": "emblems/dwarves",
+        "w": 480,
+        "h": 421,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Fox",
+      "set": "emblems",
+      "id": "fox",
+      "pics": [
+       {
+        "path": "emblems/fox",
+        "w": 466,
+        "h": 476,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Hearts and torpedo",
+      "set": "emblems",
+      "id": "hearts-and-torpedo",
+      "pics": [
+       {
+        "path": "emblems/hearts-and-torpedo",
+        "w": 420,
+        "h": 260,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Jolly Roger",
+      "set": "emblems",
+      "id": "jolly-roger",
+      "pics": [
+       {
+        "path": "emblems/jolly-roger",
+        "w": 353,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Pig",
+      "set": "emblems",
+      "id": "pig",
+      "pics": [
+       {
+        "path": "emblems/pig",
+        "w": 381,
+        "h": 448,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Polar bear",
+      "set": "emblems",
+      "id": "polar-bear",
+      "pics": [
+       {
+        "path": "emblems/polar-bear",
+        "w": 368,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Sawfish",
+      "set": "emblems",
+      "id": "sawfish",
+      "pics": [
+       {
+        "path": "emblems/sawfish",
+        "w": 480,
+        "h": 342,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Steering wheel",
+      "set": "emblems",
+      "id": "steering-wheel",
+      "pics": [
+       {
+        "path": "emblems/steering-wheel",
+        "w": 396,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Sword",
+      "set": "emblems",
+      "id": "sword",
+      "pics": [
+       {
+        "path": "emblems/sword",
+        "w": 478,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Tiger and Boat",
+      "set": "emblems",
+      "id": "tiger-and-boat",
+      "pics": [
+       {
+        "path": "emblems/tiger-and-boat",
+        "w": 480,
+        "h": 294,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Victory Clover",
+      "set": "emblems",
+      "id": "victory-clover",
+      "pics": [
+       {
+        "path": "emblems/victory-clover",
+        "w": 280,
+        "h": 480,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Viking ship",
+      "set": "emblems",
+      "id": "viking-ship",
+      "pics": [
+       {
+        "path": "emblems/viking-ship",
+        "w": 420,
+        "h": 426,
+        "state": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Tutorial missions",
+    "kind": "trainings",
+    "entries": [
+     {
+      "name": "Guide: Headquarters",
+      "set": "trainings",
+      "id": "headquarters",
+      "pics": [
+       {
+        "path": "trainings/headquarters",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Guide: Recruitment",
+      "set": "trainings",
+      "id": "recruitment",
+      "pics": [
+       {
+        "path": "trainings/recruitment",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Guide: Ship upgrades",
+      "set": "trainings",
+      "id": "ship-upgrades",
+      "pics": [
+       {
+        "path": "trainings/ship-upgrades",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Training: Patrol",
+      "set": "trainings",
+      "id": "patrol",
+      "pics": [
+       {
+        "path": "trainings/patrol",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Training: Resupply",
+      "set": "trainings",
+      "id": "resupply",
+      "pics": [
+       {
+        "path": "trainings/resupply",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Training: Torpedo Attack",
+      "set": "trainings",
+      "id": "torpedo-attack",
+      "pics": [
+       {
+        "path": "trainings/torpedo-attack",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     },
+     {
+      "name": "Training: Travel and Diving",
+      "set": "trainings",
+      "id": "travel-and-diving",
+      "pics": [
+       {
+        "path": "trainings/travel-and-diving",
+        "w": 103,
+        "h": 103,
+        "state": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "name": "Home",
+    "pics": [
+     {
+      "path": "scenes/home",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "U boats",
+    "pics": [
+     {
+      "path": "scenes/u-boats",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Torpedoes",
+    "pics": [
+     {
+      "path": "scenes/torpedoes",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Upgrades",
+    "pics": [
+     {
+      "path": "scenes/upgrades",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Supplies",
+    "pics": [
+     {
+      "path": "scenes/supplies",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Crew",
+    "pics": [
+     {
+      "path": "scenes/crew",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Headquarters",
+    "pics": [
+     {
+      "path": "scenes/headquarters",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Ships",
+    "pics": [
+     {
+      "path": "scenes/ships",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Compare",
+    "pics": [
+     {
+      "path": "scenes/compare",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Aircraft",
+    "pics": [
+     {
+      "path": "scenes/aircraft",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Enemy equipment",
+    "pics": [
+     {
+      "path": "scenes/enemy-equipment",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Campaigns",
+    "pics": [
+     {
+      "path": "scenes/campaigns",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Objectives",
+    "pics": [
+     {
+      "path": "scenes/objectives",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "Ports",
+    "pics": [
+     {
+      "path": "scenes/ports",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   },
+   {
+    "name": "How it works",
+    "pics": [
+     {
+      "path": "scenes/how-it-works",
+      "w": 1920,
+      "h": 1080,
+      "state": null
+     }
+    ]
+   }
+  ]
+ }
+}
