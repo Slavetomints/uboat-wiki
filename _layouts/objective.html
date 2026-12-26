@@ -22,7 +22,8 @@ layout: default
 {% for n in names %}<tr><td>{{ n | capitalize }}</td>{% if o.grt %}<td class="n">{{ o.grt[forloop.index0] | num }} GRT</td>{% else %}<td class="n">{{ o.counts[forloop.index0] }}</td>{% endif %}<td>{% for r in o[n] %}{% unless forloop.first %}, {% endunless %}{{ r | reward }}{% endfor %}</td></tr>
 {% endfor %}</tbody></table></div>
 {% else %}<h2>Reward</h2>
-<ul>{% for r in o.gold %}<li>{{ r | reward }}</li>{% endfor %}</ul>{% endif %}
+<ul>{% for r in o.gold %}<li>{{ r | reward }}</li>{% endfor %}</ul>{% assign ex = site.data.walk.data.extra[o.id] %}{% if ex %}
+<p>The mission itself also pays <span class="cash">{{ ex.budget | num }}</span>, {{ ex.reputation }} reputation, {{ ex.xp }} XP and a new level {{ ex.officer }} officer with a random class.</p>{% endif %}{% endif %}
 {% assign perks = site.data.perks.data | where: "objective", o.id %}{% for p in perks %}<h2>{{ p.name }}</h2>
 <p>{{ p.who }} on board and later recruits get {{ p.id | ref: "perks" }}{% if o.grt or o.counts %} at the {{ p.stage }} stage{% endif %}. </p>
 {% endfor %}{% if o.steps.size > 1 %}<h2>Walkthrough</h2>

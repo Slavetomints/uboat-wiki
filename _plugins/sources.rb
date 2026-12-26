@@ -8,7 +8,7 @@ require "cgi"
 module Sources
   BODY = %r{<!--body-->(.*)<!--/body-->}m
   SKIP = ["See also", "Guides"].freeze
-  NOT_TEXT = %r{<(noscript|nav|figure|button|label|aside|blockquote|details)\b.*?</\1>|<ul class="(?:cards|names)[^"]*">.*?</ul>|<p class="[^"]*\bhint\b[^"]*">.*?</p>}m
+  NOT_TEXT = %r{<(noscript|nav|figure|button|label|aside|blockquote|details(?! class="spoilers"))\b.*?</\1>|<ul class="(?:cards|names)[^"]*">.*?</ul>|<p class="[^"]*\bhint\b[^"]*">.*?</p>}m
 
   module_function
 

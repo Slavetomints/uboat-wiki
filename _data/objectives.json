@@ -672,8 +672,8 @@
    "steps": [
     "Free space in the storage for the weather station.",
     "Reach destination.",
-    "Scout the area.",
     "Send a group to land.",
+    "Scout the area.",
     "Build the weather station.",
     "Receive the radio transmission from the weather station.",
     "Retrieve the group from land.",
@@ -746,8 +746,8 @@
    "steps": [
     "Free space for a diving suit in the items storage.",
     "Reach destination.",
-    "Locate cargo.",
     "Send diver.",
+    "Locate cargo.",
     "Recover at least 100 units of gold.",
     "Return to port."
    ]

@@ -5,6 +5,61 @@
   "dive_m": 600,
   "diver_xp": 50,
   "strait_km": 30,
-  "strait_far_km": 60
+  "strait_far_km": 60,
+  "gold_need": 100,
+  "gold_guard_km": 10,
+  "gold_leave_min": 6,
+  "gold_xp": 30,
+  "weather_near_km": 4,
+  "weather_return_km": 2.4,
+  "weather_known_min": 5,
+  "weather_xp": 40,
+  "oil_tanks": 3,
+  "oil_known_min": 3,
+  "oil_away_km": 400,
+  "team_guard_km": 20,
+  "team_land_km": 5,
+  "team_boom_min": 25,
+  "team_back_min": 8,
+  "team_hours": 4,
+  "team_heard_km": 40,
+  "team_away_km": 30,
+  "mine_guard_km": 20,
+  "mine_start_m": 500,
+  "mine_ok_km": 4,
+  "mine_away_km": 30,
+  "mine_pay": [
+   {
+    "budget": 4000,
+    "reputation": 0,
+    "xp": 75
+   },
+   {
+    "budget": 6000,
+    "reputation": 0,
+    "xp": 130
+   },
+   {
+    "budget": 8000,
+    "reputation": 0,
+    "xp": 200
+   }
+  ],
+  "vip_home_km": 300,
+  "vip_far_km": 1000,
+  "extra": {
+   "sink-warships-on-anchor": {
+    "budget": 16000,
+    "reputation": 1,
+    "xp": 225,
+    "officer": 3
+   },
+   "land-team-near-gazala": {
+    "budget": 16000,
+    "reputation": 1,
+    "xp": 225,
+    "officer": 3
+   }
+  }
  }
 }
