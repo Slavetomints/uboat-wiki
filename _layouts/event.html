@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign e = page.data_id | find_row: "events" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  <dl><div><dt>Kind</dt><dd>{{ e.kind }}</dd></div><div><dt>Date in the game</dt><dd>{{ e.date | day }}</dd></div>{% if page.real_date %}<div><dt>Real date</dt><dd>{{ page.real_date | day }}</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+{% if page.lead_text %}<p>{{ page.lead_text | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
+<h2>{% if e.kind == "Newspaper" %}The story{% else %}The message{% endif %}</h2>
+<blockquote>{{ e.text | paragraphs }}</blockquote>
+<h2>When it arrives</h2>
+{% if e.kind == "Newspaper" %}<p>The newspaper comes on {{ e.date | day }}. Campaigns that start on that day or later do not get it.</p>
+{% else %}<p>Headquarters sends the message on {{ e.date | day }}. At sea it comes in over the radio in Enigma code. In port it is shown on the screen for events. Campaigns that start on that day or later do not get it.</p>{% endif %}
+{{ content }}
+{% include others.html list=site.events title="Other news and radio messages" %}
+</div></article>

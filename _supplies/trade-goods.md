@@ -7,6 +7,8 @@ description: "Trade goods in UBOAT: what every cargo costs, how much fits in a s
 sources: {"Prices": ["data"], "Selling": ["data", "code"]}
 ---
 {% assign ids = "iron-ore,coal,lumber,tea,tobacco,grains,rubber,tire,gold,valuables,money" | split: "," %}{% assign rules = site.data.rules.data %}
+**Trade goods** are cargoes that have no use on board. They can be sold in port for budget.
+
 ## Prices
 
 <div class="scroll"><table class="data"><thead><tr><th></th><th>Goods</th><th class="n">Cost</th><th class="n">Fits in one slot</th></tr></thead><tbody>
@@ -15,4 +17,4 @@ sources: {"Prices": ["data"], "Selling": ["data", "code"]}
 
 ## Selling
 
-Selling pays {{ rules.sell_percent }}% of the buying price. Prices move with the economy setting, as on [Money](/how-it-works/money/).
+The port pays {{ rules.sell_percent }}% of the buying price. Prices change with the setting {{ "economic-difficulty" | ref: "settings" }}, as described on [Money](/how-it-works/money/).

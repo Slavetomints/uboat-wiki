@@ -7,13 +7,19 @@ description: "Deck gun and anti-aircraft ammunition in UBOAT: prices, stack size
 sources: {"Prices": ["data"], "HE or AP": ["data","code"], "Which gun": ["data"]}
 ---
 {% assign ids = "ammo-small-calibre-he,ammo-small-calibre-ap,ammo-large-calibre-he,ammo-large-calibre-ap" | split: "," %}
+**Ammunition** is what the guns of the U-boat fire. There are two calibers, large for the deck gun and small for the anti-aircraft guns, and each comes as HE (high explosive) and AP (armor piercing). It is bought in port and kept in the [ammunition storage](/stations/ammunition-storage/) and the main storage. How the crew aims is on [Gunnery](/how-it-works/gunnery/).
+
 ## Prices
+
+AP and HE cost the same.
 
 <div class="scroll"><table class="data"><thead><tr><th></th><th>Ammo</th><th class="n">Cost</th><th class="n">Fits in one slot</th></tr></thead><tbody>
 {% for id in ids %}{% assign i = id | find_row: "supplies" %}<tr><td class="thumb">{% include pic.html kind="items" id=i.id alt="" %}</td><td id="{{ i.id }}">{{ i.id | ref: "supplies" }}</td><td class="n">{{ i.price | price }}</td><td class="n">{{ i.stack | num }}</td></tr>
 {% endfor %}</tbody></table></div>
 
 ## HE or AP
+
+The two kinds differ in how much damage they do and how far around the hit it reaches.
 
 {% assign g = site.data.calc.data.guns %}<div class="scroll"><table class="data"><thead><tr><th>Shell</th><th class="n">Hull damage</th><th class="n">Reaches</th></tr></thead><tbody>
 <tr><td>8.8 cm HE</td><td class="n">{{ g.shells[1].damage }}</td><td class="n">{{ g.shells[1].radius }} m</td></tr>

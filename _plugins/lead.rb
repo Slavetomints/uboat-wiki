@@ -205,9 +205,11 @@ module Lead
     title = page["title"]
     many = title.end_with?("s") && !title.end_with?("ss", "us")
     name = group || many ? b(title) : "The #{b(title.match?(/\A(?:Enigma|Karabiner)/) ? title : title[0].downcase + title[1..])}"
+    name, many = b("Tyres"), true if page["data_id"] == "tire"
+    name = b(title) if %w[champagne coffee lubricant].include?(page["data_id"])
     kind = kind.sub(/\Aan? (item|trade good)/) { "#{$1}s" } if many
     text = "#{name} #{many ? 'are' : 'is'} #{kind} in <i>UBOAT</i>. "
-    text += "One storage slot holds #{n(x['stack'])} of #{many ? 'them' : 'it'}" if x["stack"].to_i > 1
+    text += "One storage slot holds #{n(x['stack'])}" if x["stack"].to_i > 1
     text += "One takes up a whole storage slot" if x["stack"].to_i == 1
     text += x["price"].any?(&:positive?) && x["stack"] ? ", and the price is #{cash(x['price'])}." : (x["stack"] ? "." : "")
     text
@@ -224,6 +226,11 @@ module Lead
 
   def lead_perks(x, page)
     "#{b(page['title'])} is a reward skill in <i>UBOAT</i>. #{x['who']} get it as the #{x['stage']} reward of the campaign objective #{to('objectives', x['objective'])}, and it cannot be learned in any other way."
+  end
+
+  def lead_events(x, page)
+    how = x["kind"] == "Newspaper" ? "a newspaper story" : "a radio message from headquarters"
+    "#{b(page['title'])} is #{how} in <i>UBOAT</i>, dated #{day(x['date'])}."
   end
 
   def lead_holidays(x, page)

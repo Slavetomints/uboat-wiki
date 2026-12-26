@@ -8,7 +8,7 @@ class Seo < Jekyll::Generator
   GAME = "UBOAT"
   PARENT = {
     "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
-    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -54,6 +54,7 @@ class Seo < Jekyll::Generator
       jobs = x["jobs"].map { |j| j["name"].downcase }
       rooms = x["places"].map { |p| p["room"] }.uniq
       ["#{title}: how it works and where it is", "#{title} in #{GAME}#{rooms.size.between?(1, 3) ? " (#{rooms.join(', ').downcase})" : ''}: what it does, who can work there#{', what extra sailors add' if x['jobs'].any? { |j| j['helpers'].any? }}#{', health and repair time' if x.dig('device', 'health').to_f.positive?}, and where to find it on each U-boat."]
+    when "events" then ["#{title}: #{x['kind'].downcase}", "#{title} in #{GAME}: the #{x['kind'].downcase} of #{Game.date(x['date'])}, in full, and what it changes in the game."]
     when "interiors" then [title, "#{title} in #{GAME}: a cutaway of both sides of the boat with every station, bunk, tube and storage marked, and the size of each room."]
     else [title, nil]
     end

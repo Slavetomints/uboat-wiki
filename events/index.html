@@ -1,0 +1,21 @@
+---
+title: News and radio messages
+names: [newspaper, news, history, headlines, BdU, Laconia]
+description: "Every dated news story and message from headquarters in UBOAT, and the newspaper front pages for ships you sink."
+---
+{% assign n = site.data.event_rules.data.news %}<h1>{{ page.title }}</h1>
+<p><b>News and radio messages</b> tell the crew about the war outside the boat in <i>UBOAT</i>. Each of them has a fixed date. Newspapers also report on some of the ships that the player sinks.</p>
+<h2>Dated messages and stories</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Date</th><th>Name</th><th>Kind</th></tr></thead><tbody>
+{% for e in site.data.events.data %}<tr><td>{{ e.date | day }}</td><td>{{ e.id | ref: "events" }}</td><td>{{ e.kind }}</td></tr>
+{% endfor %}</tbody></table></div>
+<h2>Newspapers about sunk ships</h2>
+<p>When the player sinks a merchant ship, the game can show a front page with the headline "[name of the ship] sunk!". This happens in two cases: the ship carried valuables, or the ship was neutral and should not have been attacked. The second case is called a diplomatic incident, and it costs budget and reputation.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Ship</th><th>Front page</th><th class="n">Budget</th><th class="n">Reputation</th></tr></thead><tbody>
+<tr><td>Enemy ship with valuables</td><td>Yes</td><td class="n">+{{ n.valuables | num }}</td><td class="n">0</td></tr>
+<tr><td>Any other enemy merchant ship</td><td>No</td><td class="n">+{{ n.prize | num }}</td><td class="n">0</td></tr>
+<tr><td>Neutral ship with valuables</td><td>Yes</td><td class="n">-{{ n.wrong_valuables[0] | num }}</td><td class="n">-{{ n.wrong_valuables[1] | num }}</td></tr>
+<tr><td>Neutral ship with medical cargo</td><td>Yes</td><td class="n">-{{ n.medical[0] | num }}</td><td class="n">-{{ n.medical[1] | num }}</td></tr>
+<tr><td>Any other neutral ship</td><td>Yes</td><td class="n">-{{ n.other[0] | num }}</td><td class="n">-{{ n.other[1] | num }}</td></tr>
+</tbody></table></div>
+<p>An enemy ship that sails under a false flag pays {{ n.flag | num }} times as much. A neutral ship that sails in an enemy convoy counts as an enemy ship.</p>

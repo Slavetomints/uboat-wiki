@@ -3,6 +3,8 @@ title: "Demolition charges"
 data_id: "explosives"
 names: ["Explosives"]
 ---
-## Without them
+## Use
+
+A boarding party can place the charges on a ship to sink it without a torpedo or a shell. The charge is placed under the ship.
 
 A {{ "pyrotechnic" | ref: "crew" }} can scuttle a ship without charges.

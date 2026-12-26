@@ -6,10 +6,10 @@ names: ["Bold", "pillenwerfer"]
 {% assign rules = site.data.rules.data %}
 ## Use
 
-It lasts {{ rules.decoy_minutes | round }} minutes. Right next to it, sonar and hydrophones pick you up only {{ rules.decoy_percent }}% as well as normal. That fades to no effect {{ rules.decoy_m | num }} m away.
+The decoy is thrown out through the [pill thrower](/stations/pill-thrower/). It stays in the water for {{ rules.decoy_minutes | round }} minutes and covers the boat. Right next to it, sonar and hydrophones pick the boat up only {{ rules.decoy_percent }}% as well as normal. That fades to no effect {{ rules.decoy_m | num }} m away.
 
 It works best when the boat is deeper than the decoy.
 
 ## Getting it
 
-The project is {{ "research-sonar-decoys" | ref: "projects" }}.
+It is unlocked by the project {{ "research-sonar-decoys" | ref: "projects" }}.

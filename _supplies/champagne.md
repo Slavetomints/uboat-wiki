@@ -6,6 +6,5 @@ names: ["party"]
 {% assign rules = site.data.rules.data %}
 ## Use
 
-It gives {{ rules.champagne_discipline }}% discipline, costs every officer {{ rules.champagne_energy }}% energy and takes {{ rules.champagne_hours }} hours.
+Any officer can open the champagne to celebrate. The screen goes dark, {{ rules.champagne_hours }} hours pass and one bottle is gone. The [discipline](/how-it-works/stress-and-discipline/) of the crew goes up by {{ rules.champagne_discipline }}%, and every officer on board loses {{ rules.champagne_energy }}% energy.
 
-What discipline does is on [Stress and discipline](/how-it-works/stress-and-discipline/).

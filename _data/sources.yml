@@ -7,6 +7,9 @@ kinds:
   steam-dlc: { text: "UBOAT - Type IX: Distant Coasts on Steam. Deep Water Studio.", link: dlc_url }
   uboatnet-viic: { text: "Type VIIC. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/types/viic.htm" }
   uboatnet-u96: { text: "U-96. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/boats/u96.htm" }
+  uboatnet-laconia: { text: "The Laconia Incident. Gudmundur Helgason, uboat.net, 1997.", link: "https://uboat.net/ops/laconia.htm" }
+  avalon-doenitz: { text: "Judgment: Doenitz. International Military Tribunal, Nuremberg, 1946. The Avalon Project, Yale Law School.", link: "https://avalon.law.yale.edu/imt/juddoeni.asp" }
+  wikipedia-laconia: { text: "Laconia incident. Wikipedia.", link: "https://en.wikipedia.org/wiki/Laconia_incident" }
 
 # Used when a page has no sources of its own. All covers every section.
 defaults:
@@ -38,6 +41,8 @@ defaults:
   settings: { Lead: [text], All: [text, code] }
   stations: { Lead: [data, code], All: [data, code], Orders: [text, data], Controls: [text], Damage and repair: [data, code, sums], Where it is: [data] }
   interiors: { All: [data, art] }
+  events: { Lead: [text, data], Message: [text], All: [data, code] }
+  /events/: { All: [data, code] }
   /stations/: { All: [data] }
   /raw-values/: { All: [data] }
   /interiors/: { All: [data, art] }

@@ -5,6 +5,8 @@ description: "Stress and discipline in UBOAT: how fast stress builds by depth, w
 sources: { Depth: [code], What else adds stress: [data, code, sums], Discipline: [code, sums], At 100% stress: [data, code], Getting discipline back: [data, code], Fatigue: [data, code], Alarm: [code] }
 ---
 {% assign rules = site.data.rules.data %}{% assign st = site.data.stress.data %}
+**Stress** and **discipline** are the two values that show how well the crew holds up. Stress grows in danger and under water, and when it is full, somebody panics. Discipline is the resistance to it: the lower it is, the faster stress grows. Both are shown for the whole crew and not for each person.
+
 ## Depth
 
 Under water, stress builds and discipline drops faster the deeper you are.
@@ -17,7 +19,7 @@ At {{ st.depths[0].below }} m or less, being under water adds nothing.
 
 ## What else adds stress
 
-These come on top of depth. The numbers compare them to sitting between {{ st.depths[0].below }} and {{ st.depths[1].below }} m.
+These causes come on top of depth. The numbers compare them to sitting between {{ st.depths[0].below }} and {{ st.depths[1].below }} m.
 
 <table class="data"><thead><tr><th>Cause</th><th class="n">Speed</th></tr></thead><tbody>
 {% for c in st.causes %}<tr><td>{{ c.name }}</td><td class="n">×{{ c.times }}</td></tr>
@@ -33,13 +35,15 @@ The lower discipline is, the faster stress builds.
 {% for d in st.discipline %}<tr><td class="n">{{ d.percent }}%</td><td class="n">×{{ d.times }}</td></tr>
 {% endfor %}</tbody></table>
 
-Hunger puts a cap on how high discipline can be.
+Hunger puts a limit on how high discipline can be, so a boat without food cannot get it back to 100%.
 
 ## At 100% stress
 
-One sailor panics, picked at random, and stress goes back to {{ rules.stress_reset_percent }}%. With a {{ "supporter" | ref: "crew" }} on board the first time in each assignment has no effect.
+When stress is full, one sailor picked at random panics, and stress goes back to {{ rules.stress_reset_percent }}%. With a {{ "supporter" | ref: "crew" }} on board the first time in each assignment has no effect.
 
 ## Getting discipline back
+
+Discipline can be raised in these ways:
 
 - {{ "champagne" | ref: "supplies" }} gives {{ rules.champagne_discipline }}%.
 - Every torpedo of yours that hits gives {{ rules.hit_discipline }}%, and every enemy you sink gives {{ rules.sunk_discipline }}%.
@@ -51,7 +55,7 @@ One sailor panics, picked at random, and stress goes back to {{ rules.stress_res
 
 ## Fatigue
 
-Fatigue lowers discipline a little more with every day at sea. Days in port do not count. How long you have before it starts depends on the last holiday.
+A crew that has been at sea for long gets tired of it. Fatigue then lowers discipline, a little more with every day at sea. Days in port do not count. How long it takes before fatigue starts depends on the last [holiday](/crew/holidays/) of the crew.
 
 {% assign rested = site.data.holidays.data | where_exp: "h", "h.rested_days > 0" %}<table class="data"><thead><tr><th>Last holiday</th><th class="n">Rested for</th></tr></thead><tbody>
 <tr><td>None yet</td><td class="n">{{ rules.rested_days }} days, {{ rules.rested_days_dynamic }} on Dynamic travel</td></tr>

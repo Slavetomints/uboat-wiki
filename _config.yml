@@ -32,6 +32,7 @@ collections:
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
   stations: { output: true, permalink: "/stations/:name/" }
   interiors: { output: true, permalink: "/interiors/:name/" }
+  events: { output: true, permalink: "/events/:name/" }
 defaults:
   - { scope: { path: "" }, values: { layout: default } }
   - { scope: { type: boats }, values: { layout: boat } }
@@ -59,4 +60,5 @@ defaults:
   - { scope: { type: mechanics }, values: { layout: plain } }
   - { scope: { type: stations }, values: { layout: station } }
   - { scope: { type: interiors }, values: { layout: interior } }
+  - { scope: { type: events }, values: { layout: event } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

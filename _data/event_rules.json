@@ -1,0 +1,36 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "laconia": {
+   "places": 65,
+   "enough": 65,
+   "boats": 20,
+   "rate": {
+    "IT": 66,
+    "GB": 31,
+    "PL": 4
+   },
+   "delay": [
+    24,
+    5
+   ]
+  },
+  "news": {
+   "valuables": 1000,
+   "prize": 200,
+   "flag": 1.5,
+   "medical": [
+    1000,
+    2.0
+   ],
+   "other": [
+    200,
+    0.5
+   ],
+   "wrong_valuables": [
+    1000,
+    1.0
+   ]
+  }
+ }
+}

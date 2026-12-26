@@ -1,0 +1,96 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "aggression-forbidden-against-uk-and-fr",
+   "name": "Important notice",
+   "kind": "Radio message",
+   "date": "1939-09-02",
+   "text": "Hostile actions on the part of the Polish allies England and France are not to be expected. Hostile actions against them are prohibited until further notice.\n\nFdU"
+  },
+  {
+   "id": "hostilities-with-uk",
+   "name": "Hostilities with United Kingdom",
+   "kind": "Radio message",
+   "date": "1939-09-03",
+   "text": "To all submarines, English ships are to be considered hostile with immediate effect. At present, all first wave submarines are instructed to attack freighters in accordance with the terms of the Prize Rules. As long as the Prize Rules are in force, cargo ships flying the English flag may be attacked without warning.\n\nOKM"
+  },
+  {
+   "id": "hostilities-with-fr",
+   "name": "Hostilities with France",
+   "kind": "Radio message",
+   "date": "1939-09-03",
+   "text": "France has been at war with us since 1700 hours today. Defensive actions against French warships and freighters are permitted. Submarines are NOT allowed to board or attack French flagged vessels. Self-defence is allowed!\n\nFdU\n\nI point out that all United Kingdom ships are also to be considered hostile!\n\nRaeder"
+  },
+  {
+   "id": "hostilities-with-no",
+   "name": "Hostilities with Norway",
+   "kind": "Radio message",
+   "date": "1940-04-10",
+   "text": "All Norwegian warships are from now on to be treated as hostile and to be fought with full use of arms. Attempts by British naval forces to penetrate the Norwegian fjords are to be expected and must be thwarted at all costs. BdU"
+  },
+  {
+   "id": "barbarossa",
+   "name": "Invasion of the Soviet Union",
+   "kind": "Newspaper",
+   "date": "1941-06-22",
+   "text": "The correspondents report that attack started by land, sea and air."
+  },
+  {
+   "id": "usa-declares-war-on-japan",
+   "name": "War between Japan and the U.S.A.",
+   "kind": "Radio message",
+   "date": "1941-12-08",
+   "text": "Since 7 December evening there is a state of war between Japan and the U.S.A."
+  },
+  {
+   "id": "usa-declares-war",
+   "name": "United States Congress declares war upon Germany",
+   "kind": "Newspaper",
+   "date": "1941-12-11",
+   "text": "Declaration happened hours after Germany first declared war on the United States after the attack on Pearl Harbor by the Empire of Japan. The vote was 88–0 in the Senate and 393–0 in the House."
+  },
+  {
+   "id": "germany-declares-war-on-usa",
+   "name": "The lifting of all restrictions regarding U.S.A. ships",
+   "kind": "Radio message",
+   "date": "1941-12-11",
+   "text": "The lifting of all restrictions regarding U.S.A. ships and the so-called Pan-American safety zone has been ordered by the high command. Therefore, the whole area of the American coasts will become open for operations by U-boats, an area in which the assembly of ships takes place in single traffic at the few points of departure of Atlantic convoys.\n\nThere is an opportunity here, therefore, of intercepting enemy merchant ships under conditions which have ceased almost completely for some time. Attempts must be made to utilize as quickly as possible these advantages, which will disappear very shortly, and to achieve a \"spectacular success\" on the American coast.\n\nThe following come into question as the main points of attack for such U-boat operations:\n\nSydney Roads2,200 miles\nHalifax2,400 miles\nBermudas3,000 miles\nNew York3,000 miles\nGalveston4,600 miles\nAruba4,000 miles\nTrinidad3,600 miles (approach point for single traffic coming from South and bunkering station)."
+  },
+  {
+   "id": "laconia-order",
+   "name": "Laconia Order",
+   "kind": "Radio message",
+   "date": "1942-12-16",
+   "text": "Despite large Red Cross flag U-156 was bombed five times by an American \"Liberator\" type plane while towing 4 full life boats. Both periscopes temporarily out of order. Submarine stopped rescue work and transferred all survivors to the boats.  She was ordered to render no further assistance in any rescue attempts.\n\nOnce again all submarines have been told that the safety of our own boats must not be endangered in any circumstances. If necessary, take any steps, even breaking off all rescue work. As shown by the report from U-156, the Commanding Officer did not believe that the enemy would attack when he saw the Red Cross flag and the rescue attempts. This opinion is hard to understand. It must be assumed that he was influenced by seeing hundreds of survivors fighting for their lives.\n\nOrders dealing with bringing captains and chief engineers back remain unchanged."
+  },
+  {
+   "id": "italy-surrenders",
+   "name": "Italy Surrenders",
+   "kind": "Radio message",
+   "date": "1943-09-08",
+   "text": "The unconditional surrender of the Italian Armed Forces has set in motion the measures to be taken against Italy. The Command Station is ready to take over the immediate operational control of the Mediterranean boats.\n\nAt 2150 a radio message was received from F.d.U. Italy (Senior Officer Submarines, Italy):\n\"B.d.U. Please take over operational control\".\n\nControl was taken over."
+  },
+  {
+   "id": "rainbow",
+   "name": "Rainbow order",
+   "kind": "Radio message",
+   "date": "1945-04-30",
+   "text": "All ships and submarines of the Kriegsmarine not suitable for fishing or mine-clearing have to be sunk in order not to have to hand them over to the enemy."
+  },
+  {
+   "id": "donitz-takes-command",
+   "name": "Großadmiral Dönitz takes command",
+   "kind": "Radio message",
+   "date": "1945-05-02",
+   "text": "On the 30th of April the Führer has fallen with his soldiers in the heroic battle for Germany in Berlin. Grand Admiral Dönitz takes over the political leadership and the supreme command of the German troops. The battle of our people goes on."
+  },
+  {
+   "id": "surrender",
+   "name": "Message from the Grand Admiral",
+   "kind": "Radio message",
+   "date": "1945-05-04",
+   "text": "My submarine men!\n\nSix years of submarine warfare are behind us. You fought like lions. An overwhelming superiority has pushed us together in a very small space. It is no longer possible to continue the fight from the remaining base.\n\nSubmarine men! Unbroken and flawless, you lay down your arms after an unparalleled heroic battle. We remember with awe our fallen comrades who sealed their loyalty to the Fatherland with their death.\n\nComrades! Keep your brave submarine spirit, with which you have fought valiantly and undeterred for many years, also in the future for the good of our fatherland. Long live Germany!\n\nYour Grand Admiral."
+  }
+ ]
+}
