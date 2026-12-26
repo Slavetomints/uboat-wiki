@@ -8,7 +8,7 @@ class Seo < Jekyll::Generator
   GAME = "UBOAT"
   PARENT = {
     "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
-    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "trainings" => ["Tutorial", "/tutorial/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"], "events" => ["News and radio messages", "/events/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -49,6 +49,7 @@ class Seo < Jekyll::Generator
     when "sailors" then ["#{title} (sailor speciality)", "#{title} in #{GAME}: #{x['text']}"]
     when "reputation" then ["#{title}: reputation purchase", "#{title} in #{GAME} costs #{x['cost']} reputation. #{x['text']}"]
     when "assignments" then ["#{title}: pay and steps", "#{title} assignments in #{GAME}: pay by difficulty, what you are told to do and how often they come up."]
+    when "trainings" then ["#{title}: walkthrough", "#{title}, tutorial mission #{x['number']} of #{GAME}: every step, what it teaches and what is different while it runs."]
     when "settings" then ["#{title}: what the setting does", "#{title} in #{GAME}'s settings. #{x['about'].join(' ')} Choices: #{x['options'].map { |o| o['name'] }.join(', ')}."]
     when "stations"
       jobs = x["jobs"].map { |j| j["name"].downcase }
@@ -64,7 +65,7 @@ class Seo < Jekyll::Generator
     set = doc.respond_to?(:collection) ? doc.collection.label : nil
     id = doc.data["data_id"]
     folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes],
-                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments], "stations" => %w[stations], "interiors" => %w[boat-drawings] }[set] || []
+                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments], "trainings" => %w[trainings], "stations" => %w[stations], "interiors" => %w[boat-drawings] }[set] || []
     id ||= doc.data["data_ids"]&.first
     folders.map { |f| "/assets/img/#{f}/#{id}.webp" }.find { |f| File.exist?(File.join(@site.source, f)) }
   end

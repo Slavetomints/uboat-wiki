@@ -223,6 +223,12 @@
   "hydro_arc": 175,
   "hydro_fade": 15,
   "holiday_lasts": 10,
-  "patrol_reputation_percent": 70
+  "patrol_reputation_percent": 70,
+  "training": {
+   "patrol_km": 1600,
+   "radio_km": 600,
+   "dive_m": 120,
+   "gear_wait": 0.5
+  }
  }
 }

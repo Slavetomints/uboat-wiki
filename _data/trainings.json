@@ -1,0 +1,103 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "resupply",
+   "number": 1,
+   "name": "Training: Resupply",
+   "minutes": 5,
+   "goals": [
+    "Talk with the warehouse worker.",
+    "Buy at least 30 units of any type of food.",
+    "Completely refuel the ship.",
+    "Buy at least 1 torpedo.",
+    "Buy at least 3 new torpedoes.",
+    "Skip the off duty time of your boat."
+   ],
+   "from_war": false
+  },
+  {
+   "id": "travel-and-diving",
+   "number": 2,
+   "name": "Training: Travel and Diving",
+   "minutes": 15,
+   "goals": [
+    "Undock from the port.",
+    "Set destination.",
+    "Arrive at the target area.",
+    "Open the map.",
+    "Return to port."
+   ],
+   "from_war": false
+  },
+  {
+   "id": "torpedo-attack",
+   "number": 3,
+   "name": "Training: Torpedo Attack",
+   "minutes": 20,
+   "goals": [
+    "Open the map.",
+    "Set destination.",
+    "Undock from the port.",
+    "Arrive at the target area.",
+    "Wait until u-boat submerges.",
+    "Wait until officer detects a ship with the hydrophone.",
+    "Approach the freighter.",
+    "Wait until officer computes a good torpedo solution.",
+    "Wait until torpedoes reach their target.",
+    "Find second ship.",
+    "Arrive at the deck of the second ship.",
+    "Determine, if the ship is a valid target.",
+    "Get close to the freighter.",
+    "Return to port."
+   ],
+   "from_war": true
+  },
+  {
+   "id": "patrol",
+   "number": 4,
+   "name": "Training: Patrol",
+   "minutes": 25,
+   "goals": [
+    "Set destination.",
+    "Undock from the port.",
+    "Arrive at the patrol area.",
+    "Open the map.",
+    "Plot a path to the u-boat calling for help.",
+    "Travel the set distance inside the marked area.",
+    "Shoot down the aircraft.",
+    "Dive to at least 120 meters.",
+    "Return to port."
+   ],
+   "from_war": true
+  },
+  {
+   "id": "recruitment",
+   "number": 5,
+   "name": "Guide: Recruitment",
+   "minutes": 5,
+   "goals": [
+    "Talk with the recruitment officer."
+   ],
+   "from_war": false
+  },
+  {
+   "id": "ship-upgrades",
+   "number": 6,
+   "name": "Guide: Ship upgrades",
+   "minutes": 5,
+   "goals": [
+    "Talk with the warehouse worker."
+   ],
+   "from_war": false
+  },
+  {
+   "id": "headquarters",
+   "number": 7,
+   "name": "Guide: Headquarters",
+   "minutes": 5,
+   "goals": [],
+   "from_war": false
+  }
+ ]
+}

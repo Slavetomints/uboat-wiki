@@ -1,0 +1,26 @@
+---
+layout: section
+title: Tutorial
+names: [training, tutorials, training missions]
+description: "The seven tutorial missions of UBOAT: how to start them, how long they take, a walkthrough of each and what works differently while they run."
+---
+{% assign rules = site.data.rules.data %}<p>The <b>tutorial</b> of <i>UBOAT</i> is a set of seven missions that teach the basics of the game. They are taken in port like any other <a href="{{ '/assignments/' | relative_url }}">assignment</a> and played with the player's own boat and crew, inside the campaign.</p>
+<h2>Starting one</h2>
+<p>The missions are offered by the chief of operations, or by the flotilla commander in ports without one. The second answer in the conversation opens the list. A new campaign points the player there if the setting {{ "tutorial-introduction" | ref: "settings" }} is on. The introduction has a button to skip it, and any of the missions can be skipped as well.</p>
+<h2>Missions</h2>
+<div class="scroll"><table class="data"><thead><tr><th class="n">Number</th><th>Mission</th><th class="n">Length</th><th>Where</th></tr></thead><tbody>{% for t in site.data.trainings.data %}<tr><td class="n">{{ t.number }}</td><td>{{ t.id | ref: "trainings" }}</td><td class="n">{{ t.minutes }} minutes</td><td>{% if t.number > 1 and t.number < 5 %}At sea{% else %}In port{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<p>The lengths are the ones the game gives.</p>
+<h2>What works differently</h2>
+<p>Several parts of the game are switched off or made easier while a tutorial mission is running:</p>
+<ul>
+<li>The cutaway view of the boat is allowed, even if the setting {{ "gameplay-perspective" | ref: "settings" }} forbids it.</li>
+<li>{{ "collision-damage" | ref: "settings" }} is off.</li>
+<li>Most other game settings are locked until the mission is over.</li>
+<li>At sea the weather is clear, and the navigator does not lose track of where the boat is.</li>
+<li>Lifeboats and wreckage cannot be searched.</li>
+<li>There are no <a href="{{ '/how-it-works/air-raids/' | relative_url }}">air raids</a> on the port.</li>
+<li>The boat does not get dirty.</li>
+<li>Random events among the crew do not happen, and treated wounds never turn into serious injuries.</li>
+<li>The crew needs {{ rules.training.gear_wait | times: 100 | round }}% of the normal time to answer an order for a new speed.</li>
+</ul>
+<p>The missions pay no budget, reputation or experience.</p>

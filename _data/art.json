@@ -2016,6 +2016,36 @@
     640,
     461
    ]
+  },
+  "trainings": {
+   "headquarters": [
+    103,
+    103
+   ],
+   "patrol": [
+    103,
+    103
+   ],
+   "recruitment": [
+    103,
+    103
+   ],
+   "resupply": [
+    103,
+    103
+   ],
+   "ship-upgrades": [
+    103,
+    103
+   ],
+   "torpedo-attack": [
+    103,
+    103
+   ],
+   "travel-and-diving": [
+    103,
+    103
+   ]
   }
  }
 }

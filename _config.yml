@@ -27,6 +27,7 @@ collections:
   sailors: { output: true, permalink: "/crew/sailors/:name/" }
   reputation: { output: true, permalink: "/headquarters/purchases/:name/" }
   assignments: { output: true, permalink: "/assignments/:name/" }
+  trainings: { output: true, permalink: "/tutorial/:name/" }
   settings: { output: true, permalink: "/settings/:name/" }
   calculators: { output: true, permalink: "/calculators/:name/" }
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
@@ -55,6 +56,7 @@ defaults:
   - { scope: { type: sailors }, values: { layout: sailor } }
   - { scope: { type: reputation }, values: { layout: purchase } }
   - { scope: { type: assignments }, values: { layout: assignment } }
+  - { scope: { type: trainings }, values: { layout: training } }
   - { scope: { type: settings }, values: { layout: setting } }
   - { scope: { type: calculators }, values: { layout: calculator } }
   - { scope: { type: mechanics }, values: { layout: plain } }

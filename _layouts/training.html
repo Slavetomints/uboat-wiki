@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign t = page.data_id | find_row: "trainings" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="trainings" id=t.id alt="" %}
+  <dl><div><dt>Number</dt><dd>{{ t.number }} of {{ site.data.trainings.data.size }}</dd></div>
+  <div><dt>Length, as the game gives it</dt><dd>{{ t.minutes }} minutes</dd></div>
+  <div><dt>Where</dt><dd>{% if t.number > 1 and t.number < 5 %}At sea{% else %}In port{% endif %}</dd></div>
+  <div><dt>Pays</dt><dd>Nothing</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% if t.goals.size > 0 %}<h2>Goals shown in the game</h2>
+<ul>{% for g in t.goals %}<li>{{ g }}</li>{% endfor %}</ul>{% endif %}
+{% include others.html list=site.trainings title="The other tutorial missions" look="photos" kind="trainings" %}
+</div></article>
