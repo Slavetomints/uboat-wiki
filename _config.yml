@@ -30,6 +30,8 @@ collections:
   settings: { output: true, permalink: "/settings/:name/" }
   calculators: { output: true, permalink: "/calculators/:name/" }
   mechanics: { output: true, permalink: "/how-it-works/:name/" }
+  stations: { output: true, permalink: "/stations/:name/" }
+  interiors: { output: true, permalink: "/interiors/:name/" }
 defaults:
   - { scope: { path: "" }, values: { layout: default } }
   - { scope: { type: boats }, values: { layout: boat } }
@@ -55,4 +57,6 @@ defaults:
   - { scope: { type: settings }, values: { layout: setting } }
   - { scope: { type: calculators }, values: { layout: calculator } }
   - { scope: { type: mechanics }, values: { layout: plain } }
+  - { scope: { type: stations }, values: { layout: station } }
+  - { scope: { type: interiors }, values: { layout: interior } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

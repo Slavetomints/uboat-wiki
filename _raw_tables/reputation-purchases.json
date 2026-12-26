@@ -1,0 +1,78 @@
+{
+"game_build": "24913406",
+"id": "reputation-purchases",
+"title": "Reputation Purchases",
+"folder": "The war",
+"file": "Sandbox/Reputation Purchases",
+"rows": 8,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Requirements",
+"Type",
+"Cost",
+"More values"
+],
+"rows": [
+[
+"Raise Officer Limit to 5",
+"",
+"RaiseOfficerLimit",
+"1",
+"Gain = 1"
+],
+[
+"Raise Officer Limit to 6",
+"Raise Officer Limit to 5",
+"RaiseOfficerLimit",
+"1",
+"Gain = 1"
+],
+[
+"Free Roam",
+"",
+"UnlockFreeRoam",
+"1",
+""
+],
+[
+"HQ Influences",
+"",
+"RaiseHeadquartersTaskLimit",
+"1",
+"Gain = 1"
+],
+[
+"HQ Influences Lvl 2",
+"HQ Influences",
+"RaiseHeadquartersTaskLimit",
+"1",
+"Gain = 1"
+],
+[
+"Unlock Eagle's Nest Vacation",
+"",
+"UnlockEagleNestVacation",
+"6",
+""
+],
+[
+"Additional Mission Choice I",
+"",
+"IncreaseMissionChoiceCount",
+"2",
+""
+],
+[
+"Additional Mission Choice II",
+"Additional Mission Choice I",
+"IncreaseMissionChoiceCount",
+"3",
+""
+]
+]
+}
+]
+}

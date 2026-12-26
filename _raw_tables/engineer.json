@@ -1,0 +1,99 @@
+{
+"game_build": "24913406",
+"id": "engineer",
+"title": "Officer classes: Engineer",
+"folder": "Crew skills",
+"file": "CharacterClasses/Engineer",
+"rows": 11,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Category",
+"Requirement",
+"Is Free",
+"More values"
+],
+"rows": [
+[
+"Move",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Fatigue",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Authority",
+"Hidden",
+"",
+"True",
+"FollowersLimit = 2; Role = EngineerFollower"
+],
+[
+"Engineer",
+"Basic",
+"",
+"True",
+""
+],
+[
+"Salvager",
+"Basic",
+"Engineer",
+"False",
+""
+],
+[
+"Handyman",
+"Basic",
+"Engineer",
+"False",
+""
+],
+[
+"Thrifty",
+"Basic",
+"Engineer",
+"False",
+""
+],
+[
+"Thorough",
+"Basic",
+"Engineer",
+"False",
+""
+],
+[
+"Engine Specialist",
+"Basic",
+"Engineer",
+"False",
+""
+],
+[
+"Torpedo Mechanic",
+"Advanced",
+"Engineer",
+"False",
+""
+],
+[
+"Pyrotechnic",
+"Advanced",
+"Engineer",
+"False",
+""
+]
+]
+}
+]
+}

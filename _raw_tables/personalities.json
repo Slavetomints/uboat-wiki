@@ -1,0 +1,39 @@
+{
+"game_build": "24913406",
+"id": "personalities",
+"title": "Personalities",
+"folder": "Crew",
+"file": "Crew/Personalities",
+"rows": 5,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Weight"
+],
+"rows": [
+[
+"Anxious Personality",
+"1"
+],
+[
+"Weak",
+"0.5"
+],
+[
+"Maniac",
+"0"
+],
+[
+"Delusional Personality",
+"0"
+],
+[
+"Sea Wolf",
+"1"
+]
+]
+}
+]
+}

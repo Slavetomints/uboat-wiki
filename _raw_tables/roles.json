@@ -1,0 +1,687 @@
+{
+"game_build": "24913406",
+"id": "roles",
+"title": "Roles",
+"folder": "Crew",
+"file": "Crew/Roles",
+"rows": 105,
+"groups": [
+{
+"name": "Role name",
+"columns": [
+"Name",
+"Requirements"
+],
+"rows": [
+[
+"Chief Engineer",
+"Engineer"
+],
+[
+"Torpedo Mechanic",
+"Engineer"
+],
+[
+"Watch Officer",
+"Leader"
+],
+[
+"Chief Boatswain",
+"Leader"
+],
+[
+"Radio Officer",
+"Radioman"
+],
+[
+"Technician Officer",
+"Radioman"
+],
+[
+"Quartermaster",
+""
+],
+[
+"Medic",
+""
+],
+[
+"Gunner",
+""
+],
+[
+"LeaderFollower",
+"Sailor"
+],
+[
+"EngineerFollower",
+"Sailor"
+],
+[
+"RadiomanFollower",
+"Sailor"
+],
+[
+"EmptyRole",
+"INTERNAL"
+],
+[
+"ForcedRest",
+"INTERNAL"
+],
+[
+"WarCorrespondent",
+"INTERNAL"
+],
+[
+"GenericOfficerRole",
+"INTERNAL"
+],
+[
+"GenericSailorRole",
+"INTERNAL"
+]
+]
+},
+{
+"name": "Chief Engineer/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"RepairAction1",
+"10",
+"True"
+],
+[
+"ManageEnginesAction",
+"9",
+"False"
+]
+]
+},
+{
+"name": "Torpedo Mechanic/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"RepairAction1",
+"10",
+"True"
+],
+[
+"LoadTorpedoesAction",
+"9",
+"False"
+],
+[
+"WarmUpTorpedoAction",
+"8",
+"False"
+],
+[
+"SalvageReplacementParts",
+"7",
+"False"
+]
+]
+},
+{
+"name": "Watch Officer/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"CalmDownAction",
+"10",
+"False"
+],
+[
+"ObserveAction",
+"9",
+"False"
+],
+[
+"UseTorpedoCalculatorAction",
+"8",
+"False"
+],
+[
+"UseNavigationTableAction",
+"5",
+"False"
+]
+]
+},
+{
+"name": "Quartermaster/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"UseTorpedoCalculatorAction",
+"9",
+"False"
+],
+[
+"ResupplyAmmunitionRoleTask",
+"8",
+"True"
+],
+[
+"UseNavigationTableAction",
+"5",
+"False"
+]
+]
+},
+{
+"name": "Chief Boatswain/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"CalmDownAction",
+"10",
+"False"
+],
+[
+"UseTorpedoCalculatorAction",
+"9",
+"False"
+],
+[
+"UseNavigationTableAction",
+"8",
+"False"
+],
+[
+"CookAction",
+"6.5",
+"False"
+],
+[
+"PlayCardsAction",
+"6",
+"False"
+]
+]
+},
+{
+"name": "Radio Officer/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"RadioUsageAction1",
+"9",
+"False"
+],
+[
+"HydrophoneUseAction",
+"3",
+"False"
+],
+[
+"FirstAidAction",
+"1",
+"True"
+]
+]
+},
+{
+"name": "Technician Officer/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"HydrophoneUseAction",
+"9",
+"False"
+],
+[
+"RadioUsageAction1",
+"3",
+"False"
+],
+[
+"FirstAidAction",
+"1",
+"True"
+]
+]
+},
+{
+"name": "Medic/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"FirstAidAction",
+"10",
+"True"
+],
+[
+"CarryWoundedAction",
+"6",
+"True"
+]
+]
+},
+{
+"name": "Gunner/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"UseGun",
+"10",
+"False"
+],
+[
+"UseGun2",
+"9",
+"False"
+]
+]
+},
+{
+"name": "LeaderFollower/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"ResupplyAmmunitionRoleTask",
+"10",
+"False"
+],
+[
+"FollowLeaderAction",
+"5",
+"False"
+]
+]
+},
+{
+"name": "EngineerFollower/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"RepairAction3",
+"10",
+"False"
+],
+[
+"FollowLeaderAction",
+"5",
+"False"
+]
+]
+},
+{
+"name": "RadiomanFollower/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"FirstAidAction2",
+"10",
+"False"
+],
+[
+"FollowLeaderAction",
+"5",
+"False"
+]
+]
+},
+{
+"name": "ForcedRest/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+]
+]
+},
+{
+"name": "WarCorrespondent/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"WarCorrespondentWorkAction",
+"9",
+"False"
+]
+]
+},
+{
+"name": "GenericOfficerRole/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"Officer SleepAction",
+"11",
+"False"
+],
+[
+"Skipper SleepAction",
+"11",
+"False"
+],
+[
+"CalmDownAction",
+"0",
+"False"
+],
+[
+"ObserveAction",
+"0",
+"False"
+],
+[
+"RadioUsageAction1",
+"0",
+"False"
+],
+[
+"RadioUsageAction2",
+"0",
+"False"
+],
+[
+"UseNavigationTableAction",
+"0",
+"False"
+],
+[
+"RepairAction1",
+"0",
+"True"
+],
+[
+"RepairAction2",
+"0",
+"True"
+],
+[
+"ManageEnginesAction",
+"0",
+"False"
+],
+[
+"LoadTorpedoesAction",
+"0",
+"False"
+],
+[
+"WarmUpTorpedoAction",
+"0",
+"False"
+],
+[
+"LoadAndWarmTorpedoesAction",
+"0",
+"False"
+],
+[
+"SalvageReplacementParts",
+"0",
+"False"
+],
+[
+"ResupplyAmmunitionRoleTask",
+"0",
+"True"
+],
+[
+"CookAction",
+"0",
+"False"
+],
+[
+"PlayCardsAction",
+"0",
+"False"
+],
+[
+"HydrophoneUseAction",
+"0",
+"False"
+],
+[
+"HydrophoneUseAction2",
+"0",
+"False"
+],
+[
+"FirstAidAction",
+"0",
+"True"
+],
+[
+"CarryWoundedAction",
+"0",
+"True"
+],
+[
+"UseGun",
+"0",
+"False"
+],
+[
+"UseGun2",
+"0",
+"False"
+]
+]
+},
+{
+"name": "GenericSailorRole/Actions",
+"columns": [
+"Name",
+"Priority",
+"Helpers"
+],
+"rows": [
+[
+"SailorWorkAtEngines",
+"0",
+"True"
+],
+[
+"SailorWorkAtObservationSpot",
+"0",
+"True"
+],
+[
+"SailorWorkAtCleaningStation",
+"0",
+"True"
+],
+[
+"SailorWorkAtGalley",
+"0",
+"True"
+],
+[
+"SailorWorkAtObservationPeriscope",
+"0",
+"True"
+],
+[
+"SailorWorkAtHelmsmanStation",
+"0",
+"True"
+],
+[
+"SailorWorkAtVerticalSteersStation",
+"0",
+"True"
+],
+[
+"SailorWorkAtRadioRoom",
+"0",
+"True"
+],
+[
+"SailorValveWatch",
+"0",
+"True"
+],
+[
+"SailorSwitchPower",
+"0",
+"True"
+],
+[
+"SailorOpenCloseHatch",
+"0",
+"True"
+]
+]
+}
+]
+}

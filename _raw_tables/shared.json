@@ -1,0 +1,120 @@
+{
+"game_build": "24913406",
+"id": "shared",
+"title": "Officer classes: Shared",
+"folder": "Crew skills",
+"file": "CharacterClasses/Shared",
+"rows": 14,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Category",
+"Requirement",
+"Chance",
+"More values"
+],
+"rows": [
+[
+"Cook",
+"Personal",
+"",
+"1",
+""
+],
+[
+"Connections",
+"Personal",
+"",
+"0.3",
+""
+],
+[
+"Specialist",
+"Personal",
+"",
+"0.3",
+"Performance=1.35"
+],
+[
+"Engineer1",
+"Personal",
+"Leader, Radioman",
+"1",
+""
+],
+[
+"Radioman1",
+"Personal",
+"Engineer, Radioman",
+"1",
+""
+],
+[
+"Leader1",
+"Personal",
+"Leader, Engineer",
+"1",
+""
+],
+[
+"Tough",
+"Personal",
+"",
+"1",
+"HealthGain=2"
+],
+[
+"Runner",
+"Personal",
+"",
+"1",
+""
+],
+[
+"Merchant",
+"Personal",
+"",
+"1",
+""
+],
+[
+"DiverSkill",
+"Personal",
+"",
+"0.33",
+""
+],
+[
+"Linguist",
+"Personal",
+"",
+"0.05",
+""
+],
+[
+"English Speaker",
+"Personal",
+"",
+"0.25",
+""
+],
+[
+"Spanish Speaker",
+"Personal",
+"",
+"0.25",
+""
+],
+[
+"Portuguese Speaker",
+"Personal",
+"",
+"0.25",
+""
+]
+]
+}
+]
+}

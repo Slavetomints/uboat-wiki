@@ -1,0 +1,386 @@
+{
+"game_build": "24913406",
+"id": "realistic-travel-general-settings",
+"title": "General settings (realistic travel)",
+"folder": "Realistic travel",
+"file": "Realistic Travel__General/Settings",
+"rows": 57,
+"groups": [
+{
+"name": "Discipline",
+"columns": [
+"Name",
+"Normal",
+"Hard",
+"Very Hard"
+],
+"rows": [
+[
+"Pardon Punishment Delta",
+"0",
+"0",
+"0"
+],
+[
+"Toilet Cleaning Punishment Delta",
+"0.05",
+"0.05",
+"0.05"
+],
+[
+"Arrest Punishment Delta",
+"0.1",
+"0.1",
+"0.1"
+],
+[
+"Execution Punishment Delta",
+"0.25",
+"0.25",
+"0.25"
+],
+[
+"Underwater Discipline Loss",
+"8.5e-05",
+"8.5e-05",
+"8.5e-05"
+],
+[
+"Detected Discipline Loss",
+"-5e-05",
+"-5e-05",
+"-5e-05"
+],
+[
+"Bounty Discipline Gain",
+"0.0001",
+"0.0001",
+"0.0001"
+],
+[
+"Bounty Discipline Gain (Max Days)",
+"20",
+"20",
+"20"
+],
+[
+"Alarm Stop Delay",
+"300",
+"300",
+"300"
+],
+[
+"Discipline Reset Value",
+"0.33333",
+"0.33333",
+"0.33333"
+],
+[
+"Fatigue - Rested Days After Vacation",
+"10",
+"10",
+"10"
+],
+[
+"Fatigue - Per Day",
+"-2.1e-06",
+"-2.1e-06",
+"-2.1e-06"
+]
+]
+},
+{
+"name": "Travel",
+"columns": [
+"Name",
+"Value",
+"More values"
+],
+"rows": [
+[
+"Navigation Errors Randomity Factor",
+"0.01",
+""
+],
+[
+"Navigation Errors Growth Scale",
+"0",
+"was 0.35"
+],
+[
+"Use Real Position For Contacts",
+"True",
+""
+],
+[
+"Auto Enter Land Areas",
+"True",
+""
+]
+]
+},
+{
+"name": "Actions",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Load Torpedo - Mounting Phase Duration",
+"48"
+],
+[
+"Load Torpedo - Greasing Phase Duration",
+"84"
+],
+[
+"Navigation Table - Fix Position Duration",
+"60000"
+],
+[
+"Navigation Table - Get Lost Chance per km",
+"0.003"
+],
+[
+"Prepare For Mission - Max Distance",
+"600"
+],
+[
+"Prepare For Mission - Max Velocity",
+"5"
+]
+]
+},
+{
+"name": "Energy",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Gain Scale",
+"1.736111e-05"
+]
+]
+},
+{
+"name": "Weather",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Dynamism",
+"6e-06"
+]
+]
+},
+{
+"name": "Detection",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Indirect Acoustic Detection Precision",
+"0.7"
+],
+[
+"Indirect Radar Detection Precision",
+"0.1"
+],
+[
+"Indirect Radar Detector Detection Precision",
+"0.2"
+],
+[
+"Hull Visibility Underwater Fade Factor",
+"-0.065"
+],
+[
+"Hull Visibility Underwater Bias",
+"0.965"
+],
+[
+"Wreckage Visibility Bonus For Wreck",
+"0.08"
+],
+[
+"Max Detection Radius",
+"16"
+],
+[
+"Out Of Range Observation Validity Duration",
+"1.5"
+]
+]
+},
+{
+"name": "Scenes",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Scene Loading Delay",
+"5"
+]
+]
+},
+{
+"name": "Time",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Time Compression",
+"12"
+],
+[
+"Time Compression Section View Scale",
+"0.13"
+],
+[
+"Time Compression Orbit View Scale",
+"0.6"
+],
+[
+"Time Compression Stage View Scale",
+"0.22"
+]
+]
+},
+{
+"name": "Resources",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Oxygen Consumption Per Character",
+"-1.33e-06"
+],
+[
+"Water Consumption Per Character",
+"-1e-05"
+],
+[
+"Energy Base Scale",
+"0.32"
+],
+[
+"Energy Recharge Rate",
+"1"
+]
+]
+},
+{
+"name": "Crew",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Walk Speed",
+"1.75"
+],
+[
+"Run Speed",
+"8"
+],
+[
+"Medical Treatment Water Tolerance",
+"0.5"
+]
+]
+},
+{
+"name": "World",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Max Spawned Units Per Group",
+"28"
+],
+[
+"Mine Spawn Radius",
+"250"
+],
+[
+"Max Groups Per Battle",
+"4"
+]
+]
+},
+{
+"name": "Trade",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Transfer Duration Factor (s/kg)",
+"240"
+],
+[
+"Upgrade Duration Factor (s/budget unit)",
+"20"
+]
+]
+},
+{
+"name": "Experience",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Torpedo Hit",
+"40"
+],
+[
+"Receive Radio Message",
+"10"
+],
+[
+"Repair",
+"25"
+],
+[
+"Knock Out Panicking Character",
+"25"
+],
+[
+"Calm Down Panicking Character",
+"25"
+],
+[
+"Stop Bleeding",
+"20"
+],
+[
+"Cure Illness",
+"20"
+],
+[
+"Cure Wound",
+"15"
+]
+]
+}
+]
+}

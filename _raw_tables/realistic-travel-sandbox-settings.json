@@ -1,0 +1,272 @@
+{
+"game_build": "24913406",
+"id": "realistic-travel-sandbox-settings",
+"title": "Sandbox settings (realistic travel)",
+"folder": "Realistic travel",
+"file": "Realistic Travel__Sandbox/Settings",
+"rows": 40,
+"groups": [
+{
+"name": "Difficulty",
+"columns": [
+"Name",
+"Normal",
+"Close to real",
+"Uncompromising"
+],
+"rows": [
+[
+"Bleeding Rate",
+"0.004",
+"0.005",
+"0.006"
+],
+[
+"Treatment Rate",
+"0.006",
+"0.004",
+"0.003"
+],
+[
+"Evacuation Drown Chance",
+"0.0145",
+"0.017",
+"0.019"
+],
+[
+"Evacuation Capture Chance",
+"0.035",
+"0.05",
+"0.075"
+],
+[
+"Evacuation Desertion Chance",
+"0.01",
+"0.025",
+"0.05"
+],
+[
+"Treatment Problem Chance Per 250ms",
+"0.0004",
+"0.0006",
+"0.0006"
+],
+[
+"Illness Rate",
+"0",
+"0.0005",
+"0.001"
+],
+[
+"Infection Spread Chance",
+"0.0027",
+"0.0027",
+"0.0027"
+],
+[
+"Infection Min Time (minutes)",
+"25",
+"25",
+"25"
+],
+[
+"Infection Max Time (minutes)",
+"70",
+"70",
+"70"
+],
+[
+"Device Neglect Time (minutes)",
+"15",
+"15",
+"15"
+],
+[
+"Device Neglect Min Damage Time (minutes)",
+"20",
+"20",
+"20"
+],
+[
+"Flaw Min Time (minutes)",
+"25",
+"25",
+"25"
+],
+[
+"Flaw Max Time (minutes)",
+"65",
+"65",
+"60"
+],
+[
+"Base Discipline Modifier",
+"0.0005",
+"0.0005",
+"0.0005"
+],
+[
+"Alarm Discipline Modifier",
+"-0.0005",
+"-0.0005",
+"-0.0005"
+],
+[
+"Incubation Min Time (minutes)",
+"0.5",
+"2",
+"2"
+],
+[
+"Incubation Max Time (minutes)",
+"0.5",
+"3.5",
+"3.5"
+],
+[
+"Raw Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Enigma Receive Factor",
+"0.3",
+"0.2",
+"0.15"
+],
+[
+"Purple Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Typex Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Music Discipline Modifier",
+"2e-05",
+"1.5e-05",
+"1.5e-05"
+]
+]
+},
+{
+"name": "Campaign Duration",
+"columns": [
+"Name",
+"Fast",
+"Normal",
+"Long",
+"Real"
+],
+"rows": [
+[
+"Sandbox Time Compression",
+"1",
+"1",
+"1",
+"1"
+],
+[
+"Sandbox Time Compression Exploration Mode",
+"1",
+"1",
+"1",
+"1"
+]
+]
+},
+{
+"name": "General",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Active Pause Time Scale",
+"0.005"
+],
+[
+"Invert Sun Position",
+"True"
+],
+[
+"Area Size Margin",
+"6"
+],
+[
+"Observation Validity Distance",
+"350"
+],
+[
+"Observation Validity Duration",
+"1700"
+],
+[
+"Sneeze Chance Per 250ms",
+"0.0032"
+],
+[
+"Radio Detection Chance",
+"0.05"
+],
+[
+"Spotted Dialogue Cooldown",
+"120"
+],
+[
+"Report Send Chance",
+"0.3"
+]
+]
+},
+{
+"name": "Travel",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Nearby Group Forced Speedup Factor",
+"1"
+],
+[
+"Unspawned Group Velocity Scale",
+"1"
+]
+]
+},
+{
+"name": "Periodic Events",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Min Delay",
+"480000"
+],
+[
+"Max Delay",
+"948000"
+],
+[
+"Min Delay (Sandbox)",
+"232050"
+],
+[
+"Max Delay (Sandbox)",
+"464100"
+]
+]
+}
+]
+}

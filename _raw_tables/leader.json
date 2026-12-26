@@ -1,0 +1,99 @@
+{
+"game_build": "24913406",
+"id": "leader",
+"title": "Officer classes: Leader",
+"folder": "Crew skills",
+"file": "CharacterClasses/Leader",
+"rows": 11,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Category",
+"Requirement",
+"Is Free",
+"More values"
+],
+"rows": [
+[
+"Move",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Fatigue",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Authority",
+"Hidden",
+"",
+"True",
+"FollowersLimit = 2; Role = LeaderFollower"
+],
+[
+"Leader",
+"Basic",
+"",
+"True",
+""
+],
+[
+"Gunner",
+"Basic",
+"Leader",
+"False",
+""
+],
+[
+"Focus",
+"Basic",
+"Leader",
+"False",
+""
+],
+[
+"Supporter",
+"Basic",
+"Leader",
+"False",
+""
+],
+[
+"Personal Skills",
+"Basic",
+"Leader",
+"False",
+""
+],
+[
+"Iron Fist",
+"Advanced",
+"Leader",
+"False",
+""
+],
+[
+"Management",
+"Advanced",
+"Leader",
+"False",
+"FollowersLimit = 1"
+],
+[
+"Navigator",
+"Advanced",
+"Leader",
+"False",
+""
+]
+]
+}
+]
+}

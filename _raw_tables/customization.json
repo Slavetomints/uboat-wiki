@@ -1,0 +1,1107 @@
+{
+"game_build": "24913406",
+"id": "customization",
+"title": "Customization",
+"folder": "Crew",
+"file": "Crew/Customization",
+"rows": 181,
+"groups": [
+{
+"name": "Name",
+"columns": [
+"Name",
+"More values",
+"More values",
+"More values"
+],
+"rows": [
+[
+"Name",
+"Category",
+"Tags",
+"Slots"
+],
+[
+"Binoculars",
+"Accessories",
+"",
+"Accessories:False"
+],
+[
+"Eye Patch 01",
+"Accessories",
+"",
+"Accessories3:False"
+],
+[
+"Eye Patch 02",
+"Accessories",
+"",
+"Accessories3:False"
+],
+[
+"Glasses 01",
+"Accessories",
+"",
+"Accessories4:False"
+],
+[
+"Glasses 02",
+"Accessories",
+"",
+"Accessories4:False"
+],
+[
+"None#1",
+"Accessories",
+"",
+""
+],
+[
+"Pipe",
+"Accessories",
+"",
+"Accessories2:False"
+],
+[
+"Sunglasses 01",
+"Accessories",
+"",
+"Accessories4:False"
+],
+[
+"Cap 01 Blue",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 01 Green",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 01 Stripes",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 02 Black",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 02 Blue",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 02 Red",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 03 Black",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 03 Gray",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 03 Stripes",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 05 Black",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 05 Red",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 05 Yellow",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 06 Alternate",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 06 Black",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap 06 Red",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap NCO 02",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cap NCO",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Captain's Cap",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"None#2",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Officer's Cap",
+"Caps",
+"",
+"Caps:False"
+],
+[
+"Cotton Shirt 01 Blue 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Blue 3",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Burgundy",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Red 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Red",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 01 Turquise",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 02 Brown",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 02 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 02 Green",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Blue 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Brown",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Green",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Orange",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Red 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 03 Red",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Blue 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Green",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Red 2",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Red",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Cotton Shirt 04 Stripes",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 01",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 02",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 03",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 04 Black",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 04 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 05",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Jacket 06",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 01",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 02 Black-Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 02 Black",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 02 Blue-White",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 02 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 03 Black",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 03 Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 03 Brown",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 03 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 04 Blue",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 04 Gray",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Shirt 04 Red",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Sweater 02",
+"Clothes",
+"",
+""
+],
+[
+"Sweater",
+"Clothes",
+"",
+"Clothes:False"
+],
+[
+"Complexion I",
+"Complexion",
+"",
+""
+],
+[
+"Complexion II",
+"Complexion",
+"",
+""
+],
+[
+"Complexion III",
+"Complexion",
+"",
+""
+],
+[
+"Complexion IV",
+"Complexion",
+"",
+""
+],
+[
+"Complexion V",
+"Complexion",
+"",
+""
+],
+[
+"Complexion VI",
+"Complexion",
+"",
+""
+],
+[
+"Complexion VII",
+"Complexion",
+"",
+""
+],
+[
+"Complexion VIII",
+"Complexion",
+"",
+""
+],
+[
+"Complexion IX",
+"Complexion",
+"",
+""
+],
+[
+"Complexion X",
+"Complexion",
+"",
+""
+],
+[
+"Complexion XI",
+"Complexion",
+"",
+""
+],
+[
+"Jacket 01 Old",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Jacket 02 Old",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Jacket 04 Old",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Jacket 05 Old",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Knit Cap I",
+"Deprecated",
+"",
+"Caps:False"
+],
+[
+"Knit Cap II",
+"Deprecated",
+"",
+"Caps:False"
+],
+[
+"Knit Cap III",
+"Deprecated",
+"",
+"Caps:False"
+],
+[
+"Sailor's Cap",
+"Deprecated",
+"",
+"Caps:False"
+],
+[
+"Shirt 02 Black-White",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Shirt 02 Deprecated",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Sweater (Old)",
+"Deprecated",
+"",
+"Clothes:False"
+],
+[
+"Type I",
+"Faces",
+"",
+""
+],
+[
+"Type II",
+"Faces",
+"",
+""
+],
+[
+"Type III",
+"Faces",
+"",
+""
+],
+[
+"Type IV",
+"Faces",
+"",
+""
+],
+[
+"Type IX",
+"Faces",
+"",
+""
+],
+[
+"Type V",
+"Faces",
+"",
+""
+],
+[
+"Type VI",
+"Faces",
+"",
+""
+],
+[
+"Type VII",
+"Faces",
+"",
+""
+],
+[
+"Type VIII",
+"Faces",
+"",
+""
+],
+[
+"Type X",
+"Faces",
+"",
+""
+],
+[
+"Type XI",
+"Faces",
+"",
+""
+],
+[
+"Type XII",
+"Faces",
+"",
+""
+],
+[
+"Type XIII",
+"Faces",
+"",
+""
+],
+[
+"Type XIV",
+"Faces",
+"",
+""
+],
+[
+"Type XV",
+"Faces",
+"",
+""
+],
+[
+"Type XVI",
+"Faces",
+"",
+""
+],
+[
+"Type XVII",
+"Faces",
+"",
+""
+],
+[
+"Type XVIII",
+"Faces",
+"",
+""
+],
+[
+"Type XIX",
+"Faces",
+"",
+""
+],
+[
+"Type XX",
+"Faces",
+"",
+""
+],
+[
+"Type XXI",
+"Faces",
+"",
+""
+],
+[
+"Type XXII",
+"Faces",
+"",
+""
+],
+[
+"Type XXIII",
+"Faces",
+"",
+""
+],
+[
+"Type XXIV",
+"Faces",
+"",
+""
+],
+[
+"Bald",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 01",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 02",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 03",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 04",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 05",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Hair 06",
+"Hair",
+"",
+"Hair:False"
+],
+[
+"Backpack (Placed)",
+"Other",
+"",
+""
+],
+[
+"Backpack",
+"Other",
+"",
+"Backpack:False"
+],
+[
+"Binocular Props (Posed for observation)",
+"Other",
+"",
+""
+],
+[
+"Bread",
+"Other",
+"",
+""
+],
+[
+"Briefcase",
+"Other",
+"",
+"Left Hand:False"
+],
+[
+"Broom",
+"Other",
+"",
+""
+],
+[
+"Bucket",
+"Other",
+"",
+"lHand:False"
+],
+[
+"Camera",
+"Other",
+"",
+"Accessories:False"
+],
+[
+"Cards",
+"Other",
+"",
+"rHand:False"
+],
+[
+"Cigarette",
+"Other",
+"",
+""
+],
+[
+"Cigarette 2",
+"Other",
+"",
+""
+],
+[
+"Complexion Karl Donitz",
+"Other",
+"",
+""
+],
+[
+"Diving Suit Helmet",
+"Other",
+"Refresh Portrait",
+"Diving Suit Helmet:False"
+],
+[
+"Flashlight",
+"Other",
+"",
+"Flashlight:False"
+],
+[
+"Fork",
+"Other",
+"",
+""
+],
+[
+"Headphones",
+"Other",
+"PortraitDisable",
+""
+],
+[
+"Knife",
+"Other",
+"",
+""
+],
+[
+"Ladle (Putting Soup)",
+"Other",
+"",
+""
+],
+[
+"Ladle",
+"Other",
+"",
+""
+],
+[
+"Listen Stick",
+"Other",
+"",
+""
+],
+[
+"Newspaper Mirror",
+"Other",
+"",
+""
+],
+[
+"Newspaper",
+"Other",
+"",
+""
+],
+[
+"Pipe#2",
+"Other",
+"",
+""
+],
+[
+"Plate (Eating Solid Food)",
+"Other",
+"",
+""
+],
+[
+"Plate (Eating Soup)",
+"Other",
+"",
+""
+],
+[
+"Plate (Putting Soup)",
+"Other",
+"",
+""
+],
+[
+"Punch",
+"Other",
+"",
+""
+],
+[
+"Rag",
+"Other",
+"",
+""
+],
+[
+"Rain Coat Black",
+"Other",
+"Refresh Portrait",
+"Rain Coat:False"
+],
+[
+"Rain Coat Cap",
+"Other",
+"Refresh Portrait",
+"Rain Coat Cap:False"
+],
+[
+"Rain Coat Gray",
+"Other",
+"Refresh Portrait",
+"Rain Coat:False"
+],
+[
+"Sheet",
+"Other",
+"",
+""
+],
+[
+"Smock",
+"Other",
+"",
+"Smock:False"
+],
+[
+"Socket Wrench",
+"Other",
+"",
+""
+],
+[
+"Spoon",
+"Other",
+"",
+""
+],
+[
+"Stabsoffiziere Hat",
+"Other",
+"",
+"Caps:False"
+],
+[
+"Suit Jacket",
+"Other",
+"",
+"Clothes:False"
+],
+[
+"Syringe",
+"Other",
+"",
+""
+],
+[
+"Uniform Jacket",
+"Other",
+"",
+"Clothes:False"
+],
+[
+"Uniform Pants",
+"Other",
+"",
+"Pants:False"
+],
+[
+"Vacation Backpack",
+"Other",
+"",
+"Backpack:False,Vacation:False"
+],
+[
+"Vacation Briefcase",
+"Other",
+"",
+"Left Hand:False,Vacation:False"
+],
+[
+"Walther P38",
+"Other",
+"",
+""
+],
+[
+"Welder Mask",
+"Other",
+"PortraitDisable",
+"Welder Mask:False"
+],
+[
+"Welder",
+"Other",
+"",
+""
+],
+[
+"Wrench",
+"Other",
+"",
+""
+],
+[
+"Pants 01",
+"Pants",
+"",
+"Pants:False"
+],
+[
+"Pants 02",
+"Pants",
+"",
+"Pants:False"
+],
+[
+"Eyes - Amber Brown",
+"Eyes",
+"",
+""
+],
+[
+"Eyes - Blue Gray",
+"Eyes",
+"",
+""
+],
+[
+"Eyes - Charcoal",
+"Eyes",
+"",
+""
+],
+[
+"Eyes - Hazel Green",
+"Eyes",
+"",
+""
+],
+[
+"Eyes - Light Blue",
+"Eyes",
+"",
+""
+],
+[
+"Eyes - Steel Blue",
+"Eyes",
+"",
+""
+]
+]
+}
+]
+}

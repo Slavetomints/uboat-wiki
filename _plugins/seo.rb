@@ -8,7 +8,7 @@ class Seo < Jekyll::Generator
   GAME = "UBOAT"
   PARENT = {
     "achievements" => ["Achievements", "/achievements/"], "medals" => ["Medals", "/medals/"], "perks" => ["Reward skills", "/crew/rewards/"], "holidays" => ["Holidays", "/crew/holidays/"],
-    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"],
+    "sailors" => ["Sailor specialities", "/crew/sailors/"], "reputation" => ["Headquarters", "/headquarters/"], "assignments" => ["Assignments", "/assignments/"], "settings" => ["Game settings", "/settings/"], "stations" => ["Stations", "/stations/"], "interiors" => ["Submarine interiors", "/interiors/"],
     "boats" => ["U-boats", "/u-boats/"], "torpedoes" => ["Torpedoes", "/torpedoes/"], "upgrades" => ["Upgrades", "/upgrades/"], "ships" => ["Ships", "/ships/"],
     "aircraft" => ["Aircraft", "/aircraft/"], "enemy" => ["Enemy equipment", "/enemy-equipment/"], "crew" => ["Crew skills", "/crew/"], "ports" => ["Ports", "/ports/"],
     "supplies" => ["Supplies", "/supplies/"], "guns" => ["Guns", "/guns/"], "projects" => ["Headquarters", "/headquarters/"], "campaigns" => ["Campaign starts", "/campaigns/"], "objectives" => ["Campaign objectives", "/objectives/"], "calculators" => ["Calculators", "/calculators/"], "mechanics" => ["How it works", "/how-it-works/"]
@@ -50,6 +50,11 @@ class Seo < Jekyll::Generator
     when "reputation" then ["#{title}: reputation purchase", "#{title} in #{GAME} costs #{x['cost']} reputation. #{x['text']}"]
     when "assignments" then ["#{title}: pay and steps", "#{title} assignments in #{GAME}: pay by difficulty, what you are told to do and how often they come up."]
     when "settings" then ["#{title}: what the setting does", "#{title} in #{GAME}'s settings. #{x['about'].join(' ')} Choices: #{x['options'].map { |o| o['name'] }.join(', ')}."]
+    when "stations"
+      jobs = x["jobs"].map { |j| j["name"].downcase }
+      rooms = x["places"].map { |p| p["room"] }.uniq
+      ["#{title}: how it works and where it is", "#{title} in #{GAME}#{rooms.size.between?(1, 3) ? " (#{rooms.join(', ').downcase})" : ''}: what it does, who can work there#{', what extra sailors add' if x['jobs'].any? { |j| j['helpers'].any? }}#{', health and repair time' if x.dig('device', 'health').to_f.positive?}, and where to find it on each U-boat."]
+    when "interiors" then [title, "#{title} in #{GAME}: a cutaway of both sides of the boat with every station, bunk, tube and storage marked, and the size of each room."]
     else [title, nil]
     end
   end
@@ -58,7 +63,7 @@ class Seo < Jekyll::Generator
     set = doc.respond_to?(:collection) ? doc.collection.label : nil
     id = doc.data["data_id"]
     folders = { "boats" => %w[boat-drawings], "upgrades" => %w[gear], "ships" => %w[ships], "crew" => %w[skills], "supplies" => %w[items food], "guns" => %w[guns], "torpedoes" => %w[torpedoes],
-                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments] }[set] || []
+                "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors], "assignments" => %w[assignments], "stations" => %w[stations], "interiors" => %w[boat-drawings] }[set] || []
     id ||= doc.data["data_ids"]&.first
     folders.map { |f| "/assets/img/#{f}/#{id}.webp" }.find { |f| File.exist?(File.join(@site.source, f)) }
   end

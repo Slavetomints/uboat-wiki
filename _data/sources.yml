@@ -36,6 +36,11 @@ defaults:
   reputation: { Lead: [text, data], All: [data, code] }
   assignments: { Lead: [text], All: [data, code] }
   settings: { Lead: [text], All: [text, code] }
+  stations: { Lead: [data, code], All: [data, code], Orders: [text, data], Controls: [text], Damage and repair: [data, code, sums], Where it is: [data] }
+  interiors: { All: [data, art] }
+  /stations/: { All: [data] }
+  /raw-values/: { All: [data] }
+  /interiors/: { All: [data, art] }
   /achievements/: { All: [text, code] }
   /medals/: { All: [data, code] }
   /crew/rewards/: { All: [data, code] }

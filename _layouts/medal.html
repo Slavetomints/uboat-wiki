@@ -16,8 +16,8 @@ layout: default
 {% assign got = site.data.medal_points.data | where: "points", m.points %}{% if got.size > 0 %}<h2>Where the points come from</h2>
 {% if m.points == "Iron Cross" %}<p>Sinking ships pays the most. The skipper gets the ship's points, and so does every officer who took part in the attack.</p>{% endif %}
 <div class="scroll"><table class="data"><thead><tr><th>What</th><th>Who gets it</th><th class="n">Points</th></tr></thead><tbody>{% for g in got %}<tr><td>{{ g.what }}</td><td>{{ g.who }}</td><td class="n">{{ g.amount }}</td></tr>{% endfor %}{% if m.points == "Iron Cross" %}{% for x in site.data.assignments.data %}{% if x.cross %}<tr><td>Finishing: {{ x.id | ref: "assignments" }}</td><td>The skipper</td><td class="n">{{ x.cross }}</td></tr>{% endif %}{% endfor %}{% endif %}</tbody></table></div>
-{% if m.points == "Iron Cross" %}<h2>Ships that pay the most</h2>
-{% assign top = site.data.ships.data | where: "in_traffic", true | where_exp: "s", "s.iron_cross > 0" | sort: "iron_cross" | reverse %}<div class="scroll"><table class="data"><thead><tr><th>Ship</th><th>Type</th><th class="n">Points</th></tr></thead><tbody>{% for s in top limit: 10 %}<tr><td>{{ s.id | ref: "ships" }}</td><td>{{ s.category }}</td><td class="n">{{ s.iron_cross | num }}</td></tr>{% endfor %}</tbody></table></div>
-<p>The rest are on <a href="{{ '/compare/ships/' | relative_url }}">Compare ships</a>.</p>{% endif %}{% endif %}
+{% if m.points == "Iron Cross" %}<h2>Points for each ship</h2>
+{% assign top = site.data.ships.data | sort: "iron_cross" | reverse %}<div class="scroll"><table class="data"><thead><tr><th>Ship</th><th>Type</th><th class="n">Points</th></tr></thead><tbody>{% for s in top %}<tr><td>{{ s.id | ref: "ships" }}</td><td>{{ s.category }}</td><td class="n">{{ s.iron_cross | num }}</td></tr>{% endfor %}</tbody></table></div>
+{% endif %}{% endif %}
 {% assign same = "" | split: "" %}{% for d in site.medals %}{% assign q = d.data_id | find_row: "medals" %}{% if q.points == m.points %}{% assign same = same | push: d %}{% endif %}{% endfor %}{% assign same = same | sort: "order" %}{% include others.html list=same title="Others for the same points" look="photos" kind="medals" %}
 </div></article>

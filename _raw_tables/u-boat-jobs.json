@@ -1,0 +1,75 @@
+{
+"game_build": "24913406",
+"id": "u-boat-jobs",
+"title": "Jobs on the boat",
+"folder": "Crew",
+"file": "U-boat/Jobs",
+"rows": 14,
+"groups": [
+{
+"name": "Interactable",
+"columns": [
+"Name",
+"More values"
+],
+"rows": [
+[
+"Interactable",
+"Priority"
+],
+[
+"Observation Periscope",
+"150"
+],
+[
+"Observation Spot",
+"150"
+],
+[
+"Diesel Engines",
+"150"
+],
+[
+"Electric Engines",
+"150"
+],
+[
+"Depth Steers Station",
+"140"
+],
+[
+"Kitchen",
+"80"
+],
+[
+"Observation Spot",
+"50"
+],
+[
+"Depth Steers Station",
+"40"
+],
+[
+"Observation Spot",
+"30"
+],
+[
+"Diesel Engines",
+"20"
+],
+[
+"Diesel Engines",
+"20"
+],
+[
+"Electric Engines",
+"20"
+],
+[
+"Electric Engines",
+"20"
+]
+]
+}
+]
+}

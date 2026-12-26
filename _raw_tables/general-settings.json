@@ -1,0 +1,1549 @@
+{
+"game_build": "24913406",
+"id": "general-settings",
+"title": "Settings",
+"folder": "General",
+"file": "General/Settings",
+"rows": 275,
+"groups": [
+{
+"name": "Logging",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Encounter Simulator Logging",
+"False"
+],
+[
+"Wolfpacks Logging",
+"False"
+],
+[
+"Data Sheets Logging",
+"False"
+],
+[
+"Asset Bundle Logging",
+"False"
+]
+]
+},
+{
+"name": "Discipline",
+"columns": [
+"Name",
+"Normal",
+"Hard",
+"Very Hard"
+],
+"rows": [
+[
+"Pardon Punishment Delta",
+"0",
+"0",
+"0"
+],
+[
+"Toilet Cleaning Punishment Delta",
+"0.05",
+"0.05",
+"0.05"
+],
+[
+"Arrest Punishment Delta",
+"0.1",
+"0.1",
+"0.1"
+],
+[
+"Execution Punishment Delta",
+"0.25",
+"0.25",
+"0.25"
+],
+[
+"Base Stress Loss",
+"-4e-05",
+"-4e-05",
+"-4e-05"
+],
+[
+"Base Discipline Gain",
+"5e-05",
+"5e-05",
+"5e-05"
+],
+[
+"Underwater Discipline Loss",
+"1e-05",
+"1e-05",
+"1e-05"
+],
+[
+"Underwater Stress Gain",
+"3.5e-05",
+"3.5e-05",
+"3.5e-05"
+],
+[
+"Alarm Discipline Loss",
+"-2e-06",
+"-2e-06",
+"-2e-06"
+],
+[
+"Alarm Stress Gain",
+"2e-05",
+"2e-05",
+"2e-05"
+],
+[
+"Hunted Discipline Loss",
+"-3.5e-06",
+"-3.5e-06",
+"-3.5e-06"
+],
+[
+"Hunted Stress Gain",
+"9e-05",
+"9e-05",
+"9e-05"
+],
+[
+"Detected Discipline Loss",
+"-5.5e-06",
+"-5.5e-06",
+"-5.5e-06"
+],
+[
+"Detected Stress Gain",
+"0.00018",
+"0.00018",
+"0.00018"
+],
+[
+"Bounty Discipline Gain",
+"2e-05",
+"2e-05",
+"2e-05"
+],
+[
+"Bounty Discipline Gain (Max Days)",
+"20",
+"20",
+"20"
+],
+[
+"Alarm Stop Delay",
+"300",
+"300",
+"300"
+],
+[
+"Stress Reset Value",
+"0.5",
+"0.5",
+"0.5"
+],
+[
+"Fatigue - Rested Days After Vacation",
+"7",
+"7",
+"7"
+],
+[
+"Fatigue - Per Day",
+"-2.1e-06",
+"-2.1e-06",
+"-2.1e-06"
+],
+[
+"Fatigue - Max Penalty",
+"-0.00012",
+"-0.000155",
+"-0.0002"
+],
+[
+"Overwork Discipline Loss",
+"-1.5e-05",
+"-2.5e-05",
+"-3.5e-05"
+],
+[
+"Base Discipline Scale",
+"0.035",
+"0.035",
+"0.035"
+],
+[
+"Base Stress Scale",
+"0.4",
+"0.45",
+"0.5"
+]
+]
+},
+{
+"name": "Styles",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Area Circle Pulsation Speed",
+"0.65"
+]
+]
+},
+{
+"name": "Map",
+"columns": [
+"Name",
+"Value",
+"More values"
+],
+"rows": [
+[
+"Local Map Max Elevation",
+"20000",
+""
+],
+[
+"World Map Min Elevation",
+"65000",
+""
+],
+[
+"Mission Map Min Elevation",
+"350000",
+""
+],
+[
+"Max Elevation",
+"1400000",
+""
+],
+[
+"Group Markers Min Elevation",
+"3000",
+""
+],
+[
+"Exit by Zooming",
+"False",
+""
+],
+[
+"Separate Local and World Map",
+"False",
+""
+],
+[
+"Edge Scroll Speed",
+"15",
+""
+],
+[
+"Unit Indicator Mode",
+"Rotate3D",
+"Arrow/Rotate/None"
+]
+]
+},
+{
+"name": "Travel",
+"columns": [
+"Name",
+"Value",
+"More values"
+],
+"rows": [
+[
+"Fast Travel Velocity",
+"24",
+""
+],
+[
+"Fast Travel Fuel Consumption",
+"0.0003",
+""
+],
+[
+"Fast Travel Food Consumption",
+"0.05",
+""
+],
+[
+"Fast Travel Navigation Penalty",
+"1",
+""
+],
+[
+"Navigation Errors Randomity Factor",
+"0.01",
+""
+],
+[
+"Navigation Errors Growth Scale",
+"0",
+"was 0.35"
+],
+[
+"Use Real Position For Contacts",
+"True",
+""
+],
+[
+"Auto Enter Land Areas",
+"True",
+""
+]
+]
+},
+{
+"name": "Headquarters",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Add Debug Officer",
+"True"
+]
+]
+},
+{
+"name": "Actions",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Load Torpedo - Mounting Phase Duration",
+"8"
+],
+[
+"Load Torpedo - Greasing Phase Duration",
+"14"
+],
+[
+"Navigation Table - Fix Position Duration",
+"1650"
+],
+[
+"Navigation Table - Fix Position Land Modifier",
+"2"
+],
+[
+"Navigation Table - Get Lost Chance per km",
+"0.003"
+],
+[
+"Navigation Table - Low Navigation Accuracy Threshold",
+"0.15"
+],
+[
+"Prepare For Mission - Max Distance",
+"600"
+],
+[
+"Prepare For Mission - Max Velocity",
+"5"
+],
+[
+"External Torpedo - Canister Phase Duration",
+"2400"
+],
+[
+"External Torpedo - Cart Phase Duration",
+"6400"
+]
+]
+},
+{
+"name": "Energy",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Gain Scale",
+"0.00018"
+],
+[
+"Tired Rest Threshold",
+"0.4"
+]
+]
+},
+{
+"name": "Damages",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Hull Damage Absorption",
+"0.2"
+],
+[
+"Hull Damage Scale",
+"0.43"
+],
+[
+"Hull Damage Scale (Without Damage Control)",
+"0.86"
+],
+[
+"Hull Flooding Scale",
+"40000"
+],
+[
+"Player Ship Damage Scale",
+"3"
+],
+[
+"Interior Bodies Force Scale",
+"50"
+],
+[
+"NPC Ship Collision Damage Scale",
+"0.01"
+],
+[
+"Flaw Threshold Damage",
+"0.3"
+],
+[
+"Flaw Max Probability Damage",
+"1"
+]
+]
+},
+{
+"name": "Rewards",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Minor Intel",
+"100"
+],
+[
+"Major Intel",
+"2500"
+],
+[
+"Critical Intel",
+"10000"
+],
+[
+"Survivor Budget Reward",
+"100"
+],
+[
+"Survivor Reputation Reward",
+"0.05"
+],
+[
+"Survivor Captain Budget Reward",
+"300"
+],
+[
+"Survivor Captain Reputation Reward",
+"0.15"
+],
+[
+"Survivor Chief Engineer Budget Reward",
+"300"
+],
+[
+"Survivor Chief Engineer Reputation Reward",
+"0.15"
+],
+[
+"Survivor Pilot Budget Reward",
+"300"
+],
+[
+"Survivor Pilot Reputation Reward",
+"0.15"
+]
+]
+},
+{
+"name": "Weather",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Dynamism",
+"6e-06"
+]
+]
+},
+{
+"name": "UI",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Default Language",
+"English"
+],
+[
+"Detailed Report View",
+"True"
+],
+[
+"Distance Units",
+"km"
+],
+[
+"Velocity Units",
+"knots"
+],
+[
+"Wheel Menu Radius",
+"122"
+],
+[
+"Tutorial Characters Per Second",
+"60"
+],
+[
+"Notification Bar Display Duration",
+"4"
+],
+[
+"Display Errors on Notification Bar",
+"False"
+],
+[
+"Subtitles Keep Duration",
+"2.5"
+],
+[
+"Subtitles Keep Duration After Clip",
+"0.5"
+],
+[
+"Subtitles Default Characters Per Second",
+"44"
+],
+[
+"Subtitles Clip Duration Fraction",
+"0.32"
+],
+[
+"Localize Story Events",
+"True"
+]
+]
+},
+{
+"name": "Camera",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Depth of Field Aperture Section Zoom",
+"9.5"
+],
+[
+"Depth of Field Aperture Normal",
+"2.5"
+],
+[
+"Depth of Field Focus Zoom-In Speed",
+"1.5"
+],
+[
+"Depth of Field Focus Zoom-Out Speed",
+"2"
+],
+[
+"Disabled Activator Triggers in FPP",
+"False"
+],
+[
+"Disabled Activator Triggers in Section View",
+"True"
+],
+[
+"Force Stage View for Interacting Characters",
+"False"
+],
+[
+"Zoom Out To Map",
+"False"
+],
+[
+"FPP Walk Speed",
+"1.3"
+],
+[
+"FPP Run Speed",
+"3.85"
+],
+[
+"FPP Show U-boat Interior From Exterior",
+"True"
+],
+[
+"FPP Hide U-boat Interior From Exterior Near Land",
+"False"
+],
+[
+"FPP FOV",
+"56"
+],
+[
+"Gun FOV",
+"55"
+],
+[
+"Gun Zoom FOV",
+"21"
+],
+[
+"Section View FOV 0",
+"76"
+],
+[
+"Section View FOV 1",
+"76"
+],
+[
+"Section View FOV 2",
+"72"
+],
+[
+"Section View FOV 3",
+"54"
+],
+[
+"Exterior Near Clip Plane",
+"0.4"
+],
+[
+"Exterior Far Clip Plane",
+"13000"
+],
+[
+"Exterior FPP Near Clip Plane",
+"0.03"
+],
+[
+"Exterior FPP Far Clip Plane",
+"4500"
+],
+[
+"Smoothing",
+"1.2"
+],
+[
+"Periscope Smoothing",
+"20"
+],
+[
+"Free Cam Avoid Obstacles",
+"True"
+]
+]
+},
+{
+"name": "Detection",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Indirect Acoustic Detection Precision",
+"0.7"
+],
+[
+"Indirect Radar Detection Precision",
+"0.1"
+],
+[
+"Indirect Radar Detector Detection Precision",
+"0.2"
+],
+[
+"Hull Visibility Underwater Fade Factor",
+"-0.065"
+],
+[
+"Hull Visibility Underwater Bias",
+"0.965"
+],
+[
+"Wreckage Visibility Bonus For Wreck",
+"0.08"
+],
+[
+"Max Detection Radius",
+"16"
+],
+[
+"Max Detection Radius (Entity)",
+"20"
+],
+[
+"Max Indirect Detection Radius",
+"140"
+],
+[
+"Out Of Range Observation Validity Duration",
+"1.5"
+],
+[
+"Group Hydrophone Detectability Log Base",
+"5"
+],
+[
+"Group Hydrophone Detectability Scale",
+"0.45"
+],
+[
+"Torpedo Loading and Warming Noise",
+"0.04"
+],
+[
+"Music Noise",
+"0.25"
+],
+[
+"Crew Noise",
+"0.05"
+],
+[
+"Crew Noise - Silent Run Factor",
+"0.45"
+],
+[
+"Crew Noise - Blue Lighting Factor",
+"0.85"
+]
+]
+},
+{
+"name": "Enemy Difficulty",
+"columns": [
+"Name",
+"Easy",
+"Normal",
+"High"
+],
+"rows": [
+[
+"Sight Range",
+"1",
+"1.05",
+"1.1"
+],
+[
+"Hydrophone Range",
+"1.15",
+"1.35",
+"1.7"
+],
+[
+"Sonar Range",
+"0.8",
+"0.9",
+"1"
+],
+[
+"Radar Range",
+"0.8",
+"0.9",
+"1"
+],
+[
+"Accuracy",
+"0.37",
+"0.6",
+"1"
+],
+[
+"Depth Charge Dropping Inaccuracy",
+"1.9",
+"1.32",
+"0.9"
+]
+]
+},
+{
+"name": "Audio",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Compartment Wall Damping",
+"0.4"
+],
+[
+"Hull Thickness",
+"3"
+]
+]
+},
+{
+"name": "Scenes",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Scene Loading Delay",
+"5"
+]
+]
+},
+{
+"name": "Time",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Time Compression",
+"12"
+],
+[
+"Time Compression Section View Scale",
+"0.13"
+],
+[
+"Time Compression Orbit View Scale",
+"0.6"
+],
+[
+"Time Compression Stage View Scale",
+"0.22"
+],
+[
+"Time Compression 1",
+"1"
+],
+[
+"Time Compression 2",
+"4"
+],
+[
+"Time Compression 3",
+"12"
+],
+[
+"Time Compression 4",
+"150"
+],
+[
+"Time Compression 5",
+"1250"
+]
+]
+},
+{
+"name": "Resources",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Oxygen Consumption Per Character",
+"-9e-06"
+],
+[
+"Water Consumption Per Character",
+"-1e-05"
+],
+[
+"Energy Base Scale",
+"0.32"
+],
+[
+"Energy Recharge Rate",
+"1"
+],
+[
+"Compressed Air Usage - Torpedo Launch",
+"18"
+]
+]
+},
+{
+"name": "Effects",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Contrail Min Altitude",
+"700"
+],
+[
+"Contrail Scale Factor",
+"0.00125"
+]
+]
+},
+{
+"name": "AI",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Aircraft Rush Chance",
+"0.5"
+],
+[
+"Aircraft Circling Min Duration",
+"10"
+],
+[
+"Aircraft Circling Max Duration",
+"110"
+],
+[
+"Alarmed Unit Zig Zagging Intensity",
+"2.4"
+],
+[
+"Aircraft Inaccuracy",
+"95"
+],
+[
+"Attack Awareness Cooldown (minutes)",
+"20"
+]
+]
+},
+{
+"name": "Graphics",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Texture Streaming",
+"True"
+],
+[
+"Reflection Desaturation",
+"0"
+],
+[
+"Terrain Instancing",
+"True"
+],
+[
+"Screenshot Resolution",
+"4096"
+],
+[
+"Screenshot Resolution Low Settings",
+"2048"
+]
+]
+},
+{
+"name": "Missions",
+"columns": [
+"Name",
+"Easy",
+"Medium",
+"Hard"
+],
+"rows": [
+[
+"Patrol Distance",
+"2000",
+"2250",
+"2500"
+],
+[
+"Patrol Distance (Type IIA)",
+"1000",
+"1150",
+"1250"
+],
+[
+"Patrol Distance (Type IID)",
+"1500",
+"1750",
+"2000"
+],
+[
+"Additional Objective GRT",
+"4000",
+"7000",
+"10000"
+],
+[
+"Patrol Budget Reward",
+"4000",
+"6000",
+"8000"
+],
+[
+"Patrol Reputation Reward",
+"0",
+"0",
+"0"
+],
+[
+"Patrol Experience Reward",
+"75",
+"130",
+"200"
+],
+[
+"Patrol GRT Budget Reward",
+"4000",
+"6000",
+"8000"
+],
+[
+"Patrol GRT Reputation Reward",
+"0.33",
+"0.66",
+"1"
+],
+[
+"Escort Duty Budget Reward",
+"4000",
+"6000",
+"8000"
+],
+[
+"Escort Duty Reputation Reward",
+"0",
+"0",
+"0"
+],
+[
+"Escort Duty Experience Reward",
+"75",
+"130",
+"200"
+],
+[
+"Espionage Budget Reward",
+"8000",
+"12000",
+"16000"
+],
+[
+"Espionage Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Espionage Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Port Attack Budget Reward",
+"8000",
+"12000",
+"16000"
+],
+[
+"Port Attack Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Port Attack Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Join Flotilla Budget Reward",
+"3000",
+"4500",
+"8000"
+],
+[
+"Join Flotilla Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Join Flotilla Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Rendezvous Budget Reward",
+"8000",
+"12000",
+"16000"
+],
+[
+"Rendezvous Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Rendezvous Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Land Team Budget Reward",
+"8000",
+"12000",
+"16000"
+],
+[
+"Land Team Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Land Team Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Wolfpack First Objective GRT",
+"3000",
+"3000",
+"3000"
+],
+[
+"Wolfpack Second Objective GRT",
+"5000",
+"5000",
+"5000"
+],
+[
+"Plant Mines Mine Count",
+"18",
+"18",
+"18"
+],
+[
+"Plant Mines Mine Count (Type II)",
+"9",
+"9",
+"9"
+],
+[
+"Extraction Budget Reward",
+"8000",
+"12000",
+"16000"
+],
+[
+"Extraction Reputation Reward",
+"0.5",
+"0.75",
+"1"
+],
+[
+"Extraction Experience Reward",
+"75",
+"150",
+"225"
+],
+[
+"Group Patrol Experience Reward",
+"225",
+"390",
+"600"
+]
+]
+},
+{
+"name": "Tutorial",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Tutorial 04 Patrol Distance",
+"1600"
+]
+]
+},
+{
+"name": "Crew",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Walk Speed",
+"1.75"
+],
+[
+"Run Speed",
+"8"
+],
+[
+"Medical Treatment Water Tolerance",
+"0.5"
+]
+]
+},
+{
+"name": "World",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Max Spawned Units Per Group",
+"28"
+],
+[
+"Mine Spawn Radius",
+"250"
+],
+[
+"Max Groups Per Battle",
+"4"
+],
+[
+"Attackers Proportion Per Wolfpack",
+"0.35"
+],
+[
+"Max Units Per Wolfpack",
+"5"
+],
+[
+"Wolfpack Formation Probability (Player Report)",
+"0.35"
+],
+[
+"Wolfpack Formation Probability (NPC Report)",
+"0.35"
+]
+]
+},
+{
+"name": "Economy",
+"columns": [
+"Name",
+"Easy",
+"Medium",
+"Hard"
+],
+"rows": [
+[
+"Buy Price Multiplier",
+"1",
+"1.5",
+"2"
+],
+[
+"Sell Price Multiplier",
+"1",
+"1.5",
+"2"
+],
+[
+"Sailor Recruitment Base Cost",
+"250",
+"450",
+"800"
+],
+[
+"Officer Recruitment Base Cost",
+"750",
+"1600",
+"3500"
+]
+]
+},
+{
+"name": "Trade",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Transfer Duration Factor (s/kg)",
+"120"
+],
+[
+"Upgrade Duration Factor (s/budget unit)",
+"20"
+]
+]
+},
+{
+"name": "Experience",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Torpedo Hit",
+"25"
+],
+[
+"Receive Radio Message",
+"15"
+],
+[
+"Send Radio Message",
+"5"
+],
+[
+"Repair",
+"25"
+],
+[
+"Knock Out Panicking Character",
+"15"
+],
+[
+"Calm Down Panicking Character",
+"15"
+],
+[
+"Stop Bleeding",
+"20"
+],
+[
+"Cure Illness",
+"20"
+],
+[
+"Cure Wound",
+"15"
+]
+]
+},
+{
+"name": "Torpedoes",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Realistic Flaws - Maintenance Dud Modifier",
+"1"
+],
+[
+"Realistic Flaws - Perfect Angle Dud Chance Multiplier",
+"0.1"
+],
+[
+"Semi-Realistic Flaws - Maintenance Dud Modifier",
+"0.5"
+],
+[
+"Semi-Realistic Flaws - Wrong Impact Angle Penalty",
+"0.4"
+],
+[
+"Basic Flaws - Maintenance Dud Modifier",
+"0"
+],
+[
+"Sapper Command Station Damage Modifier",
+"1.06"
+]
+]
+},
+{
+"name": "DamageDifficulty",
+"columns": [
+"Name",
+"Easy",
+"Medium",
+"Hard"
+],
+"rows": [
+[
+"Multiplier",
+"0.35",
+"0.6",
+"1"
+]
+]
+},
+{
+"name": "System",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Enable Developer Console",
+"False"
+]
+]
+},
+{
+"name": "Mission Passwords",
+"columns": [
+"Name"
+],
+"rows": [
+[
+"Nachtigall"
+],
+[
+"Stahlwetter"
+],
+[
+"Roter Aal"
+],
+[
+"Blitznacht"
+],
+[
+"Schwarzwasser"
+],
+[
+"Donnerfisch"
+],
+[
+"Seehund"
+],
+[
+"Tintenfisch"
+],
+[
+"Pantherfisch"
+]
+]
+},
+{
+"name": "Code Names",
+"columns": [
+"Name"
+],
+"rows": [
+[
+"Fachinger"
+],
+[
+"Kleiderstoffe"
+],
+[
+"Getränke"
+],
+[
+"Schwarzwasser"
+],
+[
+"Nachtigall"
+],
+[
+"Assuan"
+],
+[
+"Uli"
+],
+[
+"Tintenfisch"
+],
+[
+"Kolonialwaren"
+],
+[
+"Farbstoffe"
+],
+[
+"Briketts"
+],
+[
+"Zigarren"
+],
+[
+"Papierrollen"
+],
+[
+"Kielwasser"
+],
+[
+"Tobruk"
+],
+[
+"Tarent"
+],
+[
+"Otranto"
+],
+[
+"Oran"
+],
+[
+"Algier"
+],
+[
+"Casablanca"
+],
+[
+"Dakar"
+],
+[
+"Reykjavik"
+],
+[
+"Lackfarben"
+],
+[
+"Salzfracht"
+],
+[
+"Sandbank"
+]
+]
+}
+]
+}

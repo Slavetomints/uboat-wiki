@@ -1,0 +1,11 @@
+---
+title: Submarine interiors
+names: [interior, cutaway, layout, rooms, inside]
+description: "Cutaways of every U-boat in UBOAT with all stations, bunks, tubes and storage marked, and the size of each room."
+---
+<h1>{{ page.title }}</h1>
+<ul class="cards insides">{% for b in site.data.boats.data %}{% assign pic = b.id | append: "-port" %}{% assign wh = pic | art: "interiors" %}<li id="{{ b.id }}"><a href="{{ '/interiors/' | append: b.id | append: '/' | relative_url }}"><span class="art">{% if wh %}<img src="{{ '/assets/img/interiors/' | append: pic | append: '.webp' | relative_url }}" alt="" width="{{ wh[0] }}" height="{{ wh[1] }}" loading="lazy">{% endif %}</span><span class="name">{{ b.name }}</span></a></li>{% endfor %}</ul>
+<h2>What is on which boat</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Station</th>{% for b in site.data.boats.data %}<th>{{ b.name }}</th>{% endfor %}</tr></thead><tbody>
+{% for s in site.data.stations.data %}<tr><td>{{ s.id | ref: "stations" }}</td>{% for b in site.data.boats.data %}{% assign here = s.places | where: "boat", b.id | map: "room" | uniq %}<td>{% if here.size > 0 %}{{ here | join: ", " }}{% elsif s.boats contains b.id %}Yes{% else %}None{% endif %}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>

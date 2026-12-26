@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{% assign s = page.data_id | find_row: "stations" %}{% assign fx = site.data.station_rules.data %}{% assign d = s.device %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="stations" id=s.id alt=s.name %}
+  <dl><div><dt>Kind</dt><dd>{{ s.group }}</dd></div>
+  {% assign rooms = s.places | map: "room" | uniq %}{% if rooms.size > 0 and rooms.size < 4 %}<div><dt>Where</dt><dd>{{ rooms | join: ", " }}</dd></div>{% endif %}
+  <div><dt>On</dt><dd>{% if s.boats.size == site.data.boats.data.size %}Every U-boat{% else %}{{ s.boats | refs: "boats" }}{% endif %}</dd></div>
+  {% if d.since %}<div><dt>From</dt><dd>{{ d.since | day }}</dd></div>{% endif %}
+  {% for w in s.watches %}<div><dt>Sailors on duty</dt><dd>{{ w.people }}</dd></div>{% endfor %}
+  {% if d.kg %}<div><dt>Holds</dt><dd>{{ d.kg | num }} kg</dd></div>{% endif %}
+  {% if d.sight_km %}<div><dt>Sight</dt><dd>{{ d.sight_km }} km</dd></div><div><dt>Sight, groups</dt><dd>{{ d.group_km }} km</dd></div>{% endif %}
+  {% if d.steady %}<div><dt>Steadiness</dt><dd>{{ d.steady | round }}%{% if s.device2 and s.device2.steady != d.steady %} (Type II: {{ s.device2.steady | round }}%){% endif %}</dd></div>{% endif %}
+  {% if d.aim %}<div><dt>Aiming speed</dt><dd>× {{ d.aim }}</dd></div>{% endif %}
+  {% if d.length_m %}<div><dt>Length</dt><dd>{{ d.length_m }} m{% if s.device2 %} (Type II: {{ s.device2.length_m }} m){% endif %}</dd></div>{% endif %}
+  {% if d.noise %}<div><dt>Noise</dt><dd>{{ d.noise }}{% if s.device2 and s.device2.noise != d.noise %} (Type II: {{ s.device2.noise }}){% endif %}</dd></div>{% endif %}
+  {% if d.battery_hour %}<div><dt>Power</dt><dd>{{ d.battery_hour }}% of a standard battery per hour</dd></div>{% endif %}
+  {% if d.compression %}<div><dt>Compressing speed</dt><dd>{{ d.compression }}</dd></div>{% endif %}
+  {% if d.health > 0 %}<div><dt>Health</dt><dd>{{ d.health }}</dd></div>{% endif %}</dl>
+</aside>
+<div class="prose">
+{% capture quote %}{% if s.text %}<blockquote>{{ s.text | paragraphs }}</blockquote>{% endif %}<h2{% endcapture %}{{ content | replace: '<table>', '<table class="data">' | replace_first: '<h2', quote }}
+{% if s.knobs %}<h2>Controls</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Control</th><th>What the game says</th><th>Settings</th></tr></thead><tbody>
+{% for k in s.knobs %}<tr><td>{{ k.name }}</td><td>{{ k.text }}</td><td>{{ k.options | join: "<br>" }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}
+{% if s.jobs.size > 0 %}<h2>Orders</h2>
+{% for j in s.jobs %}<h3>{{ j.name }}</h3>
+{% if j.officer %}<p>Best class: {{ j.officer }}.</p>{% endif %}
+<blockquote>{{ j.text | paragraphs }}</blockquote>
+{% if j.helpers.size > 0 %}<table class="data"><thead><tr><th class="n">Extra sailors</th><th>What the game says</th></tr></thead><tbody>
+{% for h in j.helpers %}<tr><td class="n">{{ forloop.index }}</td><td>{{ h }}</td></tr>
+{% endfor %}</tbody></table>{% endif %}
+{% endfor %}{% endif %}
+{% if d.health > 0 %}<h2>Damage and repair</h2>
+<table class="data"><tbody>
+<tr><th>Health</th><td>{{ d.health }}</td></tr>
+<tr><th>Blast damage that gets through</th><td>{{ d.blast | round }}%</td></tr>
+{% assign inside = false %}{% for p in s.places %}{% if p.room != "On deck" %}{% assign inside = true %}{% endif %}{% endfor %}{% if inside or s.places.size == 0 %}<tr><th>In a flooded room</th><td>{% if d.wet_atm > 1 %}Works up to {{ d.wet_atm }} atm of water pressure. Above that every check has a {{ 100 | minus: d.wet_holds | round }}% chance to take 1 health{% else %}Takes damage as soon as the water is over it and has any pressure{% endif %}{% if s.device2 and s.device2.wet_atm != d.wet_atm %} (Type II: {{ s.device2.wet_atm }} atm){% endif %}</td></tr>{% endif %}
+{% if d.sea_atm > 1 %}<tr><th>Sea pressure it was built for</th><td>{{ d.sea_atm }} atm{% if s.device2 and s.device2.sea_atm != d.sea_atm %} (Type II: {{ s.device2.sea_atm }} atm){% endif %}, see <a href="{{ '/calculators/depth/' | relative_url }}">Depth calculator</a></td></tr>{% endif %}
+<tr><th>Full repair, engineer or sailor</th><td>{{ d.repair_officer }}</td></tr>
+<tr><th>Full repair, other officer</th><td>{{ d.repair_other }}</td></tr>
+<tr><th>Broken completely</th><td>{% if d.parts %}Needs {{ "replacement-parts" | ref: "supplies", "replacement parts" }}{% else %}Repaired without parts{% endif %}</td></tr></tbody></table>
+<p>{{ "handyman" | ref: "crew" }} repairs {{ site.data.rules.data.handyman_speed | minus: 1 | times: 100 | round }}% faster. More in the <a href="{{ '/calculators/flooding/' | relative_url }}">Repair and flooding calculator</a>.</p>{% endif %}
+{% if s.places.size > 0 %}<h2>Where it is</h2>
+<table class="data"><thead><tr><th>U-boat</th><th>Room</th></tr></thead><tbody>
+{% for b in s.boats %}{% assign here = s.places | where: "boat", b %}{% assign names = here | map: "room" | uniq %}<tr><td>{{ b | ref: "boats" }}</td><td><a href="{{ '/interiors/' | append: b | append: '/#' | append: s.id | relative_url }}">{{ names | join: ", " }}</a></td></tr>
+{% endfor %}</tbody></table>{% endif %}
+</div></article>

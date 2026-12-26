@@ -21,11 +21,10 @@ layout: default
 </aside>
 <div class="prose">
 {% include model.html id=s.id alt=s.name %}
-{% unless s.in_traffic %}<p>Convoys, lone ships and patrols never pick this class.</p>{% endunless %}
 {{ content }}
 {% include weapons.html x=s %}
 {% include built.html x=s %}
 {% if s.named.size > 0 %}<h2>Ship names</h2>
 <p>The game has {% assign total = 0 %}{% for n in s.named %}{% assign total = total | plus: n.count %}{% endfor %}{{ total | num }} named ships of this class.</p>
-{% for n in s.named %}<details class="fold"><summary>{{ n.country }} ({{ n.count }})</summary><p>{% if n.ships %}{{ n.ships | join: ", " }}.{% else %}Too many to list.{% endif %}</p></details>{% endfor %}{% endif %}
+{% for n in s.named %}<details class="fold"><summary>{{ n.country }} ({{ n.count }})</summary><p>{{ n.ships | join: ", " }}.</p></details>{% endfor %}{% endif %}
 </div></article>

@@ -1,0 +1,123 @@
+{
+"game_build": "24913406",
+"id": "decorations",
+"title": "Decorations",
+"folder": "Crew",
+"file": "Crew/Decorations",
+"rows": 17,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Type",
+"Points",
+"Amount"
+],
+"rows": [
+[
+"Iron Cross 2nd Class",
+"Medal",
+"Iron Cross",
+"10"
+],
+[
+"Iron Cross 1st Class",
+"Medal",
+"Iron Cross",
+"20"
+],
+[
+"German Cross in Silver",
+"Medal",
+"Iron Cross Non Combatant",
+"80"
+],
+[
+"German Cross in Gold",
+"Medal",
+"Iron Cross",
+"80"
+],
+[
+"Knight's Cross",
+"Medal",
+"Iron Cross",
+"280"
+],
+[
+"Knight's Cross with Oak Leaves",
+"Medal",
+"Iron Cross",
+"640"
+],
+[
+"Knight's Cross with Oak Leaves and Crossed Swords",
+"Medal",
+"Iron Cross",
+"1280"
+],
+[
+"Knight's Cross with Oak Leaves, Crossed Swords and Diamonds",
+"Medal",
+"Iron Cross",
+"2560"
+],
+[
+"Knight's Cross with Golden Oak Leaves, Swords, and Diamonds",
+"Medal",
+"Iron Cross",
+"10240"
+],
+[
+"U-boat War Badge",
+"Medal",
+"War Badge",
+"2"
+],
+[
+"U-boat War Badge with Diamonds",
+"Medal",
+"War Badge",
+"8"
+],
+[
+"U-boat Front Clasp in Bronze",
+"Medal",
+"War Badge",
+"15"
+],
+[
+"U-boat Front Clasp in Silver",
+"Medal",
+"War Badge",
+"25"
+],
+[
+"U-boat Front Clasp in Gold",
+"Medal",
+"War Badge",
+"40"
+],
+[
+"Wound Badge in Black",
+"Medal",
+"Wound Badge",
+"2"
+],
+[
+"Wound Badge in Silver",
+"Medal",
+"Wound Badge",
+"4"
+],
+[
+"Wound Badge in Gold",
+"Medal",
+"Wound Badge",
+"6"
+]
+]
+}
+]
+}

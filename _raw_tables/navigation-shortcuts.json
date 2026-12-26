@@ -1,0 +1,33 @@
+{
+"game_build": "24913406",
+"id": "navigation-shortcuts",
+"title": "Navigation Shortcuts",
+"folder": "The war",
+"file": "Sandbox/Navigation Shortcuts",
+"rows": 1,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Start X",
+"Start Y",
+"End X",
+"End Y",
+"Cost",
+"Width"
+],
+"rows": [
+[
+"Portsmouth Entrance",
+"50.79887",
+"-1.111755",
+"50.77544",
+"-1.105133",
+"1",
+"0"
+]
+]
+}
+]
+}

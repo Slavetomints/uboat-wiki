@@ -1,0 +1,290 @@
+{
+"game_build": "24913406",
+"id": "map-decorations",
+"title": "Map Decorations",
+"folder": "The map",
+"file": "Graphics/Map Decorations",
+"rows": 24,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Prefab Path",
+"Localization Key",
+"Latitude",
+"Longitude",
+"Size",
+"Rotation",
+"Labels Color",
+"World State Tag"
+],
+"rows": [
+[
+"Operation Overlord 1",
+"Images/Map/Operation Overlord 1",
+"Operation Overlord",
+"48.50626",
+"-0.6587812",
+"3000",
+"0",
+"1",
+"Overlord1"
+],
+[
+"Siegfried Line Campaign",
+"Images/Map/Operation Overlord 1",
+"Siegfried Line Campaign",
+"49.7949",
+"3.002284",
+"3000",
+"0",
+"1",
+"Siegfried_Line_Campaign"
+],
+[
+"Ardennes Counteroffensive",
+"Images/Map/Red Army Offensive 1",
+"Ardennes Counteroffensive",
+"50.35191",
+"7.723345",
+"3000",
+"0",
+"1",
+"Ardennes_Counteroffensive"
+],
+[
+"Western Allied Invasion of Germany",
+"Images/Map/Operation Overlord 1",
+"Western Allied Invasion of Germany",
+"49.94619",
+"7.261338",
+"3000",
+"0",
+"1",
+"Western_Allied_Invasion_Of_Germany"
+],
+[
+"Invasion of Poland by Germany",
+"Images/Map/Invasion of Poland by Germany",
+"Invasion of Poland by Germany",
+"53.12554",
+"17.67743",
+"3000",
+"0",
+"1",
+"Invasion_Of_Poland_By_Germany"
+],
+[
+"Invasion of Poland by USSR",
+"Images/Map/Invasion of Poland by USSR",
+"Invasion of Poland by USSR",
+"52.99738",
+"25.9",
+"3000",
+"0",
+"1",
+"Invasion_Of_Poland_By_USSR"
+],
+[
+"Invasion of Western Europe",
+"Images/Map/Invasion of Western Europe",
+"Invasion of Western Europe",
+"50.08231",
+"6.749602",
+"3000",
+"0",
+"1",
+"Invasion_Of_France,!Netherlands_Occupied,!Belgium_Occupied"
+],
+[
+"Invasion of Western Europe 2",
+"Images/Map/Invasion of Western Europe 2",
+"Invasion of Western Europe",
+"50.08231",
+"6.749602",
+"3000",
+"0",
+"1",
+"Invasion_Of_France,Netherlands_Occupied,!Belgium_Occupied"
+],
+[
+"Invasion of Western Europe 3",
+"Images/Map/Invasion of Western Europe 3",
+"Battle of France",
+"50.08231",
+"6.749602",
+"3000",
+"0",
+"1",
+"Invasion_Of_France,Netherlands_Occupied,Belgium_Occupied"
+],
+[
+"Operation Barbarossa 1",
+"Images/Map/Operation Barbarossa 1",
+"Operation Barbarossa",
+"52.358",
+"29.01381",
+"3000",
+"0",
+"1",
+"Barbarossa0"
+],
+[
+"Operation Barbarossa 2",
+"Images/Map/Operation Barbarossa 1",
+"Operation Barbarossa",
+"53.60877",
+"34.53735",
+"3000",
+"0",
+"1",
+"Barbarossa1,!Battle_of_Stalingrad"
+],
+[
+"Battle of Stalingrad",
+"Images/Map/Operation Barbarossa 1",
+"Battle of Stalingrad",
+"47.18599",
+"41.61034",
+"3000",
+"0",
+"1",
+"Battle_of_Stalingrad"
+],
+[
+"Battle of Kursk",
+"Images/Map/Operation Barbarossa 1",
+"Battle of Kursk",
+"50.60406",
+"38.81439",
+"3000",
+"0",
+"1",
+"Battle_of_Kursk"
+],
+[
+"Red Army Offensive",
+"Images/Map/Red Army Offensive 1",
+"Red Army Offensive",
+"50.70879",
+"36.99295",
+"3000",
+"0",
+"1",
+"Barbarossa3,!Battle_of_Kursk"
+],
+[
+"Red Army Offensive 2",
+"Images/Map/Red Army Offensive 1",
+"Red Army Offensive",
+"51.57518",
+"29.6045",
+"3000",
+"0",
+"1",
+"Barbarossa4,!Battle_of_Kursk"
+],
+[
+"Red Army Offensive 3",
+"Images/Map/Red Army Offensive 1",
+"Red Army Offensive",
+"53.82679",
+"26.63951",
+"3500",
+"0",
+"1",
+"Barbarossa5,!Vistula_Oder_Offensive,!Germany_Surrender,!Poland_Influence_USSR"
+],
+[
+"Vistula-Oder Offensive",
+"Images/Map/Red Army Offensive 1",
+"Vistula-Oder Offensive",
+"52.28034",
+"23.26451",
+"3500",
+"0",
+"1",
+"Vistula_Oder_Offensive"
+],
+[
+"Battle of Berlin",
+"Images/Map/Red Army Offensive 1",
+"Battle of Berlin",
+"52.19571",
+"17.45172",
+"3500",
+"0",
+"1",
+"Battle_Of_Berlin"
+],
+[
+"The Blitz 1",
+"Images/Map/The Blitz 1",
+"The Blitz",
+"51.82339",
+"-0.3622516",
+"2450",
+"0",
+"1",
+"The_Blitz"
+],
+[
+"Operation Torch 1",
+"Images/Map/Operation Overlord 1",
+"Operation Torch",
+"33.2727",
+"-6.204606",
+"3000",
+"0",
+"1",
+"Operation_Torch"
+],
+[
+"Tunisian Campaign",
+"Images/Map/Operation Overlord 1",
+"Tunisian Campaign",
+"34.40182",
+"5.108017",
+"2500",
+"0",
+"1",
+"Tunisian_Campaign"
+],
+[
+"East African Campaign 1",
+"Images/Map/East African Campaign 1",
+"East African Campaign",
+"3.064507",
+"42.92934",
+"3000",
+"0",
+"1",
+"East_African_Campaign"
+],
+[
+"Italian Campaign 1",
+"Images/Map/East African Campaign 1",
+"Italian Campaign",
+"37.58581",
+"14.49621",
+"2400",
+"0",
+"1",
+"Italian_Campaign_1"
+],
+[
+"Italian Campaign 2",
+"Images/Map/East African Campaign 1",
+"Italian Campaign",
+"40.10797",
+"16.10459",
+"2400",
+"0",
+"1",
+"Italian_Campaign_2"
+]
+]
+}
+]
+}

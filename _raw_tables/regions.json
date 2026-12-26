@@ -1,0 +1,99 @@
+{
+"game_build": "24913406",
+"id": "regions",
+"title": "Regions",
+"folder": "The war",
+"file": "Sandbox/Regions",
+"rows": 20,
+"groups": [
+{
+"name": "Name",
+"columns": [
+"Name",
+"More values"
+],
+"rows": [
+[
+"Name",
+"Speedup"
+],
+[
+"North Sea",
+"1"
+],
+[
+"North-West Atlantic",
+"1"
+],
+[
+"North-East Atlantic",
+"1"
+],
+[
+"Western Approaches",
+"1"
+],
+[
+"South Atlantic",
+"1"
+],
+[
+"English Channel",
+"1"
+],
+[
+"Arctic Ocean",
+"1"
+],
+[
+"Norwegian Sea",
+"1"
+],
+[
+"North Pacific Ocean",
+"1"
+],
+[
+"South Pacific Ocean",
+"1"
+],
+[
+"Indian Ocean",
+"1"
+],
+[
+"Baltic Sea",
+"1"
+],
+[
+"Mediterranean Sea",
+"1"
+],
+[
+"German Reich Coast",
+"1"
+],
+[
+"British Coast",
+"1"
+],
+[
+"USA Coast",
+"1"
+],
+[
+"Canadian Coast",
+"1"
+],
+[
+"Drake Passage",
+"1"
+],
+[
+"Black Sea",
+"1"
+]
+]
+}
+]
+}

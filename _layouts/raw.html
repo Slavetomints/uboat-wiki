@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+<p>The table as it is in the game files. Click a column to sort by it. <a href="{{ '/data/raw/' | append: page.raw | append: '.csv' | relative_url }}">Download as CSV</a></p>
+{% raw_table %}

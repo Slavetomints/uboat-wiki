@@ -1,0 +1,79 @@
+{
+"game_build": "24913406",
+"id": "advisor",
+"title": "Advisor",
+"folder": "Crew",
+"file": "Crew/Advisor",
+"rows": 15,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Weight"
+],
+"rows": [
+[
+"ActivateEventAnchorAction",
+"2.5"
+],
+[
+"BlockLeakAction",
+"4"
+],
+[
+"CheckAmmoStorageAction",
+"3"
+],
+[
+"HydrophoneUseAction",
+"2"
+],
+[
+"InspectionAction",
+"2.5"
+],
+[
+"ManageEnginesAction",
+"2"
+],
+[
+"MedicalAidAction",
+"1"
+],
+[
+"ObserveAction",
+"4"
+],
+[
+"OpenCompartmentStorageAction",
+"3"
+],
+[
+"OpenStorageAction",
+"3"
+],
+[
+"RadioListenAction",
+"2"
+],
+[
+"RepairAction",
+"5"
+],
+[
+"SwitchPowerAction",
+"3.5"
+],
+[
+"UseNavigationTableAction",
+"4"
+],
+[
+"SalvageReplacementParts",
+"1"
+]
+]
+}
+]
+}

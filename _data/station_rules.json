@@ -1,0 +1,92 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "diesel_fuel": [
+   10,
+   30
+  ],
+  "motor_energy": [
+   5,
+   15
+  ],
+  "gear_seconds": [
+   7,
+   4.2,
+   2.1
+  ],
+  "gear_locked": 4,
+  "nav_fuel": [
+   10,
+   20
+  ],
+  "radio_range": 20,
+  "peri_sight": [
+   20,
+   45
+  ],
+  "peri_aim": [
+   30,
+   50
+  ],
+  "bridge_sight": [
+   25,
+   50
+  ],
+  "bridge_aim": [
+   15,
+   30
+  ],
+  "lead_each": 5,
+  "guard": [
+   {
+    "sailors": 1,
+    "sea": 5,
+    "blast": 5.3,
+    "sea_mechanic": 10,
+    "blast_mechanic": 11.1
+   },
+   {
+    "sailors": 2,
+    "sea": 10,
+    "blast": 11.1,
+    "sea_mechanic": 20,
+    "blast_mechanic": 25
+   }
+  ],
+  "flaw_times": 8,
+  "flaw_depth": 300,
+  "flaw_wait": 30,
+  "deck_cargo_m": 15,
+  "planes_force": 2,
+  "scrap_seconds": 100,
+  "dirt_percent": 50,
+  "dirt_hours": 8.7,
+  "dirt_full_hours": 17.4,
+  "cook_minutes": 20,
+  "cook_waste": 35,
+  "cook_text": 4,
+  "galley_kg": 600,
+  "food_types_as_cook": 20,
+  "compress_air": 35,
+  "flask_atm": 240,
+  "radio_from": 3,
+  "radio_gone": 23,
+  "vent_minutes": 75.76,
+  "vent_kg": 40,
+  "hatch_atm": 9,
+  "hatch_water_m": 1,
+  "deck_hatch_m": 2.5,
+  "pump_none_m": 200,
+  "ping_shallow": 125,
+  "ping_deep": 1000,
+  "radio_other": 33.33,
+  "hydro_other": 50,
+  "repair_other": 33.33,
+  "large_kg": 270,
+  "fuel_kg": {
+   "type-iia": 13750.0,
+   "type-iid": 39000.0,
+   "type-viib": 50000.0
+  }
+ }
+}

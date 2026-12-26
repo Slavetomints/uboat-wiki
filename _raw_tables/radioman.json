@@ -1,0 +1,113 @@
+{
+"game_build": "24913406",
+"id": "radioman",
+"title": "Officer classes: Radioman",
+"folder": "Crew skills",
+"file": "CharacterClasses/Radioman",
+"rows": 13,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Category",
+"Requirement",
+"Is Free",
+"More values"
+],
+"rows": [
+[
+"Move",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Fatigue",
+"Hidden",
+"",
+"True",
+""
+],
+[
+"Authority",
+"Hidden",
+"",
+"True",
+"FollowersLimit = 1; Role = RadiomanFollower"
+],
+[
+"RadiomanAuthority1",
+"Hidden",
+"",
+"True",
+"FollowersLimit = 1"
+],
+[
+"Radioman",
+"Basic",
+"",
+"True",
+""
+],
+[
+"Medical Training",
+"Basic",
+"Radioman",
+"False",
+""
+],
+[
+"Sensitive Hearing",
+"Basic",
+"Radioman",
+"False",
+"AmbientVolumeScale = 0.55; PropellerVolumeGain = 1.25; HydrophoneRange = 1.1"
+],
+[
+"Radio Usage Practice",
+"Basic",
+"Radioman",
+"False",
+""
+],
+[
+"Medical Coordinator",
+"Advanced",
+"Radioman",
+"False",
+""
+],
+[
+"Propeller Recognition",
+"Advanced",
+"Radioman",
+"False",
+"AmbientVolumeScale = 0.55; PropellerVolumeGain = 1.25"
+],
+[
+"Advanced Communications",
+"6AHidden",
+"",
+"False",
+""
+],
+[
+"Advanced Equipment",
+"6BHidden",
+"",
+"False",
+""
+],
+[
+"Researcher",
+"6CHidden",
+"",
+"False",
+""
+]
+]
+}
+]
+}

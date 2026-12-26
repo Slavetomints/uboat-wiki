@@ -1,0 +1,4104 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "command-station",
+   "name": "Command station",
+   "group": "Command and steering",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 56.3,
+     "y": 66,
+     "px": 56.3,
+     "py": 66.0
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 56.3,
+     "y": 66,
+     "px": 56.3,
+     "py": 66.0
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.4,
+     "y": 70.7,
+     "px": 56.32,
+     "py": 72.48
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.4,
+     "y": 70.7,
+     "px": 56.32,
+     "py": 72.48
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.4,
+     "y": 70.7,
+     "px": 56.32,
+     "py": 72.48
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Commanding",
+     "officer": "Leader",
+     "text": "This officer is currently monitoring the situation from the control room. He will send sailors to other stations on the ship to carry his orders and bring back reports.\nThis officer will refuse to rest until combat is over.",
+     "helpers": [
+      "The sailor communicates with his officer and various stations on the ship. All tasks on the ship are executed 5% faster or better.",
+      "The sailor communicates with his officer and various stations on the ship. All tasks on the ship are executed 10% faster or better."
+     ]
+    },
+    {
+     "name": "Damage control",
+     "officer": "Engineer or Radioman",
+     "text": "This officer is currently supervising damage control procedures on the ship from the control room. He will send sailors assigned to him to look for hidden damage around the ship and repair minor issues.\nThis officer will refuse to rest until combat is over.",
+     "helpers": [
+      "Due to keeping devices in good condition with regular maintenance, the chance that they will become damaged in any occurrence decreases by 10%. The sailor also inspects compartments for hidden damages.",
+      "Due to keeping devices in a good condition through regular maintenance, the chance that they will become damaged in any occurrence decreases by 20%. The sailor also inspects compartments for hidden damages."
+     ]
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "helmsman-station",
+   "name": "Helmsman station",
+   "group": "Command and steering",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 50.8,
+     "y": 66,
+     "px": 50.8,
+     "py": 66.0
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 50.8,
+     "y": 66,
+     "px": 50.8,
+     "py": 66.0
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 40.5,
+     "y": 69,
+     "px": 40.5,
+     "py": 69.0
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 40.5,
+     "y": 69,
+     "px": 40.5,
+     "py": 69.0
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 40.5,
+     "y": 69,
+     "px": 40.5,
+     "py": 69.0
+    }
+   ],
+   "jobs": [],
+   "watches": [
+    {
+     "name": "Helmsman Station",
+     "people": 1
+    }
+   ],
+   "device": {
+    "health": 0
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "depth-steers-station",
+   "name": "Depth steers station",
+   "group": "Command and steering",
+   "text": "A station which allows the rotation of ship’s vertical steers on the bow and stern. The operation of the steers can be manual or automatic using an electric engine which rotates the steers. The first method is less accurate and might make it impossible to maintain periscope depth during poor weather, whereas in the second one, the working engines emit a sound which may make it easier for enemies to detect your ship.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 52.7,
+     "y": 58.2,
+     "px": 52.7,
+     "py": 58.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 52.7,
+     "y": 58.2,
+     "px": 52.7,
+     "py": 58.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 41.5,
+     "y": 61.1,
+     "px": 41.33,
+     "py": 59.96
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 41.5,
+     "y": 61.1,
+     "px": 41.33,
+     "py": 59.96
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 41.5,
+     "y": 61.1,
+     "px": 41.33,
+     "py": 59.96
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Improving depth keeping",
+     "officer": "Engineer",
+     "text": "Officer works on improving the depth keeping of the boat and prevents, for example, accidental broaching to the surface. Diving times are also improved.",
+     "helpers": []
+    }
+   ],
+   "watches": [
+    {
+     "name": "Depth Steers Station",
+     "people": 2
+    }
+   ],
+   "device": {
+    "health": 1,
+    "blast": 40,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 8,
+    "wet_holds": 25,
+    "sea_atm": 15,
+    "noise": 0.009
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "group": "Command and steering",
+   "text": "The valve column allows for blowing and flooding the ballast tanks on our ship.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 45.3,
+     "y": 56.2,
+     "px": 45.3,
+     "py": 56.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 45.3,
+     "y": 56.2,
+     "px": 45.3,
+     "py": 56.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 43.9,
+     "y": 58.7,
+     "px": 43.9,
+     "py": 58.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 43.9,
+     "y": 58.7,
+     "px": 43.9,
+     "py": 58.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 43.9,
+     "y": 58.7,
+     "px": 43.9,
+     "py": 58.7
+    }
+   ],
+   "jobs": [],
+   "watches": [
+    {
+     "name": "Valves",
+     "people": 1
+    }
+   ],
+   "device": {
+    "health": 1,
+    "blast": 50,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 6,
+    "wet_holds": 60,
+    "sea_atm": 1
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "navigators-station",
+   "name": "Navigator's station",
+   "group": "Command and steering",
+   "text": "Officer assigned to the navigator's table will determine boat's position in world by measuring celestial objects positions and considering ocean currents. Neglecting that may lead to major uncertainty where the boat is located at a given time.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 47.7,
+     "y": 48.7,
+     "px": 47.7,
+     "py": 48.7
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 47.7,
+     "y": 48.7,
+     "px": 47.7,
+     "py": 48.7
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56,
+     "y": 52.2,
+     "px": 56.0,
+     "py": 52.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56,
+     "y": 52.2,
+     "px": 56.0,
+     "py": 52.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56,
+     "y": 52.2,
+     "px": 56.0,
+     "py": 52.2
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Navigation",
+     "officer": "Leader",
+     "text": "Officer constantly updates our position, eliminating risk to get lost when our ship is on the open sea.",
+     "helpers": [
+      "Thanks to better navigation we will save 10% more fuel and energy.",
+      "Thanks to better navigation we will save 20% more fuel and energy."
+     ]
+    },
+    {
+     "name": "Fixing ship position",
+     "officer": "Leader",
+     "text": "We are lost. Officer is determining our position on the map back again.",
+     "helpers": [
+      "Fixing ship position is 100% faster.",
+      "Fixing ship position is 200% faster."
+     ]
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "gyrocompass",
+   "name": "Gyrocompass",
+   "group": "Command and steering",
+   "text": "An operating gyrocompass reduces navigation errors by four times.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 50.7,
+     "y": 65.2,
+     "px": 50.7,
+     "py": 65.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 50.7,
+     "y": 65.2,
+     "px": 50.7,
+     "py": 65.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.5,
+     "y": 69,
+     "px": 47.4,
+     "py": 71.61
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.5,
+     "y": 69,
+     "px": 47.4,
+     "py": 71.61
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.5,
+     "y": 69,
+     "px": 47.4,
+     "py": 71.61
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 0,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "noise": 0.006,
+    "battery_hour": 1.7
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "echosounder",
+   "name": "Echosounder",
+   "group": "Command and steering",
+   "text": "A device whose purpose is to measure the depth at which the seabed is located.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 41.2,
+     "y": 54.7,
+     "px": 41.2,
+     "py": 54.7
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 41.2,
+     "y": 54.7,
+     "px": 41.2,
+     "py": 54.7
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 51.4,
+     "y": 55.2,
+     "px": 51.4,
+     "py": 55.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 51.4,
+     "y": 55.2,
+     "px": 51.4,
+     "py": 55.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 51.4,
+     "y": 55.2,
+     "px": 51.4,
+     "py": 55.2
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "light-switch",
+   "name": "Light switch",
+   "group": "Command and steering",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 32.3,
+     "y": 49.5,
+     "px": 31.73,
+     "py": 47.63
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 32.3,
+     "y": 49.5,
+     "px": 31.73,
+     "py": 47.63
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 48.2,
+     "y": 51.1,
+     "px": 48.2,
+     "py": 51.07
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 48.2,
+     "y": 51.1,
+     "px": 48.2,
+     "py": 51.07
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 48.2,
+     "y": 51.1,
+     "px": 48.2,
+     "py": 51.07
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 0
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 50.2,
+     "y": 26.4,
+     "px": 50.2,
+     "py": 26.4
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 49.9,
+     "y": 26,
+     "px": 49.9,
+     "py": 26.0
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 52,
+     "y": 22.6,
+     "px": 52.0,
+     "py": 22.6
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 52,
+     "y": 22.6,
+     "px": 52.0,
+     "py": 22.6
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 52,
+     "y": 26.6,
+     "px": 52.0,
+     "py": 26.6
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Conning Tower Observation",
+     "officer": "Leader",
+     "text": "Officer watches for targets increasing u-boat's sight range.",
+     "helpers": [
+      "The range of the observation increases by 25%.",
+      "The range of the observation increases by 50%."
+     ]
+    }
+   ],
+   "watches": [
+    {
+     "name": "Observation",
+     "people": 2
+    }
+   ],
+   "device": {
+    "health": 3,
+    "blast": 100,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "sight_km": 8.5,
+    "group_km": 31,
+    "steady": 70,
+    "aim": 1.5
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "targeting-sight",
+   "name": "Targeting sight",
+   "group": "Lookout and attack",
+   "text": "The targeting sight automatically sends a location to the torpedo room. It is the most efficient equipment for visual observation on the ship.",
+   "places": [
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 52.7,
+     "y": 10.7,
+     "px": 52.45,
+     "py": 9.74
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 55.4,
+     "y": 8.9,
+     "px": 55.1,
+     "py": 8.99
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 55.4,
+     "y": 8.9,
+     "px": 55.1,
+     "py": 8.99
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 55.4,
+     "y": 13.6,
+     "px": 55.1,
+     "py": 13.69
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Targeting Sight Observation",
+     "officer": "Leader",
+     "text": "Officer watches for targets increasing u-boat's sight range. If ordered, he can work on a torpedo solution at a chosen target.",
+     "helpers": [
+      "The range of the observation and the aiming speed increases by 25%.",
+      "The range of the observation and the aiming speed increases by 50%."
+     ]
+    }
+   ],
+   "watches": [],
+   "device": {
+    "health": 0,
+    "sight_km": 8.5,
+    "group_km": 31,
+    "steady": 90,
+    "aim": 1.5
+   },
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "attack-periscope",
+   "name": "Attack periscope",
+   "group": "Lookout and attack",
+   "text": "The attack periscope is, as the name suggests, used to locate enemy ships thanks to a stadimeter and better stability.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Conning Tower",
+     "side": "starboard",
+     "x": 51.3,
+     "y": 9.2,
+     "px": 51.3,
+     "py": 9.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Conning Tower",
+     "side": "starboard",
+     "x": 51.3,
+     "y": 9.2,
+     "px": 51.3,
+     "py": 9.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Conning Tower",
+     "side": "starboard",
+     "x": 46.2,
+     "y": 23.7,
+     "px": 46.2,
+     "py": 23.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Conning Tower",
+     "side": "starboard",
+     "x": 46.2,
+     "y": 23.7,
+     "px": 46.2,
+     "py": 23.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Conning Tower",
+     "side": "starboard",
+     "x": 46.2,
+     "y": 23.7,
+     "px": 46.2,
+     "py": 23.7
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Attack Periscope Observation",
+     "officer": "Leader",
+     "text": "Officer watches for targets increasing u-boat's sight range. If ordered, he can aim torpedoes at a chosen target.",
+     "helpers": [
+      "The sailor operates a torpedo data computer and allows officer to focus on observation. The range of observation increases by 15% and the aiming speed by 25%.",
+      "The sailor uses an observation periscope and supports the officer. The overall sight range increases by 20% and the aiming speed by 20%."
+     ]
+    }
+   ],
+   "watches": [],
+   "device": {
+    "health": 3,
+    "blast": 65,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "sight_km": 5,
+    "group_km": 14,
+    "length_m": 6,
+    "steady": 88
+   },
+   "device2": {
+    "health": 3,
+    "blast": 65,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "sight_km": 5,
+    "group_km": 14,
+    "length_m": 4.26,
+    "steady": 88
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "observation-periscope",
+   "name": "Observation periscope",
+   "group": "Lookout and attack",
+   "text": "The observation periscope is designed for sky observation and quickly looking around a ship. It can be successfully used to locate an enemy, although it is not the most effective.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 57,
+     "y": 40.9,
+     "px": 57.0,
+     "py": 40.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 57,
+     "y": 40.9,
+     "px": 57.0,
+     "py": 40.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 42.2,
+     "y": 65.9,
+     "px": 42.37,
+     "py": 67.04
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 42.2,
+     "y": 65.9,
+     "px": 42.37,
+     "py": 67.04
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 42.2,
+     "y": 65.9,
+     "px": 42.37,
+     "py": 67.04
+    }
+   ],
+   "jobs": [],
+   "watches": [
+    {
+     "name": "Observation Periscope",
+     "people": 1
+    }
+   ],
+   "device": {
+    "health": 3,
+    "blast": 65,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "sight_km": 5,
+    "group_km": 10,
+    "length_m": 3.8,
+    "steady": 82
+   },
+   "device2": {
+    "health": 3,
+    "blast": 65,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "sight_km": 5,
+    "group_km": 10,
+    "length_m": 3.26,
+    "steady": 88
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "torpedo-calculator",
+   "name": "Torpedo calculator",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 47.6,
+     "y": 17.4,
+     "px": 47.6,
+     "py": 17.4
+    },
+    {
+     "boat": "type-iid",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 47.6,
+     "y": 17.4,
+     "px": 47.6,
+     "py": 17.4
+    },
+    {
+     "boat": "type-viib",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55,
+     "y": 19.5,
+     "px": 55.32,
+     "py": 18.31
+    },
+    {
+     "boat": "type-viic",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55,
+     "y": 19.2,
+     "px": 55.29,
+     "py": 19.22
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55,
+     "y": 19.2,
+     "px": 55.29,
+     "py": 19.22
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "knobs": [
+    {
+     "name": "Angle on bow",
+     "text": "This dial should be set to a value that was measured at a periscope or UZO.",
+     "options": []
+    },
+    {
+     "name": "Distance to target",
+     "text": "This dial should be set to a value that was measured at a periscope or UZO.",
+     "options": []
+    },
+    {
+     "name": "Targeted ship's speed",
+     "text": "This dial should be set to a value that was measured at a periscope or UZO.",
+     "options": []
+    },
+    {
+     "name": "Target length",
+     "text": "This knob specifies a spread of torpedoes in salvo expressed in meters along the course line of the target.",
+     "options": []
+    },
+    {
+     "name": "Target bearing",
+     "text": "This dial determines a bearing at the target. You can set it manually or use a lever at the right to transmit bearing automatically from the periscope or UZO.",
+     "options": []
+    },
+    {
+     "name": "Gyro angle",
+     "text": "This is the main output of the calculator. The gyro angle is passed to the torpedoes via selsyn transmitters.",
+     "options": []
+    },
+    {
+     "name": "Parallax correction",
+     "text": "This dial is used internally by the calculator to make the final computations.",
+     "options": []
+    },
+    {
+     "name": "Stored course delta",
+     "text": "This dial is used internally by the calculator to make the final computations.",
+     "options": []
+    },
+    {
+     "name": "Impact angle",
+     "text": "This dial is used internally by the calculator to make the final computations.",
+     "options": []
+    },
+    {
+     "name": "Salvo spread",
+     "text": "This value is passed to the selected receiver in one of the torpedo rooms to spread the torpedoes in a salvo over a correct angle.",
+     "options": []
+    },
+    {
+     "name": "Parallax mode",
+     "text": "Use this knob to select, if computations should be done for bow or aft torpedo tubes.",
+     "options": [
+      "Forward",
+      "Backward"
+     ]
+    },
+    {
+     "name": "Torpedo speed",
+     "text": "Select desired torpedo speed, for which to perform computations.",
+     "options": []
+    },
+    {
+     "name": "Torpedo range",
+     "text": "The value set by this knob isn't used by the calculator and is only for the reference of the operator.",
+     "options": []
+    },
+    {
+     "name": "Max distance to target",
+     "text": "",
+     "options": []
+    },
+    {
+     "name": "Aob tracking enabled",
+     "text": "Angle on bow tracking is enabled. Angle on bow tracking is disabled.",
+     "options": []
+    },
+    {
+     "name": "Aob motor on",
+     "text": "Angle on bow motor is enabled. Angle on bow motor is disabled.",
+     "options": []
+    },
+    {
+     "name": "Bearing follow-up disabled",
+     "text": "Bearing tracking is currently disabled and it's possible to use the bearing knob to set the bearing manually. The calculator is set to track bearing from external transmitter, but none is connected. The calculator is currently receiving bearing from attack periscope. The calculator is currently receiving bearing from observation periscope. The calculator is currently receiving bearing from UZO.",
+     "options": []
+    },
+    {
+     "name": "Own angular speed",
+     "text": "Use this knob to set the angular velocity of the U-boat, if torpedoes are launched during a turn.",
+     "options": []
+    },
+    {
+     "name": "Parallax motor enabled",
+     "text": "Parallax motor is enabled. Parallax motor is disabled. Use parallax adjustment knob to find solution manually.",
+     "options": []
+    },
+    {
+     "name": "Salvo spread angle motor enabled",
+     "text": "Salvo spread angle motor is enabled. Salvo spread angle motor is disabled. It's possible to set it manually using a dedicated knob.",
+     "options": []
+    },
+    {
+     "name": "Deflection angle",
+     "text": "This dial is used internally by the calculator to make the final computations.",
+     "options": []
+    }
+   ],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "torpedo-fire-control-boxes",
+   "name": "Torpedo fire control boxes",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 48.3,
+     "y": 59.2,
+     "px": 48.3,
+     "py": 59.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 48.3,
+     "y": 59.2,
+     "px": 48.3,
+     "py": 59.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.7,
+     "y": 63.8,
+     "px": 56.78,
+     "py": 62.02
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.7,
+     "y": 63.8,
+     "px": 56.78,
+     "py": 62.02
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 56.7,
+     "y": 63.8,
+     "px": 56.78,
+     "py": 62.02
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "knobs": [
+    {
+     "name": "Launch mode",
+     "text": "",
+     "options": [
+      "One tube",
+      "Salvo",
+      "Salvo during a turn",
+      "Off"
+     ]
+    },
+    {
+     "name": "Salvo type",
+     "text": "",
+     "options": [
+      "Off",
+      "Tubes I, III, II, IV",
+      "Tubes I, II, IV",
+      "Tubes I, II",
+      "Tubes I, IV",
+      "Tubes II, III",
+      "Tubes I, III",
+      "Tubes II, IV"
+     ]
+    },
+    {
+     "name": "Salvo type, Type II",
+     "text": "",
+     "options": [
+      "Off",
+      "Tubes I, II, III",
+      "Tubes I, III",
+      "Tubes II, III",
+      "Tubes I, II"
+     ]
+    },
+    {
+     "name": "Active launch lever",
+     "text": "",
+     "options": [
+      "Off",
+      "Bridge",
+      "UZO"
+     ]
+    },
+    {
+     "name": "Target gyro angle receiver",
+     "text": "",
+     "options": [
+      "Off",
+      "Bow",
+      "Stern"
+     ]
+    },
+    {
+     "name": "Active bearing transmitter",
+     "text": "",
+     "options": [
+      "None",
+      "Attack periscope",
+      "UZO",
+      "Observation periscope"
+     ]
+    }
+   ],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "torpedo-launch-lever",
+   "name": "Torpedo launch lever",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 46.3,
+     "y": 20.1,
+     "px": 46.3,
+     "py": 20.1
+    },
+    {
+     "boat": "type-iid",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 46.3,
+     "y": 20.1,
+     "px": 46.3,
+     "py": 20.1
+    },
+    {
+     "boat": "type-viib",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.4,
+     "y": 21.7,
+     "px": 53.96,
+     "py": 21.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.2,
+     "y": 18.8,
+     "px": 53.92,
+     "py": 18.66
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.2,
+     "y": 18.8,
+     "px": 53.92,
+     "py": 18.66
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "gyro-angle-receivers",
+   "name": "Gyro angle receivers",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 36.9,
+     "y": 62.2,
+     "px": 36.9,
+     "py": 62.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 36.9,
+     "y": 62.2,
+     "px": 36.9,
+     "py": 62.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 19.7,
+     "y": 67.9,
+     "px": 19.7,
+     "py": 67.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 87.5,
+     "y": 46.7,
+     "px": 87.4,
+     "py": 46.45
+    },
+    {
+     "boat": "type-viic",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 19.7,
+     "y": 67.9,
+     "px": 19.7,
+     "py": 67.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 87.5,
+     "y": 46.7,
+     "px": 87.4,
+     "py": 46.45
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 19.7,
+     "y": 67.9,
+     "px": 19.7,
+     "py": 67.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 87.5,
+     "y": 46.7,
+     "px": 87.4,
+     "py": 46.45
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "knobs": [
+    {
+     "name": "Gyro angle receiver panel",
+     "text": "",
+     "options": []
+    },
+    {
+     "name": "Selected angle setting mode",
+     "text": "This knob determines which value is set using the hand-wheel on the right.",
+     "options": [
+      "Manual salvo angle, Automatic gyro",
+      "Manual salvo angle",
+      "Manual gyro angle"
+     ]
+    },
+    {
+     "name": "Gyro angle",
+     "text": "Outer window points to a value currently set on the torpedoes. Inner pointer indicates a value received from the torpedo calculator.",
+     "options": []
+    },
+    {
+     "name": "Torpedo gyro angle",
+     "text": "Use this hand-wheel to manually set the gyro angle on the loaded torpedoes.",
+     "options": []
+    },
+    {
+     "name": "Salvo spread angle",
+     "text": "Outer window points to a value currently set on the torpedoes. Inner pointer indicates a value received from the torpedo calculator.",
+     "options": []
+    },
+    {
+     "name": "Torpedo salvo spread angle",
+     "text": "Use this hand-wheel to manually set the salvo spread angle on the loaded torpedoes.",
+     "options": []
+    },
+    {
+     "name": "Selected salvo size",
+     "text": "This knob determines a size of the torpedo salvo for the purpose of setting gyro angles correctly on the individual torpedoes.",
+     "options": []
+    },
+    {
+     "name": "Fast synchronization switch",
+     "text": "This switch can be used to speed up the synchronization of gyro angle on the torpedoes with the one received from the torpedo calculator.",
+     "options": []
+    }
+   ],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "torpedo-tubes",
+   "name": "Torpedo tubes",
+   "group": "Lookout and attack",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 20.7,
+     "y": 53,
+     "px": 20.7,
+     "py": 53.0
+    },
+    {
+     "boat": "type-iid",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 20.7,
+     "y": 53,
+     "px": 20.7,
+     "py": 53.0
+    },
+    {
+     "boat": "type-viib",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 11.5,
+     "y": 57.5,
+     "px": 11.5,
+     "py": 57.5
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 88.6,
+     "y": 49.4,
+     "px": 88.7,
+     "py": 49.65
+    },
+    {
+     "boat": "type-viic",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 11.5,
+     "y": 57.5,
+     "px": 11.5,
+     "py": 57.5
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 88.6,
+     "y": 49.4,
+     "px": 88.7,
+     "py": 49.65
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 11.5,
+     "y": 57.5,
+     "px": 11.5,
+     "py": 57.5
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 88.6,
+     "y": 49.4,
+     "px": 88.7,
+     "py": 49.65
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Loading Torpedoes",
+     "officer": "Engineer",
+     "text": "Officer loads torpedoes to the tubes.",
+     "helpers": [
+      "Loading speed will increase by about 300%.",
+      "Loading speed will increase by about 500%."
+     ]
+    },
+    {
+     "name": "Loading Torpedoes",
+     "officer": "Engineer",
+     "text": "Officer performs a full maintenance of the torpedoes and loads them to the tubes.",
+     "helpers": [
+      "Loading speed will increase by about 300%.",
+      "Loading speed will increase by about 500%."
+     ]
+    },
+    {
+     "name": "Torpedo maintenance",
+     "officer": "Engineer",
+     "text": "Officer is performing maintenance work on the torpedo to eliminate the risk of a dud.",
+     "helpers": [
+      "Maintenance speed will increase by about 100%.",
+      "Maintenance speed will increase by about 200%."
+     ]
+    },
+    {
+     "name": "Loading Mines",
+     "officer": "Engineer",
+     "text": "Officer loads mines to the tubes.",
+     "helpers": [
+      "Loading speed will increase by about 300%.",
+      "Loading speed will increase by about 500%."
+     ]
+    }
+   ],
+   "watches": [],
+   "device": {
+    "health": 4,
+    "blast": 60,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 15
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "searchlight",
+   "name": "Searchlight",
+   "group": "Lookout and attack",
+   "text": "An operating searchlight increases our sight range at night and during bad weather conditions.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 52.4,
+     "y": 11.8,
+     "px": 52.4,
+     "py": 11.8
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 54.2,
+     "y": 16.4,
+     "px": 54.45,
+     "py": 17.36
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 57.4,
+     "y": 8.3,
+     "px": 57.7,
+     "py": 8.21
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 57.4,
+     "y": 8.3,
+     "px": 57.7,
+     "py": 8.21
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 57.4,
+     "y": 13,
+     "px": 57.7,
+     "py": 12.91
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 100,
+    "repair": 60,
+    "parts": false,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "radio-room",
+   "name": "Radio room",
+   "group": "Radio and listening",
+   "text": "Radiomen can use equipment in this room to receive transmissions that we receive or send our own reports to Command HQ (BdU).",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 42.9,
+     "y": 66.1,
+     "px": 42.9,
+     "py": 66.1
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 42.9,
+     "y": 66.1,
+     "px": 42.9,
+     "py": 66.1
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 37.9,
+     "y": 68.7,
+     "px": 37.9,
+     "py": 68.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 37.9,
+     "y": 68.7,
+     "px": 37.9,
+     "py": 68.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 37.9,
+     "y": 68.7,
+     "px": 37.9,
+     "py": 68.7
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Listening on the radio",
+     "officer": "Radioman",
+     "text": "Officer scans frequencies for new transmissions. If ordered, he can decode incoming messages.",
+     "helpers": [
+      "Receiving range increases by 20%. Time needed to receive and send messages is shortened by a factor of two."
+     ]
+    }
+   ],
+   "watches": [
+    {
+     "name": "Radio room",
+     "people": 1
+    }
+   ],
+   "device": {
+    "health": 1,
+    "blast": 25,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "listening-room",
+   "name": "Listening room",
+   "group": "Radio and listening",
+   "text": "The listening room contains equipment that allows our crew to use the hydrophones when submerged and radar detector on the water’s surface.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 44.1,
+     "y": 59.2,
+     "px": 44.1,
+     "py": 59.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 44.1,
+     "y": 59.2,
+     "px": 44.1,
+     "py": 59.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 35.7,
+     "y": 69.1,
+     "px": 35.7,
+     "py": 69.1
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 35.7,
+     "y": 69.1,
+     "px": 35.7,
+     "py": 69.1
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 35.7,
+     "y": 69.1,
+     "px": 35.7,
+     "py": 69.1
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Using hydrophone",
+     "officer": "Radioman",
+     "text": "Officer tries to detect new new contacts. If ordered, he can aim torpedoes at a chosen target.",
+     "helpers": [
+      "Detection range increases by 25%."
+     ]
+    },
+    {
+     "name": "Operating radar detector",
+     "officer": "Radioman",
+     "text": "Officer tries to detect nearby units that use radar, providing you with an early warning.",
+     "helpers": [
+      "Detection range increases by 25%."
+     ]
+    }
+   ],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 25,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1
+   },
+   "knobs": [
+    {
+     "name": "Cutoff frequency",
+     "text": "Use this knob to select cutoff frequency. Useful to remove low frequency environmental noise.",
+     "options": []
+    },
+    {
+     "name": "Volume",
+     "text": "Use this knob to adjust volume.",
+     "options": []
+    },
+    {
+     "name": "Range",
+     "text": "Use this knob to select frequency range. Low frequencies (distant targets) Medium frequencies (medium distance targets) High frequencies (close targets)",
+     "options": []
+    },
+    {
+     "name": "Bearing",
+     "text": "Use this hand-wheel to adjust bearing. Current bearing is displayed on the scale above.",
+     "options": []
+    }
+   ],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "diesel-engines",
+   "name": "Diesel engines",
+   "group": "Engines and air",
+   "text": "Diesel engines require air for work but are very efficient and are the preferred drive source for long journeys. During operation, they generate electric energy.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 57,
+     "y": 57.3,
+     "px": 57.0,
+     "py": 57.3
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 57,
+     "y": 57.3,
+     "px": 57.0,
+     "py": 57.3
+    },
+    {
+     "boat": "type-viib",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 67.7,
+     "y": 71.9,
+     "px": 67.7,
+     "py": 71.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 67.7,
+     "y": 71.9,
+     "px": 67.7,
+     "py": 71.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 67.7,
+     "y": 71.9,
+     "px": 67.7,
+     "py": 71.9
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Managing diesel engines",
+     "officer": "Engineer",
+     "text": "Officer manages diesel engines, unlocking 4. gear forward and 3. gear backwards.",
+     "helpers": [
+      "All gears are unlocked. Fuel usage drops by 10%. Ordered speed change is executed in at most 6 seconds.",
+      "All gears are unlocked. Fuel usage drops by 30%. Ordered speed change is executed in at most 2 seconds."
+     ]
+    }
+   ],
+   "watches": [
+    {
+     "name": "Engines",
+     "people": 2
+    }
+   ],
+   "device": {
+    "health": 4,
+    "blast": 60,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 11,
+    "wet_holds": 80,
+    "sea_atm": 1,
+    "noise": 0.7
+   },
+   "device2": {
+    "health": 4,
+    "blast": 60,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 11,
+    "wet_holds": 80,
+    "sea_atm": 1,
+    "noise": 0.35
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "electric-engines",
+   "name": "Electric engines",
+   "group": "Engines and air",
+   "text": "Electric engines are the only drive source under the water. They do not emit exhaust fumes and are much quieter than diesel engines, however, due to high power consumption, they are unfit for long-distance journeys.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 15.3,
+     "y": 66.9,
+     "px": 15.3,
+     "py": 66.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 15.3,
+     "y": 66.9,
+     "px": 15.3,
+     "py": 66.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 24.6,
+     "y": 81.7,
+     "px": 24.6,
+     "py": 81.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 24.6,
+     "y": 81.7,
+     "px": 24.6,
+     "py": 81.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 24.6,
+     "y": 81.7,
+     "px": 24.6,
+     "py": 81.7
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Managing electric engines",
+     "officer": "Engineer",
+     "text": "Officer manages Electric engines, unlocking 4. gear forward and 3. gear backwards.",
+     "helpers": [
+      "All gears are unlocked. Energy usage drops by 5%.",
+      "All gears are unlocked. Energy usage drops by 15%."
+     ]
+    }
+   ],
+   "watches": [
+    {
+     "name": "Engines",
+     "people": 2
+    }
+   ],
+   "device": {
+    "health": 4,
+    "blast": 40,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "noise": 0.52
+   },
+   "device2": {
+    "health": 4,
+    "blast": 40,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "noise": 0.26
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "ventilation",
+   "name": "Ventilation system",
+   "group": "Engines and air",
+   "text": "Working ventilation is able to effectively increase air’s suitability for breathing for a limited time.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 78,
+     "y": 59.2,
+     "px": 78.0,
+     "py": 59.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 78,
+     "y": 59.2,
+     "px": 78.0,
+     "py": 59.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 32.6,
+     "y": 68.2,
+     "px": 32.6,
+     "py": 68.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 32.6,
+     "y": 68.2,
+     "px": 32.6,
+     "py": 68.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 32.6,
+     "y": 68.2,
+     "px": 32.6,
+     "py": 68.2
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 25,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "noise": 0.08,
+    "battery_hour": 11.5,
+    "kg": 40
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "diesel-compressor",
+   "name": "Diesel compressor",
+   "group": "Engines and air",
+   "text": "It regenerates the supplies of compressed air in bottles located outside the pressure hull using the air from inside the ship.",
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.4,
+     "y": 67.8,
+     "px": 84.4,
+     "py": 67.8
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.4,
+     "y": 67.8,
+     "px": 84.4,
+     "py": 67.8
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.4,
+     "y": 67.8,
+     "px": 84.4,
+     "py": 67.8
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 3,
+    "blast": 20,
+    "repair": 40,
+    "parts": true,
+    "repair_officer": "2 minutes",
+    "repair_other": "6 minutes",
+    "wet_atm": 5,
+    "wet_holds": 75,
+    "sea_atm": 1,
+    "since": "1940-01-01",
+    "noise": 0.08,
+    "compression": 8
+   },
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "electric-compressor",
+   "name": "Electric compressor",
+   "group": "Engines and air",
+   "text": "It regenerates the supplies of compressed air in bottles located outside the pressure hull using the air from inside the ship.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 89.8,
+     "y": 50.5,
+     "px": 89.8,
+     "py": 50.5
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "starboard",
+     "x": 89.8,
+     "y": 50.5,
+     "px": 89.8,
+     "py": 50.5
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 15.6,
+     "y": 60.6,
+     "px": 15.6,
+     "py": 60.6
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 15.6,
+     "y": 60.6,
+     "px": 15.6,
+     "py": 60.6
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 15.6,
+     "y": 60.6,
+     "px": 15.6,
+     "py": 60.6
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 20,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 12,
+    "wet_holds": 25,
+    "sea_atm": 1,
+    "noise": 0.04,
+    "battery_hour": 23,
+    "compression": 2.5
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "snorkel-control-lever",
+   "name": "Snorkel control lever",
+   "group": "Engines and air",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 58.2,
+     "y": 56.1,
+     "px": 58.2,
+     "py": 56.1
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 58.2,
+     "y": 56.1,
+     "px": 58.2,
+     "py": 56.1
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 58.2,
+     "y": 56.1,
+     "px": 58.2,
+     "py": 56.1
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "pump",
+   "name": "Pump",
+   "group": "Engines and air",
+   "text": "The pump allows pumping water outside the ship from every compartment but it is the most effective from the central compartment.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 58.3,
+     "y": 66.1,
+     "px": 58.3,
+     "py": 66.1
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 58.3,
+     "y": 66.1,
+     "px": 58.3,
+     "py": 66.1
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 49.8,
+     "y": 70.7,
+     "px": 49.8,
+     "py": 70.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 49.8,
+     "y": 70.7,
+     "px": 49.8,
+     "py": 70.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 49.8,
+     "y": 70.7,
+     "px": 49.8,
+     "py": 70.7
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 3,
+    "blast": 50,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 12,
+    "wet_holds": 25,
+    "sea_atm": 15,
+    "noise": 0.15,
+    "battery_hour": 23,
+    "pump": 0.06
+   },
+   "device2": {
+    "health": 3,
+    "blast": 50,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "3 minutes",
+    "repair_other": "9 minutes",
+    "wet_atm": 12,
+    "wet_holds": 25,
+    "sea_atm": 12,
+    "noise": 0.15,
+    "battery_hour": 23,
+    "pump": 0.06
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "power-distribution-board",
+   "name": "Power distribution board",
+   "group": "Engines and air",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 32.5,
+     "y": 50.2,
+     "px": 32.89,
+     "py": 50.5
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 32.5,
+     "y": 50.2,
+     "px": 32.89,
+     "py": 50.5
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 52.5,
+     "y": 55.4,
+     "px": 52.5,
+     "py": 55.4
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 27.5,
+     "y": 55.4,
+     "px": 27.5,
+     "py": 55.4
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 52.5,
+     "y": 55.4,
+     "px": 52.5,
+     "py": 55.4
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 27.5,
+     "y": 55.4,
+     "px": 27.5,
+     "py": 55.4
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 52.5,
+     "y": 55.4,
+     "px": 52.5,
+     "py": 55.4
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 27.5,
+     "y": 55.4,
+     "px": 27.5,
+     "py": 55.4
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 23,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "pill-thrower",
+   "name": "Pill thrower",
+   "group": "Engines and air",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.3,
+     "y": 50.9,
+     "px": 84.3,
+     "py": 50.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.3,
+     "y": 50.9,
+     "px": 84.3,
+     "py": 50.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 84.3,
+     "y": 50.9,
+     "px": 84.3,
+     "py": 50.9
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 20,
+    "repair": 40,
+    "parts": true,
+    "repair_officer": "40 seconds",
+    "repair_other": "2 minutes",
+    "wet_atm": 100,
+    "wet_holds": 75,
+    "sea_atm": 1,
+    "since": "1940-01-01"
+   },
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "workshop",
+   "name": "Workshop",
+   "group": "Engines and air",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 18.9,
+     "y": 74.9,
+     "px": 18.62,
+     "py": 74.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 18.9,
+     "y": 74.9,
+     "px": 18.62,
+     "py": 74.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 18.9,
+     "y": 74.9,
+     "px": 18.62,
+     "py": 74.9
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Salvaging",
+     "officer": "Engineer",
+     "text": "Officer prepares replacement parts from parts recovered from previous repairs.",
+     "helpers": []
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "galley",
+   "name": "Galley",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 63.2,
+     "y": 54,
+     "px": 63.2,
+     "py": 54.0
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 63.2,
+     "y": 54,
+     "px": 63.2,
+     "py": 54.0
+    },
+    {
+     "boat": "type-viib",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.5,
+     "y": 57.3,
+     "px": 60.61,
+     "py": 55.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.5,
+     "y": 57.3,
+     "px": 60.61,
+     "py": 55.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.5,
+     "y": 57.3,
+     "px": 60.61,
+     "py": 55.2
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Cooking",
+     "officer": null,
+     "text": "Cooking is this officer's hobby. He is currently cooking at a caboose to better integrate with the crew.",
+     "helpers": []
+    }
+   ],
+   "watches": [
+    {
+     "name": "Galley",
+     "people": 1
+    }
+   ],
+   "device": {
+    "health": 0,
+    "kg": 600
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "table",
+   "name": "Table",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 65.3,
+     "y": 65.8,
+     "px": 65.3,
+     "py": 65.8
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 65.3,
+     "y": 65.8,
+     "px": 65.3,
+     "py": 65.8
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 66.6,
+     "y": 70.7,
+     "px": 66.6,
+     "py": 70.7
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 56.3,
+     "y": 68.8,
+     "px": 56.3,
+     "py": 68.8
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 66.6,
+     "y": 70.7,
+     "px": 66.6,
+     "py": 70.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 56.3,
+     "y": 68.8,
+     "px": 56.3,
+     "py": 68.8
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 66.6,
+     "y": 70.7,
+     "px": 66.6,
+     "py": 70.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 1",
+     "side": "starboard",
+     "x": 56.3,
+     "y": 68.8,
+     "px": 56.3,
+     "py": 68.8
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Playing cards",
+     "officer": "Leader",
+     "text": "Officer is playing cards with the crew to improve morale.",
+     "helpers": []
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "officers-bunk",
+   "name": "Officer's bunk",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 5.2,
+     "y": 56.4,
+     "px": 5.2,
+     "py": 56.4
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 5.2,
+     "y": 56.4,
+     "px": 5.2,
+     "py": 56.4
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 33.2,
+     "y": 63.4,
+     "px": 33.2,
+     "py": 63.4
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 29.7,
+     "y": 63.4,
+     "px": 29.7,
+     "py": 63.4
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 33.2,
+     "y": 63.4,
+     "px": 33.2,
+     "py": 63.4
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 29.7,
+     "y": 63.4,
+     "px": 29.7,
+     "py": 63.4
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 33.2,
+     "y": 63.4,
+     "px": 33.2,
+     "py": 63.4
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "starboard",
+     "x": 29.7,
+     "y": 63.4,
+     "px": 29.7,
+     "py": 63.4
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Rest",
+     "officer": null,
+     "text": "Officer is resting in his bunk and recovers lost energy.",
+     "helpers": []
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "skippers-bunk",
+   "name": "Skipper's bunk",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 63.2,
+     "y": 65,
+     "px": 63.2,
+     "py": 65.0
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 63.2,
+     "y": 65,
+     "px": 63.2,
+     "py": 65.0
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 63.2,
+     "y": 65,
+     "px": 63.2,
+     "py": 65.0
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "skippers-desk",
+   "name": "Skipper's desk",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 64.8,
+     "y": 64.9,
+     "px": 64.8,
+     "py": 64.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 64.8,
+     "y": 64.9,
+     "px": 64.8,
+     "py": 64.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 64.8,
+     "y": 64.9,
+     "px": 64.8,
+     "py": 64.9
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "cleaning-station",
+   "name": "Cleaning station",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 19.1,
+     "y": 63.9,
+     "px": 19.1,
+     "py": 63.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 19.1,
+     "y": 63.9,
+     "px": 19.1,
+     "py": 63.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 19.7,
+     "y": 74.9,
+     "px": 19.98,
+     "py": 74.9
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 19.7,
+     "y": 74.9,
+     "px": 19.98,
+     "py": 74.9
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "port",
+     "x": 19.7,
+     "y": 74.9,
+     "px": 19.98,
+     "py": 74.9
+    }
+   ],
+   "jobs": [],
+   "watches": [
+    {
+     "name": "Cleaning Station",
+     "people": 1
+    }
+   ],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "toilet",
+   "name": "Toilet",
+   "group": "Life on board",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 9,
+     "y": 50.9,
+     "px": 9.0,
+     "py": 50.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 9,
+     "y": 50.9,
+     "px": 9.0,
+     "py": 50.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Galley",
+     "side": "port",
+     "x": 39.8,
+     "y": 64.7,
+     "px": 39.86,
+     "py": 66.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 72,
+     "y": 55.5,
+     "px": 71.97,
+     "py": 54.26
+    },
+    {
+     "boat": "type-viic",
+     "room": "Galley",
+     "side": "port",
+     "x": 39.8,
+     "y": 64.7,
+     "px": 39.86,
+     "py": 66.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 72,
+     "y": 55.5,
+     "px": 71.97,
+     "py": 54.26
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Galley",
+     "side": "port",
+     "x": 39.8,
+     "y": 64.7,
+     "px": 39.86,
+     "py": 66.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 72,
+     "y": 55.5,
+     "px": 71.97,
+     "py": 54.26
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 0
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "storage-room",
+   "name": "Storage room",
+   "group": "Storage",
+   "text": "Main storage on our boat.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 33.2,
+     "y": 54,
+     "px": 33.38,
+     "py": 55.56
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 33.2,
+     "y": 54,
+     "px": 33.38,
+     "py": 55.56
+    },
+    {
+     "boat": "type-viib",
+     "room": "Galley",
+     "side": "port",
+     "x": 39,
+     "y": 58.1,
+     "px": 39.21,
+     "py": 56.44
+    },
+    {
+     "boat": "type-viic",
+     "room": "Galley",
+     "side": "port",
+     "x": 39,
+     "y": 58.1,
+     "px": 39.21,
+     "py": 56.44
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Galley",
+     "side": "port",
+     "x": 39,
+     "y": 58.1,
+     "px": 39.21,
+     "py": 56.44
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 0,
+    "kg": 8000
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "cabinet",
+   "name": "Cabinet",
+   "group": "Storage",
+   "text": "A cabinet for smaller items of officers.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Bow Torpedo Room",
+     "side": "port",
+     "x": 53.1,
+     "y": 58.9,
+     "px": 53.1,
+     "py": 58.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Bow Torpedo Room",
+     "side": "port",
+     "x": 53.1,
+     "y": 58.9,
+     "px": 53.1,
+     "py": 58.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 70.9,
+     "y": 58.1,
+     "px": 70.72,
+     "py": 58.61
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 70.9,
+     "y": 58.1,
+     "px": 70.72,
+     "py": 58.61
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 70.9,
+     "y": 58.1,
+     "px": 70.72,
+     "py": 58.61
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 0,
+    "kg": 200
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "deck-storage",
+   "name": "Deck storage",
+   "group": "Storage",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 50.9,
+     "y": 43.3,
+     "px": 50.9,
+     "py": 43.3
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 50.8,
+     "y": 42.9,
+     "px": 50.8,
+     "py": 42.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 43.8,
+     "y": 39,
+     "px": 43.8,
+     "py": 39.0
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 43.8,
+     "y": 39,
+     "px": 43.8,
+     "py": 39.0
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 43.8,
+     "y": 42.1,
+     "px": 43.8,
+     "py": 42.1
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "ammunition-storage",
+   "name": "Ammunition storage",
+   "group": "Storage",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 59.1,
+     "y": 43.9,
+     "px": 59.1,
+     "py": 43.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 58.5,
+     "y": 43.6,
+     "px": 58.5,
+     "py": 43.6
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 61.5,
+     "y": 40.2,
+     "px": 61.5,
+     "py": 40.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 48.5,
+     "y": 22.6,
+     "px": 48.5,
+     "py": 22.6
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 61.5,
+     "y": 40.2,
+     "px": 61.5,
+     "py": 40.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 48.5,
+     "y": 22.6,
+     "px": 48.5,
+     "py": 22.6
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 61.5,
+     "y": 43.3,
+     "px": 61.5,
+     "py": 43.3
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 48.5,
+     "y": 26.6,
+     "px": 48.5,
+     "py": 26.6
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 1,
+    "blast": 100,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 1,
+    "wet_holds": 0,
+    "sea_atm": 1,
+    "kg": 270
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "upper-deck-torpedo-storage",
+   "name": "Upper deck torpedo storage",
+   "group": "Storage",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 70.2,
+     "y": 37.8,
+     "px": 70.2,
+     "py": 37.8
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 70.2,
+     "y": 37.8,
+     "px": 70.2,
+     "py": 37.8
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 70.2,
+     "y": 41,
+     "px": 70.2,
+     "py": 41.0
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Loading Torpedoes",
+     "officer": "Engineer",
+     "text": "Officer loads torpedoes to the tubes.",
+     "helpers": [
+      "Loading speed will increase by about 100%.",
+      "Loading speed will increase by about 200%."
+     ]
+    }
+   ],
+   "watches": [],
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "fuel-tanks",
+   "name": "Fuel tanks",
+   "group": "Storage",
+   "text": null,
+   "places": [],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "bilges",
+   "name": "Bilges",
+   "group": "Storage",
+   "text": "The bilges located under the floor in the central compartment are the lowest point on the ship. Water flowing, for example, through propellers and periscopes is transferred there.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 59.6,
+     "y": 62.2,
+     "px": 59.6,
+     "py": 62.2
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 59.6,
+     "y": 62.2,
+     "px": 59.6,
+     "py": 62.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.7,
+     "y": 63.9,
+     "px": 47.8,
+     "py": 61.29
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.7,
+     "y": 63.9,
+     "px": 47.8,
+     "py": 61.29
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "starboard",
+     "x": 47.7,
+     "y": 63.9,
+     "px": 47.8,
+     "py": 61.29
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "hatches",
+   "name": "Hatches",
+   "group": "Hull",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 23.3,
+     "y": 64.9,
+     "px": 23.3,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iia",
+     "room": "Bow Torpedo Room",
+     "side": "port",
+     "x": 73.4,
+     "y": 64.9,
+     "px": 73.4,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iia",
+     "room": "Control Room",
+     "side": "port",
+     "x": 37.5,
+     "y": 64.9,
+     "px": 37.5,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iia",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 45.7,
+     "y": 32.9,
+     "px": 45.7,
+     "py": 32.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 23.3,
+     "y": 64.9,
+     "px": 23.3,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Bow Torpedo Room",
+     "side": "port",
+     "x": 73.4,
+     "y": 64.9,
+     "px": 73.4,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Control Room",
+     "side": "port",
+     "x": 37.5,
+     "y": 64.9,
+     "px": 37.5,
+     "py": 64.9
+    },
+    {
+     "boat": "type-iid",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 45.7,
+     "y": 32.9,
+     "px": 45.7,
+     "py": 32.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 73,
+     "y": 58.3,
+     "px": 73.21,
+     "py": 59.03
+    },
+    {
+     "boat": "type-viib",
+     "room": "Battery Room no. 1",
+     "side": "port",
+     "x": 40.9,
+     "y": 59.8,
+     "px": 40.96,
+     "py": 59.49
+    },
+    {
+     "boat": "type-viib",
+     "room": "Galley",
+     "side": "port",
+     "x": 38.2,
+     "y": 58.5,
+     "px": 37.88,
+     "py": 58.98
+    },
+    {
+     "boat": "type-viib",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 27.2,
+     "y": 60.3,
+     "px": 27.2,
+     "py": 60.3
+    },
+    {
+     "boat": "type-viib",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.9,
+     "y": 29.9,
+     "px": 54.87,
+     "py": 30.17
+    },
+    {
+     "boat": "type-viib",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.2,
+     "y": 63.1,
+     "px": 60.09,
+     "py": 65.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 26.4,
+     "y": 67.2,
+     "px": 26.4,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 74.8,
+     "y": 67.2,
+     "px": 74.8,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 47.6,
+     "y": 61,
+     "px": 47.6,
+     "py": 61.03
+    },
+    {
+     "boat": "type-viib",
+     "room": "Control Room",
+     "side": "port",
+     "x": 60.9,
+     "y": 60.7,
+     "px": 60.9,
+     "py": 60.7
+    },
+    {
+     "boat": "type-viib",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55.9,
+     "y": 35.3,
+     "px": 56.04,
+     "py": 36.01
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 73,
+     "y": 58.3,
+     "px": 73.21,
+     "py": 59.03
+    },
+    {
+     "boat": "type-viic",
+     "room": "Battery Room no. 1",
+     "side": "port",
+     "x": 40.9,
+     "y": 59.8,
+     "px": 40.96,
+     "py": 59.49
+    },
+    {
+     "boat": "type-viic",
+     "room": "Galley",
+     "side": "port",
+     "x": 38.2,
+     "y": 58.5,
+     "px": 37.88,
+     "py": 58.98
+    },
+    {
+     "boat": "type-viic",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 27.2,
+     "y": 60.3,
+     "px": 27.2,
+     "py": 60.3
+    },
+    {
+     "boat": "type-viic",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.9,
+     "y": 29.9,
+     "px": 54.82,
+     "py": 29.64
+    },
+    {
+     "boat": "type-viic",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.2,
+     "y": 63.1,
+     "px": 60.09,
+     "py": 65.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 26.4,
+     "y": 67.2,
+     "px": 26.4,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 74.8,
+     "y": 67.2,
+     "px": 74.8,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 47.6,
+     "y": 61,
+     "px": 47.6,
+     "py": 61.03
+    },
+    {
+     "boat": "type-viic",
+     "room": "Control Room",
+     "side": "port",
+     "x": 60.9,
+     "y": 60.7,
+     "px": 60.9,
+     "py": 60.7
+    },
+    {
+     "boat": "type-viic",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55.9,
+     "y": 35.3,
+     "px": 55.97,
+     "py": 35.68
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 2",
+     "side": "port",
+     "x": 73,
+     "y": 58.3,
+     "px": 73.21,
+     "py": 59.03
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Battery Room no. 1",
+     "side": "port",
+     "x": 40.9,
+     "y": 59.8,
+     "px": 40.96,
+     "py": 59.49
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Galley",
+     "side": "port",
+     "x": 38.2,
+     "y": 58.5,
+     "px": 37.88,
+     "py": 58.98
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Engine Room",
+     "side": "port",
+     "x": 27.2,
+     "y": 60.3,
+     "px": 27.2,
+     "py": 60.3
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 54.9,
+     "y": 29.9,
+     "px": 54.82,
+     "py": 29.64
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Galley",
+     "side": "starboard",
+     "x": 60.2,
+     "y": 63.1,
+     "px": 60.09,
+     "py": 65.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Bow Torpedo Room",
+     "side": "starboard",
+     "x": 26.4,
+     "y": 67.2,
+     "px": 26.4,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Stern Torpedo Room",
+     "side": "starboard",
+     "x": 74.8,
+     "y": 67.2,
+     "px": 74.8,
+     "py": 67.2
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 47.6,
+     "y": 61,
+     "px": 47.6,
+     "py": 61.03
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Control Room",
+     "side": "port",
+     "x": 60.9,
+     "y": 60.7,
+     "px": 60.9,
+     "py": 60.7
+    },
+    {
+     "boat": "type-viic41",
+     "room": "Conning Tower",
+     "side": "port",
+     "x": 55.9,
+     "y": 35.3,
+     "px": 55.97,
+     "py": 35.68
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 4,
+    "blast": 25,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "4 minutes",
+    "repair_other": "12 minutes",
+    "wet_atm": 16,
+    "wet_holds": 80,
+    "sea_atm": 1
+   },
+   "device2": {
+    "health": 1,
+    "blast": 40,
+    "repair": 60,
+    "parts": true,
+    "repair_officer": "1 minute",
+    "repair_other": "3 minutes",
+    "wet_atm": 3.5,
+    "wet_holds": 70,
+    "sea_atm": 15
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "winch",
+   "name": "Winch",
+   "group": "Hull",
+   "text": "The winch allows pulling back up a diver or things that he finds at the sea bottom.",
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 86.8,
+     "y": 39.6,
+     "px": 86.8,
+     "py": 39.6
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 84.3,
+     "y": 39.3,
+     "px": 84.3,
+     "py": 39.3
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 85.9,
+     "y": 35.1,
+     "px": 85.9,
+     "py": 35.1
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 85.9,
+     "y": 35.1,
+     "px": 85.9,
+     "py": 35.1
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 85.9,
+     "y": 38.5,
+     "px": 85.9,
+     "py": 38.5
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "mast",
+   "name": "Mast",
+   "group": "Hull",
+   "text": null,
+   "places": [
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 5.5,
+     "y": 24.6,
+     "px": 5.5,
+     "py": 24.6
+    },
+    {
+     "boat": "type-iia",
+     "room": "On deck",
+     "side": "deck",
+     "x": 43.4,
+     "y": 18.4,
+     "px": 43.4,
+     "py": 18.4
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 8.3,
+     "y": 24.1,
+     "px": 8.3,
+     "py": 24.1
+    },
+    {
+     "boat": "type-iid",
+     "room": "On deck",
+     "side": "deck",
+     "x": 42.4,
+     "y": 17.9,
+     "px": 42.4,
+     "py": 17.9
+    },
+    {
+     "boat": "type-viib",
+     "room": "On deck",
+     "side": "deck",
+     "x": 45.3,
+     "y": 1.5,
+     "px": 45.3,
+     "py": 8.04
+    },
+    {
+     "boat": "type-viic",
+     "room": "On deck",
+     "side": "deck",
+     "x": 45.3,
+     "y": 1.5,
+     "px": 45.3,
+     "py": 8.04
+    },
+    {
+     "boat": "type-viic41",
+     "room": "On deck",
+     "side": "deck",
+     "x": 45.3,
+     "y": 6.9,
+     "px": 45.3,
+     "py": 7.62
+    }
+   ],
+   "jobs": [],
+   "watches": [],
+   "device": {
+    "health": 0
+   },
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  }
+ ]
+}

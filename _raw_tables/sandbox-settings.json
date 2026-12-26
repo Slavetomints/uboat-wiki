@@ -1,0 +1,536 @@
+{
+"game_build": "24913406",
+"id": "sandbox-settings",
+"title": "Settings",
+"folder": "The war",
+"file": "Sandbox/Settings",
+"rows": 83,
+"groups": [
+{
+"name": "Difficulty",
+"columns": [
+"Name",
+"Normal",
+"Close to real",
+"Uncompromising"
+],
+"rows": [
+[
+"Bleeding Rate",
+"0.004",
+"0.005",
+"0.006"
+],
+[
+"Treatment Rate",
+"0.006",
+"0.004",
+"0.003"
+],
+[
+"Evacuation Drown Chance",
+"0.0145",
+"0.017",
+"0.019"
+],
+[
+"Evacuation Capture Chance",
+"0.035",
+"0.05",
+"0.075"
+],
+[
+"Evacuation Desertion Chance",
+"0.01",
+"0.025",
+"0.05"
+],
+[
+"Treatment Problem Chance Per 250ms",
+"0.0004",
+"0.0006",
+"0.0006"
+],
+[
+"Illness Rate",
+"0",
+"0.0005",
+"0.001"
+],
+[
+"Infection Spread Chance",
+"0.0027",
+"0.0027",
+"0.0027"
+],
+[
+"Infection Min Time (minutes)",
+"25",
+"25",
+"25"
+],
+[
+"Infection Max Time (minutes)",
+"70",
+"70",
+"70"
+],
+[
+"Device Neglect Time (minutes)",
+"15",
+"15",
+"15"
+],
+[
+"Device Neglect Min Damage Time (minutes)",
+"20",
+"20",
+"20"
+],
+[
+"Flaw Min Time (minutes)",
+"25",
+"25",
+"25"
+],
+[
+"Flaw Max Time (minutes)",
+"65",
+"65",
+"60"
+],
+[
+"Base Discipline Modifier",
+"0.0005",
+"0.0005",
+"0.0005"
+],
+[
+"Alarm Discipline Modifier",
+"-0.0005",
+"-0.0005",
+"-0.0005"
+],
+[
+"Incubation Min Time (minutes)",
+"0.5",
+"2",
+"2"
+],
+[
+"Incubation Max Time (minutes)",
+"0.5",
+"3.5",
+"3.5"
+],
+[
+"Raw Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Enigma Receive Factor",
+"0.3",
+"0.2",
+"0.15"
+],
+[
+"Purple Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Typex Receive Factor",
+"1",
+"1",
+"1"
+],
+[
+"Music Discipline Modifier",
+"2e-05",
+"1.5e-05",
+"1.5e-05"
+]
+]
+},
+{
+"name": "Campaign Duration",
+"columns": [
+"Name",
+"Fast",
+"Normal",
+"Long",
+"Real"
+],
+"rows": [
+[
+"Calendar Spacing",
+"1",
+"1",
+"1",
+"1"
+],
+[
+"Sandbox Time Compression",
+"1",
+"1",
+"1",
+"1"
+],
+[
+"Sandbox Time Compression Exploration Mode",
+"85",
+"85",
+"70",
+"40"
+]
+]
+},
+{
+"name": "General",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Active Pause Time Scale",
+"0.005"
+],
+[
+"Active Pause Time Scale (Orders Mode)",
+"0.04"
+],
+[
+"Invert Sun Position",
+"True"
+],
+[
+"Area Size Margin",
+"1"
+],
+[
+"Observation Validity Distance",
+"350"
+],
+[
+"Observation Validity Duration",
+"1700"
+],
+[
+"Sneeze Chance Per 250ms",
+"0.0032"
+],
+[
+"Radio Detection Chance",
+"0.38"
+],
+[
+"Spotted Dialogue Cooldown",
+"120"
+],
+[
+"Report Send Chance",
+"0.3"
+]
+]
+},
+{
+"name": "Travel",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Slowdown Area Radius - Enemy",
+"25"
+],
+[
+"Slowdown Area Radius - Neutral",
+"25"
+],
+[
+"Slowdown Area Radius - Ally",
+"25"
+],
+[
+"Slowdown Area Power",
+"1"
+],
+[
+"Nearby Group Forced Speedup Factor",
+"28"
+],
+[
+"Unspawned Group Velocity Scale",
+"0.8"
+],
+[
+"Convoy Velocity Scale Min",
+"0.62"
+],
+[
+"Convoy Velocity Scale Max",
+"0.91"
+],
+[
+"Patrol Velocity Scale",
+"0.7"
+],
+[
+"Engage Velocity Scale",
+"1"
+]
+]
+},
+{
+"name": "Simulation",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Cavitation Noise",
+"0.5"
+],
+[
+"Initial Days To Simulate",
+"0"
+]
+]
+},
+{
+"name": "AI",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Aircraft Rollout Distance",
+"300"
+]
+]
+},
+{
+"name": "Graphics",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Interior Fog Density",
+"0.035"
+],
+[
+"Interior Fog Max Density",
+"0.3"
+],
+[
+"Interior Fog Blur Intensity",
+"0"
+],
+[
+"Interior Fog Blur Radius",
+"1"
+],
+[
+"Section Interior Fog Density",
+"0.2"
+],
+[
+"Section Interior Fog Max Density",
+"0.04"
+],
+[
+"Section Interior Fog Blur Intensity",
+"0.2"
+],
+[
+"Section Interior Fog Blur Radius",
+"3"
+],
+[
+"Exterior Fog Blur Radius",
+"5"
+]
+]
+},
+{
+"name": "Hunger",
+"columns": [
+"Name",
+"Satisfied",
+"Peckish",
+"Hunger",
+"Starvation"
+],
+"rows": [
+[
+"Max Discipline",
+"1",
+"0.6",
+"0.3",
+"0.15"
+],
+[
+"Max Discipline Penalty",
+"0",
+"-0.005",
+"-0.01",
+"-0.01"
+],
+[
+"Discipline Loss Scale",
+"1",
+"1.5",
+"2",
+"3"
+],
+[
+"Sickness Growth Scale",
+"0",
+"0.002",
+"0.004",
+"0.006"
+],
+[
+"Starvation Rate",
+"0.1",
+"0.0025",
+"0.0025",
+"0.0025"
+],
+[
+"Feed Rate",
+"0.1",
+"0.1",
+"0.1",
+"0.1"
+]
+]
+},
+{
+"name": "Skills",
+"columns": [
+"Name",
+"Level 1",
+"Level 2"
+],
+"rows": [
+[
+"Advanced Equipment: Radar Detector Range",
+"1.2",
+"1.4"
+],
+[
+"Advanced Equipment: Technology Proficiency Gain",
+"10",
+"20"
+],
+[
+"Advanced Communications: Min Signal Quality",
+"-1",
+"-2"
+],
+[
+"Medical Aid: MedKit Usage Speed",
+"1.2",
+"2"
+],
+[
+"Medical Training: Medicine Proficiency Gain",
+"10",
+"20"
+],
+[
+"Pharmacist: Stimulants Cooldown",
+"12",
+"24"
+],
+[
+"Pharmacist: Sedatives Cooldown",
+"999999",
+"24"
+],
+[
+"Veteran: Fight Proficiency Gain",
+"5",
+"10"
+],
+[
+"Veteran: Reload Time Scale",
+"1",
+"0.75"
+],
+[
+"Focus: Aiming Performance Gain",
+"0.1",
+"0.2"
+],
+[
+"Focus: Periscope Stabilization Gain",
+"0.3",
+"0.6"
+],
+[
+"Team Work: Followers Limit",
+"1",
+"2"
+],
+[
+"Torpedo Conservation: Dud Chance Modifier",
+"0.5",
+"0"
+]
+]
+},
+{
+"name": "Intel Rewards",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Spot Convoy",
+"500"
+],
+[
+"Spot",
+"150"
+]
+]
+},
+{
+"name": "Periodic Events",
+"columns": [
+"Name",
+"Value"
+],
+"rows": [
+[
+"Min Delay",
+"3500"
+],
+[
+"Max Delay",
+"8800"
+],
+[
+"Min Delay (Sandbox)",
+"2100"
+],
+[
+"Max Delay (Sandbox)",
+"4200"
+]
+]
+}
+]
+}

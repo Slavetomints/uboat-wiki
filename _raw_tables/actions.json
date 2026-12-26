@@ -1,0 +1,1335 @@
+{
+"game_build": "24913406",
+"id": "actions",
+"title": "Actions",
+"folder": "Crew",
+"file": "Crew/Actions",
+"rows": 131,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Activator Tags",
+"Character Tags",
+"Character Tags (Soft Req)",
+"Contexts",
+"Group",
+"Subgroup",
+"More values"
+],
+"rows": [
+[
+"RadioUsageAction1",
+"Radio Room",
+"Radioman",
+"*",
+"Normal, Queue",
+"Radioman",
+"Radio Listen",
+"Performance = 1.0"
+],
+[
+"RadioUsageAction2",
+"Radio Room",
+"Engineer, Leader",
+"*",
+"Normal, Queue",
+"Radioman",
+"Radio Listen",
+"Performance = 0.33333"
+],
+[
+"HydrophoneUseAction",
+"Listening Room",
+"Radioman",
+"*",
+"Normal, Queue",
+"Radioman",
+"Hydrophone Listen",
+"Performance = 1.0"
+],
+[
+"HydrophoneUseAction2",
+"Listening Room",
+"Engineer, Leader",
+"*",
+"Normal, Queue",
+"Radioman",
+"Hydrophone Listen",
+"Performance = 0.5"
+],
+[
+"OpenMapAction",
+"Navigation Table",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"SwitchPowerAction",
+"OnOff",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"SwitchSnorkelStateAction",
+"Snorkel Control Lever",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"LadderUseActionFPP",
+"Ladder",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseGun",
+"Deck Gun",
+"*",
+"Leader",
+"Normal, Queue",
+"Leader",
+"Use Deck Gun",
+""
+],
+[
+"SwitchSteeringModeAction",
+"Depth Steers Station",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"Skipper SleepAction",
+"Skipper's Bed",
+"Skipper",
+"*",
+"Normal, Queue",
+"Other",
+"Sleep",
+""
+],
+[
+"Officer SleepAction",
+"Officer's Bed",
+"Officer",
+"*",
+"Normal, Queue",
+"Other",
+"Sleep",
+""
+],
+[
+"OpenAmmoStorageAction",
+"Ammo Storage",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenStorageAction",
+"Storage",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenDepositoryAction",
+"DepositoryDialogue",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenShipSelectorAction",
+"DepositoryDialogue",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"HatchOpenCloseAction",
+"Hatch",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"ObserveAction",
+"Targeting Sight, Periscope, Observation Spot",
+"*",
+"Leader",
+"Normal, Queue",
+"Leader",
+"Use Targeting Sight",
+""
+],
+[
+"PlayCardsAction",
+"Table",
+"*",
+"*",
+"Normal, Queue",
+"Leader",
+"Play Cards",
+"DisciplineGain = 0.000035"
+],
+[
+"CookAction",
+"Kitchen",
+"Cook",
+"*",
+"Normal, Queue",
+"Other",
+"Cook",
+"DisciplineGain = 0.000035"
+],
+[
+"OpenTorpedoStorageAction",
+"Torpedo Launcher",
+"*",
+"Engineer, Leader",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"ActivateEventAnchorAction",
+"StoryEventAnchor",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"TakeCommandAction",
+"Sailor",
+"Authority",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"ManageEnginesAction",
+"Engines",
+"*",
+"Engineer",
+"Normal, Queue",
+"Engineer",
+"Manage Diesel Engines",
+""
+],
+[
+"UseNavigationTableAction",
+"Navigation Table",
+"*",
+"Leader",
+"Normal, Queue",
+"Leader",
+"Use Navigation Table",
+""
+],
+[
+"RepairAction1",
+"Damaged, Time Interval Flaw, Pressure Threshold Flaw, Usability Flaw, Damage Vulnerability Flaw",
+"Engineer",
+"*",
+"Normal, Queue",
+"Engineer",
+"Repair",
+"Performance = 1.0"
+],
+[
+"RepairAction2",
+"Damaged",
+"Radioman, Leader",
+"*",
+"Normal, Queue",
+"Engineer",
+"Repair",
+"Performance = 0.33333"
+],
+[
+"FirstAidAction",
+"Bleeding, Illness",
+"Officer",
+"*",
+"Normal, Queue",
+"Radioman",
+"First Aid",
+""
+],
+[
+"OpenHelpAction",
+"Help",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"Campaign01PutDownBriefcase",
+"Officer's Bed 1",
+"Briefcase",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"OpenFloatingContainerAction",
+"Container",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"CompressedAirValvesUseAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"CompressedAirValvesEmergencyUseAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"AdjustBallastAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"FloodBallastTanksAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"PartiallyFloodBallastTanksAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"PartiallyBlowBallastTanksAction",
+"Valves",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"UseGun2",
+"Flak",
+"*",
+"Leader",
+"Normal, Queue",
+"Leader",
+"Use Flak",
+""
+],
+[
+"BlockLeakAction",
+"Leaking",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"OpenCompartmentStorageAction",
+"Compartment",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"SwitchLightToSurface",
+"Light Switch",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+"Color = Surface"
+],
+[
+"SwitchLightToAlarm",
+"Light Switch",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+"Color = Alarm"
+],
+[
+"SwitchLightToSilentRun",
+"Light Switch",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+"Color = SilentRun"
+],
+[
+"OpenJournalAction",
+"Skipper's Desk",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"EvacuateCompartmentAction",
+"Compartment Hatch",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"KnockOutAction",
+"Trauma",
+"*",
+"Iron Fist",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"CalmDownAction",
+"Trauma",
+"*",
+"*",
+"Normal, Queue",
+"Leader",
+"Calm Down",
+""
+],
+[
+"LoadTorpedoesAction",
+"Torpedo Launcher",
+"AI",
+"*",
+"Normal, Queue",
+"Engineer",
+"Load Torpedoes",
+""
+],
+[
+"LoadAndWarmTorpedoesAction",
+"Torpedo Launcher",
+"AI",
+"*",
+"Normal, Queue",
+"Engineer",
+"Load and Warm Torpedoes",
+"Warm = True"
+],
+[
+"SalvageReplacementParts",
+"Workshop",
+"*",
+"Salvager",
+"Normal, Queue",
+"Engineer",
+"Salvage Replacement Parts",
+""
+],
+[
+"FollowLeaderAction",
+"Officer",
+"AI",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"RepairAction3",
+"Damaged, Time Interval Flaw, Pressure Threshold Flaw, Usability Flaw, Damage Vulnerability Flaw",
+"Sailor",
+"*",
+"Normal, Queue",
+"",
+"",
+"Performance = 1.0"
+],
+[
+"FirstAidAction2",
+"Bleeding, Illness",
+"Sailor",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"SwapFlagState",
+"Flag Mast",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"DrinkCoffeeAction",
+"Coffee",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"CelebrateAction",
+"Champagne",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"PingShallow",
+"Echosounder",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"PingDeep",
+"Echosounder",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"ManageDivingPlanesStationAction",
+"Depth Steers Station",
+"*",
+"Engineer",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"WarmUpTorpedoAction",
+"Torpedo",
+"*",
+"Engineer",
+"Normal, Queue",
+"Engineer",
+"Warm up the torpedo",
+""
+],
+[
+"SwitchCompartmentPowerAction Control Room",
+"Power Control Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Control Room"
+],
+[
+"SwitchCompartmentPowerAction Battery Room no. 2",
+"Power Battery Room no. 2",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Battery Room no. 2"
+],
+[
+"SwitchCompartmentPowerAction Bow Torpedo Room",
+"Power Bow Torpedo Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Bow Torpedo Room"
+],
+[
+"SwitchCompartmentPowerAction Conning Tower",
+"Power Conning Tower",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Conning Tower Interior"
+],
+[
+"SwitchCompartmentPowerAction Battery Room no. 1",
+"Power Battery Room no. 1",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Battery Room no. 1"
+],
+[
+"SwitchCompartmentPowerAction Galley",
+"Power Galley",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Galley"
+],
+[
+"SwitchCompartmentPowerAction Engine Room",
+"Power Engine Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Engine Room"
+],
+[
+"SwitchCompartmentPowerAction Stern Torpedo Room",
+"Power Stern Torpedo Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Stern Torpedo Room"
+],
+[
+"SwitchCompartmentPowerAction Electric Motor Room",
+"Power Electric Motor Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Electric Motor Room"
+],
+[
+"SwitchCompartmentPowerAction Officers Room",
+"Power Officers Room",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Officers Room"
+],
+[
+"SwitchCompartmentPowerAction Crew Quarters",
+"Power Crew Quarters",
+"*",
+"*",
+"Normal",
+"",
+"",
+"Compartment = Crew Quarters"
+],
+[
+"SelectAssignmentAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"SelectTutorialAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"AbandonAssignmentAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"EnterUpgradeModeAction",
+"DepositoryDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"UpgradeEquipmentAction",
+"Upgradeable",
+"*",
+"*",
+"Upgrade",
+"",
+"",
+""
+],
+[
+"OpenReputationPurchasesListAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenRecruitmentListAction",
+"RecruitmentOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenCrewListAction",
+"RecruitmentOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"ReleaseCaptivesAction",
+"RecruitmentOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"LeadingOfficerDialogue",
+"Leading Officer",
+"*",
+"Skipper",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"PainterDialogue",
+"Painter",
+"*",
+"Skipper",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"PaintAction",
+"PainterDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenVacationListAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenHeadquartersScreenAction",
+"LeadingOfficerDialogueX",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"RequestFlotillaChangeAction",
+"LeadingOfficerDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"FinishDialogueAction",
+"LeadingOfficerDialogue, DepositoryDialogue, RecruitmentOfficerDialogue, PainterDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"DepositoryDialogue",
+"Depository",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"RecruitmentOfficerDialogue",
+"Recruitment Officer",
+"*",
+"Skipper",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"LaunchSonarDecoyAction",
+"Pill Thrower",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"LeadingOfficerWelcomeDialogue",
+"Leading Officer Welcome",
+"*",
+"Skipper",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"LeadingOfficerMissionCompleteDialogue",
+"Leading Officer Mission Complete, Leading Officer Mission Failed",
+"*",
+"Skipper",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"CarryWoundedAction",
+"Bleeding",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"CarryWoundedAction - Bow Torpedo Room Port",
+"Bleeding, Illness, Hospitalization",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+"Target = Bow Torpedo Room Port"
+],
+[
+"CarryWoundedAction - Bow Torpedo Room Starboard",
+"Bleeding, Illness, Hospitalization",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+"Target = Bow Torpedo Room Starboard"
+],
+[
+"CarryWoundedAction - Crew Quarters",
+"Bleeding, Illness, Hospitalization",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+"Target = Crew Quarters"
+],
+[
+"CarryWoundedAction - Officer Beds",
+"Bleeding, Illness, Hospitalization",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+"Target = Officer Beds"
+],
+[
+"StopEvacuationAction",
+"Compartment Hatch",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"WarCorrespondentWorkAction",
+"War Correspondent Interactions",
+"War Correspondent",
+"*",
+"Normal",
+"",
+"",
+""
+],
+[
+"SailorWorkAtEngines",
+"Engines",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Engines",
+"CharacterLimit = 2"
+],
+[
+"SailorWorkAtObservationSpot",
+"Observation Spot",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Observation",
+"CharacterLimit = 2"
+],
+[
+"SailorWorkAtCleaningStation",
+"Cleaning Station",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Cleaning Station",
+"CharacterLimit = 1"
+],
+[
+"SailorWorkAtGalley",
+"Kitchen",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Galley",
+"CharacterLimit = 1"
+],
+[
+"SailorWorkAtObservationPeriscope",
+"Observation Periscope",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Observation Periscope",
+"CharacterLimit = 1"
+],
+[
+"SailorWorkAtHelmsmanStation",
+"Helmsman Station",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Helmsman Station",
+"CharacterLimit = 1"
+],
+[
+"SailorWorkAtVerticalSteersStation",
+"Depth Steers Station",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Vertical Steers Station",
+"CharacterLimit = 2; IgnoreOfficers = 1"
+],
+[
+"SailorWorkAtRadioRoom",
+"Radio Room",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Radio Room",
+"CharacterLimit = 1"
+],
+[
+"SailorValveWatch",
+"Valve Watch",
+"Sailor",
+"*",
+"Normal",
+"Sailor",
+"Sailor Work Valve Watch",
+"CharacterLimit = 1"
+],
+[
+"SwitchInteractableAllowance",
+"Observation Periscope",
+"*",
+"*",
+"NoCharacter",
+"",
+"",
+""
+],
+[
+"WorkAtHelmsmanStation",
+"Helmsman Station",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"PullUpDiverAction",
+"Diver Spot",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"CommandAction",
+"Command Spot",
+"Leader",
+"*",
+"Normal",
+"",
+"",
+""
+],
+[
+"DamageControlAction",
+"Command Spot",
+"Engineer, Radioman",
+"*",
+"Normal",
+"",
+"",
+""
+],
+[
+"ToggleDisallowRepairStatusAction",
+"Damaged, Time Interval Flaw, Pressure Threshold Flaw, Usability Flaw, Damage Vulnerability Flaw",
+"*",
+"*",
+"NoCharacter",
+"",
+"",
+""
+],
+[
+"UseTorpedoCalculatorAction",
+"Torpedo Calculator",
+"Officer, Skipper",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseTorpedoFireControlBoxesAction",
+"Torpedo Fire Control Boxes",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseEchosounder",
+"Echosounder",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseTorpedoLaunchLever",
+"Torpedo Launch Lever",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseTorpedoLauncherFeedValve",
+"Torpedo Launcher Feed Valve",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"OpenCloseTorpedoLauncherBreechDoor",
+"Torpedo Launcher Breech Door",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseTorpedoLauncherAction",
+"Torpedo Launcher",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseGyroAngleReceiverAction",
+"Gyro Angle Receiver",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"UseTorpedoLauncherLaunchLever",
+"Torpedo Launcher Launch Lever",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"OpenTorpedoStorageOnTubeAction",
+"Torpedo Tube",
+"*",
+"*",
+"Normal, Queue",
+"",
+"",
+""
+],
+[
+"PutOnDeckAction",
+"Container",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenRadioViewAction",
+"Radio Operator",
+"*",
+"*",
+"Normal",
+"",
+"",
+""
+],
+[
+"StoryDialogueAction",
+"GenericDialogue",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"ExitFlotillaBaseAction",
+"Flotilla Base Exit, Submarine Pen Exit",
+"*",
+"*",
+"Normal, NoCharacter",
+"",
+"",
+""
+],
+[
+"OpenCloseFoldingDoorAction",
+"Folding Door",
+"*",
+"*",
+"Normal, Queue, NoCharacter",
+"",
+"",
+""
+],
+[
+"AccommodationSleepAction",
+"Accommodation Bed",
+"*",
+"*",
+"Normal",
+"",
+"",
+""
+],
+[
+"TurnLightOnOffAction",
+"Lamp",
+"*",
+"*",
+"Normal",
+"",
+"",
+""
+]
+]
+}
+]
+}

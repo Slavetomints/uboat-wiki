@@ -1,0 +1,81 @@
+{
+"game_build": "24913406",
+"id": "radio",
+"title": "Radio",
+"folder": "The war",
+"file": "Sandbox/Radio",
+"rows": 5,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Group",
+"Entity",
+"Type",
+"Date Start",
+"Receive Duration",
+"Transmission Duration",
+"Strength",
+"Tracks"
+],
+"rows": [
+[
+"Radio London",
+"London",
+"Radio London",
+"Radio",
+"1939-01-01 00:00:00",
+"100000000",
+"1000000000",
+"30",
+"/Music/Allied Radio Stations, ANW2066_04_Brooklyn-Boogie, ANW2133_05_Its-A-Long-Way, ANW2133_58_Old-Gallipolis-A-Wonderful-Place-2, ANW3083_02_All-That-We-Dreamed-Of"
+],
+[
+"Radio Gibraltar",
+"Gibraltar",
+"Radio Gibraltar",
+"Radio",
+"1939-01-01 00:00:00",
+"100000000",
+"1000000000",
+"30",
+"/Music/Allied Radio Stations, ANW2066_04_Brooklyn-Boogie, ANW2133_05_Its-A-Long-Way, ANW2133_58_Old-Gallipolis-A-Wonderful-Place-2, ANW3083_02_All-That-We-Dreamed-Of"
+],
+[
+"Radio Wilhelmshaven",
+"Wilhelmshaven",
+"Radio Wilhelmshaven",
+"Radio",
+"1939-01-01 00:00:00",
+"100000000",
+"1000000000",
+"30",
+"/Music/Axis Radio Stations, ANW1484_20_Germany, ANW2344_01_Ride-Of-The-Valkyries"
+],
+[
+"Radio La Rochelle",
+"La Rochelle",
+"Radio La Rochelle",
+"Radio",
+"1940-11-01 00:00:00",
+"100000000",
+"1000000000",
+"30",
+"/Music/Axis Radio Stations, ANW1484_20_Germany, ANW2344_01_Ride-Of-The-Valkyries"
+],
+[
+"Radio New York",
+"New York",
+"Radio New York",
+"Radio",
+"1939-01-01 00:00:00",
+"100000000",
+"1000000000",
+"16",
+"/Music/Allied Radio Stations, ANW2066_04_Brooklyn-Boogie, ANW2133_05_Its-A-Long-Way, ANW2133_58_Old-Gallipolis-A-Wonderful-Place-2, ANW3083_02_All-That-We-Dreamed-Of"
+]
+]
+}
+]
+}

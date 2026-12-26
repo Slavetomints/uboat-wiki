@@ -1,0 +1,71 @@
+{
+"game_build": "24913406",
+"id": "crew-jobs",
+"title": "Jobs",
+"folder": "Crew",
+"file": "Crew/Jobs",
+"rows": 13,
+"groups": [
+{
+"name": "Interactable",
+"columns": [
+"Name",
+"More values"
+],
+"rows": [
+[
+"Interactable",
+"Priority"
+],
+[
+"Observation Periscope",
+"150"
+],
+[
+"Observation Spot",
+"150"
+],
+[
+"Diesel Engines",
+"150"
+],
+[
+"Electric Engines",
+"150"
+],
+[
+"Depth Steers Station",
+"140"
+],
+[
+"Helmsman Station",
+"120"
+],
+[
+"Kitchen",
+"80"
+],
+[
+"Observation Spot",
+"50"
+],
+[
+"Depth Steers Station",
+"40"
+],
+[
+"Cleaning Station",
+"35"
+],
+[
+"Diesel Engines",
+"20"
+],
+[
+"Electric Engines",
+"20"
+]
+]
+}
+]
+}

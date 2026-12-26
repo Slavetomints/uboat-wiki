@@ -755,6 +755,14 @@
    "how-it-works": [
     640,
     360
+   ],
+   "stations": [
+    640,
+    360
+   ],
+   "interiors": [
+    640,
+    360
    ]
   },
   "aircraft": {
@@ -1675,6 +1683,178 @@
    "silent-running": [
     300,
     300
+   ]
+  },
+  "interiors": {
+   "type-iia-port": [
+    3200,
+    806
+   ],
+   "type-viic-port": [
+    3200,
+    395
+   ],
+   "type-viic-starboard": [
+    3200,
+    406
+   ],
+   "type-iia-starboard": [
+    3200,
+    806
+   ],
+   "type-iid-port": [
+    3200,
+    806
+   ],
+   "type-iid-starboard": [
+    3200,
+    806
+   ],
+   "type-viib-port": [
+    3200,
+    395
+   ],
+   "type-viib-starboard": [
+    3200,
+    406
+   ],
+   "type-viic41-port": [
+    3200,
+    395
+   ]
+  },
+  "stations": {
+   "command-station": [
+    640,
+    460
+   ],
+   "helmsman-station": [
+    640,
+    460
+   ],
+   "depth-steers-station": [
+    640,
+    460
+   ],
+   "valves": [
+    640,
+    460
+   ],
+   "navigators-station": [
+    640,
+    460
+   ],
+   "echosounder": [
+    640,
+    460
+   ],
+   "light-switch": [
+    640,
+    461
+   ],
+   "attack-periscope": [
+    640,
+    460
+   ],
+   "observation-periscope": [
+    640,
+    460
+   ],
+   "torpedo-calculator": [
+    640,
+    460
+   ],
+   "torpedo-fire-control-boxes": [
+    640,
+    460
+   ],
+   "torpedo-launch-lever": [
+    640,
+    460
+   ],
+   "torpedo-tubes": [
+    640,
+    460
+   ],
+   "radio-room": [
+    640,
+    460
+   ],
+   "listening-room": [
+    640,
+    460
+   ],
+   "diesel-engines": [
+    640,
+    461
+   ],
+   "electric-engines": [
+    640,
+    460
+   ],
+   "diesel-compressor": [
+    640,
+    460
+   ],
+   "electric-compressor": [
+    640,
+    460
+   ],
+   "snorkel-control-lever": [
+    640,
+    460
+   ],
+   "pump": [
+    640,
+    460
+   ],
+   "power-distribution-board": [
+    640,
+    460
+   ],
+   "pill-thrower": [
+    640,
+    460
+   ],
+   "galley": [
+    640,
+    460
+   ],
+   "table": [
+    640,
+    460
+   ],
+   "officers-bunk": [
+    640,
+    460
+   ],
+   "skippers-bunk": [
+    640,
+    460
+   ],
+   "skippers-desk": [
+    640,
+    460
+   ],
+   "cleaning-station": [
+    640,
+    460
+   ],
+   "toilet": [
+    640,
+    460
+   ],
+   "storage-room": [
+    640,
+    460
+   ],
+   "cabinet": [
+    640,
+    460
+   ],
+   "hatches": [
+    640,
+    460
    ]
   }
  }

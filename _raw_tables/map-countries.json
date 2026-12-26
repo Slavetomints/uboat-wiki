@@ -1,0 +1,1257 @@
+{
+"game_build": "24913406",
+"id": "map-countries",
+"title": "Map Countries",
+"folder": "The map",
+"file": "Graphics/Map Countries",
+"rows": 206,
+"groups": [
+{
+"name": "",
+"columns": [
+"Name",
+"Prefab Path",
+"Allegiance",
+"World State Tag"
+],
+"rows": [
+[
+"Aden Protectorate",
+"Map/Countries/Aden Protectorate",
+"Aden",
+""
+],
+[
+"Afghanistan",
+"Map/Countries/Afghanistan",
+"Neutral",
+""
+],
+[
+"Alaska",
+"Map/Countries/Alaska",
+"USSR",
+""
+],
+[
+"Albania",
+"Map/Countries/Albania",
+"AL",
+"!Albania_Occupied,!Yugoslavia_Occupied"
+],
+[
+"Albania Occupied",
+"Map/Countries/Albania",
+"IT",
+"Albania_Occupied,!Yugoslavia_Occupied,!Italy_Occupied_Germany"
+],
+[
+"Albania Occupied 18-04-1941",
+"Map/Countries/Albania 18-04-1941",
+"IT",
+"Albania_Occupied,Yugoslavia_Occupied,!Italy_Occupied_Germany"
+],
+[
+"Albania Occupied Germany",
+"Map/Countries/Albania 18-04-1941",
+"DE",
+"Albania_Occupied,Yugoslavia_Occupied,Italy_Occupied_Germany"
+],
+[
+"Albania Occupied Germany 2",
+"Map/Countries/Albania",
+"DE",
+"Albania_Occupied,!Yugoslavia_Occupied,Italy_Occupied_Germany"
+],
+[
+"Algeria",
+"Map/Countries/Algeria",
+"VFR",
+"!Algeria_Liberated"
+],
+[
+"Algeria 2",
+"Map/Countries/Algeria",
+"GB",
+"Algeria_Liberated"
+],
+[
+"Anglo-Egyptian Sudan",
+"Map/Countries/Anglo-Egyptian Sudan",
+"GB",
+""
+],
+[
+"Angola",
+"Map/Countries/Angola",
+"PT",
+""
+],
+[
+"Bechuanaland",
+"Map/Countries/Bechuanaland",
+"GB",
+""
+],
+[
+"Belgian Congo",
+"Map/Countries/Belgian Congo",
+"BE",
+""
+],
+[
+"Belgium",
+"Map/Countries/Belgium",
+"BE",
+"!Belgium_Occupied"
+],
+[
+"Belgium Occupied",
+"Map/Countries/Belgium",
+"DE",
+"Belgium_Occupied"
+],
+[
+"British Somaliland",
+"Map/Countries/British Somaliland",
+"GB",
+"!British_Somaliland_Occupied"
+],
+[
+"British Somaliland Occupied",
+"Map/Countries/British Somaliland",
+"IT",
+"British_Somaliland_Occupied"
+],
+[
+"Bulgaria",
+"Map/Countries/Bulgaria",
+"BG",
+"!Yugoslavia_Occupied,!Bulgaria_Occupied"
+],
+[
+"Bulgaria with Thrace",
+"Map/Countries/Bulgaria with Thrace",
+"BG",
+"Yugoslavia_Occupied,!Greece_Occupied,!Bulgaria_Occupied"
+],
+[
+"Bulgaria with Thrace and Macedon",
+"Map/Countries/Bulgaria with Thrace and Macedon",
+"BG",
+"Greece_Occupied,!Bulgaria_Occupied"
+],
+[
+"Bulgaria Occupied",
+"Map/Countries/Bulgaria",
+"USSR",
+"Bulgaria_Occupied"
+],
+[
+"Cameroun",
+"Map/Countries/Cameroun",
+"FR",
+""
+],
+[
+"Canada",
+"Map/Countries/Canada",
+"CA",
+""
+],
+[
+"Croatia",
+"Map/Countries/Croatia",
+"DE",
+"Independent_State_of_Croatia_Established"
+],
+[
+"Cyprus",
+"Map/Countries/Cyprus",
+"GB",
+""
+],
+[
+"Denmark",
+"Map/Countries/Denmark",
+"DK",
+"!Denmark_Occupied"
+],
+[
+"Denmark Occupied",
+"Map/Countries/Denmark",
+"DE",
+"Denmark_Occupied"
+],
+[
+"Egypt",
+"Map/Countries/Egypt",
+"EG",
+""
+],
+[
+"Emirate of Transjordan",
+"Map/Countries/Emirate of Transjordan",
+"GB",
+""
+],
+[
+"Estonia",
+"Map/Countries/Estonia",
+"EE",
+"!Estonia_Occupied"
+],
+[
+"Estonia Occupied USSR",
+"Map/Countries/Estonia",
+"USSR",
+"Estonia_Occupied_USSR"
+],
+[
+"Estonia Occupied Germany",
+"Map/Countries/Estonia",
+"DE",
+"Estonia_Occupied_Germany"
+],
+[
+"Finland",
+"Map/Countries/Finland",
+"FI",
+"!Barbarossa1,!Barbarossa2,!Barbarossa3"
+],
+[
+"Finland 2",
+"Map/Countries/Finland 05-12-1941",
+"FI",
+"Barbarossa1"
+],
+[
+"Finland 3",
+"Map/Countries/Finland 05-12-1941",
+"FI",
+"Barbarossa2"
+],
+[
+"Finland 4",
+"Map/Countries/Finland 05-12-1941",
+"FI",
+"Barbarossa3"
+],
+[
+"Finland 5",
+"Map/Countries/Finland 05-12-1941",
+"FI",
+"Barbarossa4"
+],
+[
+"France",
+"Map/Countries/France",
+"FR",
+"!France_Occupied"
+],
+[
+"France Occupied",
+"Map/Countries/France Occupied",
+"DE",
+"France_Occupied"
+],
+[
+"French Equatorial Africa",
+"Map/Countries/French Equatorial Africa",
+"FR",
+""
+],
+[
+"French Somaliland",
+"Map/Countries/French Somaliland",
+"VFR",
+"!French_Somaliland_Liberated"
+],
+[
+"French Somaliland 2",
+"Map/Countries/French Somaliland",
+"FR",
+"French_Somaliland_Liberated"
+],
+[
+"French West Africa",
+"Map/Countries/French West Africa",
+"VFR",
+"!French_West_Africa_Liberated"
+],
+[
+"French West Africa 2",
+"Map/Countries/French West Africa",
+"GB",
+"French_West_Africa_Liberated"
+],
+[
+"Gambia",
+"Map/Countries/Gambia",
+"GB",
+""
+],
+[
+"Soviet Union occupied by Germany 05-12-1941",
+"Map/Countries/Soviet Union occupied by Germany 05-12-1941",
+"DE",
+"Barbarossa1"
+],
+[
+"Soviet Union occupied by Germany 12-11-1942",
+"Map/Countries/Soviet Union occupied by Germany 12-11-1942",
+"DE",
+"Barbarossa2"
+],
+[
+"Soviet Union occupied by Germany 01-03-1943",
+"Map/Countries/Soviet Union occupied by Germany 01-03-1943",
+"DE",
+"Barbarossa3"
+],
+[
+"Soviet Union occupied by Germany 05-06-1944",
+"Map/Countries/Soviet Union occupied by Germany 05-06-1944",
+"DE",
+"Barbarossa4"
+],
+[
+"General Government 1",
+"Map/Countries/General Government 1",
+"DE",
+"Poland_Occupied,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4"
+],
+[
+"General Government 2",
+"Map/Countries/General Government 2",
+"DE",
+"Poland_Occupied,Barbarossa1"
+],
+[
+"General Government 3",
+"Map/Countries/General Government 2",
+"DE",
+"Poland_Occupied,Barbarossa2"
+],
+[
+"General Government 4",
+"Map/Countries/General Government 2",
+"DE",
+"Poland_Occupied,Barbarossa3"
+],
+[
+"General Government 5",
+"Map/Countries/General Government 2",
+"DE",
+"Poland_Occupied,Barbarossa4"
+],
+[
+"Germany 1",
+"Map/Countries/Germany 1",
+"DE",
+"!Independent_State_of_Croatia_Established,!Germany_Surrender"
+],
+[
+"Germany 2",
+"Map/Countries/Germany 2",
+"DE",
+"!Germany_Surrender"
+],
+[
+"Germany 2 Occupied",
+"Map/Countries/Germany 2",
+"GB",
+"Germany_Surrender"
+],
+[
+"Germany with Northern Yugoslavia",
+"Map/Countries/Germany with Northern Yugoslavia",
+"DE",
+"Independent_State_of_Croatia_Established"
+],
+[
+"Germany Occupied",
+"Map/Countries/Germany with Northern Yugoslavia",
+"GB",
+"Germany_Surrender"
+],
+[
+"Gibraltar",
+"Map/Countries/Gibraltar",
+"GB",
+""
+],
+[
+"Gold Coast",
+"Map/Countries/Gold Coast",
+"GB",
+""
+],
+[
+"Greece",
+"Map/Countries/Greece",
+"GR",
+"!Greece_Occupied"
+],
+[
+"Greece 18-04-1941",
+"Map/Countries/Greece 18-04-1941",
+"GR_P",
+"Greece_Occupied"
+],
+[
+"Hungary",
+"Map/Countries/Hungary",
+"HU",
+"!Second_Vienna_Award,!Yugoslavia_Occupied,!Hungary_Occupied_USSR"
+],
+[
+"Hungary with Transylvania",
+"Map/Countries/Hungary with Transylvania",
+"HU",
+"Second_Vienna_Award,!Yugoslavia_Occupied,!Hungary_Occupied_USSR"
+],
+[
+"Hungary with Transylvania and Northern Yugoslavia",
+"Map/Countries/Hungary with Transylvania and Northern Yugoslavia",
+"HU",
+"Yugoslavia_Occupied,!Hungary_Occupied_USSR"
+],
+[
+"Hungary Occupied USSR",
+"Map/Countries/Hungary with Transylvania",
+"USSR",
+"Hungary_Occupied_USSR"
+],
+[
+"Iceland",
+"Map/Countries/Iceland",
+"IS",
+"!Iceland_Occupied"
+],
+[
+"Iceland Occupied",
+"Map/Countries/Iceland",
+"GB",
+"Iceland_Occupied"
+],
+[
+"Imamate of Oman",
+"Map/Countries/Imamate of Oman",
+"Neutral",
+""
+],
+[
+"Independent State of Croatia",
+"Map/Countries/Independent State of Croatia 18-04-1941",
+"DE",
+"UNKNOWN"
+],
+[
+"India",
+"Map/Countries/India",
+"GB",
+""
+],
+[
+"India 2",
+"Map/Countries/India 2",
+"GB",
+"!Andamans_Occupied"
+],
+[
+"India 2 Occupied",
+"Map/Countries/India 2",
+"JP",
+"Andamans_Occupied"
+],
+[
+"Iran",
+"Map/Countries/Iran",
+"IR",
+"!Iran_Occupied_UK_USSR"
+],
+[
+"Iran Occupied",
+"Map/Countries/Iran",
+"GB",
+"Iran_Occupied_UK_USSR"
+],
+[
+"Iraq",
+"Map/Countries/Iraq",
+"IQ",
+"!Iraq_Occupied"
+],
+[
+"Iraq Occupied",
+"Map/Countries/Iraq",
+"GB",
+"Iraq_Occupied"
+],
+[
+"Ireland",
+"Map/Countries/Ireland",
+"IE",
+""
+],
+[
+"Italian East Africa",
+"Map/Countries/Italian East Africa",
+"IT",
+"!Italian_East_Africa_Liberated"
+],
+[
+"Italian East Africa 2",
+"Map/Countries/Italian East Africa",
+"GB",
+"Italian_East_Africa_Liberated"
+],
+[
+"Italian governorate of Montenegro 18-04-1941",
+"Map/Countries/Italian governorate of Montenegro 18-04-1941",
+"IT",
+"Yugoslavia_Occupied,!Italy_Occupied_Germany"
+],
+[
+"Montenegro Occupied Germany",
+"Map/Countries/Italian governorate of Montenegro 18-04-1941",
+"DE",
+"Yugoslavia_Occupied,Italy_Occupied_Germany"
+],
+[
+"Italy",
+"Map/Countries/Italy",
+"IT",
+"!Yugoslavia_Occupied,!Italy_Occupied_Germany,!Italian_Campaign_2,!Italy_Occupied_Allies"
+],
+[
+"Italy with Northern Yugoslavia",
+"Map/Countries/Italy with Northern Yugoslavia",
+"IT",
+"Yugoslavia_Occupied,!Italy_Occupied_Germany,!Italian_Campaign_2,!Italy_Occupied_Allies"
+],
+[
+"Italy Occupied Germany",
+"Map/Countries/Italy",
+"DE",
+"!Yugoslavia_Occupied,Italy_Occupied_Germany,!Italian_Campaign_2,!Italy_Occupied_Allies"
+],
+[
+"Italy with Northern Yugoslavia Occupied",
+"Map/Countries/Italy with Northern Yugoslavia",
+"DE",
+"Yugoslavia_Occupied,Italy_Occupied_Germany,!Italian_Campaign_2,!Italy_Occupied_Allies"
+],
+[
+"Italian Social Republic",
+"Map/Countries/Italian Social Republic",
+"DE",
+"Italian_Campaign_2"
+],
+[
+"Italy Occupied by Allies 20-06-1944",
+"Map/Countries/Italy Occupied by Allies 20-06-1944",
+"GB",
+"Italian_Campaign_2"
+],
+[
+"Italy Occupied",
+"Map/Countries/Italy",
+"GB",
+"!Yugoslavia_Occupied,!Italian_Campaign_2,Italy_Occupied_Allies"
+],
+[
+"Italy Occupied 2",
+"Map/Countries/Italy with Northern Yugoslavia",
+"GB",
+"Yugoslavia_Occupied,!Italian_Campaign_2,Italy_Occupied_Allies"
+],
+[
+"Japan",
+"Map/Countries/Japan",
+"JP",
+""
+],
+[
+"Kenya",
+"Map/Countries/Kenya",
+"GB",
+""
+],
+[
+"Kuwait",
+"Map/Countries/Kuwait",
+"GB",
+""
+],
+[
+"Latvia",
+"Map/Countries/Latvia",
+"LV",
+"!Latvia_Occupied"
+],
+[
+"Latvia Occupied USSR",
+"Map/Countries/Latvia",
+"USSR",
+"Latvia_Occupied_USSR"
+],
+[
+"Latvia Occupied Germany",
+"Map/Countries/Latvia",
+"DE",
+"Latvia_Occupied_Germany"
+],
+[
+"Liberia",
+"Map/Countries/Liberia",
+"LR",
+""
+],
+[
+"Libya",
+"Map/Countries/Libya",
+"IT",
+"!Libya_Liberated"
+],
+[
+"Libya 2",
+"Map/Countries/Libya",
+"GB",
+"Libya_Liberated"
+],
+[
+"Lithuania",
+"Map/Countries/Lithuania",
+"LT",
+"!Lithuania_Occupied"
+],
+[
+"Lithuania Occupied USSR",
+"Map/Countries/Lithuania",
+"USSR",
+"Lithuania_Occupied_USSR"
+],
+[
+"Lithuania Occupied Germany",
+"Map/Countries/Lithuania",
+"DE",
+"Lithuania_Occupied_Germany"
+],
+[
+"Madagascar",
+"Map/Countries/Madagascar",
+"VFR",
+"!Madagascar_Liberated"
+],
+[
+"Madagascar 2",
+"Map/Countries/Madagascar",
+"GB",
+"Madagascar_Liberated"
+],
+[
+"Malta",
+"Map/Countries/Malta",
+"GB",
+""
+],
+[
+"Muscat",
+"Map/Countries/Muscat",
+"GB",
+""
+],
+[
+"Morocco",
+"Map/Countries/Morocco",
+"VFR",
+"!Morocco_Liberated"
+],
+[
+"Morocco 2",
+"Map/Countries/Morocco",
+"GB",
+"Morocco_Liberated"
+],
+[
+"Mozambique",
+"Map/Countries/Mozambique",
+"PT",
+""
+],
+[
+"Netherlands",
+"Map/Countries/Netherlands",
+"NL",
+"!Netherlands_Occupied"
+],
+[
+"Netherlands Occupied",
+"Map/Countries/Netherlands",
+"DE",
+"Netherlands_Occupied"
+],
+[
+"Newfoundland and Labrador",
+"Map/Countries/Newfoundland and Labrador",
+"GB",
+""
+],
+[
+"Nigeria",
+"Map/Countries/Nigeria",
+"GB",
+""
+],
+[
+"Northern Rhodesia",
+"Map/Countries/Northern Rhodesia",
+"GB",
+""
+],
+[
+"Norway",
+"Map/Countries/Norway",
+"NO",
+"!Norway_Occupied"
+],
+[
+"Norway Occupied",
+"Map/Countries/Norway",
+"DE",
+"Norway_Occupied"
+],
+[
+"Nyasaland",
+"Map/Countries/Nyasaland",
+"GB",
+""
+],
+[
+"Poland",
+"Map/Countries/Poland",
+"PL",
+"!Poland_Occupied,!Poland_Influence_USSR"
+],
+[
+"Poland Occupied Germany 1",
+"Map/Countries/Poland Occupied Germany 2",
+"DE",
+"Poland_Occupied,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4"
+],
+[
+"Poland 2 Occupied USSR",
+"Map/Countries/Poland Occupied USSR",
+"USSR",
+"Poland_Occupied,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4"
+],
+[
+"Poland Occupied Germany 2",
+"Map/Countries/Poland Occupied Germany 4",
+"DE",
+"Poland_Occupied,Barbarossa1"
+],
+[
+"Poland Occupied Germany 3",
+"Map/Countries/Poland Occupied Germany 4",
+"DE",
+"Poland_Occupied,Barbarossa2"
+],
+[
+"Poland Occupied Germany 4",
+"Map/Countries/Poland Occupied Germany 4",
+"DE",
+"Poland_Occupied,Barbarossa3"
+],
+[
+"Poland Occupied Germany 5",
+"Map/Countries/Poland Occupied Germany 4",
+"DE",
+"Poland_Occupied,Barbarossa4"
+],
+[
+"Poland Influence USSR",
+"Map/Countries/Poland 02-02-1945",
+"USSR",
+"Poland_Influence_USSR"
+],
+[
+"Portugal",
+"Map/Countries/Portugal",
+"PT",
+""
+],
+[
+"Pt. Guinea",
+"Map/Countries/Pt. Guinea",
+"PT",
+""
+],
+[
+"Qatar",
+"Map/Countries/Qatar",
+"GB",
+""
+],
+[
+"Ruanda-Urundi",
+"Map/Countries/Ruanda-Urundi",
+"BE",
+""
+],
+[
+"Romania",
+"Map/Countries/Romania",
+"RO",
+"!Second_Vienna_Award,!Romania_Occupied_USSR"
+],
+[
+"Romania 08-1940",
+"Map/Countries/Romania 08-1940",
+"RO",
+"Second_Vienna_Award,!Romania_Occupied_USSR,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4,!Barbarossa5"
+],
+[
+"Romania 08-1941",
+"Map/Countries/Romania 08-1941",
+"RO",
+"UNKNOWN"
+],
+[
+"Romania 15-08-1941 1",
+"Map/Countries/Romania 15-08-1941",
+"RO",
+"Barbarossa1"
+],
+[
+"Romania 15-08-1941 2",
+"Map/Countries/Romania 15-08-1941",
+"RO",
+"Barbarossa2"
+],
+[
+"Romania 15-08-1941 3",
+"Map/Countries/Romania 15-08-1941",
+"RO",
+"Barbarossa3"
+],
+[
+"Romania 15-08-1941 4",
+"Map/Countries/Romania 15-08-1941",
+"RO",
+"Barbarossa4"
+],
+[
+"Romania 05-06-1944 1",
+"Map/Countries/Romania 08-1940",
+"RO",
+"Barbarossa5,!Romania_Occupied_USSR"
+],
+[
+"Romania 05-06-1944 2",
+"Map/Countries/Romania 08-1940",
+"USSR",
+"Romania_Occupied_USSR"
+],
+[
+"Sahara",
+"Map/Countries/Sahara",
+"ES",
+""
+],
+[
+"Saudi Arabia",
+"Map/Countries/Saudi Arabia",
+"Neutral",
+""
+],
+[
+"Serbia",
+"Map/Countries/Serbia",
+"DE",
+"Yugoslavia_Occupied"
+],
+[
+"Sicily",
+"Map/Countries/Sicily",
+"IT",
+"!Sicily_Occupied"
+],
+[
+"Sicily Occupied",
+"Map/Countries/Sicily",
+"USA",
+"Sicily_Occupied"
+],
+[
+"Sierra Leone",
+"Map/Countries/Sierra Leone",
+"GB",
+""
+],
+[
+"Slovakia",
+"Map/Countries/Slovakia",
+"DE",
+"!Slovakia_Occupied_USSR"
+],
+[
+"Slovakia Occupied USSR",
+"Map/Countries/Slovakia",
+"USSR",
+"Slovakia_Occupied_USSR"
+],
+[
+"South West Africa",
+"Map/Countries/South West Africa",
+"GB",
+""
+],
+[
+"Southern Rhodesia",
+"Map/Countries/Southern Rhodesia",
+"GB",
+""
+],
+[
+"Soviet Union",
+"Map/Countries/Soviet Union",
+"USSR",
+"!Second_Vienna_Award,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4,!Poland_Influence_USSR"
+],
+[
+"Soviet Union 02-08-1940",
+"Map/Countries/Soviet Union 02-08-1940",
+"USSR",
+"Second_Vienna_Award,!Barbarossa1,!Barbarossa2,!Barbarossa3,!Barbarossa4,!Poland_Influence_USSR"
+],
+[
+"Soviet Union 05-12-1941",
+"Map/Countries/Soviet Union 05-12-1941",
+"USSR",
+"Barbarossa1"
+],
+[
+"Soviet Union 12-11-1942",
+"Map/Countries/Soviet Union 12-11-1942",
+"USSR",
+"Barbarossa2"
+],
+[
+"Soviet Union 01-03-1943",
+"Map/Countries/Soviet Union 01-03-1943",
+"USSR",
+"Barbarossa3"
+],
+[
+"Soviet Union 05-06-1944",
+"Map/Countries/Soviet Union 05-06-1944",
+"USSR",
+"Barbarossa4"
+],
+[
+"Soviet Union 02-02-1945",
+"Map/Countries/Soviet Union 02-02-1945",
+"USSR",
+"Poland_Influence_USSR"
+],
+[
+"Soviet Union 2",
+"Map/Countries/Soviet Union 2",
+"USSR",
+""
+],
+[
+"Spain",
+"Map/Countries/Spain",
+"ES",
+""
+],
+[
+"Spanish Guinea",
+"Map/Countries/Spanish Guinea",
+"ES",
+""
+],
+[
+"Spanish protectorate in Morocco",
+"Map/Countries/Spanish protectorate in Morocco",
+"ES",
+""
+],
+[
+"Sweden",
+"Map/Countries/Sweden",
+"SE",
+""
+],
+[
+"Switzerland",
+"Map/Countries/Switzerland",
+"CH",
+""
+],
+[
+"Syria France",
+"Map/Countries/Syria",
+"FR",
+"!France_Occupied,!Syria_Independent"
+],
+[
+"Syria Vichy",
+"Map/Countries/Syria",
+"VFR",
+"France_Occupied,!Syria_Liberated,!Syria_Independent"
+],
+[
+"Syria Free France",
+"Map/Countries/Syria",
+"FR",
+"France_Occupied,Syria_Liberated,!Syria_Independent"
+],
+[
+"Syria",
+"Map/Countries/Syria",
+"SY",
+"Syria_Independent"
+],
+[
+"Tanganyika",
+"Map/Countries/Tanganyika",
+"GB",
+""
+],
+[
+"Trucial States",
+"Map/Countries/Trucial States",
+"GB",
+""
+],
+[
+"Togo 1",
+"Map/Countries/Togo",
+"VFR",
+"!French_West_Africa_Liberated"
+],
+[
+"Togo 2",
+"Map/Countries/Togo",
+"FR",
+"French_West_Africa_Liberated"
+],
+[
+"Turkey",
+"Map/Countries/Turkey",
+"TR",
+""
+],
+[
+"Tunisia 1",
+"Map/Countries/Tunisia",
+"VFR",
+"!Tunisia_Liberated,!Tunisia_Occupied"
+],
+[
+"Tunisia 2",
+"Map/Countries/Tunisia",
+"DE",
+"Tunisia_Occupied"
+],
+[
+"Tunisia 3",
+"Map/Countries/Tunisia",
+"FR",
+"Tunisia_Liberated"
+],
+[
+"Uganda",
+"Map/Countries/Uganda",
+"GB",
+""
+],
+[
+"Ukraine Occupied Germany 1",
+"Map/Countries/Ukraine",
+"DE",
+"Barbarossa1"
+],
+[
+"Ukraine Occupied Germany 2",
+"Map/Countries/Ukraine",
+"DE",
+"Barbarossa2"
+],
+[
+"Ukraine Occupied Germany 3",
+"Map/Countries/Ukraine",
+"DE",
+"Barbarossa3"
+],
+[
+"Union of South Africa",
+"Map/Countries/Union of South Africa",
+"GB",
+""
+],
+[
+"United Kingdom",
+"Map/Countries/United Kingdom",
+"GB",
+""
+],
+[
+"USA",
+"Map/Countries/USA",
+"USA",
+""
+],
+[
+"Vichy France",
+"Map/Countries/Vichy France",
+"VFR",
+"France_Occupied"
+],
+[
+"Yemen",
+"Map/Countries/Yemen",
+"Neutral",
+""
+],
+[
+"Yugoslavia",
+"Map/Countries/Yugoslavia",
+"YU",
+"!Yugoslavia_Occupied,!Independent_State_of_Croatia_Established"
+],
+[
+"Yugoslavia 2",
+"Map/Countries/Yugoslavia 2",
+"YU",
+"!Yugoslavia_Occupied,Independent_State_of_Croatia_Established"
+],
+[
+"Borneo",
+"Map/Countries/Borneo",
+"GB",
+"!Borneo_Occupied"
+],
+[
+"Borneo Occupied",
+"Map/Countries/Borneo",
+"JP",
+"Borneo_Occupied"
+],
+[
+"Burma",
+"Map/Countries/Burma",
+"GB",
+"!Burma_Occupied"
+],
+[
+"Burma Occupied",
+"Map/Countries/Burma",
+"JP",
+"Burma_Occupied"
+],
+[
+"Dutch East Indies",
+"Map/Countries/Dutch East Indies",
+"NL",
+"!Dutch_East_Indies_Occupied"
+],
+[
+"Dutch East Indies Occupied",
+"Map/Countries/Dutch East Indies",
+"JP",
+"Dutch_East_Indies_Occupied"
+],
+[
+"French Indochina",
+"Map/Countries/French Indochina",
+"VFR",
+"!French_Indochina_Occupied"
+],
+[
+"French Indochina Occupied",
+"Map/Countries/French Indochina",
+"JP",
+"French_Indochina_Occupied"
+],
+[
+"Hainan",
+"Map/Countries/Hainan",
+"JP",
+""
+],
+[
+"Malaya",
+"Map/Countries/Malaya",
+"GB",
+"!Malaya_Occupied"
+],
+[
+"Malaya Occupied",
+"Map/Countries/Malaya",
+"JP",
+"Malaya_Occupied"
+],
+[
+"Palau",
+"Map/Countries/Palau",
+"JP",
+""
+],
+[
+"Philippines",
+"Map/Countries/Philippines",
+"USA",
+"!Philippines_Occupied"
+],
+[
+"Philippines Occupied",
+"Map/Countries/Philippines",
+"JP",
+"Philippines_Occupied"
+],
+[
+"Sarawak",
+"Map/Countries/Sarawak",
+"GB",
+"!Sarawak_Occupied"
+],
+[
+"Sarawak Occupied",
+"Map/Countries/Sarawak",
+"JP",
+"Sarawak_Occupied"
+],
+[
+"Taiwan",
+"Map/Countries/Taiwan",
+"JP",
+""
+],
+[
+"Thailand",
+"Map/Countries/Thailand",
+"TH",
+""
+],
+[
+"Timor",
+"Map/Countries/Timor",
+"PT",
+"!Timor_Occupied"
+],
+[
+"Timor Occupied",
+"Map/Countries/Timor",
+"JP",
+"Timor_Occupied"
+]
+]
+}
+]
+}

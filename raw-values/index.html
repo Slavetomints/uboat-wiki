@@ -1,0 +1,12 @@
+---
+title: Raw values
+names: [data sheets, game files, every value, raw data]
+description: "Every value table in UBOAT's game files, with all rows and columns, as pages you can sort and as CSV files."
+---
+<h1>{{ page.title }}</h1>
+<p>Every value table in the game files, with all rows and columns. Values the game does not use are in here too.</p>
+{% for f in site.data.raw_index %}<h2>{{ f.name }}</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Table</th><th class="n">Rows</th><th>Columns</th><th>File</th></tr></thead><tbody>
+{% for t in f.tables %}<tr><td><a href="{{ '/raw-values/' | append: t.id | append: '/' | relative_url }}">{{ t.title }}</a></td><td class="n">{{ t.rows | num }}</td><td>{{ t.columns }}</td><td><a href="{{ '/data/raw/' | append: t.id | append: '.csv' | relative_url }}">CSV</a></td></tr>
+{% endfor %}</tbody></table></div>
+{% endfor %}

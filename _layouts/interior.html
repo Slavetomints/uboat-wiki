@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign b = page.data_id | find_row: "boats" %}{% assign fl = site.data.calc.data.flood.boats | where: "id", b.id | first %}
+<article class="entry wide"><h1>{{ page.title }}</h1><div class="prose">
+<p>{{ b.id | ref: "boats" }}. Each number is a station and links to its page. On a small screen the pictures scroll sideways.</p>
+{% assign views = "port,starboard,deck" | split: "," %}{% for v in views %}
+<h2>{% case v %}{% when "port" %}Port side{% when "starboard" %}Starboard side{% else %}On deck{% endcase %}</h2>
+{% if v == "deck" %}{% assign pic = b.id | append: "-side" %}{% assign kind = "renders" %}{% else %}{% assign pic = b.id | append: "-" | append: v %}{% assign kind = "interiors" %}{% endif %}{% assign wh = pic | art: kind %}{% assign n = 0 %}
+{% capture dots %}{% for s in site.data.stations.data %}{% for p in s.places %}{% if p.boat == b.id and p.side == v %}{% assign n = n | plus: 1 %}<a class="spot" style="left:{{ p.px }}%;top:{{ p.py }}%" href="{{ '/stations/' | append: s.id | append: '/' | relative_url }}" data-id="{{ s.id }}" title="{{ s.name | escape }}">{{ n }}</a>{% endif %}{% endfor %}{% endfor %}{% endcapture %}{% assign n = 0 %}
+{% if wh %}<div class="cutaway {{ v }}" tabindex="0" role="group" aria-label="{{ page.title }}, {{ v }}"><div><img src="{{ '/assets/img/' | append: kind | append: '/' | append: pic | append: '.webp' | relative_url }}" alt="{{ b.name }}, {% if v == 'deck' %}outside{% else %}{{ v }} half seen from the middle{% endif %}" width="{{ wh[0] }}" height="{{ wh[1] }}">{{ dots }}</div></div>{% endif %}
+<ol class="spots">{% for s in site.data.stations.data %}{% for p in s.places %}{% if p.boat == b.id and p.side == v %}<li data-id="{{ s.id }}">{{ s.id | ref: "stations" }}{% if v != "deck" %} <span class="hint">{{ p.room }}</span>{% endif %}</li>{% endif %}{% endfor %}{% endfor %}</ol>
+{% endfor %}
+<h2>Rooms</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Room</th><th class="n">Size</th><th>Stations in it</th></tr></thead><tbody>
+{% for r in fl.rooms %}<tr><td>{{ r.name }}</td><td class="n">{{ r.m3 }} m³</td><td>{% assign room = r.name | replace: " No.", " no." %}{% assign first = true %}{% for s in site.data.stations.data %}{% assign here = s.places | where: "boat", b.id | where: "room", room %}{% if here.size > 0 %}{% unless first %}, {% endunless %}{% assign first = false %}{{ s.id | ref: "stations" }}{% endif %}{% endfor %}</td></tr>
+{% endfor %}</tbody></table></div>
+<p>The size is what a room holds when it floods. The <a href="{{ '/calculators/flooding/' | relative_url }}">Repair and flooding calculator</a> works out how fast that goes.</p>
+</div></article>
+<script src="{{ '/assets/interior.js' | relative_url }}" defer></script>
