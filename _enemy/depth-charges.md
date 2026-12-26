@@ -3,7 +3,7 @@ title: Depth charges
 overview: true
 names: [Mark VII, ashcan, wabo]
 description: "Depth charges in UBOAT: how deep each British type goes off, how far the blast reaches, when it arrives and which ships carry it."
-sources: { How deep they go: [data, code, sums], Accuracy: [data, code], Stress: [code], Who carries them: [data] }
+sources: { How deep they go: [data, code, sums], Cover from the blasts: [data, code], Accuracy: [data, code], Stress: [code], Who carries them: [data] }
 ---
 {% assign rules = site.data.rules.data %}
 ## How deep they go
@@ -21,6 +21,10 @@ A boat deeper than the last number is out of reach of that type. These are the d
 <table class="data"><thead><tr><th>Boat</th><th class="n">Hull fails below</th></tr></thead><tbody>
 {% for b in site.data.boats.data %}<tr><td>{{ b.id | ref: "boats" }}</td><td class="n">{{ b.crush | num }} m</td></tr>
 {% endfor %}</tbody></table>
+
+## Cover from the blasts
+
+Each explosion makes noise that hides everything within {{ rules.blast_hide_m }} m, you and the escorts alike. Right next to it, sonar and hydrophones pick a boat up only {{ rules.blast_hide_percent }}% as well as normal, and hydrophones and sonar there reach only {{ rules.blast_hide_percent }}% as far. It fades with distance and is gone after {{ rules.blast_hide_seconds }} seconds. Several explosions add up.
 
 ## Accuracy
 

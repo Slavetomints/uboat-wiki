@@ -17,7 +17,7 @@ sources: { How it is worked out: [data, code, sums], What makes noise: [data, co
 
 Light, cloud, rain and fog shorten what lookouts see. Rough sea hides sound. On the surface your engine noise counts for a quarter. Ships that are not alarmed see less far at night and are less likely to pick you up by sound or sonar.
 
-The numbers are for a ship with its hydrophone or sonar pointed at you and a clear view of your side. Radar, the radio direction finder, the sound layer below about 155 m, shallow water and noise from other ships nearby are left out. Deeper than periscope depth, the tower is treated as if it were level with the deck, so the lookout distance is a little too long. The results have not been checked in the running game yet.
+The numbers are for a ship with its hydrophone or sonar pointed at you and a clear view of your side. Radar, the radio direction finder, the [sound layer](/how-it-works/being-found/#hiding-under-water), shallow water and noise from other ships nearby are left out. Deeper than periscope depth, the tower is treated as if it were level with the deck, so the lookout distance is a little too long. The results have not been checked in the running game yet.
 
 ## What makes noise
 

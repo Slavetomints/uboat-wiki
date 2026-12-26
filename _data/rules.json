@@ -32,6 +32,109 @@
   "handyman_speed": 1.25,
   "thrifty_percent": 10,
   "engineer_percent": 5,
+  "fat": {
+   "first": 525,
+   "leg": 1050,
+   "apart": 340
+  },
+  "lut": {
+   "first": 425,
+   "leg": 675,
+   "apart": 190
+  },
+  "pattern_from": 500,
+  "pattern_to": 15000,
+  "homing": [
+   {
+    "kn": 4,
+    "escort": 9180.0,
+    "other": 6120.0
+   },
+   {
+    "kn": 6,
+    "escort": 4080.0,
+    "other": 2720.0
+   },
+   {
+    "kn": 8,
+    "escort": 2300.0,
+    "other": 1530.0
+   },
+   {
+    "kn": 10,
+    "escort": 1470.0,
+    "other": 980.0
+   },
+   {
+    "kn": 12,
+    "escort": 1020.0,
+    "other": 680.0
+   },
+   {
+    "kn": 14,
+    "escort": 750.0,
+    "other": 500.0
+   }
+  ],
+  "homing_min_kn": 3.7,
+  "homing_wait": 20,
+  "hit_discipline": 5,
+  "sunk_discipline": 25,
+  "gun_start_percent": 25,
+  "gun_start_enemy_percent": 10,
+  "gun_keep_percent": 55,
+  "gun_heard_km": 9,
+  "gun_deep_m": 15,
+  "light_air_percent": 15,
+  "light_dark_percent": 15,
+  "light_red_example": 30,
+  "light_white_percent": 10,
+  "end_on_percent": 35,
+  "end_on_sonar_percent": 21,
+  "masked_sonar_percent": 40,
+  "calm_basic_percent": 60,
+  "calm_night_percent": 70,
+  "masked_km": 1,
+  "blast_hide_percent": 20,
+  "blast_hide_m": 600,
+  "blast_hide_seconds": 78,
+  "layer_north": [
+   209,
+   259
+  ],
+  "layer_mid": [
+   219,
+   269
+  ],
+  "layer_south": [
+   226,
+   276
+  ],
+  "layer_fade_m": 36,
+  "layer_left_percent": 10,
+  "seabed_m": 25,
+  "seabed_left_percent": 10,
+  "noticed": [
+   {
+    "how": "Sight or radar",
+    "normal": 22,
+    "limited": 10
+   },
+   {
+    "how": "Hydrophone",
+    "normal": 14,
+    "limited": 6
+   },
+   {
+    "how": "Sonar",
+    "normal": 4,
+    "limited": 2
+   }
+  ],
+  "noticed_aircraft_percent": 34,
+  "noticed_group_percent": 25,
+  "alarm_ship_minutes": 20,
+  "alarm_other_minutes": 3,
   "scrap_per_part": 2,
   "pyrotechnic_percent": 6,
   "radio_receive": 1.33,

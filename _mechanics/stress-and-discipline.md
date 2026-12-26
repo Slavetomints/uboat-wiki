@@ -42,9 +42,11 @@ One sailor panics, picked at random, and stress goes back to {{ rules.stress_res
 ## Getting discipline back
 
 - {{ "champagne" | ref: "supplies" }} gives {{ rules.champagne_discipline }}%.
+- Every torpedo of yours that hits gives {{ rules.hit_discipline }}%, and every enemy you sink gives {{ rules.sunk_discipline }}%.
 - Making a sailor clean the toilets as punishment gives {{ rules.toilet_percent }}%, and an arrest gives {{ rules.arrest_percent }}%.
 - Playing cards helps, more so with {{ "leader-personal-skills" | ref: "crew" }}.
 - An officer with {{ "cook" | ref: "crew" }} can work in the galley.
+- White cabin lights make it come back {{ rules.light_white_percent }}% faster. See [Cabin lights](/how-it-works/cabin-lights/).
 - Some [holidays](/crew/holidays/) add discipline.
 
 ## Fatigue

@@ -7,4 +7,10 @@ description: "G7a (T1) torpedo in UBOAT: three speed settings, five versions, pr
 ---
 The G7a is the steam-powered torpedo. You choose one of three speeds, and the slower it runs the further it goes.
 
-FAT and LUT versions turn in a pattern after a miss, which gives them another chance inside a convoy.
+{% assign rules = site.data.rules.data %}FAT and LUT versions run straight for the distance you set, then turn back and forth until they hit something or run out. You can set {{ rules.pattern_from | num }} to {{ rules.pattern_to | num }} m.
+
+<div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Before the first turn back</th><th class="n">Each leg after that</th><th class="n">Between legs</th></tr></thead><tbody>
+<tr><td>FAT</td><td class="n">{{ rules.fat.first }} m</td><td class="n">{{ rules.fat.leg | num }} m</td><td class="n">{{ rules.fat.apart }} m</td></tr>
+<tr><td>LUT</td><td class="n">{{ rules.lut.first }} m</td><td class="n">{{ rules.lut.leg }} m</td><td class="n">{{ rules.lut.apart }} m</td></tr></tbody></table></div>
+
+FAT legs follow the course the torpedo was on. A LUT first turns to the angle you set.
