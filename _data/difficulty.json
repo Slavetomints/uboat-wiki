@@ -88,9 +88,9 @@
      "name": "Sell Price Multiplier",
      "label": "What goods sell for",
      "values": [
-      1,
-      1.5,
-      2
+      0.75,
+      1.125,
+      1.5
      ]
     },
     {

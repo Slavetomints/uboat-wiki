@@ -64,6 +64,8 @@
   "finder_percent_dynamic": 38,
   "sailor_max": 10,
   "stress_reset_percent": 50,
+  "alarm_work_percent": 5,
+  "alarm_energy": 3,
   "rested_days": 10,
   "rested_days_dynamic": 7,
   "toilet_percent": 5,

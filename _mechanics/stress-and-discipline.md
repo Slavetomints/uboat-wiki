@@ -2,7 +2,7 @@
 title: Stress and discipline
 names: [stress, discipline, morale, panic, fatigue]
 description: "Stress and discipline in UBOAT: how fast stress builds by depth, what discipline does to it, what happens at 100% and how to get discipline back."
-sources: { Depth: [code], What else adds stress: [data, code, sums], Discipline: [code, sums], At 100% stress: [data, code], Getting discipline back: [data, code], Fatigue: [data, code] }
+sources: { Depth: [code], What else adds stress: [data, code, sums], Discipline: [code, sums], At 100% stress: [data, code], Getting discipline back: [data, code], Fatigue: [data, code], Alarm: [code] }
 ---
 {% assign rules = site.data.rules.data %}{% assign st = site.data.stress.data %}
 ## Depth
@@ -49,4 +49,13 @@ One sailor panics, picked at random, and stress goes back to {{ rules.stress_res
 
 ## Fatigue
 
-Fatigue starts to build {{ rules.rested_days }} days after a holiday, or {{ rules.rested_days_dynamic }} on Dynamic travel, and grows a little each day.
+Fatigue lowers discipline a little more with every day at sea. Days in port do not count. How long you have before it starts depends on the last holiday.
+
+{% assign rested = site.data.holidays.data | where_exp: "h", "h.rested_days > 0" %}<table class="data"><thead><tr><th>Last holiday</th><th class="n">Rested for</th></tr></thead><tbody>
+<tr><td>None yet</td><td class="n">{{ rules.rested_days }} days, {{ rules.rested_days_dynamic }} on Dynamic travel</td></tr>
+{% for h in rested %}<tr><td>{{ h.name }}</td><td class="n">{{ h.rested_days }} days</td></tr>
+{% endfor %}<tr><td>Free leave in your home port</td><td class="n">0 days</td></tr></tbody></table>
+
+## Alarm
+
+While the alarm is on, the crew works {{ rules.alarm_work_percent }}% better. On Realistic travel they also tire and rest {{ rules.alarm_energy }} times as fast.

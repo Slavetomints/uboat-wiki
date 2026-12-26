@@ -4,6 +4,7 @@
   {
    "id": "la-rochelle",
    "name": "La Rochelle",
+   "rested_days": 0,
    "days": 14,
    "price": 0,
    "from_start": true,
@@ -18,6 +19,7 @@
   {
    "id": "wilhelmshaven",
    "name": "Wilhelmshaven",
+   "rested_days": 0,
    "days": 14,
    "price": 0,
    "from_start": true,
@@ -32,6 +34,7 @@
   {
    "id": "kiel",
    "name": "Kiel",
+   "rested_days": 0,
    "days": 14,
    "price": 0,
    "from_start": true,
@@ -46,6 +49,7 @@
   {
    "id": "bergen",
    "name": "Bergen",
+   "rested_days": 0,
    "days": 14,
    "price": 0,
    "from_start": true,
@@ -60,6 +64,7 @@
   {
    "id": "la-spezia",
    "name": "La Spezia",
+   "rested_days": 0,
    "days": 14,
    "price": 0,
    "from_start": true,
@@ -74,6 +79,7 @@
   {
    "id": "french-campsite",
    "name": "French Campsite",
+   "rested_days": 7,
    "days": 21,
    "price": 1500,
    "from_start": true,
@@ -88,6 +94,7 @@
   {
    "id": "bavarian-village",
    "name": "Bavarian Village",
+   "rested_days": 7,
    "days": 21,
    "price": 1500,
    "from_start": true,
@@ -100,6 +107,7 @@
   {
    "id": "french-chateau",
    "name": "French Chateau",
+   "rested_days": 7,
    "days": 21,
    "price": 3000,
    "from_start": true,
@@ -114,6 +122,7 @@
   {
    "id": "german-alps-resort",
    "name": "German Alps Resort",
+   "rested_days": 7,
    "days": 21,
    "price": 3000,
    "from_start": true,
@@ -126,6 +135,7 @@
   {
    "id": "eagles-nest",
    "name": "The Eagle's Nest",
+   "rested_days": 7,
    "days": 21,
    "price": 3000,
    "from_start": false,
