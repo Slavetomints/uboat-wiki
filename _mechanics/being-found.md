@@ -22,6 +22,8 @@ The hydrophone line counts for your own set as well.
 
 Pointing your bow or stern at them makes you {{ rules.end_on_percent }}% harder to see and {{ rules.end_on_sonar_percent }}% harder to find with sonar than showing them your side. Aircraft lose less.
 
+A periscope can only be seen when it is raised more than {{ rules.peri_up_m }} m. Standing still makes it {{ rules.peri_slow_percent }}% harder to see than at {{ rules.peri_kn }} knots. Which radars can see it is on [Radar and detectors](/how-it-works/radar-warning/).
+
 ## Your noise
 
 - Silent run cuts crew noise by {{ rules.silent_run_percent }}%.
@@ -29,6 +31,7 @@ Pointing your bow or stern at them makes you {{ rules.end_on_percent }}% harder 
 - {{ "iron-fist" | ref: "crew" }} at the command station cuts it further, and so do sailors with the [Silent running](/crew/sailors/) speciality.
 - Loading torpedoes and playing music are noise too.
 - Firing a gun gives ships within {{ rules.gun_heard_km }} km a rough idea of where you are.
+- A torpedo going off is noticed up to {{ rules.blast_heard_km }} km away, less at night and in bad weather.
 
 ## Hiding under water
 
