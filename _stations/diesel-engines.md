@@ -26,3 +26,5 @@ Because they need air, the engines only run on the surface, or just below it wit
 ## Smoke and lubricant
 
 The two fastest gears strain the engines. After some time they begin to smoke, and the smoke can be seen from far away. Then {{ "lubricant" | ref: "supplies" }} makes the smoke harder to see: without it, the smoke is {{ rules.smoke_dry_times }} times as easy to spot. The engines have a shelf of their own for it. The strain goes down again in the slower gears.
+
+What each gear burns, and how far each boat gets, is on [Fuel](/how-it-works/fuel/).

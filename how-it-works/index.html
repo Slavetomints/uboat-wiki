@@ -1,6 +1,9 @@
 ---
 title: How it works
-description: The rules behind torpedoes, detection, damage and crew in UBOAT.
+names: [rules, mechanics, systems]
+description: "The rules behind UBOAT: batteries, air, fuel, flooding, convoys, detection, torpedoes, wounds, energy, experience and money."
 ---
-<h1>How it works</h1>
-<ul class="names">{% assign docs = site.mechanics | sort: "title" %}{% for d in docs %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a></li>{% endfor %}</ul>
+<h1>{{ page.title }}</h1>
+<p>These articles describe the <b>rules</b> that <i>UBOAT</i> follows and mostly does not show: how long the air lasts, when a torpedo fails, what a convoy is made of, how the enemy finds a boat. The numbers come from the game's files and code. Where a setting changes a rule, the articles use the default.</p>
+{% for g in site.data.how %}<h2>{{ g.name }}</h2>
+{% include tiles.html items=g.items %}{% endfor %}

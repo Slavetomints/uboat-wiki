@@ -1,0 +1,2024 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "growth_days": 1700,
+  "routes": [
+   {
+    "id": "convoy-on",
+    "code": "ON",
+    "start": "port-of-liverpool",
+    "to": "port-of-halifax",
+    "opens": "1939-07-26",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-hx-1",
+    "code": "HX",
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 10,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 2
+   },
+   {
+    "id": "convoy-hx-2",
+    "code": "HX",
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 27,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 6
+   },
+   {
+    "id": "convoy-hxf",
+    "code": "HXF",
+    "start": "port-of-halifax",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-29",
+    "closes": "1940-02-12",
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-hn",
+    "code": "HN",
+    "start": "bergen-port",
+    "to": "port-of-edinburgh",
+    "opens": "1939-09-01",
+    "closes": "1940-03-30",
+    "hours": 27,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      5
+     ],
+     "escorts": [
+      0,
+      3
+     ],
+     "usual": [
+      3.97,
+      2.1
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 6
+   },
+   {
+    "id": "convoy-on-2",
+    "code": "ON",
+    "start": "port-of-edinburgh",
+    "to": "bergen-port",
+    "opens": "1939-09-01",
+    "closes": "1940-03-30",
+    "hours": 27,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      5
+     ],
+     "escorts": [
+      0,
+      3
+     ],
+     "usual": [
+      3.97,
+      2.1
+     ]
+    },
+    "grows": null,
+    "hours_late": 27
+   },
+   {
+    "id": "convoy-hg",
+    "code": "HG",
+    "start": "port-of-gibraltar",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-26",
+    "closes": "1942-09-19",
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-sl",
+    "code": "SL",
+    "start": "port-of-freetown",
+    "to": "port-of-liverpool",
+    "opens": "1939-09-14",
+    "closes": "1944-11-25",
+    "hours": 16,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-sr",
+    "code": "SR",
+    "start": "port-of-freetown",
+    "to": "port-of-gibraltar",
+    "opens": "1943-10-17",
+    "closes": "1944-11-25",
+    "hours": 53,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 12
+   },
+   {
+    "id": "convoy-ob",
+    "code": "OB",
+    "start": "port-of-liverpool",
+    "to": "port-of-boston",
+    "opens": "1939-09-07",
+    "closes": "1941-07-21",
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-og",
+    "code": "OG",
+    "start": "port-of-liverpool",
+    "to": "port-of-gibraltar",
+    "opens": "1939-09-01",
+    "closes": "1943-10-17",
+    "hours": 23,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 5
+   },
+   {
+    "id": "convoy-cu",
+    "code": "CU",
+    "start": "port-of-new-york-and-new-jersey",
+    "to": "port-of-liverpool",
+    "opens": "1943-03-20",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-ug",
+    "code": "UG",
+    "start": "port-of-new-york-and-new-jersey",
+    "to": "port-of-gibraltar",
+    "opens": "1942-10-24",
+    "closes": null,
+    "hours": 32,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 7
+   },
+   {
+    "id": "convoy-os",
+    "code": "OS",
+    "start": "port-of-liverpool",
+    "to": "port-of-freetown",
+    "opens": "1941-07-24",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-sc",
+    "code": "SC",
+    "start": "port-of-sydney",
+    "to": "port-of-liverpool",
+    "opens": "1940-04-15",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": 4.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-fp",
+    "code": "FP",
+    "start": "port-of-london",
+    "to": "port-of-narvik",
+    "opens": "1940-04-09",
+    "closes": "1940-05-22",
+    "hours": 2,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 2
+   },
+   {
+    "id": "convoy-np",
+    "code": "NP",
+    "start": "port-of-edinburgh",
+    "to": "port-of-narvik",
+    "opens": "1940-04-09",
+    "closes": "1940-05-22",
+    "hours": 4,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-pq",
+    "code": "PQ",
+    "start": "port-of-liverpool",
+    "to": "port-of-murmansk",
+    "opens": "1941-09-29",
+    "closes": "1942-09-02",
+    "hours": 4,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-jw",
+    "code": "JW",
+    "start": "port-of-liverpool",
+    "to": "port-of-murmansk",
+    "opens": "1942-09-02",
+    "closes": null,
+    "hours": 4,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-gm",
+    "code": "GM",
+    "start": "port-of-gibraltar",
+    "to": "port-of-malta",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 20
+   },
+   {
+    "id": "convoy-me",
+    "code": "ME",
+    "start": "port-of-malta",
+    "to": "port-of-alexandria",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 20,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      70
+     ],
+     "Escort Carrier": [
+      80,
+      20
+     ],
+     "Cruiser": [
+      100
+     ],
+     "Tanker": [
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.23,
+      2.3
+     ]
+    },
+    "grows": null,
+    "hours_late": 20
+   },
+   {
+    "id": "la-spezia-tunis-1",
+    "code": null,
+    "start": "la-spezia-port",
+    "to": "port-of-tunis",
+    "opens": "1940-06-10",
+    "closes": "1943-05-12",
+    "hours": 53,
+    "merchants": [
+     1,
+     1
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      100
+     ],
+     "Destroyer": [
+      0,
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      2,
+      2
+     ],
+     "escorts": [
+      1,
+      1
+     ],
+     "usual": [
+      2,
+      1
+     ]
+    },
+    "grows": null,
+    "hours_late": 53
+   },
+   {
+    "id": "tunis-la-spezia-1",
+    "code": null,
+    "start": "port-of-tunis",
+    "to": "la-spezia-port",
+    "opens": "1940-06-10",
+    "closes": "1943-05-12",
+    "hours": 53,
+    "merchants": [
+     1,
+     1
+    ],
+    "kinds": {
+     "Freighter": [
+      0,
+      100
+     ],
+     "Destroyer": [
+      0,
+      100
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      2,
+      2
+     ],
+     "escorts": [
+      1,
+      1
+     ],
+     "usual": [
+      2,
+      1
+     ]
+    },
+    "grows": null,
+    "hours_late": 53
+   },
+   {
+    "id": "convoy-fn",
+    "code": "FN",
+    "start": "port-of-london",
+    "to": "port-of-edinburgh",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-fs",
+    "code": "FS",
+    "start": "port-of-edinburgh",
+    "to": "port-of-london",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-cw",
+    "code": "CW",
+    "start": "port-of-london",
+    "to": "portsmouth-port",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-ce",
+    "code": "CE",
+    "start": "portsmouth-port",
+    "to": "port-of-london",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-pw",
+    "code": "PW",
+    "start": "portsmouth-port",
+    "to": "cardiff-docks",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-wp",
+    "code": "WP",
+    "start": "cardiff-docks",
+    "to": "portsmouth-port",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-bx",
+    "code": "BX",
+    "start": "port-of-boston",
+    "to": "port-of-halifax",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-xb",
+    "code": "XB",
+    "start": "port-of-halifax",
+    "to": "port-of-boston",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-kn",
+    "code": "KN",
+    "start": "port-of-key-west",
+    "to": "port-of-new-york-and-new-jersey",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-nk",
+    "code": "NK",
+    "start": "port-of-new-york-and-new-jersey",
+    "to": "port-of-key-west",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-hs",
+    "code": "HS",
+    "start": "port-of-halifax",
+    "to": "port-of-sydney",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-sh",
+    "code": "SH",
+    "start": "port-of-sydney",
+    "to": "port-of-halifax",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 11,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": 2.5,
+    "hours_late": 4
+   },
+   {
+    "id": "convoy-wn",
+    "code": "WN",
+    "start": "port-of-oban",
+    "to": "port-of-edinburgh",
+    "opens": "1939-09-01",
+    "closes": null,
+    "hours": 9,
+    "merchants": [
+     3,
+     3
+    ],
+    "kinds": {
+     "Coaster": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "Freighter": [
+      100
+     ],
+     "Tanker": [
+      100
+     ],
+     "Destroyer": [
+      50,
+      50
+     ],
+     "Corvette": [
+      10,
+      20,
+      20,
+      50
+     ]
+    },
+    "fleet": {
+     "merchants": [
+      3,
+      7
+     ],
+     "escorts": [
+      0,
+      4
+     ],
+     "usual": [
+      4.72,
+      2.6
+     ]
+    },
+    "grows": null,
+    "hours_late": 9
+   }
+  ],
+  "fleets": [
+   {
+    "name": "Default",
+    "merchants": [
+     3,
+     7
+    ],
+    "escorts": [
+     0,
+     4
+    ],
+    "usual": [
+     4.23,
+     2.3
+    ]
+   },
+   {
+    "name": "Large",
+    "merchants": [
+     4,
+     7
+    ],
+    "escorts": [
+     0,
+     4
+    ],
+    "usual": [
+     4.55,
+     2.3
+    ]
+   },
+   {
+    "name": "Very large",
+    "merchants": [
+     8,
+     10
+    ],
+    "escorts": [
+     0,
+     6
+    ],
+    "usual": [
+     8.17,
+     3.7
+    ]
+   },
+   {
+    "name": "Enormous",
+    "merchants": [
+     12,
+     12
+    ],
+    "escorts": [
+     0,
+     7
+    ],
+    "usual": [
+     12,
+     4.4
+    ]
+   }
+  ],
+  "sizes": [
+   {
+    "name": "Large",
+    "merchants": 1.5,
+    "escorts": 1.25
+   },
+   {
+    "name": "Very large",
+    "merchants": 2.5,
+    "escorts": 1.5
+   },
+   {
+    "name": "Enormous",
+    "merchants": 4.0,
+    "escorts": 2.0
+   }
+  ],
+  "per_escort": [
+   1.4,
+   1.65
+  ],
+  "speed": [
+   62,
+   91
+  ]
+ }
+}

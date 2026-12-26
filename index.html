@@ -6,5 +6,7 @@ bare: true
 <h1 class="only-heard">UBOAT Wiki</h1>
 <p class="lede">Stats and rules for UBOAT, read from the files of game build {{ site.game_build }}. Unofficial, and not run by Deep Water Studio.</p>
 {% for g in site.data.nav %}<h2>{{ g.name }}</h2>
-<ul class="cards doors">{% assign doors = g.items %}{% if g.url %}<li><a href="{{ g.url | relative_url }}"><img src="{{ '/assets/img/scene-tiles/how-it-works.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><span class="name">All rules</span></a></li>{% endif %}{% for i in doors %}{% assign part = i[1] | split: "/" %}<li><a href="{{ i[1] | relative_url }}"><img src="{% assign tile = i[2] | default: part[1] %}{{ '/assets/img/scene-tiles/' | append: tile | append: '.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><span class="name">{{ i[0] }}</span></a></li>{% endfor %}</ul>
-{% if g.url %}<ul class="names">{% for d in site.mechanics %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a></li>{% endfor %}</ul>{% endif %}{% endfor %}
+{% if g.url %}<p><a href="{{ g.url | relative_url }}">All rules by subject</a></p>
+{% for h in site.data.how %}<h3>{{ h.name }}</h3>
+{% include tiles.html items=h.items %}{% endfor %}{% continue %}{% endif %}{% include tiles.html items=g.items %}
+{% endfor %}

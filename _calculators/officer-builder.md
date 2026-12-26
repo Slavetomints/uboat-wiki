@@ -27,3 +27,5 @@ sources: { Points: [data, code], How bonuses add up: [data, code], Not included:
 
 - Energy, wounds, stress and discipline, which slow officers down.
 - [Sailor specialities](/crew/sailors/).
+
+The XP for each level is on [Experience and levels](/how-it-works/experience/).

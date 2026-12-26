@@ -22,3 +22,5 @@ The saving in power is multiplied with the saving from the [navigator's station]
 ## Battery
 
 Without a snorkel these are the only engines that work under water, so the charge in the battery decides how long the boat can move there. Faster gears use much more of it. The [Battery and air calculator](/calculators/battery-and-air/) gives the time and the distance for each gear. The battery is charged by the [diesel engines](/stations/diesel-engines/) and grows with the {{ "accumulators-i" | ref: "upgrades", "Accumulators" }} upgrades.
+
+How long a full battery lasts in every gear is on [Batteries](/how-it-works/batteries/).

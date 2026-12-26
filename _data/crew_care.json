@@ -1,0 +1,66 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "awake": 16,
+  "asleep": 8,
+  "load": [
+   2,
+   2.5
+  ],
+  "tired": 40,
+  "slow": 33,
+  "spent": 50,
+  "collapse": [
+   18,
+   96
+  ],
+  "bleed": 250,
+  "heal": 167,
+  "serious": 25,
+  "xp": [
+   {
+    "what": "Hitting a ship with a torpedo",
+    "xp": 40
+   },
+   {
+    "what": "Repairing a part or a leak",
+    "xp": 25
+   },
+   {
+    "what": "Calming down someone who panics",
+    "xp": 25
+   },
+   {
+    "what": "Knocking out someone who panics",
+    "xp": 25
+   },
+   {
+    "what": "Stopping a bleeding",
+    "xp": 20
+   },
+   {
+    "what": "Treating an illness",
+    "xp": 15
+   },
+   {
+    "what": "Healing a light injury",
+    "xp": 20
+   },
+   {
+    "what": "Receiving a radio message",
+    "xp": 10
+   },
+   {
+    "what": "Sending a radio message",
+    "xp": 5
+   }
+  ],
+  "speeds": [
+   12,
+   48,
+   144,
+   1800,
+   15000
+  ]
+ }
+}
