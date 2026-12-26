@@ -1,0 +1,9 @@
+---
+title: Downloads
+description: "The UBOAT Wiki's stats as JSON and CSV files: ships, torpedoes, guns, upgrades, crew skills, ports, projects and more."
+bare: true
+---
+<h1>Downloads</h1>
+<p class="prose">The stats behind this wiki, from game build {{ site.game_build }}. Prices are lists of easy, medium and hard. In the CSV files, lists inside a cell are written as JSON.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Data</th><th class="n">Rows</th><th>Files</th></tr></thead><tbody>{% for d in site.data.downloads %}<tr><td>{{ d.name }}</td><td class="n">{{ d.rows }}</td><td>{% for f in d.files %}<a href="{{ f.url | relative_url }}" download>{{ f.type }}</a> ({{ f.kb }} KB){% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>{% endfor %}</tbody></table></div>
+<p class="prose">Game text and names belong to Deep Water Studio.</p>

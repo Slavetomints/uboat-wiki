@@ -8,11 +8,12 @@ class Wiki < Jekyll::Generator
   priority :lowest
   KINDS = { "boats" => "U-boat", "torpedoes" => "Torpedo", "upgrades" => "Upgrade", "ships" => "Ship", "aircraft" => "Aircraft", "enemy" => "Enemy equipment", "crew" => "Skill",
             "ports" => "Port", "supplies" => "Supplies", "campaigns" => "Campaign start", "objectives" => "Objective", "mechanics" => "How it works" }.freeze
-  SITE = %w[/about/ /sitemap/ /search/ /versions/].freeze
+  SITE = %w[/about/ /sitemap/ /search/ /versions/ /changes/ /categories/ /data/ /privacy/].freeze
 
   def generate(site)
     @site = site
     @docs = site.pages.select { |p| p.html? || p.ext == ".md" } + site.documents
+    site.data["changes"] = changes
     site.data["search"] = index
     site.data["navboxes"] = site.collections.reject { |name, c| name == "posts" || c.docs.empty? }.to_h do |name, c|
       docs = c.docs.sort_by { |d| [d.data["order"] || 999, d.data["title"].to_s] }
@@ -25,10 +26,28 @@ class Wiki < Jekyll::Generator
   def index
     base = @site.config["baseurl"].to_s
     list = @docs.reject { |d| d.data["sitemap"] == false || d.url == "/" }.map do |d|
-      kind = d.respond_to?(:collection) ? KINDS.fetch(d.collection.label) : SITE.include?(d.url) ? "Site" : "Page"
+      kind = d.respond_to?(:collection) ? KINDS.fetch(d.collection.label) : d.data["layout"] == "category" ? "Category" : SITE.include?(d.url) ? "Site" : "Page"
       { "t" => d.data["title"], "k" => kind, "u" => base + d.url, "a" => d.data["names"], "d" => summary(d), "i" => d.data["seo_image"] && base + d.data["seo_image"] }.compact
     end
     list + @site.data["projects"]["data"].reject { |x| x["id"] == "research-improved-toilets" }.uniq { |x| x["name"] }.map { |x| { "t" => x["name"], "k" => "Project", "u" => "#{base}/headquarters/##{x['id']}", "d" => x["text"].to_s.split(/(?<=[.])\s/).first } }
+  end
+
+  # Commits, newest first, with the wiki pages each one touched
+  def changes
+    pages = @docs.to_h { |d| [d.respond_to?(:relative_path) ? d.relative_path : d.path, d] }
+    list = []
+    IO.popen(["git", "-C", @site.source, "-c", "core.quotePath=false", "log", "-n", "60", "--format=@%H %cI %s", "--name-only"], err: File::NULL, &:read).each_line(chomp: true) do |line|
+      if line.start_with?("@")
+        id, date, text = line[1..].split(" ", 3)
+        text = text.to_s.sub(/\A\w+(\([^)]*\))?!?: /, "")
+        list << { "id" => id, "date" => date, "text" => "#{text[0]&.upcase}#{text[1..]}", "pages" => [] }
+      elsif (doc = pages[line])
+        list.last["pages"] << { "title" => doc.data["title"], "url" => doc.url }
+      end
+    end
+    list
+  rescue Errno::ENOENT
+    []
   end
 
   # First line for link previews, without the words that are only there for search engines
@@ -42,7 +61,7 @@ end
 module WikiPages
   MARK = %r{<!--body-->(.*)<!--/body-->}m
   TOC_FROM = 4
-  NOT_SOURCES = %w[/ /sitemap/ /search/ /404.html /compare/ships/ /versions/ /about/].freeze
+  NOT_SOURCES = %w[/ /sitemap/ /search/ /404.html /compare/ships/ /versions/ /about/ /changes/ /categories/ /data/ /privacy/].freeze
 
   module_function
 
@@ -52,7 +71,7 @@ module WikiPages
     by_url = docs.to_h { |d| [d.url, d] }
     links = Hash.new { |h, k| h[k] = [] }
     docs.each do |d|
-      next if NOT_SOURCES.include?(d.url) || d.data["layout"] == "section" || d.data["local"]
+      next if NOT_SOURCES.include?(d.url) || %w[section category].include?(d.data["layout"]) || d.data["local"]
 
       targets(d.output[MARK, 1], base).each { |u| links[u] << d if by_url[u] && u != d.url }
     end

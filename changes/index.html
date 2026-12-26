@@ -1,0 +1,10 @@
+---
+title: Recent changes
+description: "The latest edits to the UBOAT Wiki, with the pages each one changed and a feed to follow them."
+bare: true
+---
+<h1>Recent changes</h1>
+<p><a href="{{ '/changes.xml' | relative_url }}">Follow in a feed reader</a>. <a href="{{ site.repo_url }}/commits/main">Full history on GitHub</a></p>
+{% assign days = site.data.changes | group_by_exp: "c", "c.date | slice: 0, 10" %}{% for d in days %}<h2>{{ d.items[0].date | date: "%-d %B %Y" }}</h2>
+<ul class="changes">{% for c in d.items %}<li><a href="{{ site.repo_url }}/commit/{{ c.id }}">{{ c.text | escape }}</a>{% if c.pages.size > 0 %}<br><small>{% for p in c.pages limit: 8 %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% if c.pages.size > 8 %} and {{ c.pages.size | minus: 8 }} more{% endif %}</small>{% endif %}</li>{% endfor %}</ul>
+{% endfor %}

@@ -135,3 +135,8 @@ table.data { overflow-wrap: normal; border-collapse: collapse; margin: 0 0 1rem;
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } } @media (prefers-reduced-motion: reduce) { .needle { transition: none; } }
 .data .thumb img { width: 3rem; height: 3rem; object-fit: contain; display: block; } .terms dt { font-weight: 600; margin-top: .8rem; } .terms dd { margin: 0; }
 .data .cash, .data .standing { white-space: nowrap; }
+/* menus that open */
+.tabs { gap: 3px; } details.group { display: block; } .group summary { list-style: none; } .group summary::-webkit-details-marker { display: none; } .group summary::after { content: ""; display: inline-block; margin-left: .5em; border: .28em solid transparent; border-top-color: currentColor; translate: 0 .18em; } .group[open] > summary::after { rotate: 180deg; translate: 0 -.1em; }
+.group > a { display: block; padding: .45rem .8rem; color: var(--text); text-decoration: none; background: var(--band); border: 1px solid var(--seam); border-top: 0; } .group > a:hover { background: #474935; } .group > a[aria-current] { background: #46501f; color: #fff; }
+.pages .group, .pages .btn { margin-bottom: 3px; } .cats { margin: 1.5rem 0 0; font-size: .95rem; color: var(--dim); }
+.changes { padding-left: 1.2rem; } .changes li { margin-bottom: .5rem; }

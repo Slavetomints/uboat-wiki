@@ -1,0 +1,9 @@
+---
+title: Categories
+description: "Every category on the UBOAT Wiki: ships by type, crew skills by role, upgrades by boat, ports by country and campaigns by boat."
+bare: true
+---
+<h1>Categories</h1>
+{% assign gs = site.data.categories | group_by: "group" %}{% for g in gs %}<h2>{{ g.name }}</h2>
+<ul class="sitelist">{% for c in g.items %}<li><a href="{{ c.url | relative_url }}">{{ c.title }}</a> ({{ c.size }})</li>{% endfor %}</ul>
+{% endfor %}

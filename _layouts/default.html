@@ -11,6 +11,7 @@
 <meta name="theme-color" content="#23241d">
 <link rel="preload" href="{{ '/assets/fonts/frank-ruhl-libre.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="Recent changes" href="{{ '/changes.xml' | relative_url }}">
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
 <script src="{{ '/assets/site.js' | relative_url }}" data-base="{{ '/' | relative_url }}" data-index="{{ '/search.json' | relative_url }}" defer></script>
 <meta property="og:type" content="website">
@@ -18,8 +19,8 @@
 <meta property="og:title" content="{{ page.seo_title | escape }}">
 <meta property="og:description" content="{{ page.seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-{% if page.seo_image %}<meta property="og:image" content="{{ page.seo_image | absolute_url }}">
-{% endif %}<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{{ page.seo_image | default: '/assets/img/share.jpg' | absolute_url }}">
+<meta name="twitter:card" content="{% if page.seo_image %}summary{% else %}summary_large_image{% endif %}">
 <script type="application/ld+json">{{ page.json_ld }}</script>
 </head>
 <body>
@@ -40,13 +41,13 @@
 {% if page.crumbs.size > 1 %}<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / {% for c in page.crumbs %}{% if forloop.last %}<span aria-current="page">{{ c[0] }}</span>{% else %}<a href="{{ c[1] | relative_url }}">{{ c[0] }}</a> / {% endif %}{% endfor %}</nav>{% endif %}
 <!--body-->{{ content }}<!--/body-->
 <!--sources-->
-{% unless page.bare %}<div class="folds"><!--navbox--><!--links--><details class="fold"><summary>Cite this page</summary><p>"{{ page.title | escape }}". UBOAT Wiki.{% if page.changed %} Last edited {{ page.changed | date: "%-d %B %Y" }}.{% endif %} Game build {{ site.game_build }}. {{ page.url | absolute_url }}</p></details></div>
+{% unless page.bare %}{% if page.cats %}<p class="cats">Categories: {% for c in page.cats %}<a href="{{ c.url | relative_url }}">{{ c.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}<div class="folds"><!--navbox--><!--links--><details class="fold"><summary>Cite this page</summary><p>"{{ page.title | escape }}". UBOAT Wiki.{% if page.changed %} Last edited {{ page.changed | date: "%-d %B %Y" }}.{% endif %} Game build {{ site.game_build }}. {{ page.url | absolute_url }}</p></details></div>
 <div class="fix">{% if page.changed %}<span>Last edited {{ page.changed | date: "%-d %B %Y" }}</span> <a href="{{ site.repo_url }}/commits/main/{{ page.path }}">Page history</a> {% endif %}{% include report.html %} <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Edit this page's text</a></div>{% endunless %}
 </main>
 </div>
 <footer class="foot"><div class="wrap">
   <p><strong>This is an unofficial fan wiki.</strong> It is not affiliated with, endorsed by or run by Deep Water Studio. UBOAT, its name and its artwork belong to them.</p>
-  <p class="links"><a href="{{ site.studio_url }}">Deep Water Studio's UBOAT page on Steam</a> <a href="{{ '/about/' | relative_url }}">About</a> <a href="{{ '/versions/' | relative_url }}">Game versions</a> <a href="{{ '/sitemap/' | relative_url }}">Site map</a></p>
+  <p class="links"><a href="{{ site.studio_url }}">Deep Water Studio's UBOAT page on Steam</a> <a href="{{ '/about/' | relative_url }}">About</a> <a href="{{ '/versions/' | relative_url }}">Game versions</a> <a href="{{ '/changes/' | relative_url }}">Recent changes</a> <a href="{{ '/sitemap/' | relative_url }}">Site map</a> <a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
   <p>Stats are from game build {{ site.game_build }}.</p>
 </div></footer>
 </body>

@@ -1,0 +1,14 @@
+---
+sitemap: false
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>{{ site.title | xml_escape }}: recent changes</title>
+<id>{{ '/changes/' | absolute_url }}</id>
+<link href="{{ '/changes/' | absolute_url }}"/>
+<link rel="self" href="{{ '/changes.xml' | absolute_url }}"/>
+<updated>{{ site.data.changes[0].date | default: site.time | date_to_xmlschema }}</updated>
+<author><name>{{ site.title | xml_escape }}</name></author>
+{% for c in site.data.changes limit: 30 %}<entry><title>{{ c.text | xml_escape }}</title><id>{{ site.repo_url }}/commit/{{ c.id }}</id><link href="{{ site.repo_url }}/commit/{{ c.id }}"/><updated>{{ c.date }}</updated><summary>{% if c.pages.size > 0 %}{{ c.pages | map: "title" | join: ", " | truncate: 400 | xml_escape }}{% else %}No page text changed.{% endif %}</summary></entry>
+{% endfor %}</feed>
