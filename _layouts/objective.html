@@ -8,7 +8,7 @@ layout: default
   <dl><div><dt>Opens</dt><dd>{{ o.start | day }}</dd></div><div><dt>Closes</dt><dd>{{ o.end | day }}</dd></div>
   <div><dt>From</dt><dd>{{ o.ports | refs: "ports" }}</dd></div>
   <div><dt>Boats</dt><dd>{% if o.boats %}{{ o.boats | refs: "boats" }}{% else %}Any{% endif %}</dd></div>
-  {% if o.squares.size > 0 %}<div><dt>Map squares</dt><dd>{{ o.squares | join: ", " }}</dd></div>{% endif %}</dl>
+  {% if o.squares.size > 0 %}<div><dt>Map squares</dt><dd>{{ o.squares | join: ", " }}<br><a href="{{ '/map/' | relative_url }}?objective={{ o.id }}">Show on the map</a></dd></div>{% endif %}</dl>
 </aside>
 <div class="prose">
 {% if o.text %}<blockquote>{{ o.text | paragraphs }}</blockquote>{% endif %}

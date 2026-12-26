@@ -8,6 +8,7 @@ layout: default
   {% for o in p.owners %}<div><dt>From {{ o.date | day }}</dt><dd>{{ o.country }}</dd></div>{% endfor %}
   {% if p.raid > 0 %}<div><dt>Air raid chance</dt><dd>{{ p.raid | times: 100 | round }}%</dd></div>{% endif %}
   <div><dt>Position</dt><dd>{% if p.lat < 0 %}{{ p.lat | abs | round: 2 }}° S{% else %}{{ p.lat | round: 2 }}° N{% endif %}, {% if p.lon < 0 %}{{ p.lon | abs | round: 2 }}° W{% else %}{{ p.lon | round: 2 }}° E{% endif %}</dd></div></dl>
+  <div class="calc-links"><a href="{{ '/map/' | relative_url }}?port={{ p.id }}">Show on the map</a></div>
 </aside>
 <div class="prose">
 {% if p.text and p.text != "" %}<blockquote>{{ p.text | paragraphs }}</blockquote>{% endif %}
