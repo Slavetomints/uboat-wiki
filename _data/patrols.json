@@ -1,0 +1,37 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "name": "Distance to cover, Type IIA",
+   "values": [
+    1000,
+    1150,
+    1250
+   ]
+  },
+  {
+   "name": "Distance to cover, Type IID",
+   "values": [
+    1500,
+    1750,
+    2000
+   ]
+  },
+  {
+   "name": "Distance to cover, other boats",
+   "values": [
+    2000,
+    2250,
+    2500
+   ]
+  },
+  {
+   "name": "Extra tonnage goal",
+   "values": [
+    4000,
+    7000,
+    10000
+   ]
+  }
+ ]
+}

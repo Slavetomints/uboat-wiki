@@ -1,0 +1,566 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "enemies",
+   "name": "Enemies",
+   "columns": [
+    "Normal",
+    "High",
+    "Very high"
+   ],
+   "rows": [
+    {
+     "name": "Sight Range",
+     "label": "How far lookouts see",
+     "values": [
+      1,
+      1.05,
+      1.1
+     ]
+    },
+    {
+     "name": "Hydrophone Range",
+     "label": "Hydrophone and sonar range",
+     "values": [
+      1.15,
+      1.35,
+      1.7
+     ]
+    },
+    {
+     "name": "Sonar Range",
+     "label": null,
+     "values": [
+      0.8,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "name": "Radar Range",
+     "label": "Radar range",
+     "values": [
+      0.8,
+      0.9,
+      1
+     ]
+    },
+    {
+     "name": "Accuracy",
+     "label": "Gun accuracy",
+     "values": [
+      0.37,
+      0.6,
+      1
+     ]
+    },
+    {
+     "name": "Depth Charge Dropping Inaccuracy",
+     "label": "Depth charge error",
+     "values": [
+      1.9,
+      1.32,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "name": "Economy",
+   "columns": [
+    "Easy",
+    "Medium",
+    "Hard"
+   ],
+   "rows": [
+    {
+     "name": "Buy Price Multiplier",
+     "label": "Prices",
+     "values": [
+      1,
+      1.5,
+      2
+     ]
+    },
+    {
+     "name": "Sell Price Multiplier",
+     "label": "What goods sell for",
+     "values": [
+      1,
+      1.5,
+      2
+     ]
+    },
+    {
+     "name": "Sailor Recruitment Base Cost",
+     "label": "Hiring a sailor",
+     "values": [
+      250,
+      450,
+      800
+     ]
+    },
+    {
+     "name": "Officer Recruitment Base Cost",
+     "label": "Hiring an officer",
+     "values": [
+      750,
+      1600,
+      3500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "damage",
+   "name": "Damage",
+   "columns": [
+    "Easy",
+    "Medium",
+    "Hard"
+   ],
+   "rows": [
+    {
+     "name": "Multiplier",
+     "label": "Leaks and flooding",
+     "values": [
+      0.35,
+      0.6,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crew-health",
+   "name": "Crew health",
+   "columns": [
+    "Normal",
+    "Close to real",
+    "Uncompromising"
+   ],
+   "rows": [
+    {
+     "name": "Bleeding Rate",
+     "label": null,
+     "values": [
+      0.004,
+      0.005,
+      0.006
+     ]
+    },
+    {
+     "name": "Treatment Rate",
+     "label": null,
+     "values": [
+      0.006,
+      0.004,
+      0.003
+     ]
+    },
+    {
+     "name": "Evacuation Drown Chance",
+     "label": null,
+     "values": [
+      0.0145,
+      0.017,
+      0.019
+     ]
+    },
+    {
+     "name": "Evacuation Capture Chance",
+     "label": null,
+     "values": [
+      0.035,
+      0.05,
+      0.075
+     ]
+    },
+    {
+     "name": "Evacuation Desertion Chance",
+     "label": null,
+     "values": [
+      0.01,
+      0.025,
+      0.05
+     ]
+    },
+    {
+     "name": "Treatment Problem Chance Per 250ms",
+     "label": null,
+     "values": [
+      0.0004,
+      0.0006,
+      0.0006
+     ]
+    },
+    {
+     "name": "Illness Rate",
+     "label": null,
+     "values": [
+      0.0,
+      0.0005,
+      0.001
+     ]
+    },
+    {
+     "name": "Flaw Max Time (minutes)",
+     "label": null,
+     "values": [
+      65.0,
+      65.0,
+      60.0
+     ]
+    },
+    {
+     "name": "Incubation Min Time (minutes)",
+     "label": null,
+     "values": [
+      0.5,
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "name": "Incubation Max Time (minutes)",
+     "label": null,
+     "values": [
+      0.5,
+      3.5,
+      3.5
+     ]
+    },
+    {
+     "name": "Enigma Receive Factor",
+     "label": null,
+     "values": [
+      0.3,
+      0.2,
+      0.15
+     ]
+    },
+    {
+     "name": "Music Discipline Modifier",
+     "label": null,
+     "values": [
+      2e-05,
+      1.5e-05,
+      1.5e-05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discipline-and-stress",
+   "name": "Discipline and stress",
+   "columns": [
+    "Normal",
+    "Hard",
+    "Very hard"
+   ],
+   "rows": [
+    {
+     "name": "Fatigue - Max Penalty",
+     "label": null,
+     "values": [
+      -0.00012,
+      -0.000155,
+      -0.0002
+     ]
+    },
+    {
+     "name": "Overwork Discipline Loss",
+     "label": null,
+     "values": [
+      -1.5e-05,
+      -2.5e-05,
+      -3.5e-05
+     ]
+    },
+    {
+     "name": "Base Stress Scale",
+     "label": null,
+     "values": [
+      0.4,
+      0.45,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "missions",
+   "name": "Missions",
+   "columns": [
+    "Easy",
+    "Medium",
+    "Hard"
+   ],
+   "rows": [
+    {
+     "name": "Patrol Distance",
+     "label": null,
+     "values": [
+      2000.0,
+      2250.0,
+      2500.0
+     ]
+    },
+    {
+     "name": "Patrol Distance (Type IIA)",
+     "label": null,
+     "values": [
+      1000.0,
+      1150.0,
+      1250.0
+     ]
+    },
+    {
+     "name": "Patrol Distance (Type IID)",
+     "label": null,
+     "values": [
+      1500.0,
+      1750.0,
+      2000.0
+     ]
+    },
+    {
+     "name": "Additional Objective GRT",
+     "label": null,
+     "values": [
+      4000.0,
+      7000.0,
+      10000.0
+     ]
+    },
+    {
+     "name": "Patrol Budget Reward",
+     "label": null,
+     "values": [
+      4000.0,
+      6000.0,
+      8000.0
+     ]
+    },
+    {
+     "name": "Patrol Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      130.0,
+      200.0
+     ]
+    },
+    {
+     "name": "Patrol GRT Budget Reward",
+     "label": null,
+     "values": [
+      4000.0,
+      6000.0,
+      8000.0
+     ]
+    },
+    {
+     "name": "Patrol GRT Reputation Reward",
+     "label": null,
+     "values": [
+      0.33,
+      0.66,
+      1.0
+     ]
+    },
+    {
+     "name": "Escort Duty Budget Reward",
+     "label": null,
+     "values": [
+      4000.0,
+      6000.0,
+      8000.0
+     ]
+    },
+    {
+     "name": "Escort Duty Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      130.0,
+      200.0
+     ]
+    },
+    {
+     "name": "Espionage Budget Reward",
+     "label": null,
+     "values": [
+      8000.0,
+      12000.0,
+      16000.0
+     ]
+    },
+    {
+     "name": "Espionage Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Espionage Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Port Attack Budget Reward",
+     "label": null,
+     "values": [
+      8000.0,
+      12000.0,
+      16000.0
+     ]
+    },
+    {
+     "name": "Port Attack Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Port Attack Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Join Flotilla Budget Reward",
+     "label": null,
+     "values": [
+      3000.0,
+      4500.0,
+      8000.0
+     ]
+    },
+    {
+     "name": "Join Flotilla Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Join Flotilla Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Rendezvous Budget Reward",
+     "label": null,
+     "values": [
+      8000.0,
+      12000.0,
+      16000.0
+     ]
+    },
+    {
+     "name": "Rendezvous Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Rendezvous Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Land Team Budget Reward",
+     "label": null,
+     "values": [
+      8000.0,
+      12000.0,
+      16000.0
+     ]
+    },
+    {
+     "name": "Land Team Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Land Team Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Extraction Budget Reward",
+     "label": null,
+     "values": [
+      8000.0,
+      12000.0,
+      16000.0
+     ]
+    },
+    {
+     "name": "Extraction Reputation Reward",
+     "label": null,
+     "values": [
+      0.5,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "Extraction Experience Reward",
+     "label": null,
+     "values": [
+      75.0,
+      150.0,
+      225.0
+     ]
+    },
+    {
+     "name": "Group Patrol Experience Reward",
+     "label": null,
+     "values": [
+      225.0,
+      390.0,
+      600.0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "la-rochelle",
+   "name": "La Rochelle",
+   "days": 14,
+   "price": 0,
+   "from_start": true,
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "wilhelmshaven",
+   "name": "Wilhelmshaven",
+   "days": 14,
+   "price": 0,
+   "from_start": true,
+   "ports": [
+    "wilhelmshaven-port"
+   ],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "kiel",
+   "name": "Kiel",
+   "days": 14,
+   "price": 0,
+   "from_start": true,
+   "ports": [
+    "port-of-kiel"
+   ],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "bergen",
+   "name": "Bergen",
+   "days": 14,
+   "price": 0,
+   "from_start": true,
+   "ports": [
+    "bergen-port"
+   ],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "la-spezia",
+   "name": "La Spezia",
+   "days": 14,
+   "price": 0,
+   "from_start": true,
+   "ports": [
+    "la-spezia-port"
+   ],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "french-campsite",
+   "name": "French Campsite",
+   "days": 21,
+   "price": 1500,
+   "from_start": true,
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "discipline": 5,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "bavarian-village",
+   "name": "Bavarian Village",
+   "days": 21,
+   "price": 1500,
+   "from_start": true,
+   "ports": [],
+   "discipline": 0,
+   "fatigue_percent": -50,
+   "xp_percent": 25,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "french-chateau",
+   "name": "French Chateau",
+   "days": 21,
+   "price": 3000,
+   "from_start": true,
+   "ports": [
+    "la-rochelle-port"
+   ],
+   "discipline": 5,
+   "fatigue_percent": 0,
+   "xp_percent": 25,
+   "project_speed_percent": 0
+  },
+  {
+   "id": "german-alps-resort",
+   "name": "German Alps Resort",
+   "days": 21,
+   "price": 3000,
+   "from_start": true,
+   "ports": [],
+   "discipline": 0,
+   "fatigue_percent": 0,
+   "xp_percent": 25,
+   "project_speed_percent": 50
+  },
+  {
+   "id": "eagles-nest",
+   "name": "The Eagle's Nest",
+   "days": 21,
+   "price": 3000,
+   "from_start": false,
+   "ports": [],
+   "discipline": 5,
+   "fatigue_percent": 0,
+   "xp_percent": 0,
+   "project_speed_percent": 100
+  }
+ ]
+}

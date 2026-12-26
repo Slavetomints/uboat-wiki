@@ -1,0 +1,260 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "gibraltar-passed",
+   "name": "Gibraltar Crossed",
+   "how": "Complete the mission of crossing the Strait of Gibraltar."
+  },
+  {
+   "id": "enigma-recovered",
+   "name": "Enigma Recovered",
+   "how": "Complete the mission of retrieving the Enigma from a sunken U-boat."
+  },
+  {
+   "id": "gold-recovered",
+   "name": "Gold Recovered",
+   "how": "Complete the mission of retrieving gold from a sunken merchant ship."
+  },
+  {
+   "id": "ace-of-scapa-flow",
+   "name": "Ace of Scapa Flow",
+   "how": "Complete the mission of infiltrating Scapa Flow."
+  },
+  {
+   "id": "attack-on-aruba",
+   "name": "Attack on Aruba",
+   "how": "Complete the mission of attacking Aruba."
+  },
+  {
+   "id": "friends-in-high-places",
+   "name": "Friends In High Places",
+   "how": "Complete the mission of rescuing a Kriegsmarine officer from an interned ship."
+  },
+  {
+   "id": "silent-meteorologist",
+   "name": "Silent Meteorologist",
+   "how": "Complete the mission of establishing a weather station in Northern Labrador."
+  },
+  {
+   "id": "norwegian-campaign",
+   "name": "Norwegian Campaign",
+   "how": "Complete all stages of the Norwegian campaign."
+  },
+  {
+   "id": "the-happy-time",
+   "name": "The Happy Time",
+   "how": "Complete all stages of the campaign objective The Happy Time."
+  },
+  {
+   "id": "operation-drumbeat",
+   "name": "Operation Drumbeat",
+   "how": "Complete all stages of the campaign objective Operation Drumbeat."
+  },
+  {
+   "id": "battle-of-the-mediterranean",
+   "name": "Battle of the Mediterranean",
+   "how": "Complete all stages of the campaign objective Battle of the Mediterranean"
+  },
+  {
+   "id": "southern-routes",
+   "name": "Southern Routes",
+   "how": "Complete all stages of the campaign objective Southern Routes."
+  },
+  {
+   "id": "the-last-stand",
+   "name": "The Last Stand",
+   "how": "Complete all stages of the campaign objective The Last Stand."
+  },
+  {
+   "id": "the-black-pit",
+   "name": "The Black Pit",
+   "how": "Complete all stages of the campaign objective The Black Pit."
+  },
+  {
+   "id": "tonnage-war",
+   "name": "Tonnage War",
+   "how": "Complete all stages of the campaign objective Tonnage War."
+  },
+  {
+   "id": "arctic-convoys",
+   "name": "Arctic Convoys",
+   "how": "Complete all stages of the campaign objective Arctic Convoys."
+  },
+  {
+   "id": "reputation-is-everything",
+   "name": "Reputation is Everything",
+   "how": "Have 10 reputation points."
+  },
+  {
+   "id": "researcher",
+   "name": "Researcher",
+   "how": "Research all technologies available in the game during a campaign started on September 1, 1939."
+  },
+  {
+   "id": "safe-and-sound",
+   "name": "Safe and Sound",
+   "how": "Build all U-boat bunkers in a campaign started before March 1941."
+  },
+  {
+   "id": "15000-grt",
+   "name": "15000 GRT",
+   "how": "Sink at least 15000 GRT during a single patrol."
+  },
+  {
+   "id": "40000-grt",
+   "name": "40000 GRT",
+   "how": "Sink at least 40000 GRT during a single patrol."
+  },
+  {
+   "id": "86700-grt",
+   "name": "86700 GRT",
+   "how": "Sink at least 86700 GRT during a single patrol, breaking the historical record set by U-107."
+  },
+  {
+   "id": "its-a-waste-of-ammo",
+   "name": "It's a Waste of Ammo",
+   "how": "Sink an enemy ship by ramming it."
+  },
+  {
+   "id": "torps-aint-cheap",
+   "name": "Torps Ain't Cheap",
+   "how": "Sink an enemy warship using the deck gun or AA gun."
+  },
+  {
+   "id": "noisy-hunter",
+   "name": "Noisy Hunter",
+   "how": "Cause a tanker to explode while enemy warships are nearby."
+  },
+  {
+   "id": "battleship-hunter",
+   "name": "Battleship Hunter",
+   "how": "Sink an enemy battleship moving with a convoy or a warship task force."
+  },
+  {
+   "id": "carrier-hunter",
+   "name": "Carrier Hunter",
+   "how": "Sink a total of 3 aircraft carriers travelling in convoys."
+  },
+  {
+   "id": "destroyed-destroyers",
+   "name": "Destroyed Destroyers",
+   "how": "Sink 30 destroyers."
+  },
+  {
+   "id": "convoy-what-convoy",
+   "name": "Convoy? What Convoy?",
+   "how": "Single-handedly sink an entire convoy consisting of at least 10 ships."
+  },
+  {
+   "id": "needle-in-a-haystack",
+   "name": "Needle In a Haystack",
+   "how": "Sink a cargo ship requested for sinking by command, which is sailing in a convoy of at least 15 ships, without sinking any other ship in the convoy beforehand."
+  },
+  {
+   "id": "iron-cross-2nd-class",
+   "name": "Iron Cross 2nd Class",
+   "how": "Earn the Iron Cross 2nd Class with any officer."
+  },
+  {
+   "id": "iron-cross-1st-class",
+   "name": "Iron Cross 1st Class",
+   "how": "Earn the Iron Cross 1st Class with any officer."
+  },
+  {
+   "id": "german-cross-in-gold",
+   "name": "German Cross in Gold",
+   "how": "Earn the German Cross in Gold with any officer."
+  },
+  {
+   "id": "knights-cross",
+   "name": "Knight's Cross",
+   "how": "Earn the Knight's Cross with any officer."
+  },
+  {
+   "id": "knights-cross-with-oak-leaves",
+   "name": "Knight's Cross with Oak Leaves",
+   "how": "Earn the Knight's Cross with Oak Leaves with any officer."
+  },
+  {
+   "id": "knights-cross-with-oak-leaves-and-crossed-swords",
+   "name": "Knight's Cross with Oak Leaves and Crossed Swords",
+   "how": "Earn the Knight's Cross with Oak Leaves and Crossed Swords with any officer."
+  },
+  {
+   "id": "knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
+   "name": "Knight's Cross with Oak Leaves, Crossed Swords and Diamonds",
+   "how": "Earn the Knight's Cross with Oak Leaves, Crossed Swords, and Diamonds with any officer."
+  },
+  {
+   "id": "knights-cross-with-golden-oak-leaves-swords-and-diamonds",
+   "name": "Knight's Cross with Golden Oak Leaves, Swords, and Diamonds",
+   "how": "Earn the Knight's Cross with Golden Oak Leaves, Crossed Swords, and Diamonds with any officer."
+  },
+  {
+   "id": "have-some-potatoes",
+   "name": "Have Some Potatoes",
+   "how": "Give bags of potatoes to the shipwrecked on a lifeboat."
+  },
+  {
+   "id": "u-flak",
+   "name": "U-flak",
+   "how": "Shoot down 20 airplanes."
+  },
+  {
+   "id": "war-and-peace",
+   "name": "War and Peace",
+   "how": "Complete any campaign."
+  },
+  {
+   "id": "the-long-haul",
+   "name": "The Long Haul",
+   "how": "Complete any campaign starting on September 1, 1939."
+  },
+  {
+   "id": "ace-of-the-depths",
+   "name": "Ace of the Depths",
+   "how": "Complete any campaign with realism settings over 90%."
+  },
+  {
+   "id": "argentinian-escape",
+   "name": "Argentinian Escape",
+   "how": "After the war, sink your ship off the coast of Argentina."
+  },
+  {
+   "id": "war-chest",
+   "name": "War Chest",
+   "how": "Have a budget of over 1,000,000."
+  },
+  {
+   "id": "multitasking",
+   "name": "Multitasking",
+   "how": "Hit three different ships with torpedoes with a maximum of 120 seconds between the first and last hit."
+  },
+  {
+   "id": "survivor",
+   "name": "Survivor",
+   "how": "Survive a battle during which enemy ships dropped over 100 depth charges on your U-boat."
+  },
+  {
+   "id": "fresh-air",
+   "name": "Fresh Air...",
+   "how": "Surface for fresh air after your U-boat has sunk to a depth of at least 100 meters with a displacement of -10% or less."
+  },
+  {
+   "id": "espionage",
+   "name": "Espionage",
+   "how": "Transport a spy to enemy territory."
+  },
+  {
+   "id": "minelayer",
+   "name": "Minelayer",
+   "how": "Complete any campaign objective with mine-laying."
+  },
+  {
+   "id": "japanese-friends",
+   "name": "Japanese Friends",
+   "how": "Meet a Japanese B1-type submarine."
+  }
+ ]
+}

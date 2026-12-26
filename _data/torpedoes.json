@@ -1,0 +1,850 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "g7a-torpedo-t1-pi1",
+   "file": "G7a Torpedo T1 - Pi1",
+   "name": "G7a torpedo T1 - Pi1",
+   "text": "A standard issue, steam-powered Kriegsmarine torpedo with a Pi1 pistol. We are aware of some issues with this pistol design:\n- Torpedoes on the impact (AZ) setting must hit the target at an angle close to 90 degrees to explode.\n- Launched torpedoes on magnetic (MZ) setting may explode on their own before they reach the target.\nAvailable speed presets:\n- Speed 81 km/h, range 5 km.\n- Speed 74 km/h, range 7.5 km.\n- Speed 56 km/h, range 12 km.",
+   "model": "T1",
+   "prototype": false,
+   "price": [
+    200,
+    300,
+    400
+   ],
+   "project": null,
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 44
+    },
+    {
+     "range": 7500,
+     "speed_kn": 40
+    },
+    {
+     "range": 12000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 40.0,
+   "contact_never": 69.0,
+   "magnetic_fail": 10,
+   "magnetic_early": [
+    10,
+    0.5
+   ],
+   "duds": {
+    "simple": [
+     19,
+     0
+    ],
+    "semi_good": [
+     1.9,
+     0.95
+    ],
+    "semi_bad": [
+     59,
+     49.5
+    ],
+    "real_good": [
+     1.9,
+     1.9
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7a-torpedo-t1-pi1-1",
+   "file": "G7a Torpedo T1 - Pi1.1",
+   "name": "G7a torpedo T1 - Pi1/v2",
+   "text": "A standard issue, steam-powered Kriegsmarine torpedo with a revised version of Pi1 pistol.\n- The revised version of the pistol has a reliable impact (AZ) setting that works well at impact angles below 60 degrees, although it may occasionally trigger even at angle reaching 84 degrees.\n- Launched torpedoes on magnetic (MZ) setting may explode on their own before they reach the target.\nAvailable speed presets:\n- Speed 81 km/h, range 5 km.\n- Speed 74 km/h, range 7.5 km.\n- Speed 56 km/h, range 12 km.",
+   "model": "T1",
+   "prototype": false,
+   "price": [
+    200,
+    300,
+    400
+   ],
+   "project": "torpedo-pistol-pi1-1",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 44
+    },
+    {
+     "range": 7500,
+     "speed_kn": 40
+    },
+    {
+     "range": 12000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 55.0,
+   "contact_never": 84.0,
+   "magnetic_fail": 12.5,
+   "magnetic_early": [
+    5,
+    0.25
+   ],
+   "duds": {
+    "simple": [
+     19,
+     0
+    ],
+    "semi_good": [
+     1.9,
+     0.95
+    ],
+    "semi_bad": [
+     59,
+     49.5
+    ],
+    "real_good": [
+     1.9,
+     1.9
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7a-torpedo-t1-pi3",
+   "file": "G7a Torpedo T1 - Pi3",
+   "name": "G7a torpedo T1 - Pi3",
+   "text": "A standard issue, steam-powered Kriegsmarine torpedo with a very reliable pistol design - Pi3.\nAvailable speed presets:\n- Speed 81 km/h, range 5 km.\n- Speed 74 km/h, range 7.5 km.\n- Speed 56 km/h, range 12 km.",
+   "model": "T1",
+   "prototype": false,
+   "price": [
+    200,
+    300,
+    400
+   ],
+   "project": "g7e-torpedo-t3-pi2",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 44
+    },
+    {
+     "range": 7500,
+     "speed_kn": 40
+    },
+    {
+     "range": 12000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 65.0,
+   "contact_never": 86.0,
+   "magnetic_fail": 7.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     19,
+     0
+    ],
+    "semi_good": [
+     1.9,
+     0.95
+    ],
+    "semi_bad": [
+     59,
+     49.5
+    ],
+    "real_good": [
+     1.9,
+     1.9
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7a-torpedo-t1-pi3-fat",
+   "file": "G7a Torpedo T1 - Pi3 - FAT",
+   "name": "G7a torpedo T1 - Pi3 - FAT",
+   "text": "A standard issue, steam-powered Kriegsmarine torpedo with a very reliable pistol design - Pi3.\nThis torpedo has a control mechanism for the FAT program. In case of a miss, this torpedo will follow a special pattern that increases the chance of scoring a random hit when fired inside a convoy.\nAvailable speed presets:\n- Speed 81 km/h, range 5 km.\n- Speed 74 km/h, range 7.5 km.\n- Speed 56 km/h, range 12 km.",
+   "model": "T1",
+   "prototype": false,
+   "price": [
+    250,
+    375,
+    500
+   ],
+   "project": "torpedo-control-program-fat",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 44
+    },
+    {
+     "range": 7500,
+     "speed_kn": 40
+    },
+    {
+     "range": 12000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 65.0,
+   "contact_never": 86.0,
+   "magnetic_fail": 7.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     19,
+     0
+    ],
+    "semi_good": [
+     1.9,
+     0.95
+    ],
+    "semi_bad": [
+     59,
+     49.5
+    ],
+    "real_good": [
+     1.9,
+     1.9
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7a-torpedo-t1-pi3-lut",
+   "file": "G7a Torpedo T1 - Pi3 - LUT",
+   "name": "G7a torpedo T1 - Pi3 - LUT",
+   "text": "A standard issue, steam-powered Kriegsmarine torpedo with a very reliable pistol design - Pi3.\nThis torpedo has a control mechanism for the LUT program. In case of a miss, this torpedo will follow a special pattern that increases the chance of scoring a random hit when fired inside a convoy.\nAvailable speed presets:\n- Speed 81 km/h, range 5 km.\n- Speed 74 km/h, range 7.5 km.\n- Speed 56 km/h, range 12 km.",
+   "model": "T1",
+   "prototype": false,
+   "price": [
+    250,
+    375,
+    500
+   ],
+   "project": "torpedo-control-program-lut",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 44
+    },
+    {
+     "range": 7500,
+     "speed_kn": 40
+    },
+    {
+     "range": 12000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 65.0,
+   "contact_never": 86.0,
+   "magnetic_fail": 7.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     19,
+     0
+    ],
+    "semi_good": [
+     1.9,
+     0.95
+    ],
+    "semi_bad": [
+     59,
+     49.5
+    ],
+    "real_good": [
+     1.9,
+     1.9
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t2-pi1",
+   "file": "G7e Torpedo T2 - Pi1",
+   "name": "G7e torpedo T2 - Pi1",
+   "text": "A standard issue, electric Kriegsmarine torpedo with Pi1 pistol. We are aware of some issues with this pistol design:\n- Torpedoes on the impact (AZ) setting must hit the target at an angle close to 90 degrees to explode.\n- Launched torpedoes on magnetic (MZ) setting may explode on their own before they reach the target.\nSpeed: 56 km/h. Range: 5 km.",
+   "model": "T2",
+   "prototype": false,
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 30
+    },
+    {
+     "range": 5000,
+     "speed_kn": 30
+    },
+    {
+     "range": 5000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 40.0,
+   "contact_never": 69.0,
+   "magnetic_fail": 10,
+   "magnetic_early": [
+    10,
+    0.5
+   ],
+   "duds": {
+    "simple": [
+     30,
+     0
+    ],
+    "semi_good": [
+     3,
+     1.5
+    ],
+    "semi_bad": [
+     70,
+     55
+    ],
+    "real_good": [
+     3,
+     3
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t2-pi1-1",
+   "file": "G7e Torpedo T2 - Pi1.1",
+   "name": "G7e torpedo T2 - Pi1/v2",
+   "text": "A standard issue, electric Kriegsmarine torpedo with a revised version of Pi1 pistol.\n- The revised version of the pistol has a reliable impact (AZ) setting that works well at impact angles below 60 degrees, although it may occasionally trigger even at angle reaching 84 degrees.\n- Launched torpedoes on magnetic (MZ) setting may explode on their own before they reach the target.\nSpeed: 56 km/h. Range: 5 km.",
+   "model": "T2",
+   "prototype": false,
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": "torpedo-pistol-pi1-1",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 5000,
+     "speed_kn": 30
+    },
+    {
+     "range": 5000,
+     "speed_kn": 30
+    },
+    {
+     "range": 5000,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 55.0,
+   "contact_never": 84.0,
+   "magnetic_fail": 12.5,
+   "magnetic_early": [
+    5,
+    0.25
+   ],
+   "duds": {
+    "simple": [
+     30,
+     0
+    ],
+    "semi_good": [
+     3,
+     1.5
+    ],
+    "semi_bad": [
+     70,
+     55
+    ],
+    "real_good": [
+     3,
+     3
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t3-pi2",
+   "file": "G7e Torpedo T3 - Pi2",
+   "name": "G7e torpedo T3 - Pi2",
+   "text": "T3 torpedo design has increased range over its T2 predecessors and uses a new Pi2 pistol design that is considered to be very reliable among u-boat skippers.\nSpeed: 56 km/h. Range: 7.5 km.",
+   "model": "T3",
+   "prototype": false,
+   "price": [
+    300,
+    450,
+    600
+   ],
+   "project": "g7e-torpedo-t3-pi2",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 63.0,
+   "contact_never": 85.0,
+   "magnetic_fail": 8.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     16,
+     0
+    ],
+    "semi_good": [
+     1.6,
+     0.8
+    ],
+    "semi_bad": [
+     56,
+     48
+    ],
+    "real_good": [
+     1.6,
+     1.6
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t3-pi2-fat",
+   "file": "G7e Torpedo T3 - Pi2 - FAT",
+   "name": "G7e torpedo T3 - Pi2 - FAT",
+   "text": "T3 torpedo design has increased range over its T2 predecessors and uses a new Pi2 pistol design that is considered to be very reliable among u-boat skippers.\nThis torpedo has a control mechanism for the FAT program. In case of a miss, this torpedo will follow a special pattern that increases the chance of scoring a random hit when fired inside a convoy.\nSpeed: 56 km/h. Range: 7.5 km.",
+   "model": "T3",
+   "prototype": false,
+   "price": [
+    350,
+    525,
+    700
+   ],
+   "project": "torpedo-control-program-fat",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 63.0,
+   "contact_never": 85.0,
+   "magnetic_fail": 8.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     16,
+     0
+    ],
+    "semi_good": [
+     1.6,
+     0.8
+    ],
+    "semi_bad": [
+     56,
+     48
+    ],
+    "real_good": [
+     1.6,
+     1.6
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t3-pi2-lut",
+   "file": "G7e Torpedo T3 - Pi2 - LUT",
+   "name": "G7e torpedo T3 - Pi2 - LUT",
+   "text": "T3 torpedo design has increased range over its T2 predecessors and uses a new Pi2 pistol design that is considered to be very reliable among u-boat skippers.\nThis torpedo has a control mechanism for the LUT program. In case of a miss, this torpedo will follow a special pattern that increases the chance of scoring a random hit when fired inside a convoy.\nSpeed: 56 km/h. Range: 7.5 km.",
+   "model": "T3",
+   "prototype": false,
+   "price": [
+    350,
+    525,
+    700
+   ],
+   "project": "torpedo-control-program-lut",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 63.0,
+   "contact_never": 85.0,
+   "magnetic_fail": 8.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     16,
+     0
+    ],
+    "semi_good": [
+     1.6,
+     0.8
+    ],
+    "semi_bad": [
+     56,
+     48
+    ],
+    "real_good": [
+     1.6,
+     1.6
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7e-torpedo-t3-pi2-prototype",
+   "file": "G7e Torpedo T3 - Pi2 - Prototype",
+   "name": "G7e torpedo T3 prototype - Pi2",
+   "text": "T3 torpedo design has increased range over its T2 predecessors and uses a new Pi2 pistol design that is considered to be very reliable among u-boat skippers.\nSpeed: 56 km/h. Range: 7.5 km.",
+   "model": "T3",
+   "prototype": true,
+   "price": [
+    300,
+    450,
+    600
+   ],
+   "project": null,
+   "replaced": false,
+   "settings": [
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    },
+    {
+     "range": 7500,
+     "speed_kn": 30
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 63.0,
+   "contact_never": 85.0,
+   "magnetic_fail": 8.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     16,
+     0
+    ],
+    "semi_good": [
+     1.6,
+     0.8
+    ],
+    "semi_bad": [
+     56,
+     48
+    ],
+    "real_good": [
+     1.6,
+     1.6
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7es-zaunkonig-torpedo-t5-pi4",
+   "file": "G7es Zaunkönig Torpedo T5 - Pi4",
+   "name": "G7es \"Zaunkönig\" torpedo T5 - Pi4",
+   "text": "T5 torpedoes use a novel technology of homing on the nearby propeller sounds and also use a very reliable pistol design. The homing mechanism is most sensitive to the propeller sounds emitted by the merchant ships.\nSpeed: 44 km/h. Range: 6.5 km.",
+   "model": "T5",
+   "prototype": false,
+   "price": [
+    500,
+    750,
+    1000
+   ],
+   "project": "g7es-zaunkonig-torpedo-t5",
+   "replaced": false,
+   "settings": [
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    },
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    },
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 65.0,
+   "contact_never": 86.0,
+   "magnetic_fail": 7.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     14,
+     0
+    ],
+    "semi_good": [
+     1.4,
+     0.7
+    ],
+    "semi_bad": [
+     54,
+     47
+    ],
+    "real_good": [
+     1.4,
+     1.4
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g7es-zaunkonig-torpedo-t5-pi4-prototype",
+   "file": "G7es Zaunkönig Torpedo T5 - Pi4 - Prototype",
+   "name": "G7es \"Zaunkönig\" torpedo T5 prototype - Pi4",
+   "text": "T5 torpedoes use a novel technology of homing on the nearby propeller sounds and also use a very reliable pistol design. The homing mechanism is most sensitive to the propeller sounds emitted by the merchant ships.\nSpeed: 44 km/h. Range: 6.5 km.",
+   "model": "T5",
+   "prototype": true,
+   "price": [
+    500,
+    750,
+    1000
+   ],
+   "project": null,
+   "replaced": false,
+   "settings": [
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    },
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    },
+    {
+     "range": 6500,
+     "speed_kn": 23.8
+    }
+   ],
+   "arming": 200.0,
+   "damage": [
+    7,
+    14
+   ],
+   "blast": 5.8,
+   "maintained_minutes": 35,
+   "contact_always": 65.0,
+   "contact_never": 86.0,
+   "magnetic_fail": 7.5,
+   "magnetic_early": [
+    0.75,
+    0.01
+   ],
+   "duds": {
+    "simple": [
+     14,
+     0
+    ],
+    "semi_good": [
+     1.4,
+     0.7
+    ],
+    "semi_bad": [
+     54,
+     47
+    ],
+    "real_good": [
+     1.4,
+     1.4
+    ],
+    "real_bad": [
+     100,
+     100
+    ]
+   }
+  }
+ ]
+}

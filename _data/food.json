@@ -1,0 +1,149 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "exotic-fruits",
+   "file": "Exotic Fruits",
+   "name": "Exotic fruits",
+   "text": "A luxury food ration. Put them in the kitchen to use them in cooking.",
+   "price": [
+    20,
+    30,
+    40
+   ],
+   "stack": 100
+  },
+  {
+   "id": "vegetables",
+   "file": "Vegetables",
+   "name": "Vegetables",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    14,
+    21,
+    28
+   ],
+   "stack": 100
+  },
+  {
+   "id": "fresh-bread",
+   "file": "Fresh Bread",
+   "name": "Fresh bread",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "stack": 100
+  },
+  {
+   "id": "canned-bread",
+   "file": "Canned Bread",
+   "name": "Canned bread",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "stack": 100
+  },
+  {
+   "id": "dried-potatoes",
+   "file": "Dried Potatoes",
+   "name": "Dried potatoes",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "stack": 100
+  },
+  {
+   "id": "sausages",
+   "file": "Sausages",
+   "name": "Sausages",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    20,
+    30,
+    40
+   ],
+   "stack": 100
+  },
+  {
+   "id": "meatballs",
+   "file": "Meatballs",
+   "name": "Meatballs",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    16,
+    24,
+    32
+   ],
+   "stack": 100
+  },
+  {
+   "id": "preserved-pork",
+   "file": "Preserved Pork",
+   "name": "Preserved pork",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    14,
+    21,
+    28
+   ],
+   "stack": 100
+  },
+  {
+   "id": "canned-meat",
+   "file": "Canned Meat",
+   "name": "Canned meat",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    16,
+    24,
+    32
+   ],
+   "stack": 100
+  },
+  {
+   "id": "canned-fish",
+   "file": "Canned Fish",
+   "name": "Canned fish",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    16,
+    24,
+    32
+   ],
+   "stack": 100
+  },
+  {
+   "id": "dried-fish",
+   "file": "Dried Fish",
+   "name": "Dried fish",
+   "text": "A standard food ration. Place it in the galley so the cook can use it to make dishes.",
+   "price": [
+    14,
+    21,
+    28
+   ],
+   "stack": 100
+  },
+  {
+   "id": "cheese",
+   "file": "Cheese",
+   "name": "Cheese",
+   "text": "A common food ration. Put it in the kitchen to use it for cooking.",
+   "price": [
+    14,
+    21,
+    28
+   ],
+   "stack": 100
+  }
+ ]
+}

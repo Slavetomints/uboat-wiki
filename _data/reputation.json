@@ -1,0 +1,67 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "raise-officer-limit-to-5",
+   "name": "Specialized Crew I",
+   "text": "Increases officers limit on board to 6.",
+   "needs": [],
+   "cost": 1
+  },
+  {
+   "id": "raise-officer-limit-to-6",
+   "name": "Specialized Crew II",
+   "text": "Increases officers limit on board to 7.",
+   "needs": [
+    "raise-officer-limit-to-5"
+   ],
+   "cost": 1
+  },
+  {
+   "id": "free-roam",
+   "name": "Free Roam",
+   "text": "Having this right would allow us to leave ports without any assignments from Headquarters.",
+   "needs": [],
+   "cost": 1
+  },
+  {
+   "id": "hq-influences",
+   "name": "Headquarters Influences",
+   "text": "Opens up the possibility of sending officers on missions in Headquarters.",
+   "needs": [],
+   "cost": 1
+  },
+  {
+   "id": "hq-influences-lvl-2",
+   "name": "Headquarters Influences II",
+   "text": "Allows the running of two missions at Headquarters simultaneously.",
+   "needs": [
+    "hq-influences"
+   ],
+   "cost": 1
+  },
+  {
+   "id": "unlock-eagles-nest-vacation",
+   "name": "Access to Eagle's Nest",
+   "text": "This will allow us to send the crew on vacations to the Eagle's Nest in between patrols.",
+   "needs": [],
+   "cost": 6
+  },
+  {
+   "id": "additional-mission-choice-i",
+   "name": "Additional Mission Choice I",
+   "text": "Adds one more mission to choose from on the mission selection screen.",
+   "needs": [],
+   "cost": 2
+  },
+  {
+   "id": "additional-mission-choice-ii",
+   "name": "Additional Mission Choice II",
+   "text": "Adds one more mission to choose from on the mission selection screen.",
+   "needs": [
+    "additional-mission-choice-i"
+   ],
+   "cost": 3
+  }
+ ]
+}

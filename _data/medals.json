@@ -1,0 +1,124 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "iron-cross-2nd-class",
+   "name": "Iron Cross 2nd Class",
+   "text": "The Iron Cross decoration was established in 1813 by King Friedrich Wilhelm III of Prussia. It has a long and proud tradition in the German military. It's awarded for a single act of bravery in battle. The black core is made of solid iron and the frame is made of an alloy known as German silver.",
+   "points": "Iron Cross",
+   "amount": 10
+  },
+  {
+   "id": "iron-cross-1st-class",
+   "name": "Iron Cross 1st Class",
+   "text": "The Iron Cross 1st Class is awarded for repeated acts of bravery in battle. It's a higher tier of the Iron Cross decoration and comes with a pin at the back instead of a ribbon.",
+   "points": "Iron Cross",
+   "amount": 20
+  },
+  {
+   "id": "german-cross-in-silver",
+   "name": "German Cross in Silver",
+   "text": "German Cross in Silver",
+   "points": "Iron Cross Non Combatant",
+   "amount": 80
+  },
+  {
+   "id": "german-cross-in-gold",
+   "name": "German Cross in Gold",
+   "text": "The German Cross in Gold is a newly established decoration awarded for repeated acts of bravery in combat. It's ranked higher than the Iron Cross and paves the way to the renowned Knight's Cross decoration. Crews commonly call this decoration a \"fried egg\" due to its shape",
+   "points": "Iron Cross",
+   "amount": 80
+  },
+  {
+   "id": "knights-cross",
+   "name": "Knight's Cross",
+   "text": "The Knight's Cross is a deeply venerated decoration, only granted for exceptional acts of bravery. It is the highest decoration in the German military. The core of this medal is made of iron and the outer frame is made out of 800 grade pure silver.",
+   "points": "Iron Cross",
+   "amount": 280
+  },
+  {
+   "id": "knights-cross-with-oak-leaves",
+   "name": "Knight's Cross with Oak Leaves",
+   "text": "Oak Leaves on the Knight's Cross decoration were awarded to only the best skippers with exceptional skills. It is a profoundly respected decoration.",
+   "points": "Iron Cross",
+   "amount": 640
+  },
+  {
+   "id": "knights-cross-with-oak-leaves-and-crossed-swords",
+   "name": "Knight's Cross with Oak Leaves and Crossed Swords",
+   "text": "The Crossed swords on the Knight's Cross are the next addition to the Knight's Cross, added to previous recipients of Oak Leaves. It is an extremely rare decoration and only a few Kriegsmarine officers received it.",
+   "points": "Iron Cross",
+   "amount": 1280
+  },
+  {
+   "id": "knights-cross-with-oak-leaves-crossed-swords-and-diamonds",
+   "name": "Knight's Cross with Oak Leaves, Crossed Swords and Diamonds",
+   "text": "Diamonds are the final addition to the Knight's Cross. Very few Kriegsmarine officers received such a high award.",
+   "points": "Iron Cross",
+   "amount": 2560
+  },
+  {
+   "id": "knights-cross-with-golden-oak-leaves-swords-and-diamonds",
+   "name": "Knight's Cross with Golden Oak Leaves, Swords, and Diamonds",
+   "text": "This is the highest grade of the Knight's Cross decoration in the German military. It was received only by a single other recipient in the Luftwaffe. It is an incredible honor to be the recipient of such a decoration.",
+   "points": "Iron Cross",
+   "amount": 10240
+  },
+  {
+   "id": "u-boat-war-badge",
+   "name": "U-boat War Badge",
+   "text": "The U-boat War Badge is awarded to crew members that participated in 2 war patrols. It was originally instituted during World War I.",
+   "points": "War Badge",
+   "amount": 2
+  },
+  {
+   "id": "u-boat-war-badge-with-diamonds",
+   "name": "U-boat War Badge with Diamonds",
+   "text": "This decoration is awarded to crew members who participated in and survived 8 war patrols. This decoration was instituted by admiral Dönitz himself.",
+   "points": "War Badge",
+   "amount": 8
+  },
+  {
+   "id": "u-boat-front-clasp-in-bronze",
+   "name": "U-boat Front Clasp in Bronze",
+   "text": "This is an exclusive decoration for members of the Kriegsmarine. It recognizes continued valor in combat. It's awarded to crew members who participated in 15 war patrols.",
+   "points": "War Badge",
+   "amount": 15
+  },
+  {
+   "id": "u-boat-front-clasp-in-silver",
+   "name": "U-boat Front Clasp in Silver",
+   "text": "An exclusive decoration for U-boat officers and crew. It recognizes continued valor in combat. It's awarded to crew members who participated in 25 war patrols.",
+   "points": "War Badge",
+   "amount": 25
+  },
+  {
+   "id": "u-boat-front-clasp-in-gold",
+   "name": "U-boat Front Clasp in Gold",
+   "text": "An exclusive decoration for U-boat officers and crew members. It recognizes continued valor in combat. It's awarded to crew members who participated in 40 war patrols.",
+   "points": "War Badge",
+   "amount": 40
+  },
+  {
+   "id": "wound-badge-in-black",
+   "name": "Wounded Badge in Black",
+   "text": "It's a token of appreciation for those wounded at least twice in action.",
+   "points": "Wound Badge",
+   "amount": 2
+  },
+  {
+   "id": "wound-badge-in-silver",
+   "name": "Wounded Badge in Silver",
+   "text": "It's a token of appreciation for those wounded at least four times in action.",
+   "points": "Wound Badge",
+   "amount": 4
+  },
+  {
+   "id": "wound-badge-in-gold",
+   "name": "Wound Badge in Gold",
+   "text": "It's a token of appreciation for those wounded at least six times in action.",
+   "points": "Wound Badge",
+   "amount": 6
+  }
+ ]
+}

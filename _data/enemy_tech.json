@@ -1,0 +1,541 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "basic-hydrophone",
+   "file": "Basic Hydrophone",
+   "name": "Basic Hydrophone",
+   "kind": "Sonar",
+   "sonar_range": null,
+   "hydrophone_range": 4400.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [],
+   "fitted_on": [
+    "bogue-class",
+    "illustrious",
+    "kirov-class",
+    "sims-class"
+   ]
+  },
+  {
+   "id": "type-112-asdic",
+   "file": "Type 112 ASDIC",
+   "name": "Type 112 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 2000.0,
+   "hydrophone_range": 4400.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [],
+   "fitted_on": [
+    "v-class"
+   ]
+  },
+  {
+   "id": "type-121-asdic",
+   "file": "Type 121 ASDIC",
+   "name": "Type 121 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 2500.0,
+   "hydrophone_range": 4850.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Belgium",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Canada",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "France",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Free France",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Great Britain",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Greece",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Netherlands",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Norway",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Poland",
+     "date": "1939-09-05",
+     "count": 6,
+     "month": 6
+    }
+   ],
+   "fitted_on": [
+    "f-class",
+    "e-class",
+    "wickes-class",
+    "caldwell-class",
+    "town-class-type-a-c",
+    "town-class-type-d",
+    "tribal-class",
+    "hdml",
+    "dido-class"
+   ]
+  },
+  {
+   "id": "type-127-asdic",
+   "file": "Type 127 ASDIC",
+   "name": "Type 127 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 2500.0,
+   "hydrophone_range": 4850.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [],
+   "fitted_on": [
+    "flower-class",
+    "isles",
+    "river-class"
+   ]
+  },
+  {
+   "id": "type-128-asdic",
+   "file": "Type 128 ASDIC",
+   "name": "Type 128 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 3000.0,
+   "hydrophone_range": 4850.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [],
+   "fitted_on": [
+    "hunt-class"
+   ]
+  },
+  {
+   "id": "type-144-asdic",
+   "file": "Type 144 ASDIC",
+   "name": "Type 144 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 3000.0,
+   "hydrophone_range": 4850.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Belgium",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Canada",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "France",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Free France",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Great Britain",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Greece",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Netherlands",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Norway",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Poland",
+     "date": "1941-12-20",
+     "count": 6,
+     "month": 6
+    }
+   ],
+   "fitted_on": []
+  },
+  {
+   "id": "type-147-asdic",
+   "file": "Type 147 ASDIC",
+   "name": "Type 147 ASDIC",
+   "kind": "Sonar",
+   "sonar_range": 3000.0,
+   "hydrophone_range": 5050.0,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Belgium",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Canada",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "France",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Free France",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Great Britain",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Greece",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Netherlands",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Norway",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    },
+    {
+     "country": "Poland",
+     "date": "1943-10-15",
+     "count": 6,
+     "month": 6
+    }
+   ],
+   "fitted_on": []
+  },
+  {
+   "id": "hedgehog-launcher",
+   "file": "Hedgehog Launcher",
+   "name": "Hedgehog Launcher",
+   "kind": "Hedgehog",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Great Britain",
+     "date": "1942-10-01",
+     "count": 100,
+     "month": 10
+    }
+   ],
+   "fitted_on": [
+    "river-class"
+   ]
+  },
+  {
+   "id": "basic-radar",
+   "file": "Basic Radar",
+   "name": "Basic Radar",
+   "kind": "Ship radar",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": 4800.0,
+   "wavelength_cm": 10.0,
+   "heard_by": [
+    "fumb-7-naxos-i",
+    "fumb-26-tunis"
+   ],
+   "issued": [],
+   "fitted_on": []
+  },
+  {
+   "id": "type-271-radar",
+   "file": "Type 271 Radar",
+   "name": "Type 271 Radar",
+   "kind": "Ship radar",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": 4800.0,
+   "wavelength_cm": 10.0,
+   "heard_by": [
+    "fumb-7-naxos-i",
+    "fumb-26-tunis"
+   ],
+   "issued": [
+    {
+     "country": "Great Britain",
+     "date": "1942-02-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Belgium",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Canada",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "France",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Free France",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Greece",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Netherlands",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Norway",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    },
+    {
+     "country": "Poland",
+     "date": "1943-05-15",
+     "count": 4,
+     "month": 3
+    }
+   ],
+   "fitted_on": []
+  },
+  {
+   "id": "asv-mark-ii",
+   "file": "ASV Mark II",
+   "name": "ASV Mark II",
+   "kind": "Aircraft radar",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": 22000.0,
+   "wavelength_cm": 170.0,
+   "heard_by": [
+    "fumb-1-metox",
+    "fumb-10-borkum",
+    "fumb-7-naxos-i",
+    "fumb-26-tunis"
+   ],
+   "issued": [
+    {
+     "country": "Belgium",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Canada",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "France",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Free France",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Great Britain",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Greece",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Netherlands",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Norway",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    },
+    {
+     "country": "Poland",
+     "date": "1941-02-01",
+     "count": 12,
+     "month": 12
+    }
+   ],
+   "fitted_on": [
+    "vickers-wellington-mk-xiii"
+   ]
+  },
+  {
+   "id": "asv-mark-iii",
+   "file": "ASV Mark III",
+   "name": "ASV Mark III",
+   "kind": "Aircraft radar",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": 26000.0,
+   "wavelength_cm": 10.0,
+   "heard_by": [
+    "fumb-7-naxos-i",
+    "fumb-26-tunis"
+   ],
+   "issued": [],
+   "fitted_on": [
+    "vickers-wellington-mk-xiv"
+   ]
+  },
+  {
+   "id": "asv-mark-vii",
+   "file": "ASV Mark VII",
+   "name": "ASV Mark VII",
+   "kind": "Aircraft radar",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": 30000.0,
+   "wavelength_cm": 3.0,
+   "heard_by": [
+    "fumb-26-tunis"
+   ],
+   "issued": [],
+   "fitted_on": []
+  },
+  {
+   "id": "fh-3",
+   "file": "FH 3",
+   "name": "FH 3",
+   "kind": "Radio direction finder",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Great Britain",
+     "date": "1941-07-15",
+     "count": 4,
+     "month": 1
+    }
+   ],
+   "fitted_on": []
+  },
+  {
+   "id": "fh-4",
+   "file": "FH 4",
+   "name": "FH 4",
+   "kind": "Radio direction finder",
+   "sonar_range": null,
+   "hydrophone_range": null,
+   "radar_range": null,
+   "wavelength_cm": null,
+   "heard_by": [],
+   "issued": [
+    {
+     "country": "Great Britain",
+     "date": "1942-01-15",
+     "count": 4,
+     "month": 4
+    }
+   ],
+   "fitted_on": []
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "torpedo-pistol-pi1-1",
+   "file": "Torpedo Pistol - Pi1.1",
+   "name": "Improved torpedo pistols",
+   "text": "Our current torperdo pistol design turned out to be faulty and we must prioritize fixing it above other things. Pistols with magnetic (MZ) setting often tend to explode on their own before reaching the target, while impact (AZ) setting only works correctly when impact occurs at close to a right angle.\nThere are many theories as to why these problems happen and different branches shift responsibility to one another. The presence of an experienced engineer from one of our u-boats would help to move things forward and potentially find some solutions.",
+   "days": 8,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1940-10-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "G7a Torpedo T1 - Pi1.1",
+    "G7e Torpedo T2 - Pi1.1"
+   ],
+   "args": {}
+  },
+  {
+   "id": "g7e-torpedo-t3-pi2",
+   "file": "G7e Torpedo T3 - Pi2",
+   "name": "G7e Torpedo (T3)",
+   "text": "Our current G7e T2 electric torpedoes have some technical limitations that noticeably limit their use such as a low range and speed. Despite our earlier efforts there are still many pistol issues which continue, especially with the magnetic (MZ) setting.\nOur engineers are already working on an improved design - the G7e T3. These torpedoes, currently at the prototype stage, show promise and could well fix all the aforementioned issues of T2 torpedoes.",
+   "days": 8,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1942-01-10",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "torpedo-pistol-pi1-1"
+   ],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "G7e Torpedo T3 - Pi2",
+    "G7a Torpedo T1 - Pi3"
+   ],
+   "args": {}
+  },
+  {
+   "id": "torpedo-control-program-fat",
+   "file": "Torpedo Control Program - FAT",
+   "name": "Torpedo control program - FAT",
+   "text": "A novel idea appeared to enhance our existing torpedo designs with a control mechanism that would steer the torpedo to follow a specific pattern in case of a miss. The proposed pattern would increase the probability of scoring a hit, if the torpedo was fired inside a convoy.",
+   "days": 5,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1941-12-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "g7e-torpedo-t3-pi2"
+   ],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "G7e Torpedo T3 - Pi2 - FAT",
+    "G7a Torpedo T1 - Pi3 - FAT"
+   ],
+   "args": {}
+  },
+  {
+   "id": "torpedo-control-program-lut",
+   "file": "Torpedo Control Program - LUT",
+   "name": "Torpedo control program - LUT",
+   "text": "We consider our FAT torpedo programs to be a great success, although it's time to upgrade them further. The main drawback of the FAT program is that it assumes a very specific firing angle for a u-boat on an optimal run.\nThere is a new idea of upgrading it with additional setting that would make the pattern independent from the initial firing angle.",
+   "days": 5,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1943-08-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "torpedo-control-program-fat"
+   ],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "G7e Torpedo T3 - Pi2 - LUT",
+    "G7a Torpedo T1 - Pi3 - LUT"
+   ],
+   "args": {}
+  },
+  {
+   "id": "g7es-zaunkonig-torpedo-t5",
+   "file": "G7es \"Zaunkönig\" Torpedo (T5)",
+   "name": "G7es \"Zaunkönig\" Torpedo (T5)",
+   "text": "Our engineers are designing a new type of torpedo - T5. These new torpedoes acoustically home in on nearby targets, turning many missed shots into perfect hits. It's a complicated design though and an experienced engineer would definitely be helpful in addressing its remaining issues.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1943-02-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "g7e-torpedo-t3-pi2"
+   ],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "G7es Zaunkönig Torpedo T5 - Pi4"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-snorkels",
+   "file": "Research Snorkels",
+   "name": "Snorkels",
+   "text": "Some of the Dutch submarines that we captured use a curious device they call a sniffer. It's a pipe system that allows them to use diesel engines while staying at a periscope depth.\nAs the danger from allied aircraft increases with each passing month and operating on the surface of the sea becomes too dangerous for u-boats, this technology may prove to be vital. Our submarines wouldn't have to surface that often.\nWe are already working on the adaptation of this technology for our u-boats, but advice from an experienced officer serving on a u-boat would help to develop it much faster.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1942-07-05",
+   "opens": "1940-05-14",
+   "closes": "1945-05-05",
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "Snorkel"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-anti-radar-coated-snorkel",
+   "file": "Research Anti-Radar Coated Snorkel",
+   "name": "Anti-Radar Coating for Snorkels",
+   "text": "It's possible that enemy radars may be able to detect retracted snorkels, when the boat is submerged. There are some ways to counter that, by coating our snorkels with materials that disperse radar waves.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1944-01-10",
+   "opens": "1940-05-14",
+   "closes": "1945-05-05",
+   "needs": [
+    "research-snorkels"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "Anti-Radar Coated Snorkel"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-fumb-1-metox",
+   "file": "Research FuMB 1 „Metox”",
+   "name": "Metox Radar Detector (T1)",
+   "text": "After Rommel's troops captured British Wellington aircraft in North Africa, its radar technology became the subject of our ongoing investigations.\nThe Metox & Grandin company in Paris is working on a device that would be able to detect these radars from long distances and provide our u-boats with early warning of their use. Our u-boats would be much safer from air patrols with this technology as they would simply submerge long before the aircraft arrived at their location.\nWhile there are already working prototypes of such detectors, help from an experienced officer would speed up its practical integration on our u-boats.",
+   "days": 6,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1941-08-05",
+   "opens": "1940-06-25",
+   "closes": "1944-09-18",
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "FuMB 1 „Metox”"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-fumb-10-borkum",
+   "file": "Research FuMB 10 „Borkum”",
+   "name": "Borkum Radar Detector (T2)",
+   "text": "There are growing reports of surprise aircraft attacks despite careful use of „Metox” radar detector. Interrogations give us a clue that enemy may have a technology to detect „Metox” radar detectors themselves from much larger range than is normally possible. Our tests indeed suggest that this detector creates its own emissions, so this is possible.\nOur military researchers are already work on a new radar detector, codenamed \"Borkum\", that would be free of such emissions and would have a slightly better spectrum of coverage. Sadly, there are still multiple technical obstacles to overcome. The help of an experienced radio technician would definitely help.",
+   "days": 12,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1942-12-10",
+   "opens": "1940-06-25",
+   "closes": "1944-09-18",
+   "needs": [
+    "research-fumb-1-metox"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "FuMB 10 „Borkum”"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-fumb-7-naxos-i",
+   "file": "Research FuMB 7 „Naxos I”",
+   "name": "Naxos Radar Detector (T3)",
+   "text": "Whilst examining the wreckage of an RAF Short Stirling that was shot down by the Luftwaffe over Rotterdam, we discovered that the Allies have started to use radar technology operating at a 10 cm frequency. It's a major technological breakthrough and our current radar detector designs aren't capable of detecting them.\nOur response to this finding is a new radar detector device called „Naxos”. It would theoretically be able to detect all radars operating at 8 to 12 cm frequencies.",
+   "days": 12,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1943-08-01",
+   "opens": "1940-06-25",
+   "closes": "1944-09-18",
+   "needs": [
+    "research-fumb-10-borkum"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "FuMB 7 „Naxos I”"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-fumb-26-tunis",
+   "file": "Research FuMB 26 „Tunis”",
+   "name": "Tunis Radar Detector (T4)",
+   "text": "Considering that enemy was often a few steps ahead of us in radar technology, this time, we should take the initiative and create a radar detector that would be able to detect radars operating on frequencies as small as 3 cm.\nOur researchers claim that this advance would also allow us to greatly increase the effective range of our new radar detector.",
+   "days": 12,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1944-02-01",
+   "opens": "1940-06-25",
+   "closes": "1944-09-18",
+   "needs": [
+    "research-fumb-7-naxos-i"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "FuMB 26 „Tunis”"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-kdb",
+   "file": "Research KDB",
+   "name": "Hydrophone: KDB (T1)",
+   "text": "While our current GHG hydrophones are very effective and outmatch enemy technologies, they don't ensure full direction coverage for listening.\nA group of engineers created a simple prototype device, that carries a set of microphones, able to rotate around one axis. It seems be a very promising project, but still needs work before being integrated into our u-boats.",
+   "days": 12,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1941-07-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "KDB"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-ghg-balkon",
+   "file": "Research GHG-Balkon",
+   "name": "Hydrophone: GHG-Balkon (T2)",
+   "text": "A group of our engineers suggested that our current GHG design may be improved by mounting the microphones on a dome attached to the bottom part of the hull. This solution would increase the direction coverage of GHG microphones. Additionally, the extra space in the dome would be able to hold more microphones, increasing the precision of the whole system.",
+   "days": 12,
+   "officer": [
+    "Radioman"
+   ],
+   "reputation": 1,
+   "date": "1941-09-05",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "research-kdb"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "GHG-Balkon"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-sonar-decoys",
+   "file": "Research Sonar Decoys",
+   "name": "Sonar decoys",
+   "text": "Advancing Allied sonar technologies have become one of the greatest threats to our u-boats. Technically it may be possible to deceive them with simple, chemical devices.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1941-04-12",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "Sonar Decoy"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-accumulators-i",
+   "file": "Research Accumulators I",
+   "name": "Accumulators I",
+   "text": "There is ongoing research in Hanover that could potentially improve the effective capacity of accumulators on our u-boats. The presence of an experienced officer would greatly speed up this research .",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1939-09-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "Accumulators I"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-accumulators-ii",
+   "file": "Research Accumulators II",
+   "name": "Accumulators II",
+   "text": "There is ongoing research in Hanover that could potentially improve the effective capacity of accumulators on our u-boats. The presence of an experienced officer would greatly speed up this research.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1942-03-05",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "research-accumulators-i"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "Accumulators II"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-accumulators-iii",
+   "file": "Research Accumulators III",
+   "name": "Accumulators III",
+   "text": "There is ongoing research in Hanover that could potentially improve the effective capacity of accumulators on our u-boats. The presence of an experienced officer would greatly speed up this research .",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1944-03-05",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "research-accumulators-ii"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "Accumulators III"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-improved-toilets",
+   "file": "Research Improved Toilets",
+   "name": "Improved Toilets",
+   "text": "While our u-boats are impressively capable of staying at great depths for a long period of time, there is one nagging issue that often leads our crews to irrationally leave a safe operating depth. This issue is our current toilet design as it's functional only at shallow depths. There are many ways to address this issue, but it has been neglected until now. The presence of a veteran officer who could explain the seriousness of this improvement would help with the allocation of more resources in order to develop better hydraulic systems that can work at a greater depth.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1940-07-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "Improved Toilets"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-turm-i",
+   "file": "Research Turm I",
+   "name": "Armoured Conning Towers (T1)",
+   "text": "Aircraft cause greater losses to our u-boat forces with each passing month. While the preferred way to deal with them is to dive, in practice there is sometimes no choice or time for that.\nOur engineers have ideas about how to improve the anti-aircraft capabilities of our u-boats. Thanks to this research, we could create more heavily armoured conning towers and also equip them with better AA guns.\nWarning: These conning towers will fit only on Type VIIC and Type VIIC/41 U-boats.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1941-08-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "Research",
+   "unlocks": [
+    "Turm I"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-turm-ii",
+   "file": "Research Turm II",
+   "name": "Armoured Conning Towers (T2)",
+   "text": "Aircraft cause greater losses to our u-boat forces with each passing month. While the preferred way to deal with them is to dive, in practice there is sometimes no choice or time for that.\nOur engineers have ideas about how to improve the anti-aircraft capabilities of our u-boats. Thanks to this research, we could create more heavily armoured conning towers and also equip them with better AA guns.\nWarning: These conning towers will fit only on Type VIIC and Type VIIC/41 U-boats.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1942-04-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "research-turm-i"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "Turm II"
+   ],
+   "args": {}
+  },
+  {
+   "id": "research-turm-iv",
+   "file": "Research Turm IV",
+   "name": "Armoured Conning Towers (T4)",
+   "text": "Aircraft cause greater losses to our u-boat forces with each passing month. While the preferred way to deal with them is to dive, in practice there is sometimes no choice or time for that.\nOur engineers have ideas about how to improve the anti-aircraft capabilities of our u-boats. Thanks to this research, we could create more heavily armoured conning towers and also equip them with better AA guns.\nWarning: These conning towers will fit only on Type VIIC and Type VIIC/41 U-boats.",
+   "days": 12,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 1,
+   "date": "1944-02-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "research-turm-ii"
+   ],
+   "kind": "Research",
+   "unlocks": [
+    "Turm IV"
+   ],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-scapa-flow",
+   "file": "Identify Defense - Scapa Flow",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Scapa Flow are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-cardiff",
+   "file": "Identify Defense - Cardiff",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Cardiff are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-portsmouth",
+   "file": "Identify Defense - Portsmouth",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Portsmouth are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-belfast",
+   "file": "Identify Defense - Belfast",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Belfast are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-malta",
+   "file": "Identify Defense - Malta",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Malta are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-alexandria",
+   "file": "Identify Defense - Alexandria",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Alexandria are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "identify-defense-gibraltar",
+   "file": "Identify Defense - Gibraltar",
+   "name": "Aerial reconnaissance",
+   "text": "We can send an officer to the Luftwaffe headquarters to explain which areas around Gibraltar are of special importance to the Kriegsmarine. This will ensure that upcoming aerial reconnaissance will include more useful intelligence to us and will help to identify potential anti-submarine defence measures in the vicinity.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1938-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "LocateDefenses",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "locate-military-storage-bergen",
+   "file": "Locate Military Storage - Bergen",
+   "name": "Military stash",
+   "text": "Our intel suggests that the Norwegian navy has stashed a large quantity of ammunition near Bergen to prevent it from falling into our hands.\nThere are some leads that would let us narrow down its location.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 0,
+   "date": "1940-11-05",
+   "opens": "1940-06-10",
+   "closes": null,
+   "needs": [],
+   "kind": "TakeReward",
+   "unlocks": [],
+   "args": {
+    "Budget": "15000"
+   }
+  },
+  {
+   "id": "locate-military-storage-nantes",
+   "file": "Locate Military Storage - Nantes",
+   "name": "Military stash",
+   "text": "Our intel suggests that the French navy has stashed a large quantity of ammunition near Nantes to prevent it from falling into our hands.There are some leads that would let us narrow down its location.",
+   "days": 8,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 0,
+   "date": "1941-01-05",
+   "opens": "1940-06-25",
+   "closes": "1944-09-18",
+   "needs": [],
+   "kind": "TakeReward",
+   "unlocks": [],
+   "args": {
+    "Budget": "15000"
+   }
+  },
+  {
+   "id": "send-officer-to-naval-academy",
+   "file": "Send Officer To Naval Academy",
+   "name": "Naval academy",
+   "text": "The Naval Academy at Mürwik is inviting officers from all u-boats to lead various courses for the cadets. The officers may also learn a few things in the process by meeting other veteran officers and exchanging experiences with them.",
+   "days": 16,
+   "officer": [
+    "Any"
+   ],
+   "reputation": 0,
+   "date": "1939-01-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "send-officer-to-naval-academy-unlock"
+   ],
+   "kind": "GainXP",
+   "unlocks": [],
+   "args": {
+    "XP": "250"
+   }
+  },
+  {
+   "id": "weather-station-bear-island-fuel-conservation",
+   "file": "Weather Station Bear Island Fuel Conservation",
+   "name": "Improving weather forecasts",
+   "text": "The weather station that we've launched has been providing us with useful data for some time now. We could use that data to provide the u-boats with more useful weather forecasts and allow the navigators to conserve fuel with some appropriate planning.\nIf we were to send one of our engineers to explain what we need to a group of civilian meteorologists working for Kriegsmarine, we could ensure this.",
+   "days": 8,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 0,
+   "date": "1939-01-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "weather-station-bear-island-fuel-conservation-unlock"
+   ],
+   "kind": "AddFuelConservationModifier",
+   "unlocks": [],
+   "args": {
+    "Value": "0.85"
+   }
+  },
+  {
+   "id": "weather-station-north-labrador-fuel-conservation",
+   "file": "Weather Station North Labrador Fuel Conservation",
+   "name": "Improving weather forecasts",
+   "text": "The weather station that we've launched has been providing us with useful data for some time now. We could use that data to provide the u-boats with more useful weather forecasts and allow the navigators to conserve fuel with some appropriate planning.\nIf we were to send one of our engineers to explain what we need to a group of civilian meteorologists working for Kriegsmarine, we could ensure this.",
+   "days": 8,
+   "officer": [
+    "Engineer"
+   ],
+   "reputation": 0,
+   "date": "1939-01-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "weather-station-north-labrador-fuel-conservation-unlock"
+   ],
+   "kind": "AddFuelConservationModifier",
+   "unlocks": [],
+   "args": {
+    "Value": "0.85"
+   }
+  },
+  {
+   "id": "ammunition-factory-i",
+   "file": "Ammunition Factory I",
+   "name": "Ammunition Production I",
+   "text": "Our ammunition production has to increase in order to match the growing needs of the navy. There was talk of increasing production output in Fahrenkrug Navy Arsenal, but things are progressing slowly and a motivated officer may speed things up.\nRewards:\n- More ammunition in military depositories.\n- Specialized ammunition types that weren't widely available before.",
+   "days": 12,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1941-11-05",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "Ammo Large Calibre HE",
+    "Ammo Large Calibre AA",
+    "Ammo Large Calibre SS"
+   ],
+   "args": {}
+  },
+  {
+   "id": "equipment-production-i",
+   "file": "Equipment Production I",
+   "name": "Equipment Production I",
+   "text": "We should sign contracts with private companies inside the Reich to raise the production capacity of basic equipment for our u-boats.\nRewards:\n- More replacement parts and medkits in ports.\n- Potassium absorbers will become available.",
+   "days": 12,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-08-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "ItemsProduction",
+   "unlocks": [
+    "Potassium Absorbers"
+   ],
+   "args": {}
+  },
+  {
+   "id": "milk-cow-i",
+   "file": "Milk Cow I",
+   "name": "Milk Cow",
+   "text": "We can assign one of our leaders to convince the admiralty that this milk cow would be more useful in a different area.",
+   "days": 12,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 0,
+   "date": "1939-08-01",
+   "opens": null,
+   "closes": null,
+   "needs": [
+    "spawn-milk-cow"
+   ],
+   "kind": "MoveUnitAreaOfOperation",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-la-rochelle-submarine-pen-1",
+   "file": "Build La Rochelle Submarine Pen 1",
+   "name": "Build: La Rochelle Pens",
+   "text": "La Rochelle is an attractive spot to setup a base for our u-boats, but its proximity to British mainland makes it vulnerable to surprise air raids.\nFor this reason, building submarine pens to protect the stationing u-boats should be our top priority.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-01-01",
+   "opens": "1941-05-01",
+   "closes": null,
+   "needs": [],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-la-rochelle-submarine-pen-2",
+   "file": "Build La Rochelle Submarine Pen 2",
+   "name": "Build: La Rochelle Pens",
+   "text": "La Rochelle u-boat base could be further developed by adding more pens.\nOne of the locks could be also covered to protect the departing and incoming u-boats from air raids.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-01-01",
+   "opens": "1942-01-01",
+   "closes": null,
+   "needs": [
+    "build-la-rochelle-submarine-pen-1"
+   ],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-helgoland-submarine-pen",
+   "file": "Build Helgoland Submarine Pen",
+   "name": "Build: Helgoland Pens",
+   "text": "Helgoland island is an useful spot for our u-boats to resupply without going all the way to the German mainland, but its proximity to Great Britain makes the stationing u-boats vulnerable to incoming air raids.\nWe could build a bunker that would protect our u-boats from this danger.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-01-01",
+   "opens": null,
+   "closes": null,
+   "needs": [],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-bergen-submarine-pen",
+   "file": "Build Bergen Submarine Pen",
+   "name": "Build: Bergen Pens",
+   "text": "Bergen is a strategic port that gives our u-boats an easy access both to the Atlantic and Arctic oceans. The drawback is that it's also exposed to Allied bombing raids.\nA submarine pen in this area would protect our u-boats from this threat.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1940-06-10",
+   "opens": "1940-12-01",
+   "closes": null,
+   "needs": [],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-brest-submarine-pen-1",
+   "file": "Build Brest Submarine Pen 1",
+   "name": "Build: Brest Pens",
+   "text": "Brest is an attractive spot to setup a base for our u-boats, but its proximity to British mainland makes it vulnerable to surprise air raids.\nFor this reason, building submarine pens to protect the stationing u-boats should be our top priority.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-01-01",
+   "opens": "1941-05-01",
+   "closes": null,
+   "needs": [],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  },
+  {
+   "id": "build-brest-submarine-pen-2",
+   "file": "Build Brest Submarine Pen 2",
+   "name": "Build: Brest Pens",
+   "text": "Brest u-boat base could be further developed by adding more pens.",
+   "days": 30,
+   "officer": [
+    "Leader"
+   ],
+   "reputation": 1,
+   "date": "1939-01-01",
+   "opens": "1942-01-01",
+   "closes": null,
+   "needs": [
+    "build-brest-submarine-pen-1"
+   ],
+   "kind": "InstallEquipment",
+   "unlocks": [],
+   "args": {}
+  }
+ ]
+}

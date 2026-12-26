@@ -1,0 +1,1061 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "battle-of-the-atlantic-i",
+   "name": "Tonnage war",
+   "grt": [
+    25000,
+    50000,
+    100000
+   ],
+   "counts": null,
+   "squares": [
+    "AN",
+    "AM",
+    "AE",
+    "AF",
+    "BE",
+    "BF"
+   ],
+   "kind": "SinkFreighters",
+   "text": "The British Empire's largest weakness is its interconnectivity and dependence on a naval trade. Our u-boat forces are especially capable of striking at this weak spot by blocking major trade routes.\nSink merchant ships within following squares to complete this objective: AN, AM, AE, AF, BE, BF.",
+   "start": "1939-09-03",
+   "end": "1940-06-25",
+   "boats": null,
+   "bronze": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Ship Upgrade"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "Skipper Perk - Ace"
+   ],
+   "ports": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "lat": 51.41721,
+   "lon": -4.729166
+  },
+  {
+   "id": "operation-weserubung",
+   "name": "Norwegian campaign",
+   "grt": null,
+   "counts": [
+    1,
+    3,
+    6
+   ],
+   "squares": [
+    "AN1",
+    "AN2",
+    "AN3",
+    "AN4",
+    "AN5",
+    "AN6",
+    "AF",
+    "AC"
+   ],
+   "kind": "Weserubung",
+   "text": "The preparations to invade neutral Norway are underway for a few weeks. When the operation begins, troopships escorted by surface warships will depart to invade major Norwegian ports. U-boat forces role will be to intercept Royal Navy warships and troopships that may be sent to recapture the ports and aid surface warships with the escort duty.",
+   "start": "1940-03-05",
+   "end": "1940-06-10",
+   "boats": null,
+   "bronze": [
+    "6000 Budget",
+    "1 Reputation"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "Engineer Perk - Torpedo Crisis Veteran"
+   ],
+   "ports": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "lat": 60.53185,
+   "lon": 8.107499
+  },
+  {
+   "id": "the-happy-time",
+   "name": "The Happy Time",
+   "grt": [
+    40000,
+    80000,
+    140000
+   ],
+   "counts": null,
+   "squares": [
+    "AN",
+    "AM",
+    "AE",
+    "AF",
+    "BE",
+    "AL",
+    "BF"
+   ],
+   "kind": "SinkFreighters",
+   "text": "After Kriegsmarine has gained an access to the French ports, capabilities of our u-boat forces have grown tremendously. Skippers among themselves call this period the happy time.\nSink merchant ships within following squares to complete this objective: AN, AM, AE, AF, BE, AL, BF.",
+   "start": "1940-06-25",
+   "end": "1941-04-30",
+   "boats": null,
+   "bronze": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "silver": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "Skipper Perk - Daredevil"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port",
+    "port-of-brest"
+   ],
+   "lat": 50.12328,
+   "lon": -10.12409
+  },
+  {
+   "id": "battle-of-the-atlantic-ii",
+   "name": "The Black Pit",
+   "grt": [
+    50000,
+    100000,
+    250000
+   ],
+   "counts": null,
+   "squares": [
+    "AK",
+    "AL",
+    "BD",
+    "BE"
+   ],
+   "kind": "SinkFreighters",
+   "text": "Allied defence is currently weak in the middle of the Atlantic, since it's out of the aircraft range. U-boat skippers call this area the Black Pit. We have to exploit this weakness as much as possible before Allies improve their defence measures.\nSink merchant ships within following squares to complete this objective: AK, AL, BD, BE.",
+   "start": "1941-05-01",
+   "end": "1943-06-01",
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [
+    "6000 Budget",
+    "1 Reputation",
+    "Radioman Perk - Remote Patrols Experience"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Ship Upgrade"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "bergen-port",
+    "port-of-brest"
+   ],
+   "lat": 50.20296,
+   "lon": -31.78639
+  },
+  {
+   "id": "battle-of-the-atlantic-iii",
+   "name": "The Last Stand",
+   "grt": [
+    50000,
+    100000,
+    250000
+   ],
+   "counts": null,
+   "squares": [
+    "AK",
+    "AL",
+    "BD",
+    "BE"
+   ],
+   "kind": "SinkFreighters",
+   "text": "After Black May in 1943, it's now clear that the Allies managed to extend the range of aircraft defences over most of the Atlantic and introduced more advanced weapons. Our U-boat losses increased dramatically and the use of wolfpacks no longer seem to be an effective tactic. But the tide will turn. Our engineers are working on a new wonder weapon, a revolutionary generation of electric u-boats that will let us regain the initiative. U-boats must revert back to lone wolf attacks on the Atlantic to gain us the time needed for that to happen.\nSink merchant ships within following squares to complete this objective: AK, AL, BD, BE.",
+   "start": "1943-06-01",
+   "end": "1950-01-01",
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Ship Upgrade"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "bergen-port",
+    "port-of-brest"
+   ],
+   "lat": 49.84715,
+   "lon": -24.97564
+  },
+  {
+   "id": "southern-routes",
+   "name": "Southern routes",
+   "grt": null,
+   "counts": [
+    3,
+    8,
+    15
+   ],
+   "squares": [
+    "DH",
+    "DJ",
+    "DU",
+    "DT",
+    "DS",
+    "DG",
+    "DF",
+    "DR",
+    "EK",
+    "EJ"
+   ],
+   "kind": "InspectMerchantShips",
+   "text": "High command suspects that many ships flying neutral flags, but supporting Allied war effort, started to cross Atlantic to the south. Some of them are enemy ships using a false flag to disguise themselves, while others are private ships from neutral countries trading with the blockaded ports of the enemy.\nFor this reason, high command orders u-boat skippers to inspect all neutral ships passing through this area to clarify their status.",
+   "start": "1941-01-01",
+   "end": "1944-01-01",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [
+    "6000 Budget",
+    "1 Reputation",
+    "Cheaper Imported Goods"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "Cheaper Imported Goods 2"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "Cheaper Imported Goods 3"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 26.91014,
+   "lon": -35.31617
+  },
+  {
+   "id": "operation-drumbeat",
+   "name": "Operation Drumbeat",
+   "grt": [
+    50000,
+    100000,
+    200000
+   ],
+   "counts": null,
+   "squares": [
+    "CA",
+    "CB",
+    "BA",
+    "BB",
+    "DA",
+    "DB",
+    "DC"
+   ],
+   "kind": "SinkFreighters",
+   "text": "The day after the declaration of war on the USA on 11th December 1941, the extension of U-Boat warfare against America was ordered. Admiral Dönitz declared the operation \"Paukenschlag\" and sent several submarines to the east coast of America.\nBecause of the great distance, strategic planning of milk cows positions is necessary.\nSink merchant ships within following squares to complete this objective: CA, CB, BA, BB, DA, DB, DC.",
+   "start": "1941-12-11",
+   "end": "1943-02-01",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 40.74168,
+   "lon": -66.6019
+  },
+  {
+   "id": "arctic-convoys",
+   "name": "Arctic convoys",
+   "grt": [
+    50000,
+    100000,
+    250000
+   ],
+   "counts": null,
+   "squares": [
+    "AE",
+    "AF",
+    "AB",
+    "AC",
+    "AT",
+    "AW"
+   ],
+   "kind": "SinkFreighters",
+   "text": "Military shipping to the USSR is growing each month. It must be stopped to lead our troops to victory on the eastern front.\nSink merchant ships within following squares to complete this objective: AE, AF, AB, AC, AT, AW.",
+   "start": "1941-09-01",
+   "end": "1950-01-01",
+   "boats": null,
+   "bronze": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "silver": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "gold": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "bergen-port",
+    "wilhelmshaven-port",
+    "port-of-narvik"
+   ],
+   "lat": 68.22594,
+   "lon": 1.446615
+  },
+  {
+   "id": "battle-of-the-mediterranean",
+   "name": "Battle of the Mediterranean",
+   "grt": [
+    50000,
+    100000,
+    250000
+   ],
+   "counts": null,
+   "squares": [
+    "CH",
+    "CJ",
+    "CN",
+    "CK",
+    "CO",
+    "CP"
+   ],
+   "kind": "SinkFreighters",
+   "text": "We must aid Italian naval forces in the Mediterranean and stop the Allied supply ships headed to Alexandria, which are essential to their war effort in the African Campaign.\nSink merchant ships within following squares to complete this objective: CH, CJ, CN, CK, CO, CP.",
+   "start": "1940-06-10",
+   "end": "1945-04-27",
+   "boats": null,
+   "bronze": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "silver": [
+    "6000 Budget",
+    "1 Reputation",
+    "1 Ship Upgrade"
+   ],
+   "gold": [
+    "6000 Budget",
+    "2 Reputation"
+   ],
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille",
+    "salamis-naval-base"
+   ],
+   "lat": 36.73235,
+   "lon": 18.4993
+  },
+  {
+   "id": "mediterranean-operations",
+   "name": "Mediterranean operations",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "Generic",
+   "text": "We were asked by Abwehr to participate in several operations on the coasts of Mediterranean Sea.",
+   "start": "1940-03-05",
+   "end": "1945-04-27",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [],
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille",
+    "salamis-naval-base"
+   ],
+   "lat": 36.73235,
+   "lon": 28.4993,
+   "missions": [
+    {
+     "name": "Detonate railway near Alexandria",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation"
+     ]
+    },
+    {
+     "name": "Escort duty to Port of Tunis",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation"
+     ]
+    },
+    {
+     "name": "Land an agent at a beach north of Haifa",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation"
+     ]
+    },
+    {
+     "name": "Destroy the oil tanks at Port of Haifa",
+     "difficulty": "Hard",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation",
+      "400 XP",
+      "1 Ship Upgrade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "northern-waters-operations",
+   "name": "Atlantic theater operations",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "Generic",
+   "text": "We were asked by Abwehr to perform several operations on enemy coasts.",
+   "start": "1940-03-05",
+   "end": "1945-04-27",
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [],
+   "silver": [],
+   "gold": [],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port",
+    "port-of-brest",
+    "port-of-narvik"
+   ],
+   "lat": 61.18962,
+   "lon": -11.87538,
+   "missions": [
+    {
+     "name": "Land an agent at Clew Bay",
+     "difficulty": "Easy",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation"
+     ]
+    },
+    {
+     "name": "Set up a weather station: Bear Island",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation",
+      "400 XP"
+     ]
+    },
+    {
+     "name": "Investigate suspected weather station on Hopen Island",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation",
+      "600 XP",
+      "1 Ship Upgrade"
+     ]
+    },
+    {
+     "name": "Land an agent at Glettinganes Peninsula",
+     "difficulty": "Medium",
+     "rewards": [
+      "6000 Budget",
+      "1 Reputation"
+     ]
+    },
+    {
+     "name": "Set up a weather station: Jan Mayen East Cross Cove",
+     "difficulty": "Hard",
+     "rewards": [
+      "6000 Budget",
+      "2 Reputation",
+      "400 XP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-team-near-gazala",
+   "name": "Battle of Gazala",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "LandTeamNearGazala",
+   "text": "Rommel's Panzerarmee Afrika is soon going to launch a major offensive in eastern Libya towards Tobruk. U-boat command was tasked with a mission to deliver trained Abwehr agents to a coast near Gazala to destroy an important supply depot.",
+   "start": "1942-03-10",
+   "end": "1942-05-28",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation"
+   ],
+   "ports": [
+    "la-spezia-port"
+   ],
+   "lat": 32.38887,
+   "lon": 23.33502,
+   "steps": [
+    "Wait for departure.",
+    "Reach the destination.",
+    "Deploy team to land.",
+    "Keep the embarked squad safe.",
+    "Wait for the team to complete its mission on land.",
+    "Wait for the team to be spotted back on the coast.",
+    "Embark team back to your U-boat.",
+    "Leave the area."
+   ]
+  },
+  {
+   "id": "sink-warships-on-anchor",
+   "name": "Attack: Scapa Flow",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "SinkBattleship",
+   "text": "The u-boat command has prepared a plan to strike at Scapa Flow. It is one of the most heavily defended and important Royal Navy bases. If one of our u-boats manages to sneak in and sink a recognizable Royal Navy ship, it will be a signal that there is no safe place to hide from our u-boats.",
+   "start": "1939-10-01",
+   "end": "1942-01-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "Leader Perk - Bullseye"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port",
+    "port-of-narvik",
+    "port-of-brest"
+   ],
+   "lat": 58.87186,
+   "lon": -3.085154,
+   "steps": [
+    "Enter Scapa Flow using the eastern passage.",
+    "Get close to the main anchorage area.",
+    "Stay undetected.",
+    "Sink \"Royal Oak\".",
+    "Escape from Scapa Flow."
+   ]
+  },
+  {
+   "id": "weather-station-deployment-north-labrador",
+   "name": "Weather station: North Labrador",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "WeatherStationDeployment",
+   "text": "Since wind over the Atlantic usually travels from the west to the east, the Allies continue to hold an advantage over us by being able to predict weather conditions at sea and plan their operations accordingly.\nHeadquarters has a plan to change that by setting up a weather station near to North America.",
+   "start": "1941-12-11",
+   "end": "1944-06-06",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "400 XP",
+    "Weather Station North Labrador Fuel Conservation Unlock"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 58.39649,
+   "lon": -62.62281,
+   "steps": [
+    "Free space in the storage for the weather station.",
+    "Reach destination.",
+    "Scout the area.",
+    "Send a group to land.",
+    "Build the weather station.",
+    "Receive the radio transmission from the weather station.",
+    "Retrieve the group from land.",
+    "Return to port."
+   ]
+  },
+  {
+   "id": "retrieve-enigma-from-sunk-submarine",
+   "name": "Enigma recovery",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "EnigmaRecovery",
+   "text": "U-boat command suspects that one of our u-boats was sunk by the enemy north of Ireland. There are many shallow areas in this region and thus recovery of sensitive equipment from the wreck by the enemy is a real possibility here. We cannot let it happen!",
+   "start": "1939-10-01",
+   "end": "1942-01-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "400 XP",
+    "Engineer Perk - A Matter of Survival"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port",
+    "port-of-brest"
+   ],
+   "lat": 56.9233,
+   "lon": -7.389057,
+   "steps": [
+    "Free space for a diving suit in the items storage.",
+    "Reach destination.",
+    "Send diver.",
+    "Open the main hatch.",
+    "Find Enigma machine.",
+    "Return to port."
+   ]
+  },
+  {
+   "id": "recover-gold-from-sunk-ship",
+   "name": "Gold retaking",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "SearchWreck",
+   "text": "TOP SECRET: A German cargo ship was sunk on its way from North Africa to Corsica. The cargo holds on that ship were loaded with gold and valuables. Due to the value of the cargo, military commanders involved in the transport asked the Kriegsmarine to come up with a plan to recover it. Considering that the area is frequently patrolled by allied warships, only a u-boat stands a chance to complete this mission. This task is suitable only for the bravest and most skilled skippers in our u-boat forces.",
+   "start": "1943-01-01",
+   "end": "1950-01-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "300 XP",
+    "Skipper Perk - Tight Packing"
+   ],
+   "ports": [
+    "la-spezia-port",
+    "port-of-marseille",
+    "salamis-naval-base"
+   ],
+   "lat": 37.58467,
+   "lon": 8.963099,
+   "steps": [
+    "Free space for a diving suit in the items storage.",
+    "Reach destination.",
+    "Locate cargo.",
+    "Send diver.",
+    "Recover at least 100 units of gold.",
+    "Return to port."
+   ]
+  },
+  {
+   "id": "attack-on-aruba",
+   "name": "Attack on Aruba",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "OilInstallationsAttack",
+   "text": "The small islands of Aruba and Curaçao, about 27 km north of Venezuela, host one of the world's largest Allied oil refineries.\nSince the demand for oil by the Allies is increasing, a disruption of the supply would force them to limit their operations and would become a vital victory for our u-boat forces.\nRecognizing this, the Kriegsmarine after consultations with the best u-boat skippers, came up with a plan to strike at the oil industry located on these islands.",
+   "start": "1941-12-11",
+   "end": "1944-06-06",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 12.518611,
+   "lon": -70.035833,
+   "steps": [
+    "Arrive at Aruba.",
+    "Destroy oil tanks on land.",
+    "Escape from the area.",
+    "Return to port."
+   ]
+  },
+  {
+   "id": "pass-gibraltar",
+   "name": "Passage through Strait of Gibraltar",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "PassGibraltar",
+   "text": "The Battle of the Mediterranean is in full swing and our success in Africa depends on the outcome. Headquarters has decided to create Mediterranean u-boat flotillas, but joining u-boats must get through the heavily guarded Gibraltar strait.",
+   "start": "1940-06-10",
+   "end": "1945-04-27",
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "Leader Perk - Silent Run"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 35.93972,
+   "lon": -5.549381,
+   "steps": [
+    "Reach Gibraltar Strait.",
+    "Pass through the strait.",
+    "(Optional) Avoid being detected by the enemy.",
+    "Dock at La Spezia."
+   ]
+  },
+  {
+   "id": "join-battle-of-arctic",
+   "name": "Join Battle of Arctic",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "JoinFlotilla",
+   "text": "Bergen is a strategic location for launching attacks on enemy ships and disrupting their supply lines. As a member of the u-boat forces, your skill and bravery as a u-boat captain can help secure victory for the German forces. Take part in this important campaign and do your part to defend the Fatherland. Fight for victory in the Battle of the Arctic.",
+   "start": "1941-08-01",
+   "end": "1950-01-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "3000 Budget",
+    "0.5 Reputation"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest"
+   ],
+   "lat": 60.42176,
+   "lon": 5.294868,
+   "steps": [
+    "Report to flotilla commander."
+   ]
+  },
+  {
+   "id": "join-french-flotillas",
+   "name": "Join French Flotillas",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "JoinFlotilla",
+   "text": "After a successful campaign against allied forces in May-June 1940, the German army took over ports on the west coast of France.\nThese bases gave the Kriegsmarine a significant advantage in the war in the Atlantic. Reach one of the ports to support your allies in even more effective operation and expansion.",
+   "start": "1940-06-01",
+   "end": "1944-09-01",
+   "boats": [
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "3000 Budget",
+    "0.5 Reputation"
+   ],
+   "ports": [
+    "bergen-port",
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "lat": 46.18187,
+   "lon": -1.193388,
+   "steps": [
+    "Report to flotilla commander."
+   ]
+  },
+  {
+   "id": "rescue-kriegsmarine-official",
+   "name": "Rescue of Kriegsmarine official",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "TransportPerson",
+   "text": "A very important Kriegsmarine official is trapped on an interned ship in a Spanish port of Vigo. He has an extensive knowledge on our operations and we cannot allow the British covert operatives to get to him. Your order is to rendezvous with the interned ship in Port of Vigo, take the Kriegsmarine official on your ship and bring him back safely to the Reich.",
+   "start": "1940-06-01",
+   "end": "1944-09-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "8000 Budget",
+    "2 Reputation",
+    "Send Officer To Naval Academy Unlock",
+    "Headquarter Officer"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 42.237,
+   "lon": -8.733,
+   "steps": [
+    "Reach the destination port.",
+    "(Optional) Stay undetected.",
+    "Locate the ship and approach it.",
+    "Take Fritz Krämer on board.",
+    "Return to the base."
+   ]
+  },
+  {
+   "id": "african-minelaying",
+   "name": "Minelaying: Africa",
+   "grt": null,
+   "counts": [
+    1,
+    2,
+    3
+   ],
+   "squares": [
+    "CG",
+    "DH",
+    "DJ",
+    "DU",
+    "EK",
+    "ET",
+    "EU",
+    "EV",
+    "EW"
+   ],
+   "kind": "PlantMines",
+   "text": "The command has decided to create small minefields along the western coast of Africa to disrupt Allied shipping.",
+   "start": "1940-06-01",
+   "end": "1944-09-01",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41",
+    "type-ixa",
+    "type-ixc",
+    "type-ixc40"
+   ],
+   "bronze": [
+    "500 Budget",
+    "1 Reputation"
+   ],
+   "silver": [
+    "500 Budget",
+    "1 Reputation"
+   ],
+   "gold": [
+    "1000 Budget",
+    "1 Milk Cow"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "port-of-brest"
+   ],
+   "lat": 9.648626,
+   "lon": -15.39185,
+   "steps": [
+    "Remove torpedoes from the ship at the warehouse to free space for the mines.",
+    "(Optional) Ensure space is available for a spare packet of mines.",
+    "Reach the destination.",
+    "Plant mines.",
+    "Leave the area."
+   ]
+  },
+  {
+   "id": "britain-minelaying",
+   "name": "Minelaying: British Isles",
+   "grt": null,
+   "counts": [
+    1,
+    2,
+    3
+   ],
+   "squares": [
+    "AM",
+    "AN",
+    "BF"
+   ],
+   "kind": "PlantMines",
+   "text": "Britain heavily relies on naval shipping to keep its economy running. The command wants to exploit this weakness by various means. One of them is laying small minefields around the British isles.",
+   "start": "1939-09-03",
+   "end": "1941-01-01",
+   "boats": null,
+   "bronze": [
+    "500 Budget",
+    "1 Reputation"
+   ],
+   "silver": [
+    "500 Budget",
+    "1 Reputation"
+   ],
+   "gold": [
+    "1000 Budget",
+    "1 Reputation",
+    "Engineer Perk - Quick Loading"
+   ],
+   "ports": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "lat": 55.12185,
+   "lon": -0.9643778,
+   "steps": [
+    "Remove torpedoes from the ship at the warehouse to free space for the mines.",
+    "(Optional) Ensure space is available for a spare packet of mines.",
+    "Reach the destination.",
+    "Plant mines.",
+    "Leave the area."
+   ]
+  },
+  {
+   "id": "first-patrol",
+   "name": "First patrol",
+   "grt": null,
+   "counts": null,
+   "squares": [],
+   "kind": "FirstPatrol",
+   "text": "After rigorous training and preparations, your u-boat is now ready for the first assignment. Choose one of the available areas of operation and start the journey, skipper.",
+   "start": "1939-07-01",
+   "end": "1944-09-01",
+   "boats": null,
+   "bronze": [],
+   "silver": [],
+   "gold": [
+    "1 Reputation"
+   ],
+   "ports": [
+    "la-rochelle-port",
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port",
+    "port-of-brest"
+   ],
+   "lat": 53.78876,
+   "lon": -2.283166
+  }
+ ]
+}

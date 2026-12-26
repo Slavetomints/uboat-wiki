@@ -1,0 +1,356 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "u-48",
+   "name": "U-48",
+   "boat": "type-viib",
+   "port": "wilhelmshaven-port",
+   "flotilla": "7th U-boat Flotilla",
+   "date": "1939-09-01",
+   "difficulty": "Easy",
+   "budget": 4000,
+   "title": "War begins",
+   "text": "Built in Kiel's shipyards, U-48, was launched a few months back. It's now being prepared to depart on a patrol in the North Atlantic during these turbulent times.\nA full scale invasion of Poland has begun today in the early morning. Will Poland's western allies now declare war on German Reich? Everybody among the submarine crews is nervous about the future.\nKriegsmarine's submarine forces are currently modest to say the least. On top of that, Britain's Royal Navy is confident that their new sonar technology makes submarines deprecated. Despite all of that, commander of the U-boats Karl Dönitz, believes that U-boats may have a key role to play in case of a broader conflict with the western powers.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": []
+  },
+  {
+   "id": "u-47",
+   "name": "U-47",
+   "boat": "type-viib",
+   "port": "port-of-kiel",
+   "flotilla": "7th U-boat Flotilla",
+   "date": "1939-09-01",
+   "difficulty": "Easy",
+   "budget": 4000,
+   "title": "War begins",
+   "text": "U-47, a Type VIIB U-boat, hums with anticipation on the cusp of its first patrol. The year is 1939, and whispers of war hang heavy in the air. Tensions are high as Germany's actions in Poland raise alarms across Europe.\nWhile the Kriegsmarine's U-boat fleet remains relatively small, a sense of quiet confidence simmers among the crew. Their faith lies in their commander, a skilled and ambitious officer.\nDespite lingering doubts from some who view submarines as obsolete in the face of advanced British sonar technology, U-47 and its crew prepare to embark on a mission that will not only test their mettle but also rewrite the world's perception of U-boat capabilities. As they set sail towards the uncertain horizon, they carry the weight of not just their own ambitions but also the potential fate of their nation in a conflict on the brink of eruption.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": []
+  },
+  {
+   "id": "u-4",
+   "name": "U-4",
+   "boat": "type-iia",
+   "port": "wilhelmshaven-port",
+   "flotilla": "7th U-boat Flotilla",
+   "date": "1939-09-01",
+   "difficulty": "Hard",
+   "budget": 6000,
+   "title": "War begins",
+   "text": "Fresh out of the Deutsche Werke shipyard in Kiel, U-4 joins the young Kriegsmarine as one of the first Type IIA U-boats. This compact design offers maneuverability and stealth.\nA full scale invasion of Poland has begun today in the early morning. Will Poland's western allies now declare war on German Reich? Everybody among the submarine crews is nervous about the future.\nThe Kriegsmarine submarine forces are currently modest to say the least. On top of that, Britain's Royal Navy is confident that their new sonar technology lessens the threat posed by enemy submarines. Despite all of this, the commander of the German U-boats, Karl Dönitz, believes that U-boats may have a key role to play in case of a broader conflict with western powers.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": []
+  },
+  {
+   "id": "u-137",
+   "name": "U-137",
+   "boat": "type-iid",
+   "port": "la-rochelle-port",
+   "flotilla": "1st U-boat Flotilla",
+   "date": "1940-07-04",
+   "difficulty": "Normal",
+   "budget": 6000,
+   "title": "Expanding Horizon",
+   "text": "Emerging from the Deutsche Werke shipyard in Kiel, U-137 enters the Kriegsmarine as a powerful Type IID U-boat. This improved design grants her greater endurance and range over earlier Type II U-boats, making her a potent weapon in the expanding Battle of the Atlantic.\nThe German war machine has swept across Western Europe. France has capitulated, leaving the United Kingdom as the last bastion of Allied resistance in the West. The attention now turns to breaking Britain's resolve.\nWhile still a small force, the U-boat arm is growing steadily. Grand Admiral Dönitz remains convinced that submarines will be pivotal in choking Britain's sea lanes and forcing a surrender. U-137 and her crew now sail into the teeth of this ferocious struggle, their actions poised to shape the course of the war.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": []
+  },
+  {
+   "id": "u-138",
+   "name": "U-138",
+   "boat": "type-iid",
+   "port": "port-of-brest",
+   "flotilla": "1st U-boat Flotilla",
+   "date": "1940-08-10",
+   "difficulty": "Normal",
+   "budget": 6000,
+   "title": "Expanding Horizon",
+   "text": "Emerging from the Deutsche Werke shipyard in Kiel, U-138 enters the Kriegsmarine as a powerful Type IID U-boat. This improved design grants her greater endurance and range over earlier Type II U-boats, making her a potent weapon in the expanding Battle of the Atlantic.\nThe German war machine has swept across Western Europe. France has capitulated, leaving the United Kingdom as the last bastion of Allied resistance in the West. The attention now turns to breaking Britain's resolve.\nWhile still a small force, the U-boat arm is growing steadily. Grand Admiral Dönitz remains convinced that submarines will be pivotal in choking Britain's sea lanes and forcing a surrender. U-138 and her crew now sail into the teeth of this ferocious struggle, their actions poised to shape the course of the war.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest",
+    "la-rochelle-port"
+   ],
+   "done": []
+  },
+  {
+   "id": "u-96",
+   "name": "U-96",
+   "boat": "type-viic",
+   "port": "la-rochelle-port",
+   "flotilla": "7th U-boat Flotilla",
+   "date": "1941-01-09",
+   "difficulty": "Normal",
+   "budget": 5000,
+   "title": "The legend",
+   "text": "One of the first Type VIIC U-boats, U-96, launches in Kiel. Leaving its home port behind, it completes a very successful patrol on the Atlantic, during which it manages to sink 7 Allied freighters in two convoys. U-96 now arrives at French ports on the Atlantic, from which its crew will continue to operate. Amongst themselves skippers call the current period the \"Happy Times\", because the Allies don't seem to be ready for the fight against modern U-boats.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest",
+    "la-rochelle-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1"
+   ]
+  },
+  {
+   "id": "u-552",
+   "name": "U-552",
+   "boat": "type-viic",
+   "port": "wilhelmshaven-port",
+   "flotilla": "7th U-boat Flotilla",
+   "date": "1941-02-18",
+   "difficulty": "Normal",
+   "budget": 6000,
+   "title": "Red Devil",
+   "text": "A young and brave skipper takes U-552 under command after losing his previous ship. After two months of training and integration, the crew are ready for their first orders. They have just taken a 3 day trip through Kiel Canal to the new base port. All that is left is to replenish resources and head to sea.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1"
+   ]
+  },
+  {
+   "id": "u-564",
+   "name": "U-564",
+   "boat": "type-viic",
+   "port": "port-of-kiel",
+   "flotilla": "1st U-boat Flotilla",
+   "date": "1941-06-01",
+   "difficulty": "Normal",
+   "budget": 6000,
+   "title": "Battle of Atlantic",
+   "text": "Until 1st June 1941, U-564 was assigned to the 1st U-flotilla as a training boat and stationed in Kiel. During this time, the commander undertook training missions on the Baltic Sea for the boat and crew. This included practising how to react to emergency situations in the Bay of Danzig and learning tactical measures of the Rudeltaktik developed by Karl Dönitz.\nAfter this training, U-564 is ready for the Battle of Atlantic.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "research-turm-i",
+    "build-helgoland-submarine-pen"
+   ]
+  },
+  {
+   "id": "u-559",
+   "name": "U-559",
+   "boat": "type-viic",
+   "port": "la-spezia-port",
+   "flotilla": "29th U-boat Flotilla",
+   "date": "1941-11-01",
+   "difficulty": "High",
+   "budget": 10000,
+   "title": "Mare Nostrum",
+   "text": "Having already served half a year on the Atlantic and scoring its first successes, U-559 follows headquarters' orders and crosses through Gibraltar into the Mediterranean Sea where it joins 29th flotilla in La Spezia.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest",
+    "la-rochelle-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "research-fumb-1-metox",
+    "research-kdb",
+    "research-turm-i",
+    "build-la-rochelle-submarine-pen-1",
+    "build-helgoland-submarine-pen",
+    "build-brest-submarine-pen-1"
+   ]
+  },
+  {
+   "id": "u-606",
+   "name": "U-606",
+   "boat": "type-viic",
+   "port": "bergen-port",
+   "flotilla": "11th U-boat Flotilla",
+   "date": "1942-09-01",
+   "difficulty": "High",
+   "budget": 10000,
+   "title": "Battle of Arctic",
+   "text": "After leaving the Baltic Sea, U-606 joins the forces stationed in the north of Norway, whose targets are allied convoys bound for the USSR.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "g7e-torpedo-t3-pi2",
+    "torpedo-control-program-fat",
+    "research-fumb-1-metox",
+    "research-fumb-10-borkum",
+    "research-kdb",
+    "research-sonar-decoys",
+    "research-turm-i",
+    "research-turm-ii",
+    "build-la-rochelle-submarine-pen-1",
+    "build-helgoland-submarine-pen",
+    "build-brest-submarine-pen-1"
+   ]
+  },
+  {
+   "id": "u-616",
+   "name": "U-616",
+   "boat": "type-viic",
+   "port": "port-of-marseille",
+   "flotilla": "29th U-boat Flotilla",
+   "date": "1943-06-01",
+   "difficulty": "High",
+   "budget": 10000,
+   "title": "Mare Nostrum",
+   "text": "During its patrols, U-616 achieved significant successes, sinking merchant ships and other vessels. After its successes in the Atlantic, U-616 was transferred to the Mediterranean front, where it continued its patrol missions. Currently, the boat is in the port of Marseille for inspection and replenishment of supplies before the next patrol.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "la-spezia-port",
+    "salamis-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "research-fumb-1-metox",
+    "research-kdb",
+    "research-turm-i",
+    "build-la-rochelle-submarine-pen-1",
+    "build-helgoland-submarine-pen",
+    "build-brest-submarine-pen-1"
+   ]
+  },
+  {
+   "id": "u-764",
+   "name": "U-764",
+   "boat": "type-viic",
+   "port": "la-rochelle-port",
+   "flotilla": "9th U-boat Flotilla",
+   "date": "1943-11-01",
+   "difficulty": "High",
+   "budget": 8000,
+   "title": "Battle of Atlantic",
+   "text": "After half a year of training in the Baltic from Danzig (Gdańsk), U-764 arrives at French ports on the Atlantic coast. On the way there they manage to shoot down an Allied bomber and their skipper claims that despite many errors, his crew are toughened and ready to face the hard battle being fought on the Atlantic.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest",
+    "la-rochelle-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "g7e-torpedo-t3-pi2",
+    "torpedo-control-program-fat",
+    "research-fumb-1-metox",
+    "research-fumb-10-borkum",
+    "research-kdb",
+    "research-sonar-decoys",
+    "research-snorkels",
+    "research-accumulators-i",
+    "research-turm-i",
+    "research-turm-ii",
+    "build-la-rochelle-submarine-pen-1",
+    "build-la-rochelle-submarine-pen-2",
+    "build-helgoland-submarine-pen",
+    "build-bergen-submarine-pen",
+    "build-brest-submarine-pen-1",
+    "build-brest-submarine-pen-2"
+   ]
+  },
+  {
+   "id": "u-995",
+   "name": "U-995",
+   "boat": "type-viic41",
+   "port": "bergen-port",
+   "flotilla": "9th U-boat Flotilla",
+   "date": "1944-04-10",
+   "difficulty": "VeryHigh",
+   "budget": 6000,
+   "title": "Battle of Atlantic",
+   "text": "Fresh out of the Blohm & Voss shipyard in Kiel, U-995 joins the ranks of the Kriegsmarine as one of the first of the VIIC/41 type U-boats. This advanced design promises extended range and deadlier capabilities, but the crew stepping aboard in 1944 faces a grim reality. The tide of the war is turning against Germany, and the once-vaunted U-boat arm grapples with relentless Allied countermeasures.\nWill U-995's technological edge be enough to overcome the growing might of the Allied navies? Or will it succumb to the increasing dangers that lurk beneath the waves, as so many of its brethren have before it? As U-995 departs from Bergen, its crew carries the hopes of a nation on its shoulders, and the weight of a war they know they may not win.",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "port-of-brest",
+    "la-rochelle-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "g7e-torpedo-t3-pi2",
+    "torpedo-control-program-fat",
+    "torpedo-control-program-lut",
+    "research-fumb-1-metox",
+    "research-fumb-10-borkum",
+    "research-kdb",
+    "research-sonar-decoys",
+    "research-snorkels",
+    "research-accumulators-i",
+    "research-turm-i",
+    "research-turm-ii",
+    "research-turm-iv",
+    "build-la-rochelle-submarine-pen-1",
+    "build-la-rochelle-submarine-pen-2",
+    "build-helgoland-submarine-pen",
+    "build-bergen-submarine-pen",
+    "build-brest-submarine-pen-1",
+    "build-brest-submarine-pen-2"
+   ]
+  },
+  {
+   "id": "u-1172",
+   "name": "U-1172",
+   "boat": "type-viic41",
+   "port": "bergen-port",
+   "flotilla": "11th U-boat Flotilla",
+   "date": "1944-12-11",
+   "difficulty": "VeryHigh",
+   "budget": 5000,
+   "title": "Battle of Arctic",
+   "text": "Christened in the bustling shipyards of Danzig in December 1943, U-1172 joins the fray as a latecomer to the conflict. This Type VIIC/41 U-boat, while boasting the latest advancements in German submarine technology, finds itself entering a war that has already begun to turn against the Kriegsmarine.\nThough assigned to the prestigious 11th U-boat Flotilla, known for its daring operations, U-1172's crew faces a daunting task. Allied airpower and anti-submarine tactics have become increasingly sophisticated, making the once-lucrative hunting grounds of the Atlantic a perilous battleground. With a short window of opportunity to prove its mettle, U-1172 sets out on its first and only patrol, carrying the hopes of a dwindling Kriegsmarine and the sobering reality of a war on the brink of its end. Will U-1172 carve its name into the annals of U-boat history, or will it become another victim of the relentless Allied pursuit?",
+   "visited": [
+    "wilhelmshaven-port",
+    "port-of-kiel",
+    "bergen-port"
+   ],
+   "done": [
+    "torpedo-pistol-pi1-1",
+    "g7e-torpedo-t3-pi2",
+    "torpedo-control-program-fat",
+    "torpedo-control-program-lut",
+    "research-fumb-1-metox",
+    "research-fumb-10-borkum",
+    "research-kdb",
+    "research-sonar-decoys",
+    "research-fumb-7-naxos-i",
+    "research-fumb-26-tunis",
+    "research-snorkels",
+    "research-anti-radar-coated-snorkel",
+    "research-accumulators-i",
+    "research-accumulators-ii",
+    "research-turm-i",
+    "research-turm-ii",
+    "research-turm-iv",
+    "build-la-rochelle-submarine-pen-1",
+    "build-la-rochelle-submarine-pen-2",
+    "build-helgoland-submarine-pen",
+    "build-bergen-submarine-pen",
+    "build-brest-submarine-pen-1",
+    "build-brest-submarine-pen-2"
+   ]
+  }
+ ]
+}

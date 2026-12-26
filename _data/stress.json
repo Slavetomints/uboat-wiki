@@ -1,0 +1,67 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "depths": [
+   {
+    "below": 25,
+    "times": 1
+   },
+   {
+    "below": 100,
+    "times": 2
+   },
+   {
+    "below": 150,
+    "times": 3
+   },
+   {
+    "below": 200,
+    "times": 4
+   },
+   {
+    "below": 250,
+    "times": 5
+   },
+   {
+    "below": 300,
+    "times": 6
+   }
+  ],
+  "causes": [
+   {
+    "name": "Alarm is on",
+    "times": 0.6
+   },
+   {
+    "name": "Being hunted",
+    "times": 2.6
+   },
+   {
+    "name": "Being detected",
+    "times": 5.1
+   }
+  ],
+  "discipline": [
+   {
+    "percent": 100,
+    "times": 0.5
+   },
+   {
+    "percent": 75,
+    "times": 0.62
+   },
+   {
+    "percent": 50,
+    "times": 1.44
+   },
+   {
+    "percent": 25,
+    "times": 3.66
+   },
+   {
+    "percent": 0,
+    "times": 8
+   }
+  ]
+ }
+}

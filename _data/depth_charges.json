@@ -1,0 +1,59 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "hedgehog-projectile",
+   "file": "Hedgehog Projectile",
+   "name": "Hedgehog Projectile",
+   "british_from": null,
+   "max_depth": null,
+   "blast": 20.0,
+   "damage": 1.9
+  },
+  {
+   "id": "mark-vii-depth-charge",
+   "file": "Mark VII Depth Charge Shell",
+   "name": "Mark VII Depth Charge",
+   "british_from": "1939-08-01",
+   "max_depth": 152.4,
+   "blast": 30.0,
+   "damage": 2.35
+  },
+  {
+   "id": "mark-vii-heavy-depth-charge",
+   "file": "Mark VII Heavy Depth Charge Shell",
+   "name": "Mark VII Heavy Depth Charge",
+   "british_from": "1942-01-01",
+   "max_depth": 215.0,
+   "blast": 35.0,
+   "damage": 2.35
+  },
+  {
+   "id": "mark-vii-upgraded-depth-charge",
+   "file": "Mark VII Upgraded Depth Charge Shell",
+   "name": "Mark VII Upgraded Depth Charge",
+   "british_from": "1943-01-01",
+   "max_depth": 274.0,
+   "blast": 35.0,
+   "damage": 2.35
+  },
+  {
+   "id": "40-lb-bomb",
+   "file": "40 lb Bomb Shell",
+   "name": "40 lb Bomb",
+   "british_from": null,
+   "max_depth": null,
+   "blast": 20.0,
+   "damage": 1.0
+  },
+  {
+   "id": "250-lb-bomb",
+   "file": "250 lb Bomb Shell",
+   "name": "250 lb Bomb",
+   "british_from": null,
+   "max_depth": null,
+   "blast": 30.0,
+   "damage": 2.2
+  }
+ ]
+}

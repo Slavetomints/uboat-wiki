@@ -1,0 +1,335 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "leader",
+   "file": "Leader",
+   "name": "Leader",
+   "role": "Leader",
+   "tier": "Basic",
+   "text": "Leaders take care of crew matters and they control devices meant for visual observation.",
+   "chance": null,
+   "starting": true
+  },
+  {
+   "id": "gunner",
+   "file": "Gunner",
+   "name": "Gunner",
+   "role": "Leader",
+   "tier": "Basic",
+   "text": "The officer shoots more accurately using the cannon and guns. In manual mode, the recoil stabilization increases.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "focus",
+   "file": "Focus",
+   "name": "Focus",
+   "role": "Leader",
+   "tier": "Basic",
+   "text": "The officer tracks enemy ships with the UZO and periscopes 25% faster. In addition to that, all observation instruments are additionally stabilized in manual mode.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "supporter",
+   "file": "Supporter",
+   "name": "Supporter",
+   "role": "Leader",
+   "tier": "Basic",
+   "text": "When stress on board rises to 100% for the first time during an assignment, the presence of this officer adds courage to the rest of the crew and there are no negative effects from it.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "leader-personal-skills",
+   "file": "Personal Skills",
+   "name": "Personal Skills",
+   "role": "Leader",
+   "tier": "Basic",
+   "text": "Playing cards with crew increases morale by 25%. The presence of this officer during various events, increases success chance of persuasion checks.\nAlso, when this officer is assigned to the command station, the stress growth on the ship is slowed by 10% and further 10% for each sailor assigned to the officer.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "iron-fist",
+   "file": "Iron Fist",
+   "name": "Iron Fist",
+   "role": "Leader",
+   "tier": "Advanced",
+   "text": "Unlocks the ability to quickly knock out a sailor who has panicked instead of calming him down.\nAlso, when this officer is assigned to the command station, he is keeping a close eye over the crew to ensure that everyone is quiet. Noise made by the crew as well as by torpedo loading is decreased by 30% and further 15% for each assigned sailor to him.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "management",
+   "file": "Management",
+   "name": "Management",
+   "role": "Leader",
+   "tier": "Advanced",
+   "text": "Officer may recruit an additional sailor to aid him.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "navigator",
+   "file": "Navigator",
+   "name": "Navigator",
+   "role": "Leader",
+   "tier": "Advanced",
+   "text": "This officer is able to perform navigation tasks exceptionally well. For this reason, he may increase navigation quality level to 150% instead of 100%. Using this knowledge he can also question the course of boarded freighters considering their claimed target port from the the shipping documents.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "engineer",
+   "file": "Engineer",
+   "name": "Engineer",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "Engineers are specialists in the usage and conservation of devices on board.",
+   "chance": null,
+   "starting": true
+  },
+  {
+   "id": "salvager",
+   "file": "Salvager",
+   "name": "Salvager",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "The engineer can produce spare parts from scrap in the workshop station. Note: Only Type VII and larger boats have such a station.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "handyman",
+   "file": "Handyman",
+   "name": "Handyman",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "Repairs consume 25% less time.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "thrifty",
+   "file": "Thrifty",
+   "name": "Mechanic",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "This engineer recovers some scrap from completed major repairs.\nAlso, when this officer is assigned to the command station, he is overseeing more complex maintenance tasks over the devices on the ship. This further decreases the inflicted damage on them by 5% for each sailor assigned to the officer, on top of the base class bonus.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "thorough",
+   "file": "Thorough",
+   "name": "Thorough",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "The officer carefully carries out maintenance of torpedoes, completely eliminating the risk of detonator failure and extending the time for which they remain maintained by 25%.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "engine-specialist",
+   "file": "Engine Specialist",
+   "name": "Engine Specialist",
+   "role": "Engineer",
+   "tier": "Basic",
+   "text": "This engineer is highly skilled in handling the diesel engines on U-boats. When this officer is at the station, the amount of exhaust smoke from the engines is significantly reduced. Once the engines heat up, the smoke becomes virtually invisible, decreasing the enemy's chances of spotting your boat.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "torpedo-mechanic",
+   "file": "Torpedo Mechanic",
+   "name": "Torpedo Mechanic",
+   "role": "Engineer",
+   "tier": "Advanced",
+   "text": "The officer loads torpedoes 33% faster.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "pyrotechnic",
+   "file": "Pyrotechnic",
+   "name": "Ship Engineer",
+   "role": "Engineer",
+   "tier": "Advanced",
+   "text": "The engineer is very familar with common merchant ship designs and may use this knowledge to scuttle enemy ships without using explosives, saving torpedoes and ammunition.\nWhen this officer is assigned to the command station, he is also providing advice to the sailors taking care of torpedo launch procedures and the officers creating torpedo solutions to use the torpedoes more effectively against targets. This increases the effective damage done by 6%. The officer has to be present during both the torpedo tube flooding and the launch for this to happen.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "radioman",
+   "file": "Radioman",
+   "name": "Radioman",
+   "role": "Radioman",
+   "tier": "Basic",
+   "text": "Radiomen are specialists in telecommunication device usage. They may also obtain medical training.",
+   "chance": null,
+   "starting": true
+  },
+  {
+   "id": "medical-training",
+   "file": "Medical Training",
+   "name": "Paramedic",
+   "role": "Radioman",
+   "tier": "Basic",
+   "text": "The officer may provide medical help without the use of a first aid kit. With the first aid kit, this is done twice as fast as normal.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "sensitive-hearing",
+   "file": "Sensitive Hearing",
+   "name": "Sensitive Hearing",
+   "role": "Radioman",
+   "tier": "Basic",
+   "text": "The officer has spent tens of hours on the hydrophone and learned to better defferentiate quiet sounds from background noise. The officer can detect enemy ships from 25% greater distance. In addition, in manual mode, the sea noise is slightly quieter, while ship propellers are more pronounced.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "radio-usage-practice",
+   "file": "Radio Usage Practice",
+   "name": "Radio Usage Practice",
+   "role": "Radioman",
+   "tier": "Basic",
+   "text": "The officer has long practice at using the radio and can both receive and send messages 33% faster, considerably decreasing the chance that enemy will notice and triangulate the transmission in the latter case.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "medical-coordinator",
+   "file": "Medical Coordinator",
+   "name": "Medical Coordinator",
+   "role": "Radioman",
+   "tier": "Advanced",
+   "text": "The sailors assigned to the officer are able to provide medical assistance, but they do it noticeably slower than the officers.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "propeller-recognition",
+   "file": "Propeller Recognition",
+   "name": "Propeller Recognition",
+   "role": "Radioman",
+   "tier": "Advanced",
+   "text": "The officer can crudely estimate the speed and type of target using the hydrophone. In addition, in manual mode, the sea noise is slightly quieter, while ship propellers are more pronounced.",
+   "chance": null,
+   "starting": false
+  },
+  {
+   "id": "cook",
+   "file": "Cook",
+   "name": "Cook",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "The officer can be assigned to work in the galley. He provides a discipline bonus for the crew by working there.",
+   "chance": 1,
+   "starting": false
+  },
+  {
+   "id": "connections",
+   "file": "Connections",
+   "name": "Connections",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "The officer meets all class requirements for the missions at headquarters.",
+   "chance": 0.3,
+   "starting": false
+  },
+  {
+   "id": "specialist",
+   "file": "Specialist",
+   "name": "Expert",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "Assignments performed by the officer at headquarters are done 35% faster.",
+   "chance": 0.3,
+   "starting": false
+  },
+  {
+   "id": "tough",
+   "file": "Tough",
+   "name": "Tough",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer is tougher than most and can stand more damage. He receives an additional health point.",
+   "chance": 1,
+   "starting": false
+  },
+  {
+   "id": "runner",
+   "file": "Runner",
+   "name": "Runner",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer is always in a hurry. He both walks and runs 10% faster than normal.",
+   "chance": 1,
+   "starting": false
+  },
+  {
+   "id": "merchant",
+   "file": "Merchant",
+   "name": "Merchant",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer is very good at negotiating prices. Having him in the crew, decreases all prices for goods by 25% (this effect is not cumulative from multiple officers). Using this knowledge he can also evaluate, if the goods stated in the shipping documents of a neutral freighter match the imports of their claimed destination port to find out, if they are smugglers or not.",
+   "chance": 1,
+   "starting": false
+  },
+  {
+   "id": "diverskill",
+   "file": "DiverSkill",
+   "name": "Diver",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer was trained in the use of diving suits and performs all tasks 50% faster while diving to sunk wrecks. He can also survive for longer, if he looses a steady supply of air while diving.",
+   "chance": 0.33,
+   "starting": false
+  },
+  {
+   "id": "linguist",
+   "file": "Linguist",
+   "name": "Linguist",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer may communicate fluently in most languages. It may be useful during off-boat missions.",
+   "chance": 0.05,
+   "starting": false
+  },
+  {
+   "id": "english-speaker",
+   "file": "English Speaker",
+   "name": "English Speaker",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer can communicate fluently in English. It may be useful during off-ship missions.",
+   "chance": 0.25,
+   "starting": false
+  },
+  {
+   "id": "spanish-speaker",
+   "file": "Spanish Speaker",
+   "name": "Spanish Speaker",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer can communicate fluently in Spanish. It may be useful during off-boat missions.",
+   "chance": 0.25,
+   "starting": false
+  },
+  {
+   "id": "portuguese-speaker",
+   "file": "Portuguese Speaker",
+   "name": "Portuguese Speaker",
+   "role": "Any officer",
+   "tier": "Personal",
+   "text": "This officer can communicate fluently in Portuguese. It may be useful during off-boat missions.",
+   "chance": 0.25,
+   "starting": false
+  }
+ ]
+}

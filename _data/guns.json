@@ -1,0 +1,692 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "artillery-7-6-cm",
+   "file": "Artillery - 7.6 cm",
+   "name": "Artillery - 7.6 cm",
+   "calibre": 76.0,
+   "range": 10000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "wickes-class",
+     "name": "Wickes/Clemson-class",
+     "count": 1
+    },
+    {
+     "id": "caldwell-class",
+     "name": "Caldwell-class",
+     "count": 1
+    },
+    {
+     "id": "town-class-type-a-c",
+     "name": "Town-Class",
+     "count": 1
+    },
+    {
+     "id": "town-class-type-d",
+     "name": "Town-Class Type D",
+     "count": 1
+    },
+    {
+     "id": "c3",
+     "name": "C3",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "artillery-10-cm",
+   "file": "Artillery - 10 cm",
+   "name": "Artillery - 10 cm",
+   "calibre": 100.0,
+   "range": 14000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "kirov-class",
+     "name": "Kirov-class",
+     "count": 6
+    },
+    {
+     "id": "hunt-class",
+     "name": "Hunt-class",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "artillery-10-2-cm",
+   "file": "Artillery - 10.2 cm",
+   "name": "Artillery - 10.2 cm",
+   "calibre": 102.0,
+   "range": 14000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "wickes-class",
+     "name": "Wickes/Clemson-class",
+     "count": 3
+    },
+    {
+     "id": "caldwell-class",
+     "name": "Caldwell-class",
+     "count": 3
+    },
+    {
+     "id": "town-class-type-a-c",
+     "name": "Town-Class",
+     "count": 3
+    },
+    {
+     "id": "town-class-type-d",
+     "name": "Town-Class Type D",
+     "count": 3
+    },
+    {
+     "id": "flower-class",
+     "name": "Flower-class",
+     "count": 1
+    },
+    {
+     "id": "black-swan-class",
+     "name": "Black Swan-class",
+     "count": 3
+    },
+    {
+     "id": "isles",
+     "name": "Isles-class",
+     "count": 1
+    },
+    {
+     "id": "hdml",
+     "name": "HDML",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "artillery-12-cm",
+   "file": "Artillery - 12 cm",
+   "name": "Artillery - 12 cm",
+   "calibre": 120.0,
+   "range": 18000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "f-class",
+     "name": "F-class",
+     "count": 4
+    },
+    {
+     "id": "e-class",
+     "name": "E-class",
+     "count": 4
+    },
+    {
+     "id": "tribal-class",
+     "name": "Tribal-class",
+     "count": 4
+    },
+    {
+     "id": "type-1934",
+     "name": "Type 1934",
+     "count": 5
+    },
+    {
+     "id": "sims-class",
+     "name": "Sims-class",
+     "count": 4
+    },
+    {
+     "id": "river-class",
+     "name": "River-class",
+     "count": 2
+    },
+    {
+     "id": "v-class",
+     "name": "V-class",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "artillery-13-3-cm",
+   "file": "Artillery - 13.3 cm",
+   "name": "Artillery - 13.3 cm",
+   "calibre": 133.0,
+   "range": 16000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "artillery-11-4-cm",
+   "file": "Artillery - 11.4 cm",
+   "name": "Artillery - 11.4 cm",
+   "calibre": 114.0,
+   "range": 16000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "illustrious",
+     "name": "Illustrious",
+     "count": 8
+    },
+    {
+     "id": "nelson",
+     "name": "Nelson-class",
+     "count": 3
+    },
+    {
+     "id": "royal-oak",
+     "name": "Royal Oak",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "artillery-13-cm",
+   "file": "Artillery - 13 cm",
+   "name": "Artillery - 13 cm",
+   "calibre": 130.0,
+   "range": 18000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "c3",
+     "name": "C3",
+     "count": 1
+    },
+    {
+     "id": "dido-class",
+     "name": "Dido-class",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "id": "artillery-18-cm",
+   "file": "Artillery - 18 cm",
+   "name": "Artillery - 18 cm",
+   "calibre": 180.0,
+   "range": 18000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "kirov-class",
+     "name": "Kirov-class",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "artillery-20-3-cm",
+   "file": "Artillery - 20.3 cm",
+   "name": "Artillery - 20.3 cm",
+   "calibre": 203.0,
+   "range": 18000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "county-class",
+     "name": "County-class",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "artillery-8-8-cm",
+   "file": "Artillery - 8.8 cm",
+   "name": "Gun - 8.8 cm",
+   "calibre": 88.0,
+   "range": 12000.0,
+   "reload": 7.0,
+   "magazine": 1.0,
+   "used_by": [
+    {
+     "id": "type-viib",
+     "name": "Type VIIB",
+     "count": 1
+    },
+    {
+     "id": "type-viic",
+     "name": "Type VIIC",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "artillery-10-5-cm",
+   "file": "Artillery - 10.5 cm",
+   "name": "Gun - 10.5 cm",
+   "calibre": 105.0,
+   "range": 14000.0,
+   "reload": 7.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "artillery-40-6-cm",
+   "file": "Artillery - 40.6 cm",
+   "name": "Artillery - 40.6 cm",
+   "calibre": 88.0,
+   "range": 12000.0,
+   "reload": 5.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "gun-10-2-cm",
+   "file": "Gun 10.2 cm",
+   "name": "Gun 10.2 cm",
+   "calibre": 102.0,
+   "range": 14000.0,
+   "reload": 10.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "11th-year-type-14-cm",
+   "file": "11th Year Type 14 cm",
+   "name": "11th Year Type 14 cm",
+   "calibre": 130.0,
+   "range": 18000.0,
+   "reload": 8.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "type-96-dual-2-5-cm",
+   "file": "Type 96 dual 2.5 cm",
+   "name": "Type 96 dual 2.5 cm",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": []
+  },
+  {
+   "id": "m1919-browning-machine-gun",
+   "file": "M1919 Browning Machine Gun",
+   "name": "M1919 Browning Machine Gun",
+   "calibre": 7.7,
+   "range": 2400.0,
+   "reload": 5.0,
+   "magazine": 250.0,
+   "used_by": []
+  },
+  {
+   "id": "m1919-browning-machine-gun-x2",
+   "file": "M1919 Browning Machine Gun x2",
+   "name": "M1919 Browning Machine Gun x2",
+   "calibre": 7.7,
+   "range": 2400.0,
+   "reload": 5.0,
+   "magazine": 500.0,
+   "used_by": [
+    {
+     "id": "short-sunderland",
+     "name": "Short Sunderland",
+     "count": 4
+    },
+    {
+     "id": "vickers-wellington-mk-xiii",
+     "name": "Vickers Wellington Mk XIII",
+     "count": 1
+    },
+    {
+     "id": "vickers-wellington-mk-xiv",
+     "name": "Vickers Wellington Mk XIV",
+     "count": 1
+    },
+    {
+     "id": "bristol-beaufort",
+     "name": "Bristol Beaufort",
+     "count": 2
+    },
+    {
+     "id": "bristol-beaufighter",
+     "name": "Bristol Beaufighter",
+     "count": 1
+    },
+    {
+     "id": "bristol-beaufighter-mk-x",
+     "name": "Bristol Beaufighter Mk X",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "m1919-browning-machine-gun-x4",
+   "file": "M1919 Browning Machine Gun x4",
+   "name": "M1919 Browning Machine Gun x4",
+   "calibre": 7.7,
+   "range": 2400.0,
+   "reload": 5.0,
+   "magazine": 1000.0,
+   "used_by": [
+    {
+     "id": "short-sunderland",
+     "name": "Short Sunderland",
+     "count": 1
+    },
+    {
+     "id": "vickers-wellington-mk-xiii",
+     "name": "Vickers Wellington Mk XIII",
+     "count": 1
+    },
+    {
+     "id": "vickers-wellington-mk-xiv",
+     "name": "Vickers Wellington Mk XIV",
+     "count": 1
+    },
+    {
+     "id": "fairey-fulmar",
+     "name": "Fairey Fulmar",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "mg-1-27-cm",
+   "file": "MG - 1.27 cm",
+   "name": "MG - 1.27 cm",
+   "calibre": 12.7,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "kirov-class",
+     "name": "Kirov-class",
+     "count": 4
+    },
+    {
+     "id": "county-class",
+     "name": "County-class",
+     "count": 7
+    },
+    {
+     "id": "dido-class",
+     "name": "Dido-class",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "id": "aagun-4-5-cm",
+   "file": "AAGun - 4.5 cm",
+   "name": "AAGun - 4.5 cm",
+   "calibre": 45.0,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "kirov-class",
+     "name": "Kirov-class",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "id": "mg-c30",
+   "file": "MG C30",
+   "name": "MG C/30",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 4.1,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "tribal-class",
+     "name": "Tribal-class",
+     "count": 6
+    },
+    {
+     "id": "type-viib",
+     "name": "Type VIIB",
+     "count": 1
+    },
+    {
+     "id": "type-viic",
+     "name": "Type VIIC",
+     "count": 1
+    },
+    {
+     "id": "bogue-class",
+     "name": "Bogue-class",
+     "count": 10
+    },
+    {
+     "id": "illustrious",
+     "name": "Illustrious",
+     "count": 4
+    },
+    {
+     "id": "chant",
+     "name": "CHANT",
+     "count": 5
+    },
+    {
+     "id": "lst",
+     "name": "LST",
+     "count": 6
+    },
+    {
+     "id": "hdml",
+     "name": "HDML",
+     "count": 1
+    },
+    {
+     "id": "mtb",
+     "name": "MTB",
+     "count": 1
+    },
+    {
+     "id": "sims-class",
+     "name": "Sims-class",
+     "count": 6
+    },
+    {
+     "id": "river-class",
+     "name": "River-class",
+     "count": 4
+    },
+    {
+     "id": "hunt-class",
+     "name": "Hunt-class",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "mg-c38-twin",
+   "file": "MG C38 Twin",
+   "name": "MG C38 Twin",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 4.1,
+   "magazine": 80.0,
+   "used_by": []
+  },
+  {
+   "id": "breda-13-2-mm",
+   "file": "Breda 13.2 mm",
+   "name": "Breda 13.2 mm",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 4.5,
+   "magazine": 15.0,
+   "used_by": []
+  },
+  {
+   "id": "43u",
+   "file": "43U",
+   "name": "43U",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 4.5,
+   "magazine": 120.0,
+   "used_by": []
+  },
+  {
+   "id": "generic-gun-2-0-cm",
+   "file": "Generic Gun - 2.0 cm",
+   "name": "Generic Gun - 2.0 cm",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "type-1934",
+     "name": "Type 1934",
+     "count": 6
+    },
+    {
+     "id": "flower-class",
+     "name": "Flower-class",
+     "count": 4
+    },
+    {
+     "id": "v-class",
+     "name": "V-class",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "oerlikon",
+   "file": "Oerlikon",
+   "name": "Oerlikon",
+   "calibre": 20.0,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "isles",
+     "name": "Isles-class",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "pompom",
+   "file": "PomPom",
+   "name": "PomPom",
+   "calibre": 40.0,
+   "range": 3000.0,
+   "reload": 5.0,
+   "magazine": 30.0,
+   "used_by": [
+    {
+     "id": "black-swan-class",
+     "name": "Black Swan-class",
+     "count": 1
+    },
+    {
+     "id": "illustrious",
+     "name": "Illustrious",
+     "count": 6
+    },
+    {
+     "id": "county-class",
+     "name": "County-class",
+     "count": 4
+    },
+    {
+     "id": "dido-class",
+     "name": "Dido-class",
+     "count": 2
+    },
+    {
+     "id": "hunt-class",
+     "name": "Hunt-class",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "37-mm-sk-c30",
+   "file": "37 mm SK C30",
+   "name": "37 mm SK C/30",
+   "calibre": 37.0,
+   "range": 7000.0,
+   "reload": 2.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "37-mm-sk-c30-forward",
+   "file": "37 mm SK C30 Forward",
+   "name": "37 mm SK C/30",
+   "calibre": 37.0,
+   "range": 7000.0,
+   "reload": 2.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "mg-4-cm",
+   "file": "MG - 4 cm ",
+   "name": "MG - 4 cm ",
+   "calibre": 40.0,
+   "range": 3000.0,
+   "reload": 10.0,
+   "magazine": 30.0,
+   "used_by": []
+  },
+  {
+   "id": "qf-3-7-inch-aa-gun",
+   "file": "QF 3.7-inch AA gun",
+   "name": "QF 3.7-inch AA gun",
+   "calibre": 88.0,
+   "range": 5000.0,
+   "reload": 3.0,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "casemated-emplacement-bl-6-inch-mk-vii",
+   "file": "Casemated Emplacement - BL 6-inch Mk VII",
+   "name": "Casemated Emplacement - BL 6-inch Mk VII",
+   "calibre": 152.0,
+   "range": 13000.0,
+   "reload": 7.5,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "turret-emplacement-bl-6-inch-mk-vii",
+   "file": "Turret Emplacement - BL 6-inch Mk VII",
+   "name": "Turret Emplacement - BL 6-inch Mk VII",
+   "calibre": 152.0,
+   "range": 13000.0,
+   "reload": 7.5,
+   "magazine": 1.0,
+   "used_by": []
+  },
+  {
+   "id": "barbette-emplacement-bl-6-inch-mk-vii",
+   "file": "Barbette Emplacement - BL 6-inch Mk VII",
+   "name": "Barbette Emplacement - BL 6-inch Mk VII",
+   "calibre": 152.0,
+   "range": 13000.0,
+   "reload": 7.5,
+   "magazine": 1.0,
+   "used_by": []
+  }
+ ]
+}

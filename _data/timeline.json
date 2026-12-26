@@ -1,0 +1,773 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-brest-submarine-pen-1"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-brest-submarine-pen-2"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-helgoland-submarine-pen"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-la-rochelle-submarine-pen-1"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-la-rochelle-submarine-pen-2"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "send-officer-to-naval-academy"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "weather-station-bear-island-fuel-conservation"
+  },
+  {
+   "date": "1939-01-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "weather-station-north-labrador-fuel-conservation"
+  },
+  {
+   "date": "1939-07-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "first-patrol"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "mark-vii-depth-charge"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "bristol-beaufighter"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "bristol-beaufort"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "caldwell-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "e-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "f-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "fairey-fulmar"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "fishing-boat"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "flower-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "hdml"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "isles"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "mtb"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "ol-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "short-sunderland"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "tribal-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "type-1934"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "type-b1"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "type-viib"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "war-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "wickes-class"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "equipment-production-i"
+  },
+  {
+   "date": "1939-08-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "milk-cow-i"
+  },
+  {
+   "date": "1939-08-02",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "large-freighter-01"
+  },
+  {
+   "date": "1939-08-02",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "large-freighter-02"
+  },
+  {
+   "date": "1939-08-02",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "large-freighter-03"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-4"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-47"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-48"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "black-swan-class"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "county-class"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "dale-class"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "sims-class"
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "v-class"
+  },
+  {
+   "date": "1939-09-03",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "battle-of-the-atlantic-i"
+  },
+  {
+   "date": "1939-09-03",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "britain-minelaying"
+  },
+  {
+   "date": "1939-09-05",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "type-121-asdic"
+  },
+  {
+   "date": "1939-09-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-accumulators-i"
+  },
+  {
+   "date": "1939-10-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "retrieve-enigma-from-sunk-submarine"
+  },
+  {
+   "date": "1939-10-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "sink-warships-on-anchor"
+  },
+  {
+   "date": "1939-11-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "illustrious"
+  },
+  {
+   "date": "1940-01-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "hunt-class"
+  },
+  {
+   "date": "1940-03-05",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "mediterranean-operations"
+  },
+  {
+   "date": "1940-03-05",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "northern-waters-operations"
+  },
+  {
+   "date": "1940-03-05",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "operation-weserubung"
+  },
+  {
+   "date": "1940-05-24",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "dido-class"
+  },
+  {
+   "date": "1940-06-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "african-minelaying"
+  },
+  {
+   "date": "1940-06-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "join-french-flotillas"
+  },
+  {
+   "date": "1940-06-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "rescue-kriegsmarine-official"
+  },
+  {
+   "date": "1940-06-10",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "battle-of-the-mediterranean"
+  },
+  {
+   "date": "1940-06-10",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "pass-gibraltar"
+  },
+  {
+   "date": "1940-06-10",
+   "what": "Research date",
+   "set": "projects",
+   "id": "build-bergen-submarine-pen"
+  },
+  {
+   "date": "1940-06-25",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "the-happy-time"
+  },
+  {
+   "date": "1940-07-04",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-137"
+  },
+  {
+   "date": "1940-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "town-class-type-a-c"
+  },
+  {
+   "date": "1940-08-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "town-class-type-d"
+  },
+  {
+   "date": "1940-08-10",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-138"
+  },
+  {
+   "date": "1940-10-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "t2"
+  },
+  {
+   "date": "1940-10-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "torpedo-pistol-pi1-1"
+  },
+  {
+   "date": "1940-11-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "c3"
+  },
+  {
+   "date": "1940-11-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "locate-military-storage-bergen"
+  },
+  {
+   "date": "1941-01-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "type-viic"
+  },
+  {
+   "date": "1941-01-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "southern-routes"
+  },
+  {
+   "date": "1941-01-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "locate-military-storage-nantes"
+  },
+  {
+   "date": "1941-01-09",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-96"
+  },
+  {
+   "date": "1941-02-01",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "asv-mark-ii"
+  },
+  {
+   "date": "1941-02-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "n-a1"
+  },
+  {
+   "date": "1941-02-18",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-552"
+  },
+  {
+   "date": "1941-04-12",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-sonar-decoys"
+  },
+  {
+   "date": "1941-04-14",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "liberty"
+  },
+  {
+   "date": "1941-05-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "battle-of-the-atlantic-ii"
+  },
+  {
+   "date": "1941-06-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-564"
+  },
+  {
+   "date": "1941-07-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-kdb"
+  },
+  {
+   "date": "1941-07-15",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "fh-3"
+  },
+  {
+   "date": "1941-08-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "join-battle-of-arctic"
+  },
+  {
+   "date": "1941-08-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-turm-i"
+  },
+  {
+   "date": "1941-08-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-fumb-1-metox"
+  },
+  {
+   "date": "1941-09-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "arctic-convoys"
+  },
+  {
+   "date": "1941-09-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-ghg-balkon"
+  },
+  {
+   "date": "1941-11-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-559"
+  },
+  {
+   "date": "1941-11-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "ammunition-factory-i"
+  },
+  {
+   "date": "1941-12-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "torpedo-control-program-fat"
+  },
+  {
+   "date": "1941-12-11",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "attack-on-aruba"
+  },
+  {
+   "date": "1941-12-11",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "operation-drumbeat"
+  },
+  {
+   "date": "1941-12-11",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "weather-station-deployment-north-labrador"
+  },
+  {
+   "date": "1941-12-15",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "bogue-class"
+  },
+  {
+   "date": "1941-12-20",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "type-144-asdic"
+  },
+  {
+   "date": "1942-01-01",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "mark-vii-heavy-depth-charge"
+  },
+  {
+   "date": "1942-01-10",
+   "what": "Research date",
+   "set": "projects",
+   "id": "g7e-torpedo-t3-pi2"
+  },
+  {
+   "date": "1942-01-15",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "fh-4"
+  },
+  {
+   "date": "1942-02-15",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "type-271-radar"
+  },
+  {
+   "date": "1942-03-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-accumulators-ii"
+  },
+  {
+   "date": "1942-03-10",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "land-team-near-gazala"
+  },
+  {
+   "date": "1942-04-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "vickers-wellington-mk-xiii"
+  },
+  {
+   "date": "1942-04-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-turm-ii"
+  },
+  {
+   "date": "1942-07-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-snorkels"
+  },
+  {
+   "date": "1942-09-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-606"
+  },
+  {
+   "date": "1942-10-01",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "hedgehog-launcher"
+  },
+  {
+   "date": "1942-10-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "bristol-beaufighter-mk-x"
+  },
+  {
+   "date": "1942-10-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "lst"
+  },
+  {
+   "date": "1942-12-10",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-fumb-10-borkum"
+  },
+  {
+   "date": "1943-01-01",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "mark-vii-upgraded-depth-charge"
+  },
+  {
+   "date": "1943-01-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "recover-gold-from-sunk-ship"
+  },
+  {
+   "date": "1943-02-01",
+   "what": "Enters service",
+   "set": "aircraft",
+   "id": "vickers-wellington-mk-xiv"
+  },
+  {
+   "date": "1943-02-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "g7es-zaunkonig-torpedo-t5"
+  },
+  {
+   "date": "1943-06-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-616"
+  },
+  {
+   "date": "1943-06-01",
+   "what": "Objective opens",
+   "set": "objectives",
+   "id": "battle-of-the-atlantic-iii"
+  },
+  {
+   "date": "1943-06-25",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "river-class"
+  },
+  {
+   "date": "1943-08-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-fumb-7-naxos-i"
+  },
+  {
+   "date": "1943-08-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "torpedo-control-program-lut"
+  },
+  {
+   "date": "1943-10-15",
+   "what": "Enemy equipment",
+   "set": "enemy",
+   "id": "type-147-asdic"
+  },
+  {
+   "date": "1943-11-01",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-764"
+  },
+  {
+   "date": "1943-12-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "wave-class"
+  },
+  {
+   "date": "1944-01-01",
+   "what": "Enters service",
+   "set": "ships",
+   "id": "chant"
+  },
+  {
+   "date": "1944-01-10",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-anti-radar-coated-snorkel"
+  },
+  {
+   "date": "1944-02-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-fumb-26-tunis"
+  },
+  {
+   "date": "1944-02-01",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-turm-iv"
+  },
+  {
+   "date": "1944-03-05",
+   "what": "Research date",
+   "set": "projects",
+   "id": "research-accumulators-iii"
+  },
+  {
+   "date": "1944-04-10",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-995"
+  },
+  {
+   "date": "1944-12-11",
+   "what": "Campaign start",
+   "set": "campaigns",
+   "id": "u-1172"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+- { name: Your boat, items: [[U-boats, /u-boats/], [Torpedoes, /torpedoes/], [Upgrades, /upgrades/], [Supplies, /supplies/]] }
+- { name: Crew, items: [[Crew skills, /crew/], [Headquarters, /headquarters/]] }
+- { name: The enemy, items: [[Ships, /ships/], [Aircraft, /aircraft/], [Enemy equipment, /enemy-equipment/], [Compare ships, /compare/ships/], [Compare guns, /compare/guns/, ports]] }
+- { name: The war, items: [[Campaign starts, /campaigns/], [Campaign objectives, /objectives/], [Ports, /ports/], [Timeline, /timeline/, campaigns]] }
+- { name: How it works, url: /how-it-works/ }
+- { name: Lists, items: [[Achievements, /achievements/, crew], [Glossary, /glossary/, headquarters]] }

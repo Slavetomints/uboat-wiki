@@ -1,0 +1,1057 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "boat-drawings": {
+   "type-iia": [
+    363,
+    117
+   ],
+   "type-iid": [
+    363,
+    117
+   ],
+   "type-viib": [
+    363,
+    117
+   ],
+   "type-viic": [
+    363,
+    117
+   ]
+  },
+  "boats": {
+   "type-iia": [
+    552,
+    791
+   ],
+   "type-iid": [
+    552,
+    791
+   ],
+   "type-viib": [
+    552,
+    791
+   ],
+   "type-viic": [
+    552,
+    791
+   ],
+   "type-viic41": [
+    552,
+    791
+   ]
+  },
+  "food": {
+   "canned-bread": [
+    102,
+    98
+   ],
+   "canned-fish": [
+    102,
+    98
+   ],
+   "canned-meat": [
+    102,
+    98
+   ],
+   "cheese": [
+    102,
+    98
+   ],
+   "dried-fish": [
+    102,
+    98
+   ],
+   "dried-potatoes": [
+    102,
+    98
+   ],
+   "exotic-fruits": [
+    102,
+    98
+   ],
+   "fresh-bread": [
+    102,
+    98
+   ],
+   "meatballs": [
+    102,
+    98
+   ],
+   "preserved-pork": [
+    102,
+    98
+   ],
+   "sausages": [
+    102,
+    98
+   ],
+   "vegetables": [
+    102,
+    98
+   ]
+  },
+  "gear": {
+   "artillery-8-8-cm": [
+    90,
+    90
+   ],
+   "fumb-1-metox": [
+    102,
+    98
+   ],
+   "fumb-10-borkum": [
+    102,
+    98
+   ],
+   "fumb-26-tunis": [
+    102,
+    98
+   ],
+   "fumb-7-naxos-i": [
+    102,
+    98
+   ],
+   "snorkel": [
+    102,
+    98
+   ]
+  },
+  "guns": {
+   "artillery-8-8-cm": [
+    90,
+    90
+   ],
+   "mg-c30": [
+    90,
+    90
+   ]
+  },
+  "items": {
+   "ammo-large-calibre-ap": [
+    102,
+    98
+   ],
+   "ammo-large-calibre-he": [
+    102,
+    98
+   ],
+   "ammo-small-calibre-ap": [
+    102,
+    98
+   ],
+   "ammo-small-calibre-he": [
+    102,
+    98
+   ],
+   "champagne": [
+    102,
+    98
+   ],
+   "coal": [
+    102,
+    98
+   ],
+   "coffee": [
+    102,
+    98
+   ],
+   "combat-helmet": [
+    102,
+    98
+   ],
+   "diving-suit": [
+    102,
+    98
+   ],
+   "enigma-machine": [
+    102,
+    98
+   ],
+   "explosives": [
+    102,
+    98
+   ],
+   "gold": [
+    102,
+    98
+   ],
+   "grains": [
+    102,
+    98
+   ],
+   "iron-ore": [
+    102,
+    98
+   ],
+   "karabiner-98k": [
+    102,
+    98
+   ],
+   "lubricant": [
+    102,
+    98
+   ],
+   "lumber": [
+    102,
+    98
+   ],
+   "medkit": [
+    102,
+    98
+   ],
+   "money": [
+    102,
+    98
+   ],
+   "potassium-absorbers": [
+    102,
+    98
+   ],
+   "rebreather": [
+    102,
+    98
+   ],
+   "replacement-parts": [
+    102,
+    98
+   ],
+   "rubber": [
+    102,
+    98
+   ],
+   "small-arms": [
+    102,
+    98
+   ],
+   "sonar-decoy": [
+    102,
+    98
+   ],
+   "tea": [
+    102,
+    98
+   ],
+   "tire": [
+    102,
+    98
+   ],
+   "tobacco": [
+    102,
+    98
+   ],
+   "valuables": [
+    102,
+    98
+   ]
+  },
+  "ships": {
+   "black-swan-class": [
+    363,
+    117
+   ],
+   "bogue-class": [
+    363,
+    117
+   ],
+   "c3": [
+    363,
+    117
+   ],
+   "caldwell-class": [
+    363,
+    117
+   ],
+   "chant": [
+    363,
+    117
+   ],
+   "county-class": [
+    363,
+    117
+   ],
+   "dale-class": [
+    363,
+    117
+   ],
+   "dido-class": [
+    363,
+    117
+   ],
+   "e-class": [
+    363,
+    117
+   ],
+   "f-class": [
+    363,
+    117
+   ],
+   "fishing-boat": [
+    363,
+    117
+   ],
+   "flower-class": [
+    363,
+    117
+   ],
+   "hdml": [
+    363,
+    117
+   ],
+   "hunt-class": [
+    363,
+    117
+   ],
+   "illustrious": [
+    363,
+    117
+   ],
+   "isles": [
+    363,
+    117
+   ],
+   "kirov-class": [
+    363,
+    117
+   ],
+   "large-freighter-01": [
+    363,
+    117
+   ],
+   "large-freighter-02": [
+    363,
+    117
+   ],
+   "large-freighter-03": [
+    363,
+    117
+   ],
+   "liberty": [
+    363,
+    117
+   ],
+   "lst": [
+    363,
+    117
+   ],
+   "mtb": [
+    363,
+    117
+   ],
+   "n-a1": [
+    363,
+    117
+   ],
+   "nelson": [
+    363,
+    117
+   ],
+   "ol-class": [
+    363,
+    117
+   ],
+   "river-class": [
+    363,
+    117
+   ],
+   "royal-oak": [
+    363,
+    117
+   ],
+   "sims-class": [
+    363,
+    117
+   ],
+   "t2": [
+    363,
+    117
+   ],
+   "town-class-type-a-c": [
+    363,
+    117
+   ],
+   "town-class-type-d": [
+    363,
+    117
+   ],
+   "tribal-class": [
+    363,
+    117
+   ],
+   "type-1934": [
+    363,
+    117
+   ],
+   "type-b1": [
+    363,
+    117
+   ],
+   "type-iia": [
+    363,
+    117
+   ],
+   "type-iib": [
+    363,
+    117
+   ],
+   "type-iid": [
+    363,
+    117
+   ],
+   "type-viib": [
+    363,
+    117
+   ],
+   "type-viic": [
+    363,
+    117
+   ],
+   "type-xiv": [
+    363,
+    117
+   ],
+   "v-class": [
+    363,
+    117
+   ],
+   "war-class": [
+    363,
+    117
+   ],
+   "wave-class": [
+    363,
+    117
+   ],
+   "wickes-class": [
+    363,
+    117
+   ]
+  },
+  "skills": {
+   "connections": [
+    300,
+    300
+   ],
+   "cook": [
+    300,
+    300
+   ],
+   "diverskill": [
+    300,
+    300
+   ],
+   "engine-specialist": [
+    300,
+    300
+   ],
+   "engineer": [
+    300,
+    300
+   ],
+   "english-speaker": [
+    300,
+    300
+   ],
+   "focus": [
+    300,
+    300
+   ],
+   "gunner": [
+    300,
+    300
+   ],
+   "handyman": [
+    300,
+    300
+   ],
+   "iron-fist": [
+    300,
+    300
+   ],
+   "leader": [
+    300,
+    300
+   ],
+   "leader-personal-skills": [
+    300,
+    300
+   ],
+   "linguist": [
+    300,
+    300
+   ],
+   "management": [
+    300,
+    300
+   ],
+   "medical-coordinator": [
+    300,
+    300
+   ],
+   "medical-training": [
+    300,
+    300
+   ],
+   "merchant": [
+    300,
+    300
+   ],
+   "navigator": [
+    300,
+    300
+   ],
+   "portuguese-speaker": [
+    300,
+    300
+   ],
+   "propeller-recognition": [
+    300,
+    300
+   ],
+   "pyrotechnic": [
+    300,
+    300
+   ],
+   "radio-usage-practice": [
+    300,
+    300
+   ],
+   "radioman": [
+    300,
+    300
+   ],
+   "runner": [
+    300,
+    300
+   ],
+   "salvager": [
+    300,
+    300
+   ],
+   "sensitive-hearing": [
+    300,
+    300
+   ],
+   "spanish-speaker": [
+    300,
+    300
+   ],
+   "specialist": [
+    300,
+    300
+   ],
+   "supporter": [
+    300,
+    300
+   ],
+   "thorough": [
+    300,
+    300
+   ],
+   "thrifty": [
+    300,
+    300
+   ],
+   "torpedo-mechanic": [
+    300,
+    300
+   ],
+   "tough": [
+    300,
+    300
+   ]
+  },
+  "torpedoes": {
+   "g7a-torpedo-t1-pi1": [
+    430,
+    430
+   ],
+   "g7a-torpedo-t1-pi1-1": [
+    430,
+    430
+   ],
+   "g7a-torpedo-t1-pi3": [
+    430,
+    430
+   ],
+   "g7a-torpedo-t1-pi3-fat": [
+    430,
+    430
+   ],
+   "g7a-torpedo-t1-pi3-lut": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t2-pi1": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t2-pi1-1": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t3-pi2": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t3-pi2-fat": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t3-pi2-lut": [
+    430,
+    430
+   ],
+   "g7e-torpedo-t3-pi2-prototype": [
+    430,
+    430
+   ],
+   "g7es-zaunkonig-torpedo-t5-pi4": [
+    430,
+    430
+   ],
+   "g7es-zaunkonig-torpedo-t5-pi4-prototype": [
+    430,
+    430
+   ]
+  },
+  "boat-outlines": {
+   "type-iia": [
+    124,
+    19
+   ],
+   "type-iid": [
+    123,
+    18
+   ],
+   "type-viib": [
+    187,
+    17
+   ],
+   "type-viic": [
+    185,
+    16
+   ]
+  },
+  "scenes": {
+   "home": [
+    1920,
+    1080
+   ],
+   "u-boats": [
+    1920,
+    1080
+   ],
+   "torpedoes": [
+    1920,
+    1080
+   ],
+   "upgrades": [
+    1920,
+    1080
+   ],
+   "supplies": [
+    1920,
+    1080
+   ],
+   "crew": [
+    1920,
+    1080
+   ],
+   "headquarters": [
+    1920,
+    1080
+   ],
+   "ships": [
+    1920,
+    1080
+   ],
+   "compare": [
+    1920,
+    1080
+   ],
+   "aircraft": [
+    1920,
+    1080
+   ],
+   "enemy-equipment": [
+    1920,
+    1080
+   ],
+   "campaigns": [
+    1920,
+    1080
+   ],
+   "objectives": [
+    1920,
+    1080
+   ],
+   "ports": [
+    1920,
+    1080
+   ],
+   "how-it-works": [
+    1920,
+    1080
+   ]
+  },
+  "scene-tiles": {
+   "home": [
+    640,
+    360
+   ],
+   "u-boats": [
+    640,
+    360
+   ],
+   "torpedoes": [
+    640,
+    360
+   ],
+   "upgrades": [
+    640,
+    360
+   ],
+   "supplies": [
+    640,
+    360
+   ],
+   "crew": [
+    640,
+    360
+   ],
+   "headquarters": [
+    640,
+    360
+   ],
+   "ships": [
+    640,
+    360
+   ],
+   "compare": [
+    640,
+    360
+   ],
+   "aircraft": [
+    640,
+    360
+   ],
+   "enemy-equipment": [
+    640,
+    360
+   ],
+   "campaigns": [
+    640,
+    360
+   ],
+   "objectives": [
+    640,
+    360
+   ],
+   "ports": [
+    640,
+    360
+   ],
+   "how-it-works": [
+    640,
+    360
+   ]
+  },
+  "aircraft": {
+   "short-sunderland": [
+    800,
+    514
+   ]
+  },
+  "banners": {
+   "retrieve-enigma-from-sunk-submarine": [
+    343,
+    259
+   ],
+   "battle-of-the-mediterranean": [
+    343,
+    259
+   ],
+   "operation-weserubung": [
+    343,
+    259
+   ],
+   "battle-of-the-atlantic-i": [
+    343,
+    259
+   ],
+   "arctic-convoys": [
+    343,
+    259
+   ],
+   "southern-routes": [
+    343,
+    259
+   ],
+   "pass-gibraltar": [
+    343,
+    259
+   ],
+   "land-team-near-gazala": [
+    343,
+    259
+   ],
+   "operation-drumbeat": [
+    343,
+    259
+   ],
+   "recover-gold-from-sunk-ship": [
+    343,
+    259
+   ],
+   "battle-of-the-atlantic-iii": [
+    343,
+    259
+   ],
+   "sink-warships-on-anchor": [
+    343,
+    259
+   ],
+   "first-patrol": [
+    343,
+    259
+   ],
+   "join-battle-of-arctic": [
+    343,
+    259
+   ],
+   "northern-waters-operations": [
+    343,
+    259
+   ],
+   "mediterranean-operations": [
+    343,
+    259
+   ],
+   "britain-minelaying": [
+    343,
+    259
+   ],
+   "battle-of-the-atlantic-ii": [
+    343,
+    259
+   ],
+   "rescue-kriegsmarine-official": [
+    343,
+    259
+   ],
+   "african-minelaying": [
+    343,
+    259
+   ],
+   "weather-station-deployment-north-labrador": [
+    343,
+    259
+   ],
+   "the-happy-time": [
+    343,
+    259
+   ],
+   "join-french-flotillas": [
+    343,
+    259
+   ],
+   "attack-on-aruba": [
+    343,
+    259
+   ]
+  },
+  "campaign-unit": {
+   "u-1172": [
+    1000,
+    454
+   ],
+   "u-137": [
+    1000,
+    454
+   ],
+   "u-138": [
+    1000,
+    454
+   ],
+   "u-4": [
+    1000,
+    454
+   ],
+   "u-47": [
+    1000,
+    454
+   ],
+   "u-48": [
+    1000,
+    454
+   ],
+   "u-552": [
+    1000,
+    454
+   ],
+   "u-559": [
+    1000,
+    454
+   ],
+   "u-564": [
+    1000,
+    454
+   ],
+   "u-606": [
+    1000,
+    454
+   ],
+   "u-616": [
+    1000,
+    454
+   ],
+   "u-764": [
+    1000,
+    454
+   ],
+   "u-96": [
+    1000,
+    454
+   ],
+   "u-995": [
+    1000,
+    454
+   ]
+  },
+  "campaign-map": {
+   "u-1172": [
+    1000,
+    454
+   ],
+   "u-137": [
+    1000,
+    454
+   ],
+   "u-138": [
+    1000,
+    454
+   ],
+   "u-4": [
+    1000,
+    454
+   ],
+   "u-47": [
+    1000,
+    454
+   ],
+   "u-48": [
+    1000,
+    454
+   ],
+   "u-552": [
+    1000,
+    454
+   ],
+   "u-559": [
+    1000,
+    454
+   ],
+   "u-564": [
+    1000,
+    454
+   ],
+   "u-606": [
+    1000,
+    454
+   ],
+   "u-616": [
+    1000,
+    454
+   ],
+   "u-764": [
+    1000,
+    454
+   ],
+   "u-96": [
+    1000,
+    454
+   ],
+   "u-995": [
+    1000,
+    454
+   ]
+  },
+  "campaign-crew": {
+   "u-1172": [
+    1000,
+    454
+   ],
+   "u-137": [
+    1000,
+    454
+   ],
+   "u-138": [
+    1000,
+    454
+   ],
+   "u-4": [
+    1000,
+    454
+   ],
+   "u-47": [
+    1000,
+    454
+   ],
+   "u-48": [
+    1000,
+    454
+   ],
+   "u-552": [
+    1000,
+    454
+   ],
+   "u-559": [
+    1000,
+    454
+   ],
+   "u-564": [
+    1000,
+    454
+   ],
+   "u-606": [
+    1000,
+    454
+   ],
+   "u-616": [
+    1000,
+    454
+   ],
+   "u-764": [
+    1000,
+    454
+   ],
+   "u-96": [
+    1000,
+    454
+   ],
+   "u-995": [
+    1000,
+    454
+   ]
+  },
+  "ui": {
+   "budget": [
+    88,
+    64
+   ],
+   "reputation": [
+    88,
+    64
+   ],
+   "gauge-ii": [
+    270,
+    272
+   ],
+   "gauge-vii": [
+    270,
+    272
+   ]
+  }
+ }
+}

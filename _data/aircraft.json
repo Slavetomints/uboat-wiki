@@ -1,0 +1,404 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "pby-5a-catalina",
+   "file": "PBY-5A Catalina",
+   "name": "PBY-5A Catalina",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 169.5,
+   "speed_kmh": 314,
+   "crew": 0,
+   "reward": 1200,
+   "iron_cross": 0,
+   "range_km": 4030,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false
+  },
+  {
+   "id": "catalina-mk-iii",
+   "file": "Catalina Mk III",
+   "name": "Catalina Mk III",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 169.5,
+   "speed_kmh": 314,
+   "crew": 0,
+   "reward": 1200,
+   "iron_cross": 0,
+   "range_km": 4030,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false
+  },
+  {
+   "id": "mk-ia-catalina",
+   "file": "Mk IA Catalina",
+   "name": "Mk IA Catalina",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 169.5,
+   "speed_kmh": 314,
+   "crew": 0,
+   "reward": 1200,
+   "iron_cross": 0,
+   "range_km": 4030,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false
+  },
+  {
+   "id": "gst",
+   "file": "GST",
+   "name": "GST",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 169.5,
+   "speed_kmh": 314,
+   "crew": 0,
+   "reward": 1200,
+   "iron_cross": 0,
+   "range_km": 4030,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false
+  },
+  {
+   "id": "short-sunderland",
+   "file": "Short Sunderland",
+   "name": "Short Sunderland",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 181.4,
+   "speed_kmh": 336,
+   "crew": 10,
+   "reward": 1250,
+   "iron_cross": 6,
+   "range_km": 2350,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 4
+    },
+    {
+     "id": "m1919-browning-machine-gun-x4",
+     "name": "M1919 Browning Machine Gun x4",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Airborne Radar",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-01",
+     "count": 1,
+     "month": 1
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 60,
+     "month": 60
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "vickers-wellington-mk-xiii",
+   "file": "Vickers Wellington Mk XIII",
+   "name": "Vickers Wellington Mk XIII",
+   "category": "Aircraft",
+   "military": false,
+   "speed_kn": 204.1,
+   "speed_kmh": 378,
+   "crew": 6,
+   "reward": 1250,
+   "iron_cross": 6,
+   "range_km": 4106,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 1
+    },
+    {
+     "id": "m1919-browning-machine-gun-x4",
+     "name": "M1919 Browning Machine Gun x4",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Airborne Radar",
+     "fitted": "ASV Mark II"
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1942-04-01",
+     "count": 240,
+     "month": 240
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "vickers-wellington-mk-xiv",
+   "file": "Vickers Wellington Mk XIV",
+   "name": "Vickers Wellington Mk XIV",
+   "category": "Aircraft",
+   "military": false,
+   "speed_kn": 204.1,
+   "speed_kmh": 378,
+   "crew": 6,
+   "reward": 1250,
+   "iron_cross": 6,
+   "range_km": 4106,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 1
+    },
+    {
+     "id": "m1919-browning-machine-gun-x4",
+     "name": "M1919 Browning Machine Gun x4",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Airborne Radar",
+     "fitted": "ASV Mark III"
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1943-02-01",
+     "count": 480,
+     "month": 480
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "bristol-beaufort",
+   "file": "Bristol Beaufort",
+   "name": "Bristol Beaufort",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 206.8,
+   "speed_kmh": 383,
+   "crew": 10,
+   "reward": 750,
+   "iron_cross": 4,
+   "range_km": 2600,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 2
+    }
+   ],
+   "upgrades": [],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 120,
+     "month": 120
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "bristol-beaufighter",
+   "file": "Bristol Beaufighter",
+   "name": "Bristol Beaufighter",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 275.4,
+   "speed_kmh": 510,
+   "crew": 10,
+   "reward": 1000,
+   "iron_cross": 5,
+   "range_km": 2600,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 1
+    }
+   ],
+   "upgrades": [],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 240,
+     "month": 240
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "bristol-beaufighter-mk-x",
+   "file": "Bristol Beaufighter Mk X",
+   "name": "Bristol Beaufighter Mk X",
+   "category": "Aircraft",
+   "military": true,
+   "speed_kn": 275.4,
+   "speed_kmh": 510,
+   "crew": 10,
+   "reward": 1000,
+   "iron_cross": 5,
+   "range_km": 2600,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x2",
+     "name": "M1919 Browning Machine Gun x2",
+     "count": 1
+    }
+   ],
+   "upgrades": [],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    },
+    {
+     "slot": "Depth charges",
+     "load": "Mark VII Depth Charge"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1942-10-01",
+     "count": 480,
+     "month": 480
+    }
+   ],
+   "in_traffic": true
+  },
+  {
+   "id": "fairey-fulmar",
+   "file": "Fairey Fulmar",
+   "name": "Fairey Fulmar",
+   "category": "Carrier-Borne Aircraft",
+   "military": true,
+   "speed_kn": 236.5,
+   "speed_kmh": 438,
+   "crew": 2,
+   "reward": 500,
+   "iron_cross": 4,
+   "range_km": 1255,
+   "guns": [
+    {
+     "id": "m1919-browning-machine-gun-x4",
+     "name": "M1919 Browning Machine Gun x4",
+     "count": 2
+    }
+   ],
+   "upgrades": [],
+   "charges": [
+    {
+     "slot": "Bombs",
+     "load": "250 lb Bomb"
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 60,
+     "month": 60
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 60,
+     "month": 60
+    }
+   ],
+   "in_traffic": true
+  }
+ ]
+}

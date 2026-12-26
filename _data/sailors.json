@@ -1,0 +1,20 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "diving",
+   "name": "Diving",
+   "text": "Each sailor with this specialization speeds up the diving process."
+  },
+  {
+   "id": "silent-running",
+   "name": "Silent running",
+   "text": "Each sailor with this specialization decreases overall crew-made noise by 5%."
+  },
+  {
+   "id": "discipline",
+   "name": "Discipline",
+   "text": "Each sailor with this specialization slows down discipline loss by 5%, fatigue gain rate by 5% and stress build-up by 5%."
+  }
+ ]
+}

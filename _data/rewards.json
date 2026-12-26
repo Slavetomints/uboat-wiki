@@ -1,0 +1,95 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "skipper-perk-ace",
+   "name": "Skipper Perk - Ace",
+   "text": "Completion of this campaign objective will provide a special skill for your skipper.",
+   "percent": null
+  },
+  {
+   "id": "engineer-perk-torpedo-crisis-veteran",
+   "name": "Engineer Perk - Torpedo Crisis Veteran",
+   "text": "Completion of this campaign objective will provide a special skill for all your engineer officers.",
+   "percent": null
+  },
+  {
+   "id": "skipper-perk-daredevil",
+   "name": "Skipper Perk - Daredevil",
+   "text": "Completion of this campaign objective will give a fame to the skipper that will make the headquarters more likely to offer him risky and unusual missions.",
+   "percent": null
+  },
+  {
+   "id": "radioman-perk-remote-patrols-experience",
+   "name": "Radioman Perk - Remote Patrols Experience",
+   "text": "Completion of this campaign objective will provide a special skill for all your radio officers.",
+   "percent": null
+  },
+  {
+   "id": "cheaper-imported-goods",
+   "name": "Cheaper Imported Goods",
+   "text": "Completion of this campaign objective will decrease the prices of various imported goods, like coffee, by 35%.",
+   "percent": 35
+  },
+  {
+   "id": "cheaper-imported-goods-2",
+   "name": "Cheaper Imported Goods 2",
+   "text": "Completion of this campaign objective will decrease the prices of various imported goods, like coffee, by 60% (including previous reward).",
+   "percent": 60
+  },
+  {
+   "id": "cheaper-imported-goods-3",
+   "name": "Cheaper Imported Goods 3",
+   "text": "Completion of this campaign objective will decrease the prices of various imported goods, like coffee, by 75% (including previous rewards).",
+   "percent": 75
+  },
+  {
+   "id": "leader-perk-bullseye",
+   "name": "Leader Perk - Bullseye",
+   "text": "Completion of this campaign objective will provide a special skill for all your leader officers.",
+   "percent": null
+  },
+  {
+   "id": "weather-station-north-labrador-fuel-conservation-unlock",
+   "name": "Weather Station North Labrador Fuel Conservation Unlock",
+   "text": "An \"Improved weather forecasts\" task will be unlocked on the Headquarters map that will allow us to conserve more fuel.",
+   "percent": null
+  },
+  {
+   "id": "engineer-perk-a-matter-of-survival",
+   "name": "Engineer Perk - A Matter of Survival",
+   "text": "Completion of this campaign objective will provide a special skill for all your engineer officers.",
+   "percent": null
+  },
+  {
+   "id": "skipper-perk-tight-packing",
+   "name": "Skipper Perk - Tight Packing",
+   "text": "Completion of this campaign objective will provide a special skill for your skipper.",
+   "percent": null
+  },
+  {
+   "id": "leader-perk-silent-run",
+   "name": "Leader Perk - Silent Run",
+   "text": "Completion of this campaign objective will provide a special skill for all your leader officers.",
+   "percent": null
+  },
+  {
+   "id": "send-officer-to-naval-academy-unlock",
+   "name": "Send Officer To Naval Academy Unlock",
+   "text": "A \"Naval academy\" task will be unlocked on the Headquarters map.",
+   "percent": null
+  },
+  {
+   "id": "headquarter-officer",
+   "name": "Headquarter Officer",
+   "text": "You will gain a favour with an influential Kriegsmarine figure. This may prove to be useful.",
+   "percent": null
+  },
+  {
+   "id": "engineer-perk-quick-loading",
+   "name": "Engineer Perk - Quick Loading",
+   "text": "Completion of this campaign objective will provide a special skill for all your engineer officers.",
+   "percent": null
+  }
+ ]
+}

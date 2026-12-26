@@ -1,0 +1,17 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "type-ixa",
+   "name": "Type IXA"
+  },
+  {
+   "id": "type-ixc",
+   "name": "Type IXC"
+  },
+  {
+   "id": "type-ixc40",
+   "name": "Type IXC/40"
+  }
+ ]
+}

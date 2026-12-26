@@ -1,0 +1,4545 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "f-class",
+   "file": "F-Class",
+   "name": "F-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 35.5,
+   "speed_kmh": 65.7,
+   "crew": 145,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 11760,
+   "guns": [
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 90,
+     "month": 0
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1943-05-01",
+     "count": 1,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1428,
+   "full_t": 1970,
+   "grt": "1350 - 1428",
+   "length": 100,
+   "beam": 6.8,
+   "draught": 3.2,
+   "mast": 23.8,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 9,
+     "ships": [
+      "Fame",
+      "Faulknor",
+      "Fearless",
+      "Firedrake",
+      "Foresight",
+      "Forester",
+      "Fortune",
+      "Foxhound",
+      "Fury"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e-class",
+   "file": "E-Class",
+   "name": "E-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 35.5,
+   "speed_kmh": 65.7,
+   "crew": 145,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 11760,
+   "guns": [
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 90,
+     "month": 0
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1943-05-01",
+     "count": 1,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1428,
+   "full_t": 1970,
+   "grt": "1350 - 1428",
+   "length": 100,
+   "beam": 6.8,
+   "draught": 3.2,
+   "mast": 23.8,
+   "recognised_as": "F-Class",
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 9,
+     "ships": [
+      "Echo",
+      "Eclipse",
+      "Electra",
+      "Encounter",
+      "Escapade",
+      "Escort",
+      "Esk",
+      "Exmouth",
+      "Express"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wickes-class",
+   "file": "Wickes-Class",
+   "name": "Wickes/Clemson-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 35.3,
+   "speed_kmh": 65.4,
+   "crew": 146,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 9100,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 3
+    },
+    {
+     "id": "artillery-7-6-cm",
+     "name": "Artillery - 7.6 cm",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 50,
+     "month": 0
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1940-08-01",
+     "count": 7,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1154,
+   "full_t": 1247,
+   "grt": "1154",
+   "length": 95.51,
+   "beam": 9.37,
+   "draught": 2.74,
+   "mast": 28.32,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Canada",
+     "count": 7,
+     "ships": [
+      "I04",
+      "I20",
+      "I24",
+      "I35",
+      "I49",
+      "I57",
+      "I65"
+     ]
+    },
+    {
+     "country": "USA",
+     "count": 26,
+     "ships": [
+      "DD-118",
+      "DD-126",
+      "DD-128",
+      "DD-130",
+      "DD-141",
+      "DD-142",
+      "DD-144",
+      "DD-145",
+      "DD-147",
+      "DD-148",
+      "DD-149",
+      "DD-150",
+      "DD-151",
+      "DD-152",
+      "DD-153",
+      "DD-154",
+      "DD-155",
+      "DD-156",
+      "DD-157",
+      "DD-158",
+      "DD-159",
+      "DD-160",
+      "DD-178",
+      "DD-179",
+      "DD-180",
+      "DD-83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caldwell-class",
+   "file": "Caldwell-Class",
+   "name": "Caldwell-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 30.2,
+   "speed_kmh": 56,
+   "crew": 146,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 9100,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 3
+    },
+    {
+     "id": "artillery-7-6-cm",
+     "name": "Artillery - 7.6 cm",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 4,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1020,
+   "full_t": 1125,
+   "grt": "1020",
+   "length": 95.51,
+   "beam": 9.37,
+   "draught": 2.74,
+   "mast": 28.32,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "USA",
+     "count": 6,
+     "ships": [
+      "DD-69",
+      "DD-70",
+      "DD-71",
+      "DD-72",
+      "DD-73",
+      "DD-74"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "town-class-type-a-c",
+   "file": "Town-Class Type A-C",
+   "name": "Town-Class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 29.2,
+   "speed_kmh": 54,
+   "crew": 146,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 9100,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 3
+    },
+    {
+     "id": "artillery-7-6-cm",
+     "name": "Artillery - 7.6 cm",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1940-08-01",
+     "count": 90,
+     "month": 0
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1940-10-01",
+     "count": 8,
+     "month": 0
+    },
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1940-10-01",
+     "count": 8,
+     "month": 0
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1940-11-01",
+     "count": 5,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1100,
+   "full_t": 1217,
+   "grt": "1100",
+   "length": 95.51,
+   "beam": 9.37,
+   "draught": 2.74,
+   "mast": 28.32,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Canada",
+     "count": 5,
+     "ships": [
+      "G19",
+      "H96",
+      "I52",
+      "I81",
+      "I93"
+     ]
+    },
+    {
+     "country": "Great Britain",
+     "count": 27,
+     "ships": [
+      "G05",
+      "G08",
+      "G47",
+      "G54",
+      "G58",
+      "G60",
+      "G71",
+      "G79",
+      "G95",
+      "H46",
+      "H64",
+      "H72",
+      "H81",
+      "H82",
+      "H90",
+      "H94",
+      "I05",
+      "I08",
+      "I12",
+      "I14",
+      "I21",
+      "I23",
+      "I28",
+      "I42",
+      "I73",
+      "I80",
+      "I95"
+     ]
+    },
+    {
+     "country": "Norway",
+     "count": 5,
+     "ships": [
+      "G42",
+      "G54",
+      "G76",
+      "I15",
+      "I17"
+     ]
+    },
+    {
+     "country": "USSR",
+     "count": 8,
+     "ships": [
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "town-class-type-d",
+   "file": "Town-Class Type D",
+   "name": "Town-Class Type D",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 30,
+   "speed_kmh": 55.5,
+   "crew": 146,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 9100,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 3
+    },
+    {
+     "id": "artillery-7-6-cm",
+     "name": "Artillery - 7.6 cm",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1940-08-01",
+     "count": 4,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1020,
+   "full_t": 1125,
+   "grt": "1020",
+   "length": 95.51,
+   "beam": 9.37,
+   "draught": 2.74,
+   "mast": 28.32,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 3,
+     "ships": [
+      "G27",
+      "G57",
+      "G68"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribal-class",
+   "file": "Tribal-Class",
+   "name": "Tribal-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 36.2,
+   "speed_kmh": 67,
+   "crew": 220,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 10600,
+   "guns": [
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 4
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 6
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 15,
+     "month": 1
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1941-11-01",
+     "count": 1,
+     "month": 2
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1884,
+   "full_t": 2560,
+   "grt": "1884",
+   "length": 112,
+   "beam": 10,
+   "draught": 3.43,
+   "mast": 31,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "benson-class",
+   "file": "Benson-Class",
+   "name": "Benson-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 33,
+   "speed_kmh": 61.1,
+   "crew": 0,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 12000,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 1620,
+   "full_t": 2474,
+   "grt": "1620",
+   "length": 101.5,
+   "beam": 11,
+   "draught": 3.6,
+   "mast": 22.5,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "large-freighter-01",
+   "file": "Large Freighter 01",
+   "name": "Empire Bell",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 10.3,
+   "speed_kmh": 19,
+   "crew": 36,
+   "reward": 1800,
+   "iron_cross": 4,
+   "range_km": 31500,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "AR",
+     "name": "Argentine",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "BE",
+     "name": "Belgium",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-02",
+     "count": 50,
+     "month": 2
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GR",
+     "name": "Greece",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IT",
+     "name": "Italy",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PA",
+     "name": "Panama",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PL",
+     "name": "Poland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PT",
+     "name": "Portugal",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "ES",
+     "name": "Spain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "SE",
+     "name": "Sweden",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CH",
+     "name": "Switzerland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "VFR",
+     "name": "Vichy France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 5135,
+   "full_t": 10285,
+   "grt": "2600 - 3400",
+   "length": 101.7,
+   "beam": 12.25,
+   "draught": 7.45,
+   "mast": 21.7,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "large-freighter-02",
+   "file": "Large Freighter 02",
+   "name": "Empire Tower",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 9.7,
+   "speed_kmh": 18,
+   "crew": 41,
+   "reward": 2400,
+   "iron_cross": 5,
+   "range_km": 34000,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "AR",
+     "name": "Argentine",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "BE",
+     "name": "Belgium",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-02",
+     "count": 50,
+     "month": 2
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GR",
+     "name": "Greece",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IT",
+     "name": "Italy",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PA",
+     "name": "Panama",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PL",
+     "name": "Poland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PT",
+     "name": "Portugal",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "ES",
+     "name": "Spain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "SE",
+     "name": "Sweden",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CH",
+     "name": "Switzerland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "VFR",
+     "name": "Vichy France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 5260,
+   "full_t": 10910,
+   "grt": "4000 - 4700",
+   "length": 112.24,
+   "beam": 13.55,
+   "draught": 8.47,
+   "mast": 26.6,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "large-freighter-03",
+   "file": "Large Freighter 03",
+   "name": "Empire Explorer",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 10,
+   "speed_kmh": 18.5,
+   "crew": 45,
+   "reward": 3000,
+   "iron_cross": 6,
+   "range_km": 35000,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "AR",
+     "name": "Argentine",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "BE",
+     "name": "Belgium",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-02",
+     "count": 50,
+     "month": 2
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "GR",
+     "name": "Greece",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IT",
+     "name": "Italy",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PA",
+     "name": "Panama",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PL",
+     "name": "Poland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PT",
+     "name": "Portugal",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "ES",
+     "name": "Spain",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "SE",
+     "name": "Sweden",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "CH",
+     "name": "Switzerland",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "VFR",
+     "name": "Vichy France",
+     "date": "1939-08-02",
+     "count": 300,
+     "month": 6
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 5490,
+   "full_t": 11690,
+   "grt": "5600 - 6300",
+   "length": 123.9,
+   "beam": 14.84,
+   "draught": 8.9,
+   "mast": 29.6,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "liberty",
+   "file": "Liberty",
+   "name": "Liberty",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 11,
+   "speed_kmh": 20.4,
+   "crew": 140,
+   "reward": 3600,
+   "iron_cross": 7,
+   "range_km": 37000,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "102 mm Artillery",
+     "fitted": null
+    },
+    {
+     "slot": "102 mm Artillery",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    },
+    {
+     "slot": "20 mm Machine Gun",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1941-04-14",
+     "count": 30,
+     "month": 4
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1941-04-14",
+     "count": 20,
+     "month": 20
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1941-04-14",
+     "count": 200,
+     "month": 45
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 7274,
+   "full_t": 14474,
+   "grt": "7176 - 7244",
+   "length": 135.3,
+   "beam": 17.3,
+   "draught": 7.2,
+   "mast": 26.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "USA",
+     "count": 4,
+     "ships": [
+      "M. Hamacher",
+      "SS A. B. Hammond",
+      "SS A. Frank Lever",
+      "SS A. J. Cassatt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-1934",
+   "file": "Type 1934",
+   "name": "Type 1934",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 37.8,
+   "speed_kmh": 70,
+   "crew": 145,
+   "reward": 2500,
+   "iron_cross": 0,
+   "range_km": 3500,
+   "guns": [
+    {
+     "id": "generic-gun-2-0-cm",
+     "name": "Generic Gun - 2.0 cm",
+     "count": 6
+    },
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 5
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": null
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-01",
+     "count": 16,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 2232,
+   "full_t": 3156,
+   "grt": null,
+   "length": 118,
+   "beam": 11,
+   "draught": 3.48,
+   "mast": 33,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "type-iia",
+   "file": "Type IIA",
+   "name": "Type IIA",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 13,
+   "speed_kmh": 24,
+   "crew": 25,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 5700,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 279,
+   "full_t": 414,
+   "grt": null,
+   "length": 42.7,
+   "beam": 4.081,
+   "draught": 3.9,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 48,
+     "ships": [
+      "U-1",
+      "U-10",
+      "U-11",
+      "U-12",
+      "U-120",
+      "U-121",
+      "U-13",
+      "U-14",
+      "U-15",
+      "U-16",
+      "U-17",
+      "U-18",
+      "U-19",
+      "U-2",
+      "U-20",
+      "U-21",
+      "U-22",
+      "U-23",
+      "U-24",
+      "U-3",
+      "U-4",
+      "U-5",
+      "U-6",
+      "U-7",
+      "U-8",
+      "U-9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-iib",
+   "file": "Type IIB",
+   "name": "Type IIB",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 13,
+   "speed_kmh": 24,
+   "crew": 25,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 5700,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "U-Boat Hydroacoustic Device",
+     "fitted": "GHG"
+    },
+    {
+     "slot": "Snorkel",
+     "fitted": null
+    },
+    {
+     "slot": "U-Boat Antenna",
+     "fitted": "Antenna"
+    },
+    {
+     "slot": "U-Boat Active Hydroacoustic Device",
+     "fitted": null
+    },
+    {
+     "slot": "U-Boat Radar Detector",
+     "fitted": "FuMB 1 „Metox”"
+    }
+   ],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 279,
+   "full_t": 414,
+   "grt": null,
+   "length": 42.7,
+   "beam": 4.081,
+   "draught": 3.9,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "type-iid",
+   "file": "Type IID",
+   "name": "Type IID",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 13,
+   "speed_kmh": 24,
+   "crew": 25,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 5700,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 279,
+   "full_t": 414,
+   "grt": null,
+   "length": 42.7,
+   "beam": 4.081,
+   "draught": 3.9,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 43,
+     "ships": [
+      "U-137",
+      "U-138",
+      "U-139",
+      "U-140",
+      "U-141",
+      "U-142",
+      "U-143",
+      "U-144",
+      "U-145",
+      "U-146",
+      "U-147",
+      "U-148",
+      "U-149",
+      "U-150",
+      "U-151",
+      "U-152",
+      "U-56",
+      "U-57",
+      "U-58",
+      "U-59",
+      "U-60",
+      "U-61",
+      "U-62",
+      "U-63"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-viib",
+   "file": "Type VIIB",
+   "name": "Type VIIB",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 17.7,
+   "speed_kmh": 32.8,
+   "crew": 52,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 15700,
+   "guns": [
+    {
+     "id": "artillery-8-8-cm",
+     "name": "Gun - 8.8 cm",
+     "count": 1
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "GHG"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-01",
+     "count": 10,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 769,
+   "full_t": 871,
+   "grt": null,
+   "length": 67.1,
+   "beam": 6.2,
+   "draught": 4.74,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 58,
+     "ships": [
+      "U-100",
+      "U-101",
+      "U-102",
+      "U-27",
+      "U-28",
+      "U-29",
+      "U-30",
+      "U-31",
+      "U-32",
+      "U-33",
+      "U-34",
+      "U-35",
+      "U-36",
+      "U-45",
+      "U-46",
+      "U-47",
+      "U-48",
+      "U-49",
+      "U-50",
+      "U-51",
+      "U-52",
+      "U-53",
+      "U-54",
+      "U-55",
+      "U-73",
+      "U-74",
+      "U-75",
+      "U-76",
+      "U-83",
+      "U-84",
+      "U-85",
+      "U-86",
+      "U-87",
+      "U-99"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-viic",
+   "file": "Type VIIC",
+   "name": "Type VIIC",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 17.7,
+   "speed_kmh": 32.8,
+   "crew": 52,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 15700,
+   "guns": [
+    {
+     "id": "artillery-8-8-cm",
+     "name": "Gun - 8.8 cm",
+     "count": 1
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "GHG"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1941-01-01",
+     "count": 20,
+     "month": 0
+    },
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1941-06-01",
+     "count": 140,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 769,
+   "full_t": 871,
+   "grt": null,
+   "length": 67.1,
+   "beam": 6.2,
+   "draught": 4.74,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 595,
+     "ships": null
+    }
+   ]
+  },
+  {
+   "id": "type-viic41",
+   "file": "Type VIIC41",
+   "name": "Type VIIC/41",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 17.7,
+   "speed_kmh": 32.8,
+   "crew": 52,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 15700,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 769,
+   "full_t": 871,
+   "grt": null,
+   "length": 67.1,
+   "beam": 6.2,
+   "draught": 4.74,
+   "mast": 5.5,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 158,
+     "ships": [
+      "U-1000",
+      "U-1001",
+      "U-1002",
+      "U-1003",
+      "U-1004",
+      "U-1005",
+      "U-1006",
+      "U-1007",
+      "U-1008",
+      "U-1009",
+      "U-1010",
+      "U-1013",
+      "U-1014",
+      "U-1015",
+      "U-1016",
+      "U-1017",
+      "U-1018",
+      "U-1019",
+      "U-1020",
+      "U-1021",
+      "U-1022",
+      "U-1023",
+      "U-1024",
+      "U-1025",
+      "U-1063",
+      "U-1064",
+      "U-1065",
+      "U-1103",
+      "U-1104",
+      "U-1105",
+      "U-1106",
+      "U-1107",
+      "U-1108",
+      "U-1109",
+      "U-1110",
+      "U-1163",
+      "U-1164",
+      "U-1165",
+      "U-1166",
+      "U-1167",
+      "U-1168",
+      "U-1169",
+      "U-1170",
+      "U-1171",
+      "U-1172",
+      "U-1271",
+      "U-1272",
+      "U-1273",
+      "U-1274",
+      "U-1275",
+      "U-1276",
+      "U-1277",
+      "U-1278",
+      "U-1279",
+      "U-1301",
+      "U-1302",
+      "U-1303",
+      "U-1304",
+      "U-1305",
+      "U-1306",
+      "U-1307",
+      "U-1308",
+      "U-292",
+      "U-293",
+      "U-294",
+      "U-295",
+      "U-296",
+      "U-297",
+      "U-298",
+      "U-299",
+      "U-300",
+      "U-317",
+      "U-318",
+      "U-319",
+      "U-320",
+      "U-321",
+      "U-322",
+      "U-323",
+      "U-324",
+      "U-325",
+      "U-326",
+      "U-327",
+      "U-328",
+      "U-827",
+      "U-828",
+      "U-929",
+      "U-930",
+      "U-995",
+      "U-997",
+      "U-998",
+      "U-999"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-xiv",
+   "file": "Type XIV",
+   "name": "Type XIV",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 14.8,
+   "speed_kmh": 27.4,
+   "crew": 52,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "U-Boat Hydroacoustic Device",
+     "fitted": "GHG"
+    },
+    {
+     "slot": "Snorkel",
+     "fitted": null
+    },
+    {
+     "slot": "U-Boat Antenna",
+     "fitted": "Antenna"
+    },
+    {
+     "slot": "U-Boat Active Hydroacoustic Device",
+     "fitted": null
+    },
+    {
+     "slot": "U-Boat Radar Detector",
+     "fitted": "FuMB 1 „Metox”"
+    }
+   ],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 66,
+   "beam": 9.6,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "German Reich",
+     "count": 13,
+     "ships": [
+      "U-459",
+      "U-460",
+      "U-461",
+      "U-462",
+      "U-463",
+      "U-464",
+      "U-487",
+      "U-488",
+      "U-489",
+      "U-490",
+      "U-491",
+      "U-492",
+      "U-493"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type-b1",
+   "file": "Type B1",
+   "name": "I-15 Class",
+   "category": "Submarine",
+   "military": true,
+   "speed_kn": 23.5,
+   "speed_kmh": 43.5,
+   "crew": 52,
+   "reward": 7500,
+   "iron_cross": 0,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "U-Boat Hydroacoustic Device",
+     "fitted": "GHG"
+    },
+    {
+     "slot": "Snorkel",
+     "fitted": null
+    },
+    {
+     "slot": "U-Boat Antenna",
+     "fitted": "Antenna"
+    },
+    {
+     "slot": "U-Boat Active Hydroacoustic Device",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "JP",
+     "name": "Japan",
+     "date": "1939-08-01",
+     "count": 20,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 108.7,
+   "beam": 9.3,
+   "draught": 5.1,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "flower-class",
+   "file": "Flower-Class",
+   "name": "Flower-class",
+   "category": "Corvette",
+   "military": true,
+   "speed_kn": 16,
+   "speed_kmh": 29.6,
+   "crew": 85,
+   "reward": 1600,
+   "iron_cross": 5,
+   "range_km": 6482,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 1
+    },
+    {
+     "id": "generic-gun-2-0-cm",
+     "name": "Generic Gun - 2.0 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 127 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 2,
+     "month": 45
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1940-02-14",
+     "count": 15,
+     "month": 1
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1940-02-14",
+     "count": 25,
+     "month": 0
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1941-06-01",
+     "count": 3,
+     "month": 1
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1941-06-01",
+     "count": 3,
+     "month": 1
+    },
+    {
+     "country": "BE",
+     "name": "Belgium",
+     "date": "1942-02-12",
+     "count": 2,
+     "month": 0
+    },
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1943-03-26",
+     "count": 1,
+     "month": 0
+    },
+    {
+     "country": "GR",
+     "name": "Greece",
+     "date": "1943-10-01",
+     "count": 2,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 940,
+   "full_t": 1300,
+   "grt": "925 - 1015",
+   "length": 62,
+   "beam": 10,
+   "draught": 3.5,
+   "mast": 19,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 150,
+     "ships": [
+      "Abelia",
+      "Acanthus",
+      "Aconite",
+      "Alisma",
+      "Alyssum",
+      "Amaranthus",
+      "Anchusa",
+      "Anemone",
+      "Arabis",
+      "Arbutus",
+      "Armeria",
+      "Arrowhead",
+      "Asphodel",
+      "Aster",
+      "Aubrietia",
+      "Auricula",
+      "Azalea",
+      "Balsam",
+      "Begonia",
+      "Bellwort",
+      "Bergamot",
+      "Bittersweet",
+      "Bluebell",
+      "Borage",
+      "Bryony",
+      "Burdock",
+      "Buttercup",
+      "Calendula",
+      "Camellia",
+      "Campanula",
+      "Campion",
+      "Candytuft",
+      "Carnation",
+      "Celandine",
+      "Chrysanthemum",
+      "Clarkia",
+      "Clematis",
+      "Clover",
+      "Coltsfoot",
+      "Columbine",
+      "Convolvulus",
+      "Coreopsis",
+      "Coriander",
+      "Cowslip",
+      "Crocus",
+      "Cyclamen",
+      "Dahlia",
+      "Delphinium",
+      "Dianella",
+      "Dianthus",
+      "Eglantine",
+      "Erica",
+      "Eyebright",
+      "Fennel",
+      "Fleur de Lys",
+      "Freesia",
+      "Fritillary",
+      "Gardenia",
+      "Genista",
+      "Gentian",
+      "Geranium",
+      "Gladiolus",
+      "Gloriosa",
+      "Gloxinia",
+      "Godetia",
+      "Harebell",
+      "Heartsease",
+      "Heather",
+      "Heliotrope",
+      "Hemlock",
+      "Hepatica",
+      "Hibiscus",
+      "Hollyhock",
+      "Honeysuckle",
+      "Hyacinth",
+      "Hyderabad",
+      "Hydrangea",
+      "Ivy",
+      "Jasmine",
+      "Jonquil",
+      "Kingcup",
+      "La Malouine",
+      "Larkspur",
+      "Lavender",
+      "Ling",
+      "Lobelia",
+      "Loosestrife",
+      "Lotus",
+      "Mallow",
+      "Marguerite",
+      "Marigold",
+      "Marjoram",
+      "Mayflower",
+      "Meadowsweet",
+      "Mignonette",
+      "Mimosa",
+      "Monkshood",
+      "Montbretia",
+      "Myosotis",
+      "Narcissus",
+      "Nasturtium",
+      "Nigella",
+      "Orchis",
+      "Oxlip",
+      "Pennywort",
+      "Pentstemon",
+      "Peony",
+      "Periwinkle",
+      "Petunia",
+      "Phlox",
+      "Picotee",
+      "Pimpernel",
+      "Pink",
+      "Polyanthus",
+      "Poppy",
+      "Potentilla",
+      "Primrose",
+      "Primula",
+      "Ranunculus",
+      "Rhododendron",
+      "Rockrose",
+      "Rose",
+      "Salvia",
+      "Samphire",
+      "Saxifrage",
+      "Snapdragon",
+      "Snowberry",
+      "Snowdrop",
+      "Snowflake",
+      "Spikenard",
+      "Spiraea",
+      "Starwort",
+      "Stonecrop",
+      "Sundew",
+      "Sunflower",
+      "Sweetbriar",
+      "Tamarisk",
+      "Thyme",
+      "Trillium",
+      "Tulip",
+      "Verbena",
+      "Veronica",
+      "Vervain",
+      "Vetch",
+      "Violet",
+      "Wallflower",
+      "Windflower",
+      "Woodruff",
+      "Zinnia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "black-swan-class",
+   "file": "Black Swan-Class",
+   "name": "Black Swan-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 20,
+   "speed_kmh": 37,
+   "crew": 30,
+   "reward": 2500,
+   "iron_cross": 6,
+   "range_km": 13900,
+   "guns": [
+    {
+     "id": "pompom",
+     "name": "PomPom",
+     "count": 1
+    },
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 3
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": null
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-09-01",
+     "count": 12,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1350,
+   "full_t": 1350,
+   "grt": "1350",
+   "length": 90,
+   "beam": 12,
+   "draught": 3.4,
+   "mast": 29.7,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "admiral-hipper",
+   "file": "Admiral Hipper",
+   "name": "Admiral Hipper",
+   "category": "Battleship",
+   "military": true,
+   "speed_kn": 31.9,
+   "speed_kmh": 59,
+   "crew": 0,
+   "reward": 120000,
+   "iron_cross": 0,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 0,
+   "beam": 0,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "allen-m-sumner-class",
+   "file": "Allen M. Sumner Class",
+   "name": "Allen M. Sumner-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 34,
+   "speed_kmh": 63,
+   "crew": 0,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 0,
+   "beam": 0,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "bogue-class",
+   "file": "Bogue-Class",
+   "name": "Bogue-class",
+   "category": "Escort Carrier",
+   "military": true,
+   "speed_kn": 17.8,
+   "speed_kmh": 33,
+   "crew": 300,
+   "reward": 7500,
+   "iron_cross": 20,
+   "range_km": 48000,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 10
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Basic Hydrophone"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1941-12-15",
+     "count": 1,
+     "month": 1
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1941-12-15",
+     "count": 1,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 8520,
+   "full_t": 14000,
+   "grt": "8520",
+   "length": 156,
+   "beam": 18.4,
+   "draught": 8.3,
+   "mast": 34.9,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 34,
+     "ships": [
+      "Ameer",
+      "Arbiter",
+      "Atheling",
+      "Attacker",
+      "Battler",
+      "Begum",
+      "Chaser",
+      "Emperor",
+      "Empress",
+      "Fencer",
+      "Hunter",
+      "Khedive",
+      "Nabob",
+      "Patroller",
+      "Premier",
+      "Puncher",
+      "Pursuer",
+      "Queen",
+      "Rajah",
+      "Ranee",
+      "Ravager",
+      "Reaper",
+      "Ruler",
+      "Searcher",
+      "Shah",
+      "Slinger",
+      "Smiter",
+      "Speaker",
+      "Stalker",
+      "Striker",
+      "Thane",
+      "Tracker",
+      "Trouncer",
+      "Trumpeter"
+     ]
+    },
+    {
+     "country": "USA",
+     "count": 25,
+     "ships": [
+      "Altamaha",
+      "Baffins",
+      "Barnes",
+      "Bastian",
+      "Block Island",
+      "Bogue",
+      "Bolinas",
+      "Breton",
+      "Card",
+      "Carnegie",
+      "Chatham",
+      "Copahee",
+      "Cordova",
+      "Core",
+      "Croatan",
+      "Glacier",
+      "Hamlin",
+      "Jamaica",
+      "Nassau",
+      "Prince",
+      "Prince William",
+      "Pybus",
+      "St. George",
+      "Sunset",
+      "Vermillion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casablanca-class",
+   "file": "Casablanca-Class",
+   "name": "Casablanca-class",
+   "category": "Escort Carrier",
+   "military": true,
+   "speed_kn": 20,
+   "speed_kmh": 37,
+   "crew": 0,
+   "reward": 7500,
+   "iron_cross": 20,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 0,
+   "beam": 0,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "gnevny-class",
+   "file": "Gnevny-Class",
+   "name": "Gnevny-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 38.9,
+   "speed_kmh": 72,
+   "crew": 0,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 0,
+   "beam": 0,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "ms-rio-de-janeiro",
+   "file": "MS Rio de Janeiro",
+   "name": "MS Rio de Janeiro",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 10,
+   "speed_kmh": 18.5,
+   "crew": 0,
+   "reward": 3000,
+   "iron_cross": 0,
+   "range_km": 0,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 0,
+   "full_t": 0,
+   "grt": null,
+   "length": 0,
+   "beam": 0,
+   "draught": 0,
+   "mast": 0,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "t2",
+   "file": "T2",
+   "name": "T2",
+   "category": "Tanker",
+   "military": false,
+   "speed_kn": 16.2,
+   "speed_kmh": 30,
+   "crew": 72,
+   "reward": 3000,
+   "iron_cross": 6,
+   "range_km": 20300,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1940-10-01",
+     "count": 4,
+     "month": 6
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 21100,
+   "full_t": 21100,
+   "grt": "10100 - 10200",
+   "length": 152.5,
+   "beam": 20.3,
+   "draught": 7.1,
+   "mast": 28.8,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Norway",
+     "count": 1,
+     "ships": [
+      "Karsten Wang"
+     ]
+    },
+    {
+     "country": "USA",
+     "count": 149,
+     "ships": [
+      "Abiqua",
+      "Aekay",
+      "Antelope Hills",
+      "Apache Canyon",
+      "Appomattox",
+      "Arickaree",
+      "Ash Hollow",
+      "Autossee",
+      "Baldwin Hills",
+      "Ball's Bluff",
+      "Bandelier",
+      "Barren Hill",
+      "Battle Rock",
+      "Beacon Rock",
+      "Bear Paw",
+      "Beaver Dam",
+      "Bennington",
+      "Black Jack",
+      "Black River",
+      "Blackwater",
+      "Bloody Marsh",
+      "Bull Run",
+      "Caribbean",
+      "Catawba",
+      "Chantilly",
+      "Charlestown",
+      "Cherry Valley",
+      "Crown Point",
+      "Diamond Island",
+      "Donner Lake",
+      "Edge Hill",
+      "Egg Harbor",
+      "Elk Hills",
+      "Evans Creek",
+      "Fairfax",
+      "Fisher's Hill",
+      "Five Forks",
+      "Forbes Road",
+      "Fort Bridger",
+      "Fort Cornwallis",
+      "Fort Cumberland",
+      "Fort Dearborn",
+      "Fort Erie",
+      "Fort Frederica",
+      "Fort George",
+      "Fort Henry",
+      "Fort Jupiter",
+      "Fort Lee",
+      "Fort Necessity",
+      "Fort Washington",
+      "Fort William",
+      "Fort Wood",
+      "French Creek",
+      "Frenchtown",
+      "Front Royal",
+      "Fullerton Hills",
+      "Glorieta",
+      "Gold Creek",
+      "Grand River",
+      "Great Meadows",
+      "Hanging Rock",
+      "Hat Creek",
+      "Heron's Bridge",
+      "Idaho Falls",
+      "Jacksonville",
+      "Jalapa",
+      "James Island",
+      "Julesburg",
+      "Kalkay",
+      "Kennebago",
+      "Kernstown",
+      "Kettle Creek",
+      "Lake George",
+      "Laurel Hill",
+      "Little Big Horn",
+      "Lone Jack",
+      "Lost Hills",
+      "Louisburg",
+      "Lyon's Creek",
+      "Mascoma",
+      "McDowell",
+      "Mesa Verde",
+      "Midway Hills",
+      "Missionary Ridge",
+      "Moor's Fields",
+      "Nehalem",
+      "New London",
+      "Newberg",
+      "Newtown",
+      "North Point",
+      "Northfield",
+      "Ochoco",
+      "Ocklawaha",
+      "Opequon",
+      "Oregon Trail",
+      "Paoli",
+      "Pawnee Rock",
+      "Pendleton",
+      "Perryville",
+      "Petersburg",
+      "Pine Ridge",
+      "Pioneer Valley",
+      "Plattsburg",
+      "Point Pleasant",
+      "Port Royal",
+      "Powder River",
+      "Pueblo",
+      "Puente Hills",
+      "Quebec",
+      "Red Bank",
+      "Red Canyon",
+      "Ridgefield",
+      "Rogue River",
+      "Rum River",
+      "Sag Harbor",
+      "Sandy Creek",
+      "Santiago",
+      "Sebec",
+      "Seven Pines",
+      "Sharpsburg",
+      "Shiloh",
+      "Silverpeak",
+      "Spirit Lake",
+      "Spring Hill",
+      "Stillwater",
+      "Stony Creek",
+      "Stony Point",
+      "Sweetwater",
+      "Table Rock",
+      "Tampico",
+      "The Cabins",
+      "The Cottonwoods",
+      "Tomahawk",
+      "Trenton",
+      "USS Anacostia",
+      "Umatilla",
+      "Valley Forge",
+      "Valverde",
+      "Vicksburg",
+      "Wagon Box",
+      "Warrior Point",
+      "White Oak",
+      "White Plains",
+      "Winchester",
+      "Wolf Creek",
+      "Wood Lake",
+      "Yamhill",
+      "Yellow Tavern",
+      "York"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "illustrious",
+   "file": "Illustrious",
+   "name": "Illustrious",
+   "category": "Escort Carrier",
+   "military": true,
+   "speed_kn": 30.2,
+   "speed_kmh": 56,
+   "crew": 380,
+   "reward": 7500,
+   "iron_cross": 75,
+   "range_km": 20000,
+   "guns": [
+    {
+     "id": "artillery-11-4-cm",
+     "name": "Artillery - 11.4 cm",
+     "count": 8
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 4
+    },
+    {
+     "id": "pompom",
+     "name": "PomPom",
+     "count": 6
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Basic Hydrophone"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-11-01",
+     "count": 4,
+     "month": 0
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1942-01-01",
+     "count": 0,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 23000,
+   "full_t": 28619,
+   "grt": "23000",
+   "length": 215,
+   "beam": 26,
+   "draught": 7.1,
+   "mast": 42.55,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 4,
+     "ships": [
+      "Formidable",
+      "Illustrious",
+      "Indomitable",
+      "Victorious"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chant",
+   "file": "CHANT",
+   "name": "CHANT",
+   "category": "Coaster",
+   "military": false,
+   "speed_kn": 7.5,
+   "speed_kmh": 13.9,
+   "crew": 7,
+   "reward": 1050,
+   "iron_cross": 4,
+   "range_km": 1500,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 5
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1944-01-01",
+     "count": 1,
+     "month": 2
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 940,
+   "full_t": 1300,
+   "grt": "360 - 420",
+   "length": 45.16,
+   "beam": 8.23,
+   "draught": 2.57,
+   "mast": 18,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "lst",
+   "file": "LST",
+   "name": "LST",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 17.8,
+   "speed_kmh": 33,
+   "crew": 98,
+   "reward": 4000,
+   "iron_cross": 10,
+   "range_km": 17000,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 6
+    }
+   ],
+   "upgrades": [],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1942-10-01",
+     "count": 10,
+     "month": 1
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1942-10-01",
+     "count": 10,
+     "month": 29
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 3678,
+   "full_t": 5497,
+   "grt": "4500 - 5000",
+   "length": 116,
+   "beam": 17.34,
+   "draught": 4.91,
+   "mast": 21.5,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "c3",
+   "file": "C3",
+   "name": "C3",
+   "category": "Freighter",
+   "military": false,
+   "speed_kn": 16.5,
+   "speed_kmh": 30.6,
+   "crew": 83,
+   "reward": 4200,
+   "iron_cross": 7,
+   "range_km": 37000,
+   "guns": [
+    {
+     "id": "artillery-13-cm",
+     "name": "Artillery - 13 cm",
+     "count": 1
+    },
+    {
+     "id": "artillery-7-6-cm",
+     "name": "Artillery - 7.6 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [],
+   "charges": [],
+   "built": [
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1940-11-01",
+     "count": 200,
+     "month": 8
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1941-02-01",
+     "count": 8,
+     "month": 8
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 7845,
+   "full_t": 14631,
+   "grt": "7750 - 7850",
+   "length": 143.67,
+   "beam": 19.5,
+   "draught": 7.3,
+   "mast": 35.85,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "isles",
+   "file": "Isles",
+   "name": "Isles-class",
+   "category": "Trawler",
+   "military": true,
+   "speed_kn": 11.9,
+   "speed_kmh": 22,
+   "crew": 40,
+   "reward": 1400,
+   "iron_cross": 5,
+   "range_km": 6482,
+   "guns": [
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 1
+    },
+    {
+     "id": "oerlikon",
+     "name": "Oerlikon",
+     "count": 3
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 127 ASDIC"
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 20,
+     "month": 20
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 554,
+   "full_t": 554,
+   "grt": "554",
+   "length": 50,
+   "beam": 8.25,
+   "draught": 4.3,
+   "mast": 19.4,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "nelson",
+   "file": "Nelson",
+   "name": "Nelson-class",
+   "category": "Battleship",
+   "military": true,
+   "speed_kn": 23.2,
+   "speed_kmh": 43,
+   "crew": 370,
+   "reward": 21000,
+   "iron_cross": 280,
+   "range_km": 30600,
+   "guns": [
+    {
+     "id": "artillery-11-4-cm",
+     "name": "Artillery - 11.4 cm",
+     "count": 3
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1925-09-03",
+     "count": 2,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 33950,
+   "full_t": 41250,
+   "grt": "33950",
+   "length": 216.85,
+   "beam": 32.35,
+   "draught": 10.55,
+   "mast": 58.8,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 2,
+     "ships": [
+      "Nelson",
+      "Rodney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenge",
+   "file": "Revenge",
+   "name": "Revenge",
+   "category": "Battleship",
+   "military": true,
+   "speed_kn": 23.2,
+   "speed_kmh": 43,
+   "crew": 370,
+   "reward": 21000,
+   "iron_cross": 280,
+   "range_km": 30600,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [],
+   "in_traffic": false,
+   "standard_t": 33950,
+   "full_t": 41250,
+   "grt": "33950",
+   "length": 216.85,
+   "beam": 32.35,
+   "draught": 10.55,
+   "mast": 58.8,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "royal-oak",
+   "file": "Royal Oak",
+   "name": "Royal Oak",
+   "category": "Battleship",
+   "military": true,
+   "speed_kn": 23.2,
+   "speed_kmh": 43,
+   "crew": 370,
+   "reward": 21000,
+   "iron_cross": 280,
+   "range_km": 30600,
+   "guns": [
+    {
+     "id": "artillery-11-4-cm",
+     "name": "Artillery - 11.4 cm",
+     "count": 3
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1925-09-03",
+     "count": 1,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 33950,
+   "full_t": 41250,
+   "grt": "33950",
+   "length": 216.85,
+   "beam": 32.35,
+   "draught": 10.55,
+   "mast": 58.8,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "n-a1",
+   "file": "N-A1",
+   "name": "N-A1",
+   "category": "Coaster",
+   "military": false,
+   "speed_kn": 10.3,
+   "speed_kmh": 19,
+   "crew": 25,
+   "reward": 1500,
+   "iron_cross": 6,
+   "range_km": 8300,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1941-02-01",
+     "count": 50,
+     "month": 2
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "PL",
+     "name": "Poland",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "SE",
+     "name": "Sweden",
+     "date": "1941-02-01",
+     "count": 300,
+     "month": 6
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1941-02-01",
+     "count": 100,
+     "month": 6
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 12274,
+   "full_t": 14474,
+   "grt": "2230 - 2260",
+   "length": 78.65,
+   "beam": 11.45,
+   "draught": 3.49,
+   "mast": 20.7,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "kirov-class",
+   "file": "Kirov-Class",
+   "name": "Kirov-class",
+   "category": "Cruiser",
+   "military": true,
+   "speed_kn": 35.9,
+   "speed_kmh": 66.56,
+   "crew": 320,
+   "reward": 2000,
+   "iron_cross": 30,
+   "range_km": 6940,
+   "guns": [
+    {
+     "id": "aagun-4-5-cm",
+     "name": "AAGun - 4.5 cm",
+     "count": 6
+    },
+    {
+     "id": "artillery-18-cm",
+     "name": "Artillery - 18 cm",
+     "count": 3
+    },
+    {
+     "id": "artillery-10-cm",
+     "name": "Artillery - 10 cm",
+     "count": 6
+    },
+    {
+     "id": "mg-1-27-cm",
+     "name": "MG - 1.27 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Basic Hydrophone"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1938-08-01",
+     "count": 6,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 7890,
+   "full_t": 9436,
+   "grt": "7890",
+   "length": 190.38,
+   "beam": 16.22,
+   "draught": 5.23,
+   "mast": 34.19,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "hdml",
+   "file": "HDML",
+   "name": "HDML",
+   "category": "Patrol Boat",
+   "military": true,
+   "speed_kn": 41,
+   "speed_kmh": 76,
+   "crew": 12,
+   "reward": 1200,
+   "iron_cross": 4,
+   "range_km": 180,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 1
+    },
+    {
+     "id": "artillery-10-2-cm",
+     "name": "Artillery - 10.2 cm",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Antenna",
+     "fitted": null
+    },
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 55,
+   "full_t": 55,
+   "grt": "55",
+   "length": 22,
+   "beam": 5.6,
+   "draught": 0.94,
+   "mast": 7.95,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "mtb",
+   "file": "MTB",
+   "name": "MTB",
+   "category": "Fast Attack Craft",
+   "military": true,
+   "speed_kn": 41,
+   "speed_kmh": 76,
+   "crew": 12,
+   "reward": 1200,
+   "iron_cross": 4,
+   "range_km": 180,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 1
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 250,
+     "month": 60
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 55,
+   "full_t": 55,
+   "grt": "55",
+   "length": 22,
+   "beam": 5.6,
+   "draught": 0.94,
+   "mast": 7.95,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 224,
+     "ships": null
+    }
+   ]
+  },
+  {
+   "id": "sims-class",
+   "file": "Sims-Class",
+   "name": "Sims-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 37.3,
+   "speed_kmh": 69,
+   "crew": 251,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 10450,
+   "guns": [
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 6
+    },
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Basic Hydrophone"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-09-01",
+     "count": 5,
+     "month": 2
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1570,
+   "full_t": 2293,
+   "grt": "1570",
+   "length": 106,
+   "beam": 10.38,
+   "draught": 2.7,
+   "mast": 29,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "county-class",
+   "file": "County-Class",
+   "name": "County-class",
+   "category": "Cruiser",
+   "military": true,
+   "speed_kn": 31.3,
+   "speed_kmh": 58,
+   "crew": 460,
+   "reward": 2000,
+   "iron_cross": 30,
+   "range_km": 15000,
+   "guns": [
+    {
+     "id": "mg-1-27-cm",
+     "name": "MG - 1.27 cm",
+     "count": 7
+    },
+    {
+     "id": "pompom",
+     "name": "PomPom",
+     "count": 4
+    },
+    {
+     "id": "artillery-20-3-cm",
+     "name": "Artillery - 20.3 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-09-01",
+     "count": 13,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 10400,
+   "full_t": 14150,
+   "grt": "10400",
+   "length": 184,
+   "beam": 19.48,
+   "draught": 5.26,
+   "mast": 50.7,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 11,
+     "ships": [
+      "Berwick",
+      "Cornwall",
+      "Cumberland",
+      "Devonshire",
+      "Dorsetshire",
+      "Kent",
+      "London",
+      "Norfolk",
+      "Shropshire",
+      "Suffolk",
+      "Sussex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "river-class",
+   "file": "River-Class",
+   "name": "River-class",
+   "category": "Corvette",
+   "military": true,
+   "speed_kn": 20.5,
+   "speed_kmh": 38,
+   "crew": 107,
+   "reward": 2000,
+   "iron_cross": 0,
+   "range_km": 13300,
+   "guns": [
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 2
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 127 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": "Hedgehog Launcher"
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1943-06-25",
+     "count": 1,
+     "month": 0
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1944-02-01",
+     "count": 3,
+     "month": 3
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1944-02-01",
+     "count": 3,
+     "month": 3
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1944-02-01",
+     "count": 3,
+     "month": 3
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1390,
+   "full_t": 1860,
+   "grt": "1390",
+   "length": 92,
+   "beam": 9.86,
+   "draught": 3.82,
+   "mast": 23.22,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "v-class",
+   "file": "V-Class",
+   "name": "V-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 35.5,
+   "speed_kmh": 65.7,
+   "crew": 134,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 11760,
+   "guns": [
+    {
+     "id": "artillery-12-cm",
+     "name": "Artillery - 12 cm",
+     "count": 2
+    },
+    {
+     "id": "generic-gun-2-0-cm",
+     "name": "Generic Gun - 2.0 cm",
+     "count": 4
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 112 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-09-01",
+     "count": 67,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1428,
+   "full_t": 1970,
+   "grt": "1428",
+   "length": 94.97,
+   "beam": 9.6,
+   "draught": 3.6,
+   "mast": 24.12,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "dido-class",
+   "file": "Dido-Class",
+   "name": "Dido-class",
+   "category": "Cruiser",
+   "military": true,
+   "speed_kn": 32.3,
+   "speed_kmh": 59.73,
+   "crew": 420,
+   "reward": 3000,
+   "iron_cross": 5,
+   "range_km": 2800,
+   "guns": [
+    {
+     "id": "artillery-13-cm",
+     "name": "Artillery - 13 cm",
+     "count": 5
+    },
+    {
+     "id": "mg-1-27-cm",
+     "name": "MG - 1.27 cm",
+     "count": 9
+    },
+    {
+     "id": "pompom",
+     "name": "PomPom",
+     "count": 2
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 121 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1940-05-24",
+     "count": 1,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 5700,
+   "full_t": 6960,
+   "grt": "5700",
+   "length": 156.7,
+   "beam": 14.36,
+   "draught": 5.1,
+   "mast": 39,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "ol-class",
+   "file": "Ol-Class",
+   "name": "Ol-class",
+   "category": "Tanker",
+   "military": false,
+   "speed_kn": 10.8,
+   "speed_kmh": 20,
+   "crew": 43,
+   "reward": 4000,
+   "iron_cross": 8,
+   "range_km": 30370,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 24,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 10800,
+   "full_t": 15600,
+   "grt": "9100 - 9800",
+   "length": 136,
+   "beam": 16.94,
+   "draught": 12,
+   "mast": 26,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 6,
+     "ships": [
+      "Olcades",
+      "Oleander",
+      "Oligarch",
+      "Olna",
+      "Olwen",
+      "Olynthus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dale-class",
+   "file": "Dale-Class",
+   "name": "Dale-class",
+   "category": "Tanker",
+   "military": false,
+   "speed_kn": 13,
+   "speed_kmh": 24,
+   "crew": 40,
+   "reward": 4000,
+   "iron_cross": 8,
+   "range_km": 30370,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-09-01",
+     "count": 1,
+     "month": 1
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 12000,
+   "full_t": 17486,
+   "grt": "11000 - 12000",
+   "length": 146.8,
+   "beam": 16,
+   "draught": 8.46,
+   "mast": 33.34,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 17,
+     "ships": [
+      "Abbeydale",
+      "Aldersdale",
+      "Arndale",
+      "Bishopdale",
+      "Boardale",
+      "Broomdale",
+      "Cairndale",
+      "Cedardale",
+      "Denbydale",
+      "Derwentdale",
+      "Dewdale",
+      "Dingledale",
+      "Dinsdale",
+      "Eaglesdale",
+      "Easedale",
+      "Echodale",
+      "Ennerdale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "war-class",
+   "file": "War-Class",
+   "name": "War-class",
+   "category": "Tanker",
+   "military": false,
+   "speed_kn": 16.2,
+   "speed_kmh": 30,
+   "crew": 40,
+   "reward": 2750,
+   "iron_cross": 6,
+   "range_km": 26000,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 24,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 7000,
+   "full_t": 9400,
+   "grt": "6000 - 6500",
+   "length": 119.44,
+   "beam": 13.34,
+   "draught": 9.55,
+   "mast": 28.6,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 13,
+     "ships": [
+      "War Afridi",
+      "War Bahadur",
+      "War Bharata",
+      "War Brahmin",
+      "War Diwan",
+      "War Hindoo",
+      "War Krishna",
+      "War Nawab",
+      "War Pathan",
+      "War Pindari",
+      "War Sepoy",
+      "War Sirdar",
+      "War Sudra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wave-class",
+   "file": "Wave-Class",
+   "name": "Wave-class",
+   "category": "Tanker",
+   "military": false,
+   "speed_kn": 15.1,
+   "speed_kmh": 28,
+   "crew": 44,
+   "reward": 4000,
+   "iron_cross": 8,
+   "range_km": 26000,
+   "guns": [],
+   "upgrades": [
+    {
+     "slot": "Antenna",
+     "fitted": null
+    }
+   ],
+   "charges": [],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1943-12-01",
+     "count": 8,
+     "month": 2
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 11600,
+   "full_t": 16740,
+   "grt": "11800 - 12400",
+   "length": 144.7,
+   "beam": 20,
+   "draught": 10.5,
+   "mast": 29.8,
+   "recognised_as": null,
+   "named": [
+    {
+     "country": "Great Britain",
+     "count": 20,
+     "ships": [
+      "Wave Baron",
+      "Wave Chief",
+      "Wave Commander",
+      "Wave Conqueror",
+      "Wave Duke",
+      "Wave Emperor",
+      "Wave Governor",
+      "Wave King",
+      "Wave Knight",
+      "Wave Laird",
+      "Wave Liberator",
+      "Wave Master",
+      "Wave Monarch",
+      "Wave Premier",
+      "Wave Prince",
+      "Wave Protector",
+      "Wave Regent",
+      "Wave Ruler",
+      "Wave Sovereign",
+      "Wave Victor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hunt-class",
+   "file": "Hunt-Class",
+   "name": "Hunt-class",
+   "category": "Destroyer",
+   "military": true,
+   "speed_kn": 27.5,
+   "speed_kmh": 50.9,
+   "crew": 146,
+   "reward": 2500,
+   "iron_cross": 5,
+   "range_km": 7000,
+   "guns": [
+    {
+     "id": "pompom",
+     "name": "PomPom",
+     "count": 1
+    },
+    {
+     "id": "artillery-10-cm",
+     "name": "Artillery - 10 cm",
+     "count": 3
+    },
+    {
+     "id": "mg-c30",
+     "name": "MG C/30",
+     "count": 2
+    }
+   ],
+   "upgrades": [
+    {
+     "slot": "Hydroacoustic Device",
+     "fitted": "Type 128 ASDIC"
+    },
+    {
+     "slot": "Radar",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Depth Charge Launcher",
+     "fitted": null
+    },
+    {
+     "slot": "Radio Direction Finder",
+     "fitted": null
+    },
+    {
+     "slot": "Hedgehog Launcher",
+     "fitted": null
+    }
+   ],
+   "charges": [
+    {
+     "slot": "Depth charges",
+     "load": null
+    }
+   ],
+   "built": [
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1940-01-01",
+     "count": 10,
+     "month": 2
+    },
+    {
+     "country": "PL",
+     "name": "Poland",
+     "date": "1941-05-01",
+     "count": 3,
+     "month": 0
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1942-12-01",
+     "count": 1,
+     "month": 0
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1942-12-01",
+     "count": 1,
+     "month": 0
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1944-01-01",
+     "count": 1,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 1020,
+   "full_t": 1360,
+   "grt": "1020",
+   "length": 85,
+   "beam": 9.3,
+   "draught": 2.7,
+   "mast": 23.57,
+   "recognised_as": null,
+   "named": []
+  },
+  {
+   "id": "fishing-boat",
+   "file": "Fishing Boat",
+   "name": "Fishing boat",
+   "category": "Fishing Boat",
+   "military": false,
+   "speed_kn": 7.5,
+   "speed_kmh": 13.9,
+   "crew": 4,
+   "reward": 1050,
+   "iron_cross": 0,
+   "range_km": 1000,
+   "guns": [],
+   "upgrades": [],
+   "charges": [],
+   "built": [
+    {
+     "country": "AR",
+     "name": "Argentine",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "CA",
+     "name": "Canada",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "FR",
+     "name": "France",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "FFR",
+     "name": "Free France",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "DE",
+     "name": "German Reich",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "GB",
+     "name": "Great Britain",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "GR",
+     "name": "Greece",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "IS",
+     "name": "Iceland",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "IT",
+     "name": "Italy",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "NL",
+     "name": "Netherlands",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "Neutral",
+     "name": "Neutral",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "NO",
+     "name": "Norway",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "PT",
+     "name": "Portugal",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "IE",
+     "name": "Republic of Ireland",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "ES",
+     "name": "Spain",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "SE",
+     "name": "Sweden",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "USA",
+     "name": "USA",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "USSR",
+     "name": "USSR",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    },
+    {
+     "country": "VFR",
+     "name": "Vichy France",
+     "date": "1939-08-01",
+     "count": 100,
+     "month": 0
+    }
+   ],
+   "in_traffic": true,
+   "standard_t": 940,
+   "full_t": 1300,
+   "grt": null,
+   "length": 19,
+   "beam": 7,
+   "draught": 0.5,
+   "mast": 9.45,
+   "recognised_as": null,
+   "named": []
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "patrol",
+   "name": "Patrol",
+   "budget": [
+    4000,
+    6000,
+    8000
+   ],
+   "reputation": [
+    0,
+    0,
+    0
+   ],
+   "xp": [
+    75,
+    130,
+    200
+   ]
+  },
+  {
+   "id": "patrol-extra-tonnage-goal",
+   "name": "Patrol, extra tonnage goal",
+   "budget": [
+    4000,
+    6000,
+    8000
+   ],
+   "reputation": [
+    0.33,
+    0.66,
+    1
+   ],
+   "xp": null
+  },
+  {
+   "id": "escort-duty",
+   "name": "Escort duty",
+   "budget": [
+    4000,
+    6000,
+    8000
+   ],
+   "reputation": [
+    0,
+    0,
+    0
+   ],
+   "xp": [
+    75,
+    130,
+    200
+   ]
+  },
+  {
+   "id": "espionage",
+   "name": "Espionage",
+   "budget": [
+    8000,
+    12000,
+    16000
+   ],
+   "reputation": [
+    0.5,
+    0.75,
+    1
+   ],
+   "xp": [
+    75,
+    150,
+    225
+   ]
+  },
+  {
+   "id": "port-attack",
+   "name": "Port attack",
+   "budget": [
+    8000,
+    12000,
+    16000
+   ],
+   "reputation": [
+    0.5,
+    0.75,
+    1
+   ],
+   "xp": [
+    75,
+    150,
+    225
+   ]
+  },
+  {
+   "id": "landing-a-team",
+   "name": "Landing a team",
+   "budget": [
+    8000,
+    12000,
+    16000
+   ],
+   "reputation": [
+    0.5,
+    0.75,
+    1
+   ],
+   "xp": [
+    75,
+    150,
+    225
+   ]
+  },
+  {
+   "id": "picking-someone-up",
+   "name": "Picking someone up",
+   "budget": [
+    8000,
+    12000,
+    16000
+   ],
+   "reputation": [
+    0.5,
+    0.75,
+    1
+   ],
+   "xp": [
+    75,
+    150,
+    225
+   ]
+  },
+  {
+   "id": "rendezvous",
+   "name": "Rendezvous",
+   "budget": [
+    8000,
+    12000,
+    16000
+   ],
+   "reputation": [
+    0.5,
+    0.75,
+    1
+   ],
+   "xp": [
+    75,
+    150,
+    225
+   ]
+  }
+ ]
+}

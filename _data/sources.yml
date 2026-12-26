@@ -1,0 +1,31 @@
+kinds:
+  data: { text: "UBOAT game data files, build BUILD. Deep Water Studio." }
+  code: { text: "UBOAT game code, build BUILD. Deep Water Studio." }
+  text: { text: "UBOAT in-game text, build BUILD. Deep Water Studio." }
+  art: { text: "Pictures from UBOAT, build BUILD. Deep Water Studio." }
+  sums: { text: "Worked out for this wiki from the numbers in UBOAT build BUILD." }
+  steam-dlc: { text: "UBOAT - Type IX: Distant Coasts on Steam. Deep Water Studio.", link: dlc_url }
+  uboatnet-viic: { text: "Type VIIC. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/types/viic.htm" }
+  uboatnet-u96: { text: "U-96. Gudmundur Helgason, uboat.net.", link: "https://uboat.net/boats/u96.htm" }
+
+# Used when a page has no sources of its own. All covers every section.
+defaults:
+  boats: { Lead: [text, data], Depth: [data, code, sums], Getting one: [code, data], All: [data] }
+  torpedoes: { Lead: [text, data], All: [data], Duds and early explosions: [data, code] }
+  upgrades: { Lead: [text, data], All: [data, code] }
+  ships: { All: [data] }
+  aircraft: { All: [data] }
+  enemy: { All: [data, code] }
+  crew: { Lead: [text], All: [data, code] }
+  ports: { Lead: [text, data], Air raids: [data, code], All: [data] }
+  supplies: { Lead: [text], All: [data, code] }
+  campaigns: { Lead: [text, data], All: [data] }
+  objectives: { Lead: [text, data], All: [data, code] }
+  mechanics: { All: [data, code] }
+  /headquarters/: { All: [data, code] }
+  /compare/ships/: { All: [data] }
+  /compare/guns/: { All: [data] }
+  /timeline/: { All: [data] }
+  /achievements/: { All: [text] }
+  /ports/all/: { All: [data] }
+  /ships/rare/: { All: [data] }

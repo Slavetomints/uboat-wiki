@@ -1,0 +1,35 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "level": 0,
+   "xp": 0,
+   "health": 1
+  },
+  {
+   "level": 1,
+   "xp": 10,
+   "health": 1.25
+  },
+  {
+   "level": 2,
+   "xp": 30,
+   "health": 1.5
+  },
+  {
+   "level": 3,
+   "xp": 70,
+   "health": 1.75
+  },
+  {
+   "level": 4,
+   "xp": 150,
+   "health": 2
+  },
+  {
+   "level": 5,
+   "xp": 310,
+   "health": 2.25
+  }
+ ]
+}

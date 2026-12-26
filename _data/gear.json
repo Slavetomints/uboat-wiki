@@ -1,0 +1,521 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "ghg",
+   "file": "GHG",
+   "name": "GHG",
+   "text": "Standard hydrophone system mounted on Type VIIC u-boats. Consists of 24 hydrophones mounted on the sides of u-boat's bow. It has two dead zones - 20 degrees arc on the bow and 60 degrees on the stern - from which it cannot capture any sounds.",
+   "kind": "Hydrophones",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "HydrophoneRange": 10800.0,
+    "HydrophoneDetectionArc": 175.0
+   },
+   "health": 0,
+   "standard_on": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "kdb",
+   "file": "KDB",
+   "name": "KDB",
+   "text": "Tier I hydrophone system. It's a set of 6 hydrophones that can be rotated around one axis. This simple solution allows for near perfect bearing estimation, but placement of this device make it vulnerable.",
+   "kind": "Hydrophones",
+   "price": [
+    8000,
+    12000,
+    16000
+   ],
+   "project": "research-kdb",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "HydrophoneRange": 11300.0,
+    "HydrophoneDetectionArc": 175.0
+   },
+   "health": 1,
+   "standard_on": []
+  },
+  {
+   "id": "ghg-balkon",
+   "file": "GHG-Balkon",
+   "name": "GHG-Balkon",
+   "text": "Tier II hydrophone system. Consists of 48 hydrophones mounted on a dome attached to the bottom part of u-boat's hull. It has only one dead zone that spans 60 degrees on the stern.",
+   "kind": "Hydrophones",
+   "price": [
+    16000,
+    24000,
+    32000
+   ],
+   "project": "research-ghg-balkon",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "HydrophoneRange": 11800.0,
+    "HydrophoneDetectionArc": 175.0
+   },
+   "health": 0,
+   "standard_on": []
+  },
+  {
+   "id": "fumb-1-metox",
+   "file": "FuMB 1 „Metox”",
+   "name": "FuMB 1 \"Metox\"",
+   "text": "Tier I radar detector that is able to detect radar waves and sound a warning on ship's speakers. It's controlled from the listening room and works only on the water surface.",
+   "kind": "Radar detectors",
+   "price": [
+    3500,
+    5250,
+    7000
+   ],
+   "project": "research-fumb-1-metox",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectorRange": 25000.0,
+    "RadarDetectorWavelength": 100.0
+   },
+   "health": 1,
+   "standard_on": []
+  },
+  {
+   "id": "fumb-10-borkum",
+   "file": "FuMB 10 „Borkum”",
+   "name": "FuMB 10 \"Borkum\"",
+   "text": "Tier II radar detector. Doesn't emit any radiation detectable by the enemy, but at the cost of detection range.",
+   "kind": "Radar detectors",
+   "price": [
+    7000,
+    10500,
+    14000
+   ],
+   "project": "research-fumb-10-borkum",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectorRange": 15000.0,
+    "RadarDetectorWavelength": 20.0
+   },
+   "health": 1,
+   "standard_on": []
+  },
+  {
+   "id": "fumb-7-naxos-i",
+   "file": "FuMB 7 „Naxos I”",
+   "name": "FuMB 7 \"Naxos I\"",
+   "text": "Tier III radar detector. It's able to detect latest radars using 10 cm waves that are used by the enemy.",
+   "kind": "Radar detectors",
+   "price": [
+    14000,
+    21000,
+    28000
+   ],
+   "project": "research-fumb-7-naxos-i",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectorRange": 5000.0,
+    "RadarDetectorWavelength": 8.0
+   },
+   "health": 1,
+   "standard_on": []
+  },
+  {
+   "id": "fumb-26-tunis",
+   "file": "FuMB 26 „Tunis”",
+   "name": "FuMB 26 \"Tunis\"",
+   "text": "Tier IV radar detector with a vastly improved range of detection.",
+   "kind": "Radar detectors",
+   "price": [
+    21000,
+    31500,
+    42000
+   ],
+   "project": "research-fumb-26-tunis",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectorRange": 30000.0,
+    "RadarDetectorWavelength": 3.0
+   },
+   "health": 1,
+   "standard_on": []
+  },
+  {
+   "id": "snorkel",
+   "file": "Snorkel",
+   "name": "Snorkel",
+   "text": "A pipe system that may be set above the sea's surface to ventillate the boat with fresh air whilst using the diesel engines and remaining under water. Works only at the periscope depth.",
+   "kind": "Snorkels",
+   "price": [
+    8000,
+    12000,
+    16000
+   ],
+   "project": "research-snorkels",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectability": 1.0
+   },
+   "health": 3,
+   "standard_on": []
+  },
+  {
+   "id": "anti-radar-coated-snorkel",
+   "file": "Anti-Radar Coated Snorkel",
+   "name": "Anti-Radar Coated Snorkel",
+   "text": "Snorkel coated with material that disperses incoming radar waves.",
+   "kind": "Snorkels",
+   "price": [
+    12000,
+    18000,
+    24000
+   ],
+   "project": "research-anti-radar-coated-snorkel",
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "RadarDetectability": 0.25
+   },
+   "health": 3,
+   "standard_on": []
+  },
+  {
+   "id": "accumulators-i",
+   "file": "Accumulators I",
+   "name": "Accumulators I",
+   "text": "Tier I accumulators that have their capacity increased by 25% when compared to the default systems.",
+   "kind": "Batteries",
+   "price": [
+    8000,
+    12000,
+    16000
+   ],
+   "project": "research-accumulators-i",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "EnergyCapacityGain": 0.25
+   },
+   "health": 3,
+   "standard_on": []
+  },
+  {
+   "id": "accumulators-ii",
+   "file": "Accumulators II",
+   "name": "Accumulators II",
+   "text": "Tier II accumulators that have their capacity increased by 50% when compared to the default systems.",
+   "kind": "Batteries",
+   "price": [
+    16000,
+    24000,
+    32000
+   ],
+   "project": "research-accumulators-ii",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "EnergyCapacityGain": 0.5
+   },
+   "health": 3,
+   "standard_on": []
+  },
+  {
+   "id": "accumulators-iii",
+   "file": "Accumulators III",
+   "name": "Accumulators III",
+   "text": "Tier III accumulators that have their capacity increased by 75% when compared to the default systems.",
+   "kind": "Batteries",
+   "price": [
+    24000,
+    36000,
+    48000
+   ],
+   "project": "research-accumulators-iii",
+   "boats": [
+    "type-iia",
+    "type-iid",
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "EnergyCapacityGain": 0.75
+   },
+   "health": 3,
+   "standard_on": []
+  },
+  {
+   "id": "turm-iia",
+   "file": "Turm IIA",
+   "name": "Turm IIA",
+   "text": "Default conning tower for Type IIA u-boats.",
+   "kind": "Conning towers",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-iia"
+   ],
+   "stats": {
+    "CrewProtection": 0.85
+   },
+   "health": 2,
+   "standard_on": [
+    "type-iia"
+   ]
+  },
+  {
+   "id": "turm-iid",
+   "file": "Turm IID",
+   "name": "Turm IID",
+   "text": "Default conning tower for Type IID u-boats.",
+   "kind": "Conning towers",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-iid"
+   ],
+   "stats": {
+    "CrewProtection": 0.85
+   },
+   "health": 2,
+   "standard_on": [
+    "type-iid"
+   ]
+  },
+  {
+   "id": "turm-viib",
+   "file": "Turm VIIB",
+   "name": "Turm VIIB",
+   "text": "Default conning tower for Type VIIB u-boats.",
+   "kind": "Conning towers",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-viib"
+   ],
+   "stats": {
+    "CrewProtection": 0.88
+   },
+   "health": 3,
+   "standard_on": [
+    "type-viib"
+   ]
+  },
+  {
+   "id": "turm-0",
+   "file": "Turm 0",
+   "name": "Turm 0",
+   "text": "Default conning tower for Type VIIC u-boats.",
+   "kind": "Conning towers",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "CrewProtection": 0.9
+   },
+   "health": 4,
+   "standard_on": [
+    "type-viic"
+   ]
+  },
+  {
+   "id": "turm-i",
+   "file": "Turm I",
+   "name": "Turm I",
+   "text": "Tier I conning tower. It's heavier and better armoured than the default conning tower and is also equipped with two additional 13.2 mm Breda AA guns.",
+   "kind": "Conning towers",
+   "price": [
+    10000,
+    15000,
+    20000
+   ],
+   "project": "research-turm-i",
+   "boats": [
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "CrewProtection": 0.92
+   },
+   "health": 4,
+   "standard_on": []
+  },
+  {
+   "id": "turm-ii",
+   "file": "Turm II",
+   "name": "Turm II",
+   "text": "Tier II conning tower. It's fitted with two 20 mm AA guns, one on the conning tower and one more on a separate platform.",
+   "kind": "Conning towers",
+   "price": [
+    18000,
+    27000,
+    36000
+   ],
+   "project": "research-turm-ii",
+   "boats": [
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "CrewProtection": 0.94
+   },
+   "health": 4,
+   "standard_on": []
+  },
+  {
+   "id": "turm-iv",
+   "file": "Turm IV",
+   "name": "Turm IV",
+   "text": "Tier IV conning tower. It's fitted with two 20 mm AA guns on the conning tower and quadruple 20 mm automatic 43U gun on a separate platform. This is a successor to Turm II, after earlier prototypes were abandoned.",
+   "kind": "Conning towers",
+   "price": [
+    30000,
+    45000,
+    60000
+   ],
+   "project": "research-turm-iv",
+   "boats": [
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {
+    "CrewProtection": 0.95
+   },
+   "health": 4,
+   "standard_on": [
+    "type-viic41"
+   ]
+  },
+  {
+   "id": "removed-deck-gun",
+   "file": "Removed Deck Gun",
+   "name": "Removed deck gun",
+   "text": "Uninstalling the deck gun will increase the underwater speed of the u-boat by decreasing the overall hydrodynamic drag.",
+   "kind": "Deck guns",
+   "price": [
+    0,
+    0,
+    0
+   ],
+   "project": null,
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {},
+   "health": 0,
+   "standard_on": []
+  },
+  {
+   "id": "artillery-8-8-cm",
+   "file": "Artillery - 8.8 cm",
+   "name": "Gun - 8.8 cm",
+   "text": "The deck gun is designed to sink less armed or abandoned vessels. It can also be used as an anti-aircraft gun with limited efficiency.",
+   "kind": "Deck guns",
+   "price": [
+    2000,
+    3000,
+    4000
+   ],
+   "project": null,
+   "boats": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ],
+   "stats": {},
+   "health": 3,
+   "standard_on": [
+    "type-viib",
+    "type-viic",
+    "type-viic41"
+   ]
+  }
+ ]
+}
