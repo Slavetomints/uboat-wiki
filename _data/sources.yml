@@ -45,6 +45,8 @@ defaults:
   sailors: { Lead: [text], All: [code, sums] }
   reputation: { Lead: [text, data], All: [data, code] }
   assignments: { Lead: [text], All: [data, code] }
+  modes: { Lead: [text, code], All: [data, code, text] }
+  addons: { Lead: [text] }
   modifiers: { Lead: [text, code], All: [data, code, text] }
   side_missions: { Lead: [text, code], All: [data, code, text] }
   random_events: { Lead: [text, code], All: [data, code, text] }
@@ -64,6 +66,8 @@ defaults:
   /crew/sailors/: { All: [code] }
   /settings/: { All: [text, code] }
   /assignments/: { All: [data, code] }
+  /game-modes/: { All: [code, text] }
+  /add-ons/: { All: [text] }
   /assignment-modifiers/: { All: [data, code] }
   /side-missions/: { All: [data, code] }
   /random-events/: { All: [data, code] }

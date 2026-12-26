@@ -1,0 +1,15 @@
+---
+layout: section
+title: Game modes
+names: [difficulty presets, sandbox, new game, modes]
+description: "The ways to play UBOAT: campaign, free roam and tutorial, the realism and crew management presets, and how a campaign ends."
+---
+<p><i>UBOAT</i> is a single-player game with one main mode, the {{ "campaign" | ref: "modes", "campaign" }}. How hard and how realistic it is depends on the presets and <a href="{{ '/settings/' | relative_url }}">settings</a> that the player chooses.</p>
+<h2>Ways to play</h2>
+<ul><li>{{ "campaign" | ref: "modes" }}, from one of the <a href="{{ '/campaigns/' | relative_url }}">campaign starts</a></li><li>{{ "free-roam-mode" | ref: "modes" }}, trips without an assignment within a campaign</li><li><a href="{{ '/tutorial/' | relative_url }}">Tutorial</a>, training missions within a campaign</li></ul>
+<h2>How a campaign ends</h2>
+<ul><li>{{ "losing-the-boat" | ref: "modes" }}</li><li>{{ "end-of-the-war" | ref: "modes" }}</li></ul>
+<h2>Realism presets</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Setting</th>{% assign ps = site.data.presets.data | where: "group", "simulation" %}{% for p in ps %}<th>{{ p.id | ref: "modes" }}</th>{% endfor %}</tr></thead><tbody>{% for x in ps[0].sets %}{% assign i = forloop.index0 %}<tr><td>{{ x.setting | ref: "settings" }}</td>{% for p in ps %}<td>{{ p.sets[i].choice }}</td>{% endfor %}</tr>{% endfor %}<tr><td>Realism from these settings</td>{% for p in ps %}<td>{{ p.realism }}%</td>{% endfor %}</tr></tbody></table></div>
+<h2>Crew management presets</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Setting</th>{% assign ps = site.data.presets.data | where: "group", "crew" %}{% for p in ps %}<th>{{ p.id | ref: "modes" }}</th>{% endfor %}</tr></thead><tbody>{% for x in ps[0].sets %}{% assign i = forloop.index0 %}<tr><td>{{ x.setting | ref: "settings" }}</td>{% for p in ps %}<td>{{ p.sets[i].choice }}</td>{% endfor %}</tr>{% endfor %}<tr><td>Realism from these settings</td>{% for p in ps %}<td>{{ p.realism }}%</td>{% endfor %}</tr></tbody></table></div>

@@ -1,0 +1,21 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "type-ix-distant-coasts",
+   "name": "Type IX: Distant Coasts"
+  },
+  {
+   "id": "supporter-pack",
+   "name": "Supporter Pack"
+  },
+  {
+   "id": "free-skins-addon",
+   "name": "Free Skins Addon"
+  },
+  {
+   "id": "custom-music-mod",
+   "name": "Custom Music Mod"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% if page.preset %}{% assign p = page.data_id | find_row: "presets" %}{% endif %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<div class="prose">
+{{ content }}
+{% if page.preset %}<h2>Settings</h2>
+<p>These are all the settings that the preset changes. Settings that are not listed keep the choice they had. Every setting can still be changed on the next screen.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Setting</th><th>Choice</th><th class="n">Realism points</th></tr></thead><tbody>{% for x in p.sets %}<tr><td>{{ x.setting | ref: "settings" }}</td><td>{{ x.choice }}</td><td class="n">{% if x.points %}{{ x.points }}{% else %}Does not count{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<p>Together these points are worth {{ p.realism }}% realism. The <a href="{{ '/calculators/realism/' | relative_url }}">Realism calculator</a> adds the settings that the preset leaves alone.</p>{% endif %}
+{% include others.html list=site.modes title="Other game modes and presets" %}
+</div></article>

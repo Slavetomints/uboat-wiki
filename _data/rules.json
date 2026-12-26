@@ -386,6 +386,16 @@
    "wind_down": 55,
    "build_up_hours": 2,
    "group": 5
+  },
+  "ending": {
+   "scuttle": "1945-04-30",
+   "over": "1945-05-08",
+   "message": "1945-05-04",
+   "km": 3
+  },
+  "free_roam": {
+   "cost": 1,
+   "side_percent": 15
   }
  }
 }

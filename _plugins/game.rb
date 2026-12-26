@@ -10,7 +10,7 @@ module Game
     "enemy" => %w[enemy_tech depth_charges], "crew" => %w[skills], "ports" => %w[ports], "supplies" => %w[items food],
     "guns" => %w[guns], "projects" => %w[projects], "campaigns" => %w[campaigns], "objectives" => %w[objectives],
     "achievements" => %w[achievements], "medals" => %w[medals], "perks" => %w[perks], "holidays" => %w[holidays], "sailors" => %w[sailors],
-    "reputation" => %w[reputation], "assignments" => %w[assignments], "trainings" => %w[trainings], "random_events" => %w[random_events], "side_missions" => %w[side_missions], "modifiers" => %w[modifiers], "settings" => %w[settings], "interiors" => %w[boats], "events" => %w[events]
+    "reputation" => %w[reputation], "assignments" => %w[assignments], "trainings" => %w[trainings], "random_events" => %w[random_events], "side_missions" => %w[side_missions], "modifiers" => %w[modifiers], "modes" => %w[modes], "addons" => %w[addons], "settings" => %w[settings], "interiors" => %w[boats], "events" => %w[events]
   }.freeze
 
   module_function

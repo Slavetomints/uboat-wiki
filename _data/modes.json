@@ -1,0 +1,45 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "campaign",
+   "name": "Campaign"
+  },
+  {
+   "id": "free-roam-mode",
+   "name": "Free roam"
+  },
+  {
+   "id": "losing-the-boat",
+   "name": "Losing the boat"
+  },
+  {
+   "id": "end-of-the-war",
+   "name": "End of the war"
+  },
+  {
+   "id": "entertaining",
+   "name": "Entertaining"
+  },
+  {
+   "id": "balanced",
+   "name": "Balanced"
+  },
+  {
+   "id": "hardcore",
+   "name": "Hardcore"
+  },
+  {
+   "id": "minimal",
+   "name": "Minimal"
+  },
+  {
+   "id": "intermediate",
+   "name": "Intermediate"
+  },
+  {
+   "id": "expert",
+   "name": "Expert"
+  }
+ ]
+}

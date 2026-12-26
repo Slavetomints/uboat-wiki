@@ -27,6 +27,8 @@ collections:
   sailors: { output: true, permalink: "/crew/sailors/:name/" }
   reputation: { output: true, permalink: "/headquarters/purchases/:name/" }
   assignments: { output: true, permalink: "/assignments/:name/" }
+  modes: { output: true, permalink: "/game-modes/:name/" }
+  addons: { output: true, permalink: "/add-ons/:name/" }
   modifiers: { output: true, permalink: "/assignment-modifiers/:name/" }
   side_missions: { output: true, permalink: "/side-missions/:name/" }
   random_events: { output: true, permalink: "/random-events/:name/" }
@@ -59,6 +61,8 @@ defaults:
   - { scope: { type: sailors }, values: { layout: sailor } }
   - { scope: { type: reputation }, values: { layout: purchase } }
   - { scope: { type: assignments }, values: { layout: assignment } }
+  - { scope: { type: modes }, values: { layout: mode } }
+  - { scope: { type: addons }, values: { layout: addon } }
   - { scope: { type: modifiers }, values: { layout: modifier } }
   - { scope: { type: side_missions }, values: { layout: side-mission } }
   - { scope: { type: random_events }, values: { layout: random-event } }

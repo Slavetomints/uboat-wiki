@@ -15,7 +15,7 @@ layout: default
 <div class="scroll"><table class="data"><thead><tr><th></th>{% for o in s.options %}<th class="n">{{ o.name }}</th>{% endfor %}</tr></thead><tbody>{% for r in s.table %}<tr>{% for v in r %}<td{% unless forloop.first %} class="n"{% endunless %}>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% endif %}
 {% if page.levels %}<h2>In numbers</h2>
 {% include difficulty.html id=page.levels title=page.title %}{% endif %}
-{% capture sets %}{% for g in real.presets %}{% for p in g[1] %}{% if p.set[s.key] %}{% for o in s.options %}{% if o.id == p.set[s.key] %}<tr><td>{{ p.name }}</td><td>{{ o.name }}</td></tr>{% endif %}{% endfor %}{% endif %}{% endfor %}{% endfor %}{% endcapture %}{% if sets contains "<tr>" %}<h2>In the presets</h2>
+{% capture sets %}{% for p in site.data.presets.data %}{% for x in p.sets %}{% if x.key == s.key %}<tr><td>{{ p.id | ref: "modes" }}</td><td>{{ x.choice }}</td></tr>{% endif %}{% endfor %}{% endfor %}{% endcapture %}{% if sets contains "<tr>" %}<h2>In the presets</h2>
 <table class="data"><thead><tr><th>Preset</th><th>Choice</th></tr></thead><tbody>{{ sets }}</tbody></table>{% endif %}
 {{ content }}
 </div></article>

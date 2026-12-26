@@ -7,6 +7,7 @@ description: "The eight side missions of UBOAT: when headquarters sends them, ho
 {% assign s = site.data.rules.data.side %}<p>A <b>side mission</b> in <i>UBOAT</i> is an extra order that arrives by radio while the boat is on an <a href="{{ '/assignments/' | relative_url }}">assignment</a>.</p>
 <h2>How often they come</h2>
 <p>On Realistic travel, the default, the game tries to start a side mission every {{ s.min_days }} to {{ s.max_days }} days. The setting {{ "mission-types" | ref: "settings" }} makes the wait {{ s.slower[1] }} times as long on Mostly routine and {{ s.slower[2] }} times as long on Routine. A new one does not start while another is running, except during a change of patrol area or a patrol on the way home.</p>
+<p>In <a href="{{ '/game-modes/free-roam-mode/' | relative_url }}">free roam</a> most side missions are far rarer. Each time the game checks whether one of them is possible there, the answer is yes in only {{ site.data.rules.data.free_roam.side_percent }}% of cases. This does not apply to the rendezvous with a Japanese submarine.</p>
 <p>The same side mission does not come twice during one assignment, except in free roam, and in most cases it also stays away for the next one or two.</p>
 <h2>Missions</h2>
 <p>A mission with twice the weight of another is twice as likely, as long as both are possible. If the weights of all possible missions add up to less than 1, there is a chance that none is sent.</p>

@@ -1,0 +1,563 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "entertaining",
+   "name": "Entertaining",
+   "group": "simulation",
+   "text": "The game will be adjusted for optimal entertainment. Simulation aspects that don't contribute to an interesting story won't get in your way.",
+   "sets": [
+    {
+     "setting": "travel-system",
+     "key": "travelSystem",
+     "choice": "Realistic",
+     "points": 3
+    },
+    {
+     "setting": "collision-damage",
+     "key": "collisionDamage",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "coordinates-style",
+     "key": "coordinatesType",
+     "choice": "Decimal",
+     "points": 0
+    },
+    {
+     "setting": "hardcore-aiming-mode",
+     "key": "disableAutomaticTorpedoSolutions",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "realistic-earth-curvature",
+     "key": "earthCurvature",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "ai-difficulty",
+     "key": "enemyDifficulty",
+     "choice": "Easy",
+     "points": 0
+    },
+    {
+     "setting": "hide-detection-hint",
+     "key": "hideDetectionHint",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "torpedo-flaws",
+     "key": "torpedoFlawsMode",
+     "choice": "Basic",
+     "points": 0
+    },
+    {
+     "setting": "realistic-bilge",
+     "key": "realisticBilge",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "darker-nights",
+     "key": "realisticNights",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "damage-difficulty",
+     "key": "damageDifficulty",
+     "choice": "Easy",
+     "points": 0
+    },
+    {
+     "setting": "disable-torpedo-solution-previews",
+     "key": "disableTorpedoSolutionPreviews",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "disable-health-bars",
+     "key": "disableHealthBars",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "mission-markers",
+     "key": "missionMarkersMode",
+     "choice": "All mission targets",
+     "points": 0
+    },
+    {
+     "setting": "contacts-mode",
+     "key": "contactsMode",
+     "choice": "Normal",
+     "points": 0
+    },
+    {
+     "setting": "periscope-stabilization",
+     "key": "periscopeStabilizationMode",
+     "choice": "Enabled",
+     "points": 0
+    },
+    {
+     "setting": "periscope-magnification",
+     "key": "periscopeFieldOfViewMode",
+     "choice": "Extended",
+     "points": 0
+    },
+    {
+     "setting": "sinking-physics",
+     "key": "sinkingPhysicsMode",
+     "choice": "Quick",
+     "points": 0
+    },
+    {
+     "setting": "sinking-credit-requirements",
+     "key": "sinkingCreditRequirements",
+     "choice": "Default",
+     "points": 0
+    },
+    {
+     "setting": "encounters-mode",
+     "key": "encountersMode",
+     "choice": "Frequent additional encounters",
+     "points": 0
+    },
+    {
+     "setting": "detection-feedback",
+     "key": "detectionFeedback",
+     "choice": "Normal",
+     "points": 0
+    },
+    {
+     "setting": "manual-item-delivery",
+     "key": "manualItemDelivery",
+     "choice": "Off",
+     "points": null
+    },
+    {
+     "setting": "mission-completion",
+     "key": "missionCompletionMode",
+     "choice": "Automatic",
+     "points": null
+    },
+    {
+     "setting": "mission-types",
+     "key": "missionTypes",
+     "choice": "Varied",
+     "points": null
+    },
+    {
+     "setting": "headquarters",
+     "key": "headquartersMode",
+     "choice": "Manually managed",
+     "points": null
+    }
+   ],
+   "realism": 14
+  },
+  {
+   "id": "balanced",
+   "name": "Balanced",
+   "group": "simulation",
+   "text": "Realism and simulation aspects will be fine-tuned to make them challenging, but not excessively so.",
+   "sets": [
+    {
+     "setting": "travel-system",
+     "key": "travelSystem",
+     "choice": "Realistic",
+     "points": 3
+    },
+    {
+     "setting": "collision-damage",
+     "key": "collisionDamage",
+     "choice": "On",
+     "points": 2
+    },
+    {
+     "setting": "coordinates-style",
+     "key": "coordinatesType",
+     "choice": "Decimal",
+     "points": 0
+    },
+    {
+     "setting": "hardcore-aiming-mode",
+     "key": "disableAutomaticTorpedoSolutions",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "realistic-earth-curvature",
+     "key": "earthCurvature",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "ai-difficulty",
+     "key": "enemyDifficulty",
+     "choice": "Medium",
+     "points": 1
+    },
+    {
+     "setting": "hide-detection-hint",
+     "key": "hideDetectionHint",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "torpedo-flaws",
+     "key": "torpedoFlawsMode",
+     "choice": "Semi-realistic",
+     "points": 1
+    },
+    {
+     "setting": "realistic-bilge",
+     "key": "realisticBilge",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "darker-nights",
+     "key": "realisticNights",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "damage-difficulty",
+     "key": "damageDifficulty",
+     "choice": "Medium",
+     "points": 0.5
+    },
+    {
+     "setting": "disable-torpedo-solution-previews",
+     "key": "disableTorpedoSolutionPreviews",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "disable-health-bars",
+     "key": "disableHealthBars",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "mission-markers",
+     "key": "missionMarkersMode",
+     "choice": "Only well known targets",
+     "points": 1
+    },
+    {
+     "setting": "contacts-mode",
+     "key": "contactsMode",
+     "choice": "Normal",
+     "points": 0
+    },
+    {
+     "setting": "periscope-stabilization",
+     "key": "periscopeStabilizationMode",
+     "choice": "Enabled",
+     "points": 0
+    },
+    {
+     "setting": "periscope-magnification",
+     "key": "periscopeFieldOfViewMode",
+     "choice": "Extended",
+     "points": 0
+    },
+    {
+     "setting": "sinking-physics",
+     "key": "sinkingPhysicsMode",
+     "choice": "Quick",
+     "points": 0
+    },
+    {
+     "setting": "sinking-credit-requirements",
+     "key": "sinkingCreditRequirements",
+     "choice": "Default",
+     "points": 0
+    },
+    {
+     "setting": "encounters-mode",
+     "key": "encountersMode",
+     "choice": "Additional encounters",
+     "points": 0.5
+    },
+    {
+     "setting": "detection-feedback",
+     "key": "detectionFeedback",
+     "choice": "Normal",
+     "points": 0
+    },
+    {
+     "setting": "manual-item-delivery",
+     "key": "manualItemDelivery",
+     "choice": "Off",
+     "points": null
+    },
+    {
+     "setting": "mission-completion",
+     "key": "missionCompletionMode",
+     "choice": "Automatic (only, if enough fuel)",
+     "points": null
+    },
+    {
+     "setting": "mission-types",
+     "key": "missionTypes",
+     "choice": "Varied",
+     "points": null
+    },
+    {
+     "setting": "headquarters",
+     "key": "headquartersMode",
+     "choice": "Manually managed",
+     "points": null
+    }
+   ],
+   "realism": 35
+  },
+  {
+   "id": "hardcore",
+   "name": "Hardcore",
+   "group": "simulation",
+   "text": "You know everything about submarine warfare and want very demanding gameplay.",
+   "sets": [
+    {
+     "setting": "travel-system",
+     "key": "travelSystem",
+     "choice": "Realistic",
+     "points": 3
+    },
+    {
+     "setting": "collision-damage",
+     "key": "collisionDamage",
+     "choice": "On",
+     "points": 2
+    },
+    {
+     "setting": "coordinates-style",
+     "key": "coordinatesType",
+     "choice": "Classic",
+     "points": 1
+    },
+    {
+     "setting": "hardcore-aiming-mode",
+     "key": "disableAutomaticTorpedoSolutions",
+     "choice": "On",
+     "points": 0.5
+    },
+    {
+     "setting": "realistic-earth-curvature",
+     "key": "earthCurvature",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "ai-difficulty",
+     "key": "enemyDifficulty",
+     "choice": "Hard",
+     "points": 2
+    },
+    {
+     "setting": "hide-detection-hint",
+     "key": "hideDetectionHint",
+     "choice": "On",
+     "points": 2
+    },
+    {
+     "setting": "torpedo-flaws",
+     "key": "torpedoFlawsMode",
+     "choice": "Realistic",
+     "points": 2
+    },
+    {
+     "setting": "realistic-bilge",
+     "key": "realisticBilge",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "darker-nights",
+     "key": "realisticNights",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "damage-difficulty",
+     "key": "damageDifficulty",
+     "choice": "Hard",
+     "points": 1
+    },
+    {
+     "setting": "disable-torpedo-solution-previews",
+     "key": "disableTorpedoSolutionPreviews",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "disable-health-bars",
+     "key": "disableHealthBars",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "mission-markers",
+     "key": "missionMarkersMode",
+     "choice": "Only well known targets",
+     "points": 1
+    },
+    {
+     "setting": "contacts-mode",
+     "key": "contactsMode",
+     "choice": "Disabled contact visualizations",
+     "points": 1
+    },
+    {
+     "setting": "periscope-stabilization",
+     "key": "periscopeStabilizationMode",
+     "choice": "Disabled",
+     "points": 1
+    },
+    {
+     "setting": "periscope-magnification",
+     "key": "periscopeFieldOfViewMode",
+     "choice": "Realistic",
+     "points": 0.5
+    },
+    {
+     "setting": "sinking-physics",
+     "key": "sinkingPhysicsMode",
+     "choice": "Realistic",
+     "points": 1
+    },
+    {
+     "setting": "sinking-credit-requirements",
+     "key": "sinkingCreditRequirements",
+     "choice": "Higher",
+     "points": 0.5
+    },
+    {
+     "setting": "encounters-mode",
+     "key": "encountersMode",
+     "choice": "Additional encounters",
+     "points": 0.5
+    },
+    {
+     "setting": "detection-feedback",
+     "key": "detectionFeedback",
+     "choice": "None",
+     "points": 0.5
+    },
+    {
+     "setting": "manual-item-delivery",
+     "key": "manualItemDelivery",
+     "choice": "Off",
+     "points": null
+    },
+    {
+     "setting": "mission-completion",
+     "key": "missionCompletionMode",
+     "choice": "Automatic (only, if enough fuel)",
+     "points": null
+    },
+    {
+     "setting": "mission-types",
+     "key": "missionTypes",
+     "choice": "Mostly routine",
+     "points": null
+    },
+    {
+     "setting": "headquarters",
+     "key": "headquartersMode",
+     "choice": "Semi-Automatic",
+     "points": null
+    }
+   ],
+   "realism": 86
+  },
+  {
+   "id": "minimal",
+   "name": "Minimal",
+   "group": "crew",
+   "text": "Crew management will be mostly automated.",
+   "sets": [
+    {
+     "setting": "expanded-sailor-management",
+     "key": "expandedSchedules",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "food-management",
+     "key": "foodManagement",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "morale-management-difficulty",
+     "key": "moraleDifficulty",
+     "choice": "Easy",
+     "points": 0
+    }
+   ],
+   "realism": 0
+  },
+  {
+   "id": "intermediate",
+   "name": "Intermediate",
+   "group": "crew",
+   "text": "The crew will require your attention, but some corners will be cut to remove complexity.",
+   "sets": [
+    {
+     "setting": "expanded-sailor-management",
+     "key": "expandedSchedules",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "food-management",
+     "key": "foodManagement",
+     "choice": "Off",
+     "points": 0
+    },
+    {
+     "setting": "morale-management-difficulty",
+     "key": "moraleDifficulty",
+     "choice": "Medium",
+     "points": 0.5
+    }
+   ],
+   "realism": 2
+  },
+  {
+   "id": "expert",
+   "name": "Expert",
+   "group": "crew",
+   "text": "Like real people, your crew will require some attention in order for them to do their best, but  you can reap extra benefits if you address their needs.",
+   "sets": [
+    {
+     "setting": "expanded-sailor-management",
+     "key": "expandedSchedules",
+     "choice": "On",
+     "points": 1
+    },
+    {
+     "setting": "food-management",
+     "key": "foodManagement",
+     "choice": "On",
+     "points": 0.5
+    },
+    {
+     "setting": "morale-management-difficulty",
+     "key": "moraleDifficulty",
+     "choice": "Hard",
+     "points": 1
+    }
+   ],
+   "realism": 9
+  }
+ ]
+}
