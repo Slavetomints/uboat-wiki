@@ -62,25 +62,6 @@ dewp-u-559: { text: "U 559. German Wikipedia, read 26 December 2026.", link: "ht
 dewp-u-764: { text: "U 764. German Wikipedia, read 26 December 2026.", link: "https://de.wikipedia.org/wiki/U_764" }
 dewp-u-995: { text: "U 995. German Wikipedia, read 26 December 2026.", link: "https://de.wikipedia.org/wiki/U_995" }
 dewp-u-1172: { text: "U 1172. German Wikipedia, read 26 December 2026.", link: "https://de.wikipedia.org/wiki/U_1172" }
-ktb-u-48-1: { text: "War diary of U-48, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-48/KTB48-1.htm" }
-ktb-u-47-1: { text: "War diary of U-47, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-47/KTB47-1.htm" }
-ktb-u-47-2: { text: "War diary of U-47, patrol 2. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-47/KTB47-2.htm" }
-ktb-u-138-1: { text: "War diary of U-138, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-138/KTB138-1.htm" }
-ktb-u-96-1: { text: "War diary of U-96, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-96/KTB96-1.htm" }
-ktb-u-96-2: { text: "War diary of U-96, patrol 2. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-96/KTB96-2.htm" }
-ktb-u-96-7: { text: "War diary of U-96, patrol 7. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-96/KTB96-7.htm" }
-ktb-u-552-1: { text: "War diary of U-552, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-552/KTB552-1.htm" }
-ktb-u-552-6: { text: "War diary of U-552, patrol 6. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-552/KTB552-6.htm" }
-ktb-u-564-1: { text: "War diary of U-564, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-564/KTB564-1.htm" }
-ktb-u-995-1: { text: "War diary of U-995, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-995/KTB995-1.htm" }
-int-u-138: { text: "Report on the Interrogation of Survivors from U-138. Admiralty, 1941. U-boat Archive.", link: "https://www.uboatarchive.net/U-138A/U-138INT.htm" }
-int-u-606: { text: "Report on the Interrogation of Survivors from U-606. US Navy, 1943. U-boat Archive.", link: "https://www.uboatarchive.net/U-606A/U-606INT.htm" }
-int-u-616: { text: "Report on the Interrogation of Survivors from U-616. US Navy, 1944. U-boat Archive.", link: "https://www.uboatarchive.net/U-616A/U-616INT.htm" }
-bdu-1940-07: { text: "War diary of the commander of U-boats, July 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30268.htm" }
-bdu-1943-11a: { text: "War diary of the commander of U-boats, early November 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30334.htm" }
-bdu-1943-11b: { text: "War diary of the commander of U-boats, late November 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30335.htm" }
-bdu-1943-06: { text: "War diary of the commander of U-boats, 16 June 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30326.htm" }
-bdu-1943-12: { text: "War diary of the commander of U-boats, 1 December 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30336.htm" }
 rohwer-1943-11: { text: "Jürgen Rohwer, Chronik des Seekrieges, November 1943. Historisches Marinearchiv (in German).", link: "https://www.historisches-marinearchiv.de/projekte/rohwer_chronik/43-11.htm" }
 rn-royal-oak: { text: "The sinking of HMS Royal Oak. National Museum of the Royal Navy.", link: "https://www.royalnavymuseums.org.uk/news/sinking-hms-royal-oak" }
 scapa-wrecks: { text: "HMS Royal Oak. Scapa Flow Wrecks.", link: "https://www.scapaflowwrecks.com/wrecks/royal-oak/" }
@@ -95,27 +76,7 @@ wp-29th-flotilla: { text: "29th U-boat Flotilla. Wikipedia, read 26 December 202
 wp-thane: { text: "HMS Thane (D48). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/HMS_Thane_(D48)" }
 wp-type-2: { text: "German Type II submarine. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_Type_II_submarine" }
 wp-type-7: { text: "German Type VII submarine. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_Type_VII_submarine" }
-manual-viic: { text: "U-boat Information for Type VIIC. Kriegsmarine, 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/Manual/Manual.htm" }
-u570-british: { text: "Report on U-570. Admiralty, C.B. 4318. U-boat Archive.", link: "https://www.uboatarchive.net/U-570/U-570BritishReport.htm" }
-u570-oni: { text: "Report on the captured U-570. US Navy, 1941. U-boat Archive.", link: "https://www.uboatarchive.net/U-570/U-570ONIReport.htm" }
-cb4051: { text: "Interrogation of U-boat Survivors, Cumulative Edition. Admiralty, C.B. 04051 (103), June 1944. U-boat Archive.", link: "https://www.uboatarchive.net/British%20Reports/CumulativeEdition.htm" }
-cb4051-diving: { text: "Interrogation of U-boat Survivors, Cumulative Edition: diving. Admiralty, June 1944. U-boat Archive.", link: "https://www.uboatarchive.net/KTB/KTBNotesDivingCumulativeEdition.htm" }
-amp-vii: { text: "Type VII modifications. Accurate Model Parts, U-boat Archive.", link: "https://www.uboatarchive.net/Modeling/type_VII_mods.pdf" }
-amp-list: { text: "List of U-boat modifications. Accurate Model Parts, U-boat Archive.", link: "https://www.uboatarchive.net/Modeling/list_uboat_mods.pdf" }
 # Equipment
-bdu-1940-01: { text: "War diary of the commander of U-boats, late January 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30256.htm" }
-bdu-1940-04a: { text: "War diary of the commander of U-boats, early April 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30262.htm" }
-bdu-1940-04b: { text: "War diary of the commander of U-boats, late April 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30263.htm" }
-bdu-1940-05: { text: "War diary of the commander of U-boats, May 1940. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30264.htm" }
-bdu-1942-08: { text: "War diary of the commander of U-boats, late August 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30310B.htm" }
-bdu-1943-05: { text: "War diary of the commander of U-boats, early May 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30323.htm" }
-bdu-1943-07: { text: "War diary of the commander of U-boats, late July 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30328.htm" }
-bdu-1943-08a: { text: "War diary of the commander of U-boats, early August 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30329.htm" }
-bdu-1943-08b: { text: "War diary of the commander of U-boats, late August 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30330.htm" }
-bdu-1943-09: { text: "War diary of the commander of U-boats, late September 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30332.htm" }
-bdu-1944-02: { text: "War diary of the commander of U-boats, late February 1944. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30341.htm" }
-bdu-1944-03: { text: "War diary of the commander of U-boats, March 1944. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30343.htm" }
-bdu-1944-07: { text: "War diary of the commander of U-boats, early July 1944. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30350.htm" }
 oeg-1: { text: "Sternhell and Thorndike, Antisubmarine Warfare in World War II, chapter 1. US Navy, OEG Report 51, 1946. HyperWar.", link: "https://ibiblio.org/hyperwar/USN/rep/ASW-51/ASW-1.html" }
 oeg-2: { text: "Sternhell and Thorndike, Antisubmarine Warfare in World War II, chapter 2. US Navy, OEG Report 51, 1946. HyperWar.", link: "https://ibiblio.org/hyperwar/USN/rep/ASW-51/ASW-2.html" }
 oeg-3: { text: "Sternhell and Thorndike, Antisubmarine Warfare in World War II, chapter 3. US Navy, OEG Report 51, 1946. HyperWar.", link: "https://ibiblio.org/hyperwar/USN/rep/ASW-51/ASW-3.html" }
@@ -142,8 +103,6 @@ uboataces-hydro: { text: "Hydrophones. uboataces.com.", link: "https://uboataces
 uboataces-torp: { text: "Wooden torpedoes. uboataces.com.", link: "https://www.uboataces.com/articles-wooden-torpedoes.shtml" }
 wp-dc: { text: "Depth charge. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Depth_charge" }
 wp-bold: { text: "Bold (decoy). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Bold_(decoy)" }
-arm-table: { text: "U-boat armament. U-boat Archive.", link: "https://www.uboatarchive.net/KTB/KTBNotesArmament.htm" }
-cb4051-arm: { text: "Interrogation of U-boat Survivors, Cumulative Edition: armament. Admiralty, June 1944. U-boat Archive.", link: "https://www.uboatarchive.net/KTB/KTBNotesArmamentCumulativeEdition.htm" }
 wp-g7a: { text: "G7a torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7a_torpedo" }
 wp-g7e: { text: "G7e torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7e_torpedo" }
 wp-g7es: { text: "G7es torpedo. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/G7es_torpedo" }
@@ -287,46 +246,13 @@ wp-tunisia: { text: "Tunisian campaign. Wikipedia, read 26 December 2026.", link
 wp-whv: { text: "Bombing of Wilhelmshaven in World War II. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Bombing_of_Wilhelmshaven_in_World_War_II" }
 # Operations
 avalon-testimony: { text: "Testimony of Karl Dönitz, 9 May 1946. The Avalon Project, Yale Law School.", link: "https://avalon.law.yale.edu/imt/05-09-46.asp" }
-bdu-1939-09: { text: "War diary of the commander of U-boats, September 1939. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30247.htm" }
-bdu-1939-12: { text: "War diary of the commander of U-boats, late 1939. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30253.htm" }
-bdu-1941-05a: { text: "War diary of the commander of U-boats, May 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30290.htm" }
-bdu-1941-05b: { text: "War diary of the commander of U-boats, late May 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30291.htm" }
-bdu-1941-09: { text: "War diary of the commander of U-boats, late September 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30297.htm" }
-bdu-1941-11: { text: "War diary of the commander of U-boats, early November 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30300A.htm" }
-bdu-1941-12a: { text: "War diary of the commander of U-boats, early December 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30301A.htm" }
-bdu-1941-12b: { text: "War diary of the commander of U-boats, late December 1941. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30301B.htm" }
-bdu-1942-01: { text: "War diary of the commander of U-boats, January 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30302.htm" }
-bdu-1942-02: { text: "War diary of the commander of U-boats, late February 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30304B.htm" }
-bdu-1942-04: { text: "War diary of the commander of U-boats, early April 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30306A.htm" }
-bdu-1942-06: { text: "War diary of the commander of U-boats, late June 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30307B.htm" }
-bdu-1942-09: { text: "War diary of the commander of U-boats, late September 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB32014.htm" }
-bdu-1942-10: { text: "War diary of the commander of U-boats, early October 1942. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30312A.htm" }
-bdu-1943-04: { text: "War diary of the commander of U-boats, April 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30322.htm" }
-bdu-1943-05b: { text: "War diary of the commander of U-boats, late May 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30324.htm" }
-bdu-1943-06b: { text: "War diary of the commander of U-boats, early June 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30325.htm" }
-bdu-1943-09a: { text: "War diary of the commander of U-boats, early September 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30331.htm" }
-bdu-1943-10: { text: "War diary of the commander of U-boats, October 1943. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/BDU/BDUKTB30333.htm" }
 bundesarchiv-doenitz: { text: "Radio speech of Karl Dönitz on the death of Adolf Hitler. Bundesarchiv.", link: "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/rundfunkansprache-von-karl-doenitz-zum-tod-von-adolf-hitler/" }
-design-ixc: { text: "Design Studies: Type IXC. US Navy, 1946. U-boat Archive.", link: "https://www.uboatarchive.net/Design/DesignStudiesTypeIXC.htm" }
 dewp-badge: { text: "U-Boot-Kriegsabzeichen (1939). German Wikipedia, read 26 December 2026.", link: "https://de.wikipedia.org/wiki/U-Boot-Kriegsabzeichen_(1939)" }
 ez-bronze: { text: "U-Boot-Frontspange in Bronze. ehrenzeichen-orden.de.", link: "https://www.ehrenzeichen-orden.de/zweiter-weltkrieg/u-boot-frontspange-in-bronze.html" }
 ez-silver: { text: "U-Boot-Frontspange in Silber. ehrenzeichen-orden.de.", link: "https://www.ehrenzeichen-orden.de/zweiter-weltkrieg/u-boot-frontspange-in-silber.html" }
 harvard-d630: { text: "Orders to naval officers, document D-630. Harvard Law School, Nuremberg Trials Project.", link: "https://nuremberg.law.harvard.edu/documents/1985-orders-to-naval-officers?mode=text" }
 how-gazala: { text: "Battle of Gazala. History of War.", link: "https://www.historyofwar.org/articles/battles_gazala.html" }
-int-u-331: { text: "Report on the interrogation of survivors from U-331. British Admiralty. U-boat Archive.", link: "https://www.uboatarchive.net/Int/U-331INT.htm" }
-int-u-515: { text: "Report on the interrogation of survivors from U-515. US Navy. U-boat Archive.", link: "https://www.uboatarchive.net/U-515A/U-515INT.htm" }
-int-u-651: { text: "Report on the interrogation of survivors from U-651. British Admiralty. U-boat Archive.", link: "https://www.uboatarchive.net/Int/U-651INT.htm" }
-ktb-u-124-7: { text: "War diary of U-124, patrol 7. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-124/KTB124-7.htm" }
-ktb-u-156-2: { text: "War diary of U-156, patrol 2. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-156/KTB156-2.htm" }
-ktb-u-180-1: { text: "War diary of U-180, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-180/KTB180-1.htm" }
-ktb-u-213-2: { text: "War diary of U-213, patrol 2. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-213/KTB213-2.htm" }
-ktb-u-30-1: { text: "War diary of U-30, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-30/KTB30-1.htm" }
-ktb-u-331-3: { text: "War diary of U-331, patrol 3. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-331/KTB331-3.htm" }
-ktb-u-34-1: { text: "War diary of U-34, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-34/KTB34-1.htm" }
-ktb-u-45-1: { text: "War diary of U-45, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-45/KTB45-1.htm" }
-ktb-u-537-1: { text: "War diary of U-537, patrol 1. Translation, U-boat Archive.", link: "https://www.uboatarchive.net/U-537/KTB537-1.htm" }
 lexikon-badge: { text: "U-Boot-Kriegsabzeichen. Lexikon der Wehrmacht.", link: "https://www.lexikon-der-wehrmacht.de/Orden/km-uka.html" }
-luth: { text: "Lecture by Wolfgang Lüth, 17 December 1943. US Navy translation. U-boat Archive.", link: "https://www.uboatarchive.net/Misc/LuethLecture.htm" }
 nh-atlantic: { text: "Development of the Battle of the Atlantic. naval-history.net.", link: "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm" }
 rommel-gold: { text: "Tales of Missing War Treasures: Rommel's Treasure. ExplorersWeb.", link: "https://explorersweb.com/tales-of-missing-war-treasures-rommels-treasure/" }
 sinnhuber: { text: "B.-M. Sinnhuber, German weather stations in the Arctic. Polarforschung 92, 2024.", link: "https://polf.copernicus.org/articles/92/33/2024/" }
@@ -431,3 +357,12 @@ usmm-liberty: { text: "Liberty ships. American Merchant Marine at War.", link: "
 usmm-tankers: { text: "T2 tankers. American Merchant Marine at War.", link: "http://www.usmm.org/tankers.html" }
 usn-dd: { text: "Ships of the US Navy: destroyers. HyperWar.", link: "https://www.ibiblio.org/hyperwar/USN/ships/ships-dd.html" }
 usn-mc: { text: "Ships of the US Maritime Commission. HyperWar.", link: "https://www.ibiblio.org/hyperwar/USN/ships/ships-mc.html" }
+wp-u-26: { text: "German submarine U-26 (1936). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-26_(1936)" }
+wp-u-69: { text: "German submarine U-69 (1940). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-69_(1940)" }
+wp-u-252: { text: "German submarine U-252. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-252" }
+wp-u-331: { text: "German submarine U-331. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-331" }
+wp-u-537: { text: "German submarine U-537. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/German_submarine_U-537" }
+wp-metox: { text: "Metox radar detector. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Metox_radar_detector" }
+wp-ghg: { text: "Gruppenhorchgerät. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Gruppenhorchgerät" }
+wp-snorkel: { text: "Submarine snorkel. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Submarine_snorkel" }
+wp-blackmay: { text: "Black May (1943). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Black_May_(1943)" }

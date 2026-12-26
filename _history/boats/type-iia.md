@@ -4,7 +4,7 @@ facts:
   - { what: "Tubes and torpedoes", game: "{{ row.screen['Tubes'] | replace: ',', '.' }}, {{ row.screen['Torpedoes'] | replace: ',', '.' }} torpedoes", real: "3 in the bow, 5 torpedoes", same: "yes", src: [wp-type-2] }
   - { what: "Test depth", game: "{{ row.screen['Test depth'] | replace: ',', '.' }}", real: "150 m", same: "yes", src: [wp-type-2] }
   - { what: "Crew", game: "{{ row.screen.Crew }} on the boat screen, {{ row.crew }} in play", real: "About 25", same: "no", src: [wp-type-2] }
-  - { what: "Deck gun", game: "{{ row.screen['Deck gun'] | replace: ',', '.' }}", real: "None. The 20 mm gun was for use against aircraft", same: "partly", src: [wp-type-2, cb4051] }
+  - { what: "Deck gun", game: "{{ row.screen['Deck gun'] | replace: ',', '.' }}", real: "None. The 20 mm gun was for use against aircraft", same: "partly", src: [wp-type-2] }
 ---
 Type II was a small coastal submarine and the first U-boat type built for the navy of Nazi Germany. The Treaty of Versailles had forbidden Germany to have submarines, so the design was tried out abroad first, with the Finnish submarine *Vesikko*. Deutsche Werke in Kiel built the six boats of Type IIA, U-1 to U-6, in 1934 and 1935.{% src wp-type-2 %}
 

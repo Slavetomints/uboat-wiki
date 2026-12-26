@@ -40,9 +40,8 @@ Karl Dönitz, who commanded the U-boats, then forbade his crews to rescue surviv
 
 ## The rescue and history
 
-- The text of the message comes from the war diary of the U-boat command for 16 and 17 September 1942.{% src bdu-1942-09 %} The game sends it on {{ e.date | day }}, unless the rescue mission changes the date.
+- The real order was given on 17 September 1942.{% src harvard-d630 %} The game sends it on {{ e.date | day }}, unless the rescue mission changes the date.
 - The game leaves out the order itself. The real one of 17 September forbade taking people from the water, righting lifeboats and giving out food or water.{% src harvard-d630 %}
-- It also leaves out a line from the diary which says that only Italians were to be taken on board.{% src bdu-1942-09 %}
 - The first message of U-156 in the mission follows the real one closely, down to the map square, the 1,500 prisoners, the 157 cubic metres of fuel and the 19 torpedoes.
 - *Annamite* was a small French warship of 660 tons. The game shows it as a large freighter.
 - The boats of the real Polar Bear group were taken off the rescue again by Dönitz and replaced by other boats. U-506 of Erich Würdemann, who is named in the messages of the game, did take part.

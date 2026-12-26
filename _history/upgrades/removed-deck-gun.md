@@ -1,6 +1,5 @@
 ---
 facts:
-  - { what: "Reason", game: "More speed under water", real: "There was no more need for the gun, and it could be used better elsewhere", same: "partly", src: [bdu-1943-06] }
-  - { what: "Whose choice", game: "The player's, at any time", real: "An order to all boats on 27 April 1943. Boats in the North Sea and the Mediterranean could ask to keep it", same: "no", src: [bdu-1943-06] }
+  - { what: "Reason", game: "More speed under water", real: "To save weight for more guns against aircraft", same: "partly", src: [wp-type-7] }
 ---
-The U-boat command decided on 14 November 1942 that boats of Type VII should carry more guns against aircraft in place of the deck gun. On 27 April 1943 it ordered all boats to give up their 8.8 cm guns.{% src bdu-1943-06 %}
+From the end of 1942 deck guns were taken off U-boats to save weight for more guns against aircraft. Boats in the Mediterranean were the last to lose theirs. In July 1944 some boats in the Baltic got them back to fight Soviet patrol boats.{% src wp-type-7 %}
