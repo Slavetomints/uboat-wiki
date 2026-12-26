@@ -374,3 +374,12 @@ wp-snorkel: { text: "Submarine snorkel. Wikipedia, read 26 December 2026.", link
 wp-blackmay: { text: "Black May (1943). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Black_May_(1943)" }
 historynet-suhren: { text: "Teddy Suhren's Last Patrol. HistoryNet, read 26 December 2026.", link: "https://historynet.com/teddy-suhrens-last-patrol/" }
 wp-bremen-arms: { text: "Coat of arms of Bremen. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Coat_of_arms_of_Bremen" }
+wp-105: { text: "10.5 cm SK C/32 naval gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/10.5_cm_SK_C/32_naval_gun" }
+wp-16in: { text: "BL 16-inch Mk I naval gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/BL_16-inch_Mk_I_naval_gun" }
+wp-14cm: { text: "14 cm/40 11th Year Type naval gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/14_cm/40_11th_Year_Type_naval_gun" }
+wp-t96: { text: "Type 96 25 mm AT/AA gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/Type_96_25_mm_AT/AA_gun" }
+wp-m1919: { text: "M1919 Browning machine gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/M1919_Browning_machine_gun" }
+wp-21k: { text: "45 mm anti-aircraft gun (21-K). Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/45_mm_anti-aircraft_gun_(21-K)" }
+wp-37c30: { text: "3.7 cm SK C/30. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/3.7_cm_SK_C/30" }
+wp-37in: { text: "QF 3.7-inch AA gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/QF_3.7-inch_AA_gun" }
+wp-bl6: { text: "BL 6-inch Mk VII naval gun. Wikipedia, read 26 December 2026.", link: "https://en.wikipedia.org/wiki/BL_6-inch_Mk_VII_naval_gun" }
