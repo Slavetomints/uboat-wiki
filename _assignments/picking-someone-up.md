@@ -4,14 +4,12 @@ data_id: "picking-someone-up"
 order: 7
 names: ["mission"]
 ---
-{% assign g = site.data.walk.data.asg %}{% assign a = page.data_id | find_row: "assignments" %}Bring escaped naval officers home from the Canadian coast. Look for their light signals at night and read the password.
+{% assign g = site.data.walk.data.asg %}{% assign a = page.data_id | find_row: "assignments" %}{% assign rules = site.data.rules.data %}
+**Picking someone up** is an assignment in <i>UBOAT</i> in which the boat fetches escaped German naval officers from the coast of Canada. The officers give light signals from the shore at night, and the message has to contain the password from the orders.
 
-## How it goes
+## Course
 
 <details class="spoilers"><summary>Spoilers</summary><div>
-<ul><li>Get within {{ g.pick_start_km }} km of the spot. The signals only start at night.</li>
-<li>Read the whole message. After it repeats you have {{ g.pick_hunt_min }} minutes before warships start hunting you.</li>
-<li>The message is a trap {{ a.trap }}% of the time. The word they flash is then not the one in your orders.</li>
-<li>If it is a trap, get more than {{ g.pick_leave_km }} km away without picking anyone up. The mission still counts as completed.</li>
-<li>If the word is right, leaving without them fails the mission. Four men come aboard.</li>
-<li>The hunt goes on until you are home. The coast is behind you after {{ g.pick_away_km | num }} km.</li></ul></div></details>
+<p>The signals start once the boat is within {{ g.pick_start_km }} km of the spot, and only at night. The message is in Morse code and repeats. After it has been shown in full, the boat has {{ g.pick_hunt_min }} minutes before warships begin to hunt it.</p>
+<p>In {{ a.trap }}% of all cases the message is a trap, and the word in it is not the one from the orders. The boat then has to get more than {{ g.pick_leave_km }} km away without picking anybody up, and the assignment counts as completed. If the word is right, four men come on board, and leaving without them fails the assignment.</p>
+<p>The hunt goes on until the boat is home. The coast counts as left behind after {{ g.pick_away_km | num }} km.</p></div></details>

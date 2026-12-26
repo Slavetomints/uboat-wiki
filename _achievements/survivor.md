@@ -4,9 +4,6 @@ data_id: "survivor"
 group: "Your boat"
 names: ["depth charges"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}{{ n.goal }} depth charges have to go off within {{ n.within | num }} m of you in one encounter. Then get away from every enemy group.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}{{ n.goal }} depth charges have to go off within {{ n.within | num }} m of the boat during one encounter, and the boat has to get away from every enemy group afterwards. The charges do not have to be close enough to do damage.
 
-## Good to know
-
-- The count goes back to 0 as soon as no enemies are near.
-- They don't have to be close enough to hurt you. [Diving deep](/how-it-works/diving-deep/) shows what they reach.
+The count goes back to zero as soon as there are no enemies near the boat. How far depth charges reach is on [Diving deep](/how-it-works/diving-deep/).

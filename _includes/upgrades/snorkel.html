@@ -1,0 +1,11 @@
+{% assign rules = site.data.rules.data %}{% assign g = page.data_id | find_row: "upgrades" %}
+The snorkel is a mast that brings in air from above the surface. With the mast up, the [diesel engines](/stations/diesel-engines/) can run while the boat is under water, which charges the batteries, and the air inside the boat is refreshed. It is worked with the [snorkel control lever](/stations/snorkel-control-lever/). The mast only works while the ordered depth is less than {{ rules.snorkel_depth }} m.
+
+## Being found
+
+The raised mast can be seen, and it can be found by radar. A radar needs a wavelength of {{ rules.mast_cm }} cm or shorter to pick it up. The only one is the {% for r in site.data.enemy_tech.data %}{% if r.wavelength_cm and r.wavelength_cm <= rules.mast_cm %}{{ r.id | ref: "enemy" }}{% endif %}{% endfor %}, which is carried by aircraft. All other radars find the boat only when its hull or conning tower is above the water. More on this is on [Radar and detectors](/how-it-works/radar-warning/).
+{% if g.stats.RadarDetectability < 1 %}
+The coating lowers how easily radar detects the mast to {{ g.stats.RadarDetectability | times: 100 | round }}% of that of the {{ "snorkel" | ref: "upgrades", "standard snorkel" }}. Since only one radar can detect a mast at all, the coating makes a difference against that radar alone. It does nothing against lookouts, who see both masts equally well.
+{% else %}
+The {{ "anti-radar-coated-snorkel" | ref: "upgrades" }} is harder to find for that radar.
+{% endif %}

@@ -5,10 +5,10 @@ group: "Sinking ships"
 pic: "ships/tribal-class"
 names: ["destroyers"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Sink {{ n.goal }} of them. The game keeps count in your Steam stats, so they can be spread over several campaigns.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The player has to sink {{ n.goal }} destroyers. The game keeps the count in the Steam statistics, so the ships can be sunk in different campaigns.
 
 ## Ships that count
 
-The game files class these as destroyers. Corvettes don't count.
+These classes are destroyers in the game. Corvettes and other small escorts do not count.
 
 {% assign t = site.data.ships.data | where: "category", "Destroyer" | where: "in_traffic", true %}<ul>{% for s in t %}{% unless s.built[0].country == "DE" %}<li>{{ s.id | ref: "ships" }}</li>{% endunless %}{% endfor %}</ul>

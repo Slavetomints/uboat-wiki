@@ -5,4 +5,4 @@ group: "Assignments"
 pic: "assignments/espionage"
 names: ["spy"]
 ---
-Finish the landing step of an {{ "espionage" | ref: "assignments", "Espionage" }} assignment. You get it as soon as the spy is ashore.
+It is given during an {{ "espionage" | ref: "assignments", "Espionage" }} assignment, as soon as the spy is ashore. The rest of the assignment does not have to be completed.

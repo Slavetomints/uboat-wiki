@@ -4,7 +4,7 @@ layout: default
 {% assign s = page.data_id | find_row: "aircraft" %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
-  {% include pic.html kind="aircraft" id=s.id alt=s.name %}
+  {% include subject.html kind="aircraft" id=s.id alt=page.title %}
   <dl><div><dt>Speed</dt><dd>{{ s.speed_kn | num }} knots, {{ s.speed_kmh | num }} km/h</dd></div>
   <div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>
   {% if s.crew > 0 %}<div><dt>Crew</dt><dd>{{ s.crew }}</dd></div>{% endif %}

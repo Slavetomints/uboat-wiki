@@ -4,12 +4,6 @@ model: T1
 names: [T1, G7a, steam torpedo]
 description: "G7a (T1) torpedo in UBOAT: three speed settings, five versions, prices, impact angles and early explosions."
 ---
-The G7a is the steam-powered torpedo. You choose one of three speeds, and the slower it runs the further it goes.
+{% assign rules = site.data.rules.data %}{% assign all = site.data.torpedoes.data | where: "model", page.model %}{% assign t = all[0] %}{% assign fast = t.settings | sort: "speed_kn" | last %}{% assign far = t.settings | sort: "range" | last %}The **G7a (T1)** is a torpedo in *UBOAT*, driven by steam. It is the only torpedo in the game with a choice of speeds: it runs {{ fast.range | num }} m at {{ fast.speed_kn }} knots, and up to {{ far.range | num }} m at its lowest speed of {{ far.speed_kn }} knots. There are {{ all.size }} versions, which differ in their pistol and in whether they can run a search pattern.
 
-{% assign rules = site.data.rules.data %}FAT and LUT versions run straight for the distance you set, then turn back and forth until they hit something or run out. You can set {{ rules.pattern_from | num }} to {{ rules.pattern_to | num }} m.
-
-<div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Before the first turn back</th><th class="n">Each leg after that</th><th class="n">Between legs</th></tr></thead><tbody>
-<tr><td>FAT</td><td class="n">{{ rules.fat.first }} m</td><td class="n">{{ rules.fat.leg | num }} m</td><td class="n">{{ rules.fat.apart }} m</td></tr>
-<tr><td>LUT</td><td class="n">{{ rules.lut.first }} m</td><td class="n">{{ rules.lut.leg }} m</td><td class="n">{{ rules.lut.apart }} m</td></tr></tbody></table></div>
-
-FAT legs follow the course the torpedo was on. A LUT first turns to the angle you set.
+{% include torpedo-patterns.html %}

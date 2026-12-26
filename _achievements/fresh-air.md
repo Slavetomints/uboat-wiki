@@ -4,12 +4,10 @@ data_id: "fresh-air"
 group: "Your boat"
 names: ["sea floor", "bottom"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Hit the sea floor with your deck deeper than {{ n.depth }} m while the displacement readout says {{ n.displacement }} or less. Then get back to the surface.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The boat has to hit the sea floor with its deck deeper than {{ n.depth }} m while the displacement shown is {{ n.displacement }} or less. Afterwards it has to get back to the surface.
 
-## Getting there
+## Conditions
 
-1. Go somewhere with the bottom a little deeper than {{ n.depth }} m, and shallower than your boat can take.
-2. Let the boat get heavy until it sinks to the bottom.
-3. Pump out, blow the tanks and surface.
+The place has to be a little deeper than {{ n.depth }} m, but not deeper than the boat can take. A boat sinks to the bottom when it takes in more water than its tanks can make up for. To rise again it has to pump the water out and blow its tanks.
 
-Every boat's limit is on its page, and [Diving deep](/how-it-works/diving-deep/) shows them side by side.
+The depth each boat can take is on [Diving deep](/how-it-works/diving-deep/).

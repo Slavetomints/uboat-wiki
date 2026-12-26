@@ -4,6 +4,7 @@ layout: default
 {% assign t = page.data_id | find_row: "enemy" %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
+  {% include device.html id=t.id alt=page.title %}
   <dl><div><dt>Kind</dt><dd>{{ t.kind }}</dd></div>
   {% if t.sonar_range %}<div><dt>Sonar range</dt><dd>{{ t.sonar_range | num }} m</dd></div>{% endif %}
   {% if t.hydrophone_range %}<div><dt>Hydrophone range</dt><dd>{{ t.hydrophone_range | num }} m</dd></div>{% endif %}

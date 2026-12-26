@@ -11,6 +11,6 @@ layout: default
 <blockquote>{{ p.text | paragraphs }}</blockquote>
 {{ content }}
 <h2>Getting it</h2>
-{% assign at = 0 %}{% if p.stage == "silver" %}{% assign at = 1 %}{% elsif p.stage == "gold" %}{% assign at = 2 %}{% endif %}<p>It is the reward for {{ p.objective | ref: "objectives" }}{% if o.grt %} at {{ o.grt[at] | num }} GRT sunk{% elsif o.kind == "PlantMines" %} at {{ o.counts[at] }} minefields laid{% elsif o.counts %} at {{ o.counts[at] }} assignments completed{% endif %}, open from {{ o.start | day }} to {% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}. It costs no skill points, and later recruits get it too.</p>
+{% assign at = 0 %}{% if p.stage == "silver" %}{% assign at = 1 %}{% elsif p.stage == "gold" %}{% assign at = 2 %}{% endif %}<p>It is the reward for {{ p.objective | ref: "objectives" }}{% if o.grt %} at {{ o.grt[at] | num }} GRT sunk{% elsif o.kind == "PlantMines" %} at {{ o.counts[at] }} minefields laid{% elsif o.counts %} at {{ o.counts[at] }} assignments completed{% endif %}, open from {{ o.start | day }} to {% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}. It costs no skill points, and officers who join the crew later get it as well.</p>
 {% include others.html list=site.perks title="Other reward skills" look="skills" kind="perks" %}
 </div></article>

@@ -5,9 +5,6 @@ group: "Sinking ships"
 pic: "ships/fishing-boat"
 names: ["ram", "ramming"]
 ---
-The last thing to damage the ship has to be your boat hitting it. You can torpedo or shell it first.
+The last damage to the ship has to come from the boat running into it. The ship can be damaged with torpedoes or shells before that.
 
-## Good to know
-
-- Pick something small that is already damaged.
-- With {{ "collision-damage" | ref: "settings" }} on, ramming damages your boat too.
+With the setting {{ "collision-damage" | ref: "settings" }} turned on, ramming damages the boat as well.

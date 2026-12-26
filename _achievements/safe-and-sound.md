@@ -4,7 +4,7 @@ data_id: "safe-and-sound"
 group: "Headquarters"
 names: ["submarine pens", "bunkers"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Start a campaign before {{ n.before | day }} and finish every pen below. Later starts never count.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The campaign has to begin before {{ n.before | day }}, and every submarine pen in the table below has to be built in it. A campaign with a later start can never earn the achievement.
 
 ## Pens that count
 

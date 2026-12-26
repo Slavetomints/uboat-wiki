@@ -4,13 +4,13 @@ layout: default
 {% assign s = page.data_id | find_row: "settings" %}{% assign real = site.data.calc.data.realism %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
-  <dl><div><dt>Choices</dt><dd>{% for o in s.options %}{{ o.name }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd></div><div><dt>Realism</dt><dd>{% if s.realism %}Counts{% else %}Doesn't count{% endif %}</dd></div></dl>
+  <dl><div><dt>Choices</dt><dd>{% for o in s.options %}{{ o.name }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd></div><div><dt>Realism</dt><dd>{% if s.realism %}Counts{% else %}Does not count{% endif %}</dd></div></dl>
 </aside>
 <div class="prose">
 {% if s.about.size > 0 %}<blockquote>{% for t in s.about %}<p>{{ t }}</p>{% endfor %}</blockquote>{% endif %}
 <h2>Choices</h2>
 {% assign words = false %}{% for o in s.options %}{% if o.text %}{% assign words = true %}{% endif %}{% endfor %}<div class="scroll"><table class="data"><thead><tr><th>Choice</th>{% if words %}<th>What the game says</th>{% endif %}{% if s.realism %}<th class="n">Realism points</th>{% endif %}</tr></thead><tbody>{% for o in s.options %}<tr><td>{{ o.name }}</td>{% if words %}<td>{{ o.text }}</td>{% endif %}{% if s.realism %}<td class="n">{{ o.points }}</td>{% endif %}</tr>{% endfor %}</tbody></table></div>
-{% if s.realism %}<p>Realism is all the points added up, divided by {{ real.full }}. The <a href="{{ '/calculators/realism/' | relative_url }}">Realism calculator</a> does the sum.</p>{% endif %}
+{% if s.realism %}<p>Realism is all the points added up, divided by {{ real.full }}. The <a href="{{ '/calculators/realism/' | relative_url }}">Realism calculator</a> works it out for any set of choices.</p>{% endif %}
 {% if s.table %}<h2>In numbers</h2>
 <div class="scroll"><table class="data"><thead><tr><th></th>{% for o in s.options %}<th class="n">{{ o.name }}</th>{% endfor %}</tr></thead><tbody>{% for r in s.table %}<tr>{% for v in r %}<td{% unless forloop.first %} class="n"{% endunless %}>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% endif %}
 {% if page.levels %}<h2>In numbers</h2>

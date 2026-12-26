@@ -3,6 +3,6 @@ title: "Detection feedback"
 data_id: "detection-feedback"
 names: ["option", "difficulty"]
 ---
-## What the times mean
+## Warning time
 
-This is how long you have between the warning and being found.
+The times in the table are the time between the warning on the screen and the moment the U-boat is detected. How enemies detect a U-boat in the first place is described in [Being found](/how-it-works/being-found/).

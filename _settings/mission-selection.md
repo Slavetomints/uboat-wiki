@@ -3,6 +3,6 @@ title: "Mission selection"
 data_id: "mission-selection"
 names: ["option", "difficulty"]
 ---
-## Getting more
+## Later additions
 
-{{ "additional-mission-choice-i" | ref: "reputation" }} and {{ "additional-mission-choice-ii" | ref: "reputation" }} each add one.
+The number can be raised during a campaign with two purchases at headquarters, {{ "additional-mission-choice-i" | ref: "reputation" }} and {{ "additional-mission-choice-ii" | ref: "reputation" }}. Each adds one choice.

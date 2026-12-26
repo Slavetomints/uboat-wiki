@@ -5,4 +5,4 @@ names: ["option", "difficulty"]
 ---
 ## Achievements
 
-Tonnage counts for {{ "15000-grt" | ref: "achievements" }}, {{ "40000-grt" | ref: "achievements" }} and {{ "86700-grt" | ref: "achievements" }}.
+Three achievements count the tonnage a player is credited with: {{ "15000-grt" | ref: "achievements" }}, {{ "40000-grt" | ref: "achievements" }} and {{ "86700-grt" | ref: "achievements" }}.

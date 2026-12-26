@@ -3,8 +3,6 @@ title: "Port menu"
 data_id: "port-menu"
 names: ["option"]
 ---
-## What each one does
+## Difference between the choices
 
-- Automatic opens the port menu by itself when you dock.
-- Manual leaves it to the button.
-- Disabled hides the button as well.
+On Automatic, the port menu opens by itself when the U-boat docks. On Manual it opens only with its button. On Disabled the button is hidden as well.

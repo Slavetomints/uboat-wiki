@@ -1,0 +1,6 @@
+{% assign g = page.data_id | find_row: "upgrades" %}
+A radar detector picks up the signal of enemy radars and sounds a warning through the loudspeakers of the boat. The warning repeats faster and louder as the radar comes closer.
+
+An officer works the detector from the [listening room](/stations/listening-room/), and it only works with the boat on the surface. Fog and rain shorten its range. The crew can take the antenna down and put it back up, and the detector does nothing while it is down.
+
+Whether it hears a radar depends on two things. The radar has to be within {{ g.stats.RadarDetectorRange | divided_by: 1000 | num }} km, and its wavelength has to be {{ g.stats.RadarDetectorWavelength | num }} cm or longer. The enemy moves to shorter wavelengths during the war, as described on [Radar and detectors](/how-it-works/radar-warning/).

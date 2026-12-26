@@ -3,6 +3,6 @@ title: "Hardcore aiming mode"
 data_id: "hardcore-aiming-mode"
 names: ["option", "difficulty"]
 ---
-## Aiming yourself
+## Aiming by hand
 
-The [Torpedo aiming calculator](/calculators/torpedo-aiming/) works out a shot from what you read off the periscope.
+With this setting the course, speed and distance of the target have to be measured and entered by the player. The [Torpedo aiming calculator](/calculators/torpedo-aiming/) works out a shot from values read off the periscope.

@@ -3,6 +3,6 @@ title: "Travel system"
 data_id: "travel-system"
 names: ["option", "difficulty"]
 ---
-## Loading in port
+{% assign rules = site.data.rules.data %}## Loading in port
 
-{% assign rules = site.data.rules.data %}On Realistic, loading one torpedo in port takes {{ rules.load_hours }} hours. The [Loadout calculator](/calculators/loadout/) adds it all up.
+The setting also changes the time that work in port takes. On Realistic, loading one torpedo takes {{ rules.load_hours }} hours. The [Loadout calculator](/calculators/loadout/) adds up the time for a whole loadout.

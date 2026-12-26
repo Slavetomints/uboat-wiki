@@ -5,9 +5,4 @@ group: "Assignments"
 pic: "banners/britain-minelaying"
 names: ["mines"]
 ---
-Finish any minelaying assignment.
-
-## Where they come from
-
-- {{ "britain-minelaying" | ref: "objectives" }}
-- {{ "african-minelaying" | ref: "objectives" }}
+It is given for completing any minelaying assignment. These assignments belong to two campaign objectives, {{ "britain-minelaying" | ref: "objectives" }} and {{ "african-minelaying" | ref: "objectives" }}.

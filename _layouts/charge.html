@@ -4,6 +4,7 @@ layout: default
 {% assign c = page.data_id | find_row: "enemy" %}{% assign rules = site.data.rules.data %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
+  {% include device.html id=c.id alt=page.title %}
   <dl>{% if c.british_from %}<div><dt>British from</dt><dd>{{ c.british_from | day }}</dd></div>{% endif %}
   {% if c.max_depth %}<div><dt>Deepest</dt><dd>{{ c.max_depth | num }} m</dd></div>{% endif %}
   <div><dt>Blast radius at the surface</dt><dd>{{ c.blast | num }} m</dd></div>

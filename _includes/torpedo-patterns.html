@@ -1,0 +1,5 @@
+<h2 id="fat-and-lut">FAT and LUT</h2>
+<p>The FAT and LUT versions carry a steering device for shots into convoys. The torpedo first runs straight for a distance set before launch, between {{ rules.pattern_from | num }} and {{ rules.pattern_to | num }} m. After that it turns back and forth in long parallel legs until it hits something or runs out of power, so a torpedo that misses its target can still hit another ship. The legs of a FAT follow the course the torpedo was already on. A LUT first turns to an angle that is set before launch, and its legs are shorter and closer together.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Before the first turn back</th><th class="n">Each leg after that</th><th class="n">Between legs</th></tr></thead><tbody>
+<tr><td>FAT</td><td class="n">{{ rules.fat.first }} m</td><td class="n">{{ rules.fat.leg | num }} m</td><td class="n">{{ rules.fat.apart }} m</td></tr>
+<tr><td>LUT</td><td class="n">{{ rules.lut.first }} m</td><td class="n">{{ rules.lut.leg }} m</td><td class="n">{{ rules.lut.apart }} m</td></tr></tbody></table></div>

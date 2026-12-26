@@ -4,7 +4,7 @@ layout: default
 {% assign g = page.data_id | find_row: "upgrades" %}{% assign p = nil %}{% if g.project %}{% assign p = g.project | find_row: "projects" %}{% endif %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
-  {% include pic.html kind="gear" id=g.id alt=g.name %}
+  {% include device.html kind="gear" id=g.id alt=g.name %}
   <dl><div><dt>Kind</dt><dd>{{ g.kind }}</dd></div>
   {% if g.stats.RadarDetectorRange %}<div><dt>Range</dt><dd>{{ g.stats.RadarDetectorRange | divided_by: 1000 | num }} km</dd></div><div><dt>Shortest wavelength</dt><dd>{{ g.stats.RadarDetectorWavelength | num }} cm</dd></div>{% endif %}
   {% if g.stats.HydrophoneRange %}<div><dt>Range</dt><dd>{{ g.stats.HydrophoneRange | divided_by: 1000 | num }} km</dd></div>{% endif %}{% if g.stats.EnergyCapacityGain %}<div><dt>Battery capacity</dt><dd>+{{ g.stats.EnergyCapacityGain | times: 100 | round }}%</dd></div>{% endif %}{% if g.stats.CrewProtection %}<div><dt>Crew protection</dt><dd>{{ g.stats.CrewProtection | times: 100 | round }}%</dd></div>{% endif %}
@@ -16,6 +16,7 @@ layout: default
 <div class="prose">
 <blockquote>{{ g.text | paragraphs }}</blockquote>
 {{ content }}
+{% assign has_icon = g.id | art: "gear" %}{% if has_icon %}{% assign eq = g.id | prepend: "eq-" %}{% include model.html id=eq alt=g.name %}{% endif %}
 {% if g.kind == "Radar detectors" %}<h2>What it hears</h2>
 <p>It hears a radar when the radar's wavelength is {{ g.stats.RadarDetectorWavelength | num }} cm or longer.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Radar</th><th>Carried by</th><th class="n">Wavelength</th><th class="n">Radar range</th><th>Heard</th></tr></thead><tbody>

@@ -6,12 +6,26 @@ layout: default
 <aside class="sheet" aria-label="Facts">
   {% include pic.html kind="holidays" id=h.id alt="" %}
   <dl><div><dt>Lasts</dt><dd>{{ h.days }} days</dd></div><div><dt>Cost</dt><dd>{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</dd></div>
-  <div><dt>From</dt><dd>{% if h.ports.size > 0 %}{{ h.ports | refs: "ports" }}{% else %}Any home port{% endif %}</dd></div></dl>
+  <div><dt>From</dt><dd>{% if h.ports.size > 0 %}{{ h.ports | refs: "ports" }}{% else %}Any home port except Penang{% endif %}</dd></div></dl>
 </aside>
 <div class="prose">
+{% if h.text %}<blockquote>{{ h.text | paragraphs }}</blockquote>{% endif %}
+<p>Holidays are taken in port between patrols. The campaign moves on by {{ h.days }} days while the crew is away, so projects at headquarters and dated events go on without the boat. {% if h.price > 0 %}The price is paid from the budget of the boat, and is the same for any size of crew.{% else %}It is one of the short holidays that every campaign offers for free, and it gives nothing apart from the rest itself.{% endif %}</p>
 {{ content }}
 <h2>What it gives</h2>
-<ul><li>Officers come back with 100% energy.</li>{% if h.rested_days > 0 %}<li>Fatigue only starts again {{ h.rested_days }} days after it ends.</li>{% else %}<li>Fatigue starts again as soon as it ends.</li>{% endif %}{% if h.discipline > 0 %}<li>Discipline rises during it and for {{ rules.holiday_lasts }} days after.</li>{% endif %}{% if h.fatigue_percent < 0 %}<li>Officers tire {{ h.fatigue_percent | abs }}% slower for {{ rules.holiday_lasts }} days after it.</li>{% endif %}{% if h.xp_percent > 0 %}<li>Every officer gets {{ h.xp_percent }}% more XP, counted from what they earned on the last patrol.</li>{% endif %}{% if h.project_speed_percent > 0 %}<li>Headquarters projects run {{ h.project_speed_percent }}% faster while it lasts.</li>{% endif %}</ul>
+<table class="data"><thead><tr><th>Effect</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Energy of the officers when they return</td><td>100%</td></tr>
+<tr><td>Stress</td><td>Goes back to 0%</td></tr>
+<tr><td>Fatigue starts again</td><td>{% if h.rested_days > 0 %}{{ h.rested_days }} days after the holiday{% else %}As soon as the holiday ends{% endif %}</td></tr>
+<tr><td>Discipline</td><td>{% if h.discipline > 0 %}Rises during the holiday and for {{ rules.holiday_lasts }} days after{% else %}No change{% endif %}</td></tr>
+<tr><td>How fast officers tire</td><td>{% if h.fatigue_percent < 0 %}{{ h.fatigue_percent | abs }}% slower for {{ rules.holiday_lasts }} days after{% else %}No change{% endif %}</td></tr>
+<tr><td>Extra XP for every officer</td><td>{% if h.xp_percent > 0 %}{{ h.xp_percent }}% of what they earned on the last patrol{% else %}None{% endif %}</td></tr>
+<tr><td>Projects at headquarters</td><td>{% if h.project_speed_percent > 0 %}{{ h.project_speed_percent }}% faster during the holiday{% else %}No change{% endif %}</td></tr>
+</tbody></table>
+<h2>Next to the others</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Holiday</th><th class="n">Days</th><th class="n">Price</th><th class="n">Rested after</th><th>Discipline</th><th class="n">Tire slower</th><th class="n">Extra XP</th><th class="n">Faster projects</th></tr></thead><tbody>
+{% for o in site.data.holidays.data %}<tr{% if o.id == h.id %} class="this"{% endif %}><td>{% if o.id == h.id %}{{ o.name }}{% else %}{{ o.id | ref: "holidays" }}{% endif %}</td><td class="n">{{ o.days }}</td><td class="n">{% if o.price == 0 %}Free{% else %}{{ o.price | num }}{% endif %}</td><td class="n">{{ o.rested_days }} days</td><td>{% if o.discipline > 0 %}Rises{% else %}No change{% endif %}</td><td class="n">{{ o.fatigue_percent | abs }}%</td><td class="n">{{ o.xp_percent }}%</td><td class="n">{{ o.project_speed_percent }}%</td></tr>
+{% endfor %}</tbody></table></div>
 {% if h.price > 0 %}<h2>Paying less</h2>
 <p>The {{ "ace" | ref: "perks" }} skill takes {{ ace.does.holidays }}% off, which makes it {{ h.price | times: 2 | divided_by: 3 | num }}.</p>{% endif %}
 {% include others.html list=site.holidays title="Other holidays" look="photos" kind="holidays" %}

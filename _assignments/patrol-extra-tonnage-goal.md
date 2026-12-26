@@ -4,14 +4,15 @@ data_id: "patrol-extra-tonnage-goal"
 order: 2
 names: ["mission"]
 ---
-{% assign rules = site.data.rules.data %}Some {{ "patrol" | ref: "assignments", "patrols" }} have a second goal: sink enough merchant tonnage. It is optional and pays on top.
+{% assign g = site.data.walk.data.asg %}{% assign a = page.data_id | find_row: "assignments" %}{% assign rules = site.data.rules.data %}
+The **extra tonnage goal** is a second goal that some {{ "patrol" | ref: "assignments", "patrols" }} have in <i>UBOAT</i>. It asks for a certain tonnage of enemy merchant ships to be sunk. The goal is optional, and the patrol can be completed without it.
 
-## How much
+## Tonnage
 
 <table class="data"><thead><tr><th></th><th class="n">Easy</th><th class="n">Medium</th><th class="n">Hard</th></tr></thead><tbody>
-{% for p in site.data.patrols.data %}{% if p.name contains "tonnage" %}<tr><td>{{ p.name }}</td>{% for v in p.values %}<td class="n">{{ v | num }} {% if p.name contains "Distance" %}km{% else %}GRT{% endif %}</td>{% endfor %}</tr>
+{% for p in site.data.patrols.data %}{% if p.name contains "tonnage" %}<tr><td>{{ p.name }}</td>{% for v in p.values %}<td class="n">{{ v | num }} GRT</td>{% endfor %}</tr>
 {% endif %}{% endfor %}</tbody></table>
 
-## The reward
+## Reward
 
-It gives the reputation {{ rules.patrol_reputation_percent }}% of the time and a new officer the rest of the time.
+A boat that reaches the goal is rewarded on top of the pay for the patrol. The reward is the reputation in the table below {{ rules.patrol_reputation_percent }}% of the time, and a new officer the rest of the time.

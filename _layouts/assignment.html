@@ -12,11 +12,11 @@ layout: default
 {{ content }}
 <h2>Pay</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Assignment difficulty</th><th class="n">Budget</th><th class="n">Reputation</th><th class="n">XP</th></tr></thead><tbody>{% for h in hard %}{% assign i = forloop.index0 %}<tr><td>{{ h }}</td><td class="n"><span class="cash">{{ a.budget[i] | num }}</span></td><td class="n">{% if a.reputation[i] > 0 %}{{ a.reputation[i] }}{% else %}None{% endif %}</td><td class="n">{% if a.xp %}{{ a.xp[i] }}{% else %}None{% endif %}</td></tr>{% endfor %}</tbody></table></div>
-<p>This difficulty belongs to the assignment, not to your settings.{% if a.id == "patrol" %} The reputation comes from the extra tonnage goal, if it has one.{% endif %}</p>
-{% if a.steps %}<h2>What you are told to do</h2>
+<p>The difficulty is that of the assignment itself and has nothing to do with the settings of the game.{% if a.id == "patrol" %} The reputation comes from the extra tonnage goal, if it has one.{% endif %}</p>
+{% if a.steps %}<h2>Goals shown in the game</h2>
 <ol>{% for t in a.steps %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
 {% if a.odds %}<h2>How often it comes up</h2>
-<p>It depends on the {{ "mission-types" | ref: "settings" }} setting. This is the chance each time headquarters makes up a new assignment.</p>
+<p>Apart from fixed assignments, headquarters makes up new ones at random. How often this kind is picked depends on the setting {{ "mission-types" | ref: "settings" }}. The table gives the chance for each new assignment.</p>
 <table class="data"><thead><tr><th class="n">Varied</th><th class="n">Mostly routine</th><th class="n">Routine</th></tr></thead><tbody><tr>{% for x in a.odds %}<td class="n">{{ x }}%</td>{% endfor %}</tr></tbody></table>{% endif %}
 {% include others.html list=site.assignments title="Other assignments" look="photos" kind="assignments" %}
 </div></article>

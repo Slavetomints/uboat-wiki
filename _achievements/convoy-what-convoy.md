@@ -5,11 +5,10 @@ group: "Sinking ships"
 pic: "ships/large-freighter-01"
 names: ["whole convoy"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The convoy needs at least {{ n.ships }} ships at the moment you reach it, and your boat has to be the last to hit every one of them.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}A whole convoy has to be sunk. It needs at least {{ n.ships }} ships at the moment the boat reaches it, and the boat has to be the last to hit every one of them.
 
-## Good to know
+## What counts
 
-- Ships that leave the convoy still have to be sunk.
-- Escorts count as ships of the convoy.
-- Docking wipes the count, so do it in one patrol.
-- A convoy that is just big enough is the easiest. The {{ "size-of-convoys" | ref: "settings" }} setting makes them bigger.
+Escorts count as ships of the convoy. Ships that leave the convoy during the fight still have to be sunk. The count is lost when the boat docks, so the whole convoy has to go down in one patrol.
+
+The number of ships in a convoy depends on the setting {{ "size-of-convoys" | ref: "settings" }}.

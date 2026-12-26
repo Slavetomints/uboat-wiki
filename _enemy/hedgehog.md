@@ -8,6 +8,8 @@ sources: { Stats: [data, code], When it arrives: [data], Ships that can carry it
 {% assign rules = site.data.rules.data %}{% assign h = "hedgehog-projectile" | find_row: "enemy" %}
 The **Hedgehog** is a launcher on the bow of some escorts that throws {{ rules.hedgehog_bombs }} small bombs ahead of the ship at once. Depth charges are dropped behind an escort, after it has passed over the boat. The Hedgehog attacks a boat that is still in front of it.
 
+{% include model.html id="eq-hedgehog-launcher" alt="Hedgehog launcher" %}{% include model.html id="eq-hedgehog-projectile" alt="Hedgehog bomb" %}
+
 ## Stats
 
 The damage is for each bomb of the salvo.

@@ -213,6 +213,15 @@
   "join_after": 3,
   "mines": 18,
   "mines_ii": 9,
+  "persuade": {
+   "Normal": 25,
+   "Armed": 35,
+   "PersonalSkills": 35,
+   "Armed_PersonalSkills": 50
+  },
+  "gun_drag_m": 4,
+  "hydro_arc": 175,
+  "hydro_fade": 15,
   "holiday_lasts": 10,
   "patrol_reputation_percent": 70
  }

@@ -1,0 +1,125 @@
+{
+ "game_build": "24913406",
+ "data": [
+  {
+   "id": "admiral-hipper",
+   "caption": "<i>Admiral Hipper</i> on trials in 1939",
+   "credit": "Bundesarchiv, DVM 10 Bild-23-63-24",
+   "licence": "CC BY-SA 3.0 DE",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-63-24,_Schwerer_Kreuzer_%22Admiral_Hipper%22.jpg",
+   "size": [
+    800,
+    535
+   ]
+  },
+  {
+   "id": "ms-rio-de-janeiro",
+   "caption": "<i>Rio de Janeiro</i> on the river Scheldt, between 1914 and 1939",
+   "credit": "Louis Claes, Museum aan de Stroom, Antwerp",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_(1914)_River_Scheldt_AS.1968.001.0469.jpg",
+   "size": [
+    1000,
+    665
+   ]
+  },
+  {
+   "id": "casablanca-class",
+   "caption": "USS <i>Casablanca</i> on 2 March 1945",
+   "credit": "US Navy, 80-G-320296",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Casablanca_(CVE-55)_underway_at_sea_on_2_March_1945_(80-G-320296).jpg",
+   "size": [
+    768,
+    498
+   ]
+  },
+  {
+   "id": "benson-class",
+   "caption": "USS <i>Meade</i>, a ship of the class, off New York on 20 June 1942",
+   "credit": "US Navy, 19-N-30842",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Meade_(DD-602)_off_New_York_City_on_20_June_1942_(19-N-30842).jpg",
+   "size": [
+    1000,
+    597
+   ]
+  },
+  {
+   "id": "allen-m-sumner-class",
+   "caption": "USS <i>Lyman K. Swenson</i>, a ship of the class, in Manila Bay in 1955",
+   "credit": "Bill Burch, US Navy",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Lyman_K._Swenson_(DD-729)_underway_in_Manila_Bay,_in_1955.jpg",
+   "size": [
+    640,
+    512
+   ]
+  },
+  {
+   "id": "gnevny-class",
+   "caption": "The Soviet destroyer <i>Razumny</i>, a ship of the class, in March 1944",
+   "credit": "Imperial War Museum, A 22471",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Razumny_A_22471.jpg",
+   "size": [
+    800,
+    585
+   ]
+  },
+  {
+   "id": "pby-5a-catalina",
+   "caption": "A PBY-5A of the US Navy in the Aleutian Islands in March 1943",
+   "credit": "US Navy, 80-G-K-8145",
+   "licence": "public domain",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:PBY-5A_VP-61_Aleutians_Mar_1943.jpg",
+   "size": [
+    962,
+    800
+   ]
+  },
+  {
+   "id": "catalina-mk-iii",
+   "caption": "A Catalina Mk IIIA of the Royal Air Force",
+   "credit": "San Diego Air and Space Museum",
+   "licence": "no known copyright restrictions",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Consolidated_PBY-5A_(Catalina_Mk.IIIA)_FP529_ISM_CH5948_(15726279234).jpg",
+   "size": [
+    1000,
+    713
+   ]
+  },
+  {
+   "id": "mk-ia-catalina",
+   "caption": "An early Catalina of No. 240 Squadron of the Royal Air Force",
+   "credit": "San Diego Air and Space Museum",
+   "licence": "no known copyright restrictions",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Consolidated_28-5ME_Catalina_Mk.I_AM269_240_Sqd._BN-K_ISM_CH2448_(15726283974).jpg",
+   "size": [
+    1000,
+    661
+   ]
+  },
+  {
+   "id": "gst",
+   "caption": "A GST of the Black Sea Fleet",
+   "credit": "San Diego Air and Space Museum",
+   "licence": "no known copyright restrictions",
+   "licence_url": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Consolidated_Model_28_license_built_GST_Black_Sea_VVS_(16162789239).jpg",
+   "size": [
+    1000,
+    637
+   ]
+  }
+ ]
+}

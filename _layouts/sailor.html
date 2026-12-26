@@ -12,8 +12,8 @@ layout: default
 {{ content }}
 <h2>By number of sailors</h2>
 <div class="scroll"><table class="data"><thead><tr><th>Sailors with it</th>{% for c in s.counts %}<th class="n">{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for d in s.does %}<tr><td>{{ d[0] }}</td>{% for v in d[1] %}<td class="n">{{ v }}%</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
-<p>Wounded sailors don't count, and more than {{ rules.sailor_max }} add nothing.</p>
+<p>Wounded sailors are not counted. The effect stops growing at {{ rules.sailor_max }} sailors.</p>
 <h2>Getting it</h2>
-<p>The crew gets 1 point for every {{ s.crew_xp }} crew XP. Each point gives one sailor a speciality.</p>
+<p>The crew gets 1 point for every {{ s.crew_xp }} crew XP. Each point gives one sailor a speciality, and there are {{ site.data.sailors.data.size }} to choose from.</p>
 {% include others.html list=site.sailors title="Other specialities" look="skills" kind="sailors" %}
 </div></article>

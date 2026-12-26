@@ -5,4 +5,4 @@ names: ["option", "difficulty"]
 ---
 ## Skills
 
-{{ "focus" | ref: "crew" }} and {{ "bullseye" | ref: "perks" }} steady the view further.
+Two officer skills steady the view as well: the leader skill {{ "focus" | ref: "crew" }} and the reward skill {{ "bullseye" | ref: "perks" }}.

@@ -15,6 +15,9 @@ module Sources
 
   def run(site)
     @kinds = site.data["sources"]["kinds"].merge(site.data["history_sources"] || {}) { |k, *| raise "source #{k} is in both files" }
+    site.data["photos"]["data"].each do |q|
+      @kinds["photo:#{q["id"]}"] = { "text" => "Photo: #{q["caption"].gsub(/<[^>]+>/, "")}. #{q["credit"]}. #{q["licence"].sub(/\A[a-z]/, &:upcase)}. Wikimedia Commons.", "link" => q["page"] }
+    end
     @defaults = site.data["sources"]["defaults"]
     @build = site.config["game_build"]
     (site.pages + site.documents).each do |d|
@@ -23,7 +26,8 @@ module Sources
       wanted = d.data["sources"] || @defaults[part(d)] || {}
       list = []
       d.output = d.output.sub(BODY) { "<!--body-->#{mark($1, wanted, list, d.url, own: d.data["sources"])}<!--/body-->" }
-      list << "art" if d.output[BODY, 1].include?("/assets/img/") && !list.include?("art")
+      list << "art" if d.output[BODY, 1].match?(%r{/assets/img/(?!photos/)}) && !list.include?("art")
+      list.concat(d.output[BODY, 1].scan(%r{/assets/img/photos/([a-z0-9-]+)\.webp}).map { |(id)| "photo:#{id}" }.uniq)
       d.output = d.output.sub("<!--sources-->") { block(list, site) }
     end
   end

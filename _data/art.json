@@ -1158,6 +1158,150 @@
     1400,
     386
    ],
+   "eq-37-mm-sk-c30-forward-quarter": [
+    1070,
+    734
+   ],
+   "eq-37-mm-sk-c30-forward-side": [
+    1070,
+    515
+   ],
+   "eq-37-mm-sk-c30-quarter": [
+    1070,
+    734
+   ],
+   "eq-37-mm-sk-c30-side": [
+    1070,
+    515
+   ],
+   "eq-artillery-8-8-cm-quarter": [
+    1070,
+    503
+   ],
+   "eq-artillery-8-8-cm-side": [
+    1070,
+    389
+   ],
+   "eq-barbette-emplacement-bl-6-inch-mk-vii-quarter": [
+    1070,
+    483
+   ],
+   "eq-barbette-emplacement-bl-6-inch-mk-vii-side": [
+    1070,
+    211
+   ],
+   "eq-casemated-emplacement-bl-6-inch-mk-vii-quarter": [
+    1070,
+    722
+   ],
+   "eq-casemated-emplacement-bl-6-inch-mk-vii-side": [
+    1070,
+    352
+   ],
+   "eq-fumb-1-metox-quarter": [
+    301,
+    900
+   ],
+   "eq-fumb-1-metox-side": [
+    35,
+    900
+   ],
+   "eq-fumb-10-borkum-quarter": [
+    407,
+    900
+   ],
+   "eq-fumb-10-borkum-side": [
+    399,
+    900
+   ],
+   "eq-fumb-26-tunis-quarter": [
+    418,
+    900
+   ],
+   "eq-fumb-26-tunis-side": [
+    248,
+    900
+   ],
+   "eq-fumb-7-naxos-i-quarter": [
+    472,
+    900
+   ],
+   "eq-fumb-7-naxos-i-side": [
+    285,
+    900
+   ],
+   "eq-generic-gun-2-0-cm-quarter": [
+    1070,
+    745
+   ],
+   "eq-generic-gun-2-0-cm-side": [
+    1070,
+    441
+   ],
+   "eq-ghg-balkon-quarter": [
+    1070,
+    696
+   ],
+   "eq-ghg-balkon-side": [
+    1069,
+    471
+   ],
+   "eq-hedgehog-launcher-quarter": [
+    782,
+    900
+   ],
+   "eq-hedgehog-launcher-side": [
+    950,
+    900
+   ],
+   "eq-hedgehog-projectile-quarter": [
+    351,
+    900
+   ],
+   "eq-hedgehog-projectile-side": [
+    424,
+    900
+   ],
+   "eq-mark-vii-depth-charge-quarter": [
+    1070,
+    750
+   ],
+   "eq-mark-vii-depth-charge-side": [
+    1070,
+    485
+   ],
+   "eq-mark-vii-heavy-depth-charge-quarter": [
+    1070,
+    750
+   ],
+   "eq-mark-vii-heavy-depth-charge-side": [
+    1070,
+    485
+   ],
+   "eq-mark-vii-upgraded-depth-charge-quarter": [
+    1070,
+    750
+   ],
+   "eq-mark-vii-upgraded-depth-charge-side": [
+    1070,
+    485
+   ],
+   "eq-turm-0-quarter": [
+    981,
+    900
+   ],
+   "eq-turm-0-side": [
+    1068,
+    493
+   ],
+   "eq-turret-emplacement-bl-6-inch-mk-vii-quarter": [
+    1070,
+    647
+   ],
+   "eq-turret-emplacement-bl-6-inch-mk-vii-side": [
+    1070,
+    348
+   ],
    "f-class-quarter": [
     1259,
     900

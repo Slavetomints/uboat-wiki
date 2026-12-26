@@ -4,12 +4,11 @@ data_id: "thrifty"
 names: ["Thrifty"]
 sources: {"Lead": ["text", "code"], "All": ["data", "code"]}
 ---
-A major repair that used up a replacement part gives scrap back. A {{ "salvager" | ref: "crew" }} turns scrap into new parts.
+{% assign rules = site.data.rules.data %}{% assign fx = site.data.station_rules.data %}
+Major repairs use up a {{ "replacement-parts" | ref: "supplies", "replacement part" }}. When this officer finishes such a repair, some scrap is left over. An officer with the skill {{ "salvager" | ref: "crew" }} can turn scrap into new parts.
 
 ## At the command station
 
-Sailors with this officer guard the boat's devices better than those of other engineers and radiomen. Damage from sea pressure becomes less likely. For blasts the same number works the other way round, and devices take more damage. This comes from the game's code and has not been checked in the running game.
+Sailors who come to the [command station](/stations/command-station/) with this officer guard the devices of the boat better than those of other engineers and radiomen. Damage from sea pressure becomes less likely. For explosions the same number works the other way round, and devices take more damage. This was read from the game's code and has not been tested in the running game.
 
-<div class="scroll"><table class="data"><thead><tr><th class="n">Extra sailors</th><th>Sea pressure, Mechanic</th><th>Sea pressure, other engineers and radiomen</th><th>Blasts, Mechanic</th><th>Blasts, others</th></tr></thead><tbody>{% for g in site.data.station_rules.data.guard %}<tr><td class="n">{{ g.sailors }}</td><td>{{ g.sea_mechanic | round }}% less likely</td><td>{{ g.sea | round }}% less likely</td><td>{{ g.blast_mechanic | round }}% more damage</td><td>{{ g.blast | round }}% more damage</td></tr>{% endfor %}</tbody></table></div>
-
-See [Command station](/stations/command-station/).
+<div class="scroll"><table class="data"><thead><tr><th class="n">Extra sailors</th><th>Sea pressure, Mechanic</th><th>Sea pressure, other engineers and radiomen</th><th>Explosions, Mechanic</th><th>Explosions, others</th></tr></thead><tbody>{% for g in fx.guard %}<tr><td class="n">{{ g.sailors }}</td><td>{{ g.sea_mechanic | round }}% less likely</td><td>{{ g.sea | round }}% less likely</td><td>{{ g.blast_mechanic | round }}% more damage</td><td>{{ g.blast | round }}% more damage</td></tr>{% endfor %}</tbody></table></div>

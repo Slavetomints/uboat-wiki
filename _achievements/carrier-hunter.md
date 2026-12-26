@@ -5,7 +5,7 @@ group: "Sinking ships"
 pic: "ships/bogue-class"
 names: ["aircraft carrier", "escort carrier"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Sink {{ n.goal }} of them. The game keeps count in your Steam stats, so they can be spread over several campaigns. Each one has to come from a convoy.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The player has to sink {{ n.goal }} aircraft carriers, and each one has to come from a convoy. The game keeps the count in the Steam statistics, so the ships can be sunk in different campaigns.
 
 ## Carriers
 

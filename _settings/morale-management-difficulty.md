@@ -3,6 +3,6 @@ title: "Morale management difficulty"
 data_id: "morale-management-difficulty"
 names: ["option", "difficulty"]
 ---
-## More
+## Effects on the crew
 
-What moves discipline and stress is on [Stress and discipline](/how-it-works/stress-and-discipline/).
+The events that raise and lower discipline and stress, and what happens when either gets out of hand, are described in [Stress and discipline](/how-it-works/stress-and-discipline/).

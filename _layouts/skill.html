@@ -19,4 +19,9 @@ layout: default
 {% for l in site.data.levels.data %}{% if l.level > 0 %}<tr{% if s.tier == "Advanced" and l.level == rules.advanced_skill_level %} class="this"{% endif %}><td class="n">{{ l.level }}</td><td class="n">{{ l.xp | num }}</td><td class="n">{{ l.level | minus: 1 }}</td></tr>{% endif %}{% endfor %}</tbody></table>{% endunless %}
 <h2>{% if s.starting %}{{ s.role }} skills{% else %}Other {{ s.role | downcase }} skills{% endif %}</h2>
 <ul class="cards skills">{% for o in site.data.skills.data %}{% if o.role == s.role and o.id != s.id and o.starting == false %}{% assign u = o.id | ref: "crew" %}<li><span class="art">{% include pic.html kind="skills" id=o.id alt="" %}</span><span>{{ u }}</span></li>{% endif %}{% endfor %}</ul>{% endif %}
+{% if s.tier == "Personal" %}{% assign all = site.data.skills.data | where: "tier", "Personal" | sort: "chance" | reverse %}{% assign sum = 0 %}{% for o in all %}{% assign sum = sum | plus: o.chance %}{% endfor %}<h2>How common it is</h2>
+<p>An officer has one personal skill, which the game picks at random. Some skills are picked more often than others. The table gives the chance of each for an officer who is not the skipper. The skipper cannot get {{ "connections" | ref: "crew" }} or {{ "specialist" | ref: "crew" }}, which makes each of the other skills slightly more likely. {{ "cook" | ref: "crew" }} becomes a hundred times rarer once somebody in the crew has it.</p>
+<table class="data"><thead><tr><th>Personal skill</th><th class="n">Chance</th></tr></thead><tbody>
+{% for o in all %}<tr{% if o.id == s.id %} class="this"{% endif %}><td>{% if o.id == s.id %}{{ o.name }}{% else %}{{ o.id | ref: "crew" }}{% endif %}</td><td class="n">{{ o.chance | times: 100.0 | divided_by: sum | round: 1 | num }}%</td></tr>
+{% endfor %}</tbody></table>{% endif %}
 </div></article>

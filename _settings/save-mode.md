@@ -5,4 +5,4 @@ names: ["option"]
 ---
 ## Ports only
 
-You can only save while docked. That goes for quick saves too.
+On this choice the game can only be saved while the U-boat is docked. The limit also applies to quick saves.

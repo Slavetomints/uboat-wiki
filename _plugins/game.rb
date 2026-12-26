@@ -180,10 +180,17 @@ module Game
           items = list.map do |r|
             file = folder == "renders" ? "#{r["id"]}-quarter" : r["id"]
             from = Array(folder).find { |f| site.data["art"]["data"].dig(f, file) }
+            size = from && site.data["art"]["data"][from][file]
+            img = from && "/assets/img/#{from}/#{file}.webp"
+            if !from && %w[ships aircraft].include?(set)   # no drawing: the game's model, else a photo of the real one
+              if (size = site.data["art"]["data"]["renders"]["#{r["id"]}-quarter"]) then img = "/assets/img/renders/#{r["id"]}-quarter.webp"
+              elsif (photo = site.data["photos"]["data"].find { |q| q["id"] == r["id"] }) then size, img = photo["size"], "/assets/img/photos/#{r["id"]}.webp"
+              end
+            end
             about = r[page.data["about"]] if page.data["about"]
             about = Game.date(about) if about.to_s.match?(/\A\d{4}-\d\d-\d\d\z/)
-            { "id" => r["id"], "name" => docs[r["id"]]&.data&.fetch("title", nil) || r["name"], "url" => Game.url(site, set, r["id"]), "size" => from && site.data["art"]["data"][from][file],
-              "img" => from && "/assets/img/#{from}/#{file}.webp", "about" => about, "price" => page.data["priced"] && r["price"] && (r["price"].all?(&:zero?) && r["standard_on"]&.any? ? "Comes fitted" : (Game.price(r["price"]) unless r["price"].all?(&:zero?))) }
+            { "id" => r["id"], "name" => docs[r["id"]]&.data&.fetch("title", nil) || r["name"], "url" => Game.url(site, set, r["id"]), "size" => size,
+              "img" => img, "about" => about, "price" => page.data["priced"] && r["price"] && (r["price"].all?(&:zero?) && r["standard_on"]&.any? ? "Comes fitted" : (Game.price(r["price"]) unless r["price"].all?(&:zero?))) }
           end
           { "label" => (page.data["labels"] || {})[label.to_s] || label, "items" => items }
         end

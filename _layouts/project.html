@@ -4,6 +4,7 @@ layout: default
 {% assign p = page.data_id | find_row: "projects" %}{% assign rules = site.data.rules.data %}
 <article class="entry"><h1>{{ page.title }}</h1>
 <aside class="sheet" aria-label="Facts">
+  {% for u in p.unlocks limit: 1 %}{% assign g = site.data.gear.data | where: "file", u | first %}{% assign t = site.data.torpedoes.data | where: "file", u | first %}{% assign i = site.data.items.data | where: "file", u | first %}{% if g %}{% include device.html kind="gear" id=g.id alt=g.name %}{% elsif t %}{% include pic.html kind="torpedoes" id=t.id alt=t.name %}{% elsif i %}{% include pic.html kind="items" id=i.id alt=i.name %}{% endif %}{% endfor %}
   <dl><div><dt>Officer</dt><dd>{{ p.officer | join: " or " }}</dd></div>
   <div><dt>Time</dt><dd>{{ p.days }} days</dd></div>
   <div><dt>Costs</dt><dd><span class="standing">{{ p.reputation }}</span></dd></div>
@@ -14,12 +15,18 @@ layout: default
 <div class="prose">
 {% if p.text and p.text != "" %}<blockquote>{{ p.text | paragraphs }}</blockquote>{% endif %}
 {{ content }}
-{% if p.unlocks.size > 0 or p.args.Budget or p.args.XP %}<h2>What it gives</h2>
+{% if p.unlocks.size > 0 or p.args.Budget or p.args.XP %}<h2>Result</h2>
+<p>The finished project gives:</p>
 <ul>{% for u in p.unlocks %}{% assign g = site.data.gear.data | where: "file", u | first %}{% assign t = site.data.torpedoes.data | where: "file", u | first %}{% assign i = site.data.items.data | where: "file", u | first %}<li>{% if g %}{{ g.id | ref: "upgrades" }}{% elsif t %}{{ t.id | ref: "torpedoes" }}{% elsif i %}{{ i.id | ref: "supplies" }}{% else %}{{ u }}{% endif %}</li>{% endfor %}{% if p.args.Budget %}<li><span class="cash">{{ p.args.Budget | num }}</span></li>{% endif %}{% if p.args.XP %}<li>{{ p.args.XP }} XP</li>{% endif %}</ul>{% endif %}
-{% if p.needs.size > 0 %}<h2>Needs first</h2>
+{% if p.needs.size > 0 %}<h2>Requirements</h2>
+<p>The project cannot be started until this is done:</p>
 <ul>{% for n in p.needs %}{% assign q = site.data.projects.data | where: "id", n | first %}<li>{% if q %}{{ n | ref: "projects" }}{% else %}A campaign objective{% endif %}</li>{% endfor %}</ul>{% endif %}
-{% capture next %}{% for q in site.data.projects.data %}{% if q.needs contains p.id %}<li>{{ q.id | ref: "projects" }}</li>{% endif %}{% endfor %}{% endcapture %}{% if next contains "<li>" %}<h2>Opens up</h2>
+{% capture next %}{% for q in site.data.projects.data %}{% if q.needs contains p.id %}<li>{{ q.id | ref: "projects" }}</li>{% endif %}{% endfor %}{% endcapture %}{% if next contains "<li>" %}<h2>Later projects</h2>
+<p>Finishing it makes further projects available:</p>
 <ul>{{ next }}</ul>{% endif %}
-<h2>Starting early</h2>
-<p>You can start it before its date. It then runs at {{ rules.early_project_speed | times: 100 | round }}% speed and costs 1 more reputation, plus 1 for every full year it is early.</p>
+{% assign floor = p.opens | default: "1939-09-01" %}{% assign gap = p.date | date: "%s" | plus: 0 %}{% assign from = floor | date: "%s" | plus: 0 %}{% assign gap = gap | minus: from %}{% if gap > 0 %}{% assign years = gap | divided_by: 31536000 %}{% assign slow = p.days | divided_by: rules.early_project_speed %}<h2>Starting early</h2>
+<p>A project can be started before its date. It then runs at {{ rules.early_project_speed | times: 100 | round }}% speed until it is finished, even if the date passes in the meantime, so it takes {{ slow | round }} days in place of {{ p.days }}. It also costs 1 more reputation, plus 1 for every full year left until the date. The table shows the cost by how early it is started{% if p.opens %}, counting from {{ p.opens | day }}, the first day it can be picked{% endif %}.</p>
+<table class="data"><thead><tr><th>Started</th><th class="n">Reputation</th></tr></thead><tbody><tr><td>On {{ p.date | day }} or later</td><td class="n">{{ p.reputation }}</td></tr>
+{% for y in (0..years) %}<tr><td>{% if y == 0 %}Less than a year early{% else %}{{ y }} to {{ y | plus: 1 }} years early{% endif %}</td><td class="n">{{ p.reputation | plus: 1 | plus: y }}</td></tr>
+{% endfor %}</tbody></table>{% endif %}
 </div></article>

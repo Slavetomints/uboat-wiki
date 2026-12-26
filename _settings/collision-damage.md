@@ -5,4 +5,4 @@ names: ["option", "difficulty"]
 ---
 ## Ramming
 
-Sinking a ship by ramming gives {{ "its-a-waste-of-ammo" | ref: "achievements" }}.
+With the setting turned on, ships take damage when they collide, so a U-boat can sink one by ramming it. Doing so gives the achievement {{ "its-a-waste-of-ammo" | ref: "achievements" }}.

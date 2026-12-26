@@ -1,0 +1,4 @@
+{% assign g = page.data_id | find_row: "upgrades" %}
+The accumulators are the battery that drives the [electric engines](/stations/electric-engines/) while the boat is under water. This set holds {{ g.stats.EnergyCapacityGain | times: 100 | round }}% more than the battery the boat was built with. At the same speed and with the same machines running, a full charge therefore lasts {{ g.stats.EnergyCapacityGain | times: 100 | round }}% longer. The gain is always counted from the original battery, so the sets do not add up when one replaces another.
+
+A larger battery does not make the boat faster, and the [diesel engines](/stations/diesel-engines/) need longer to fill it from empty. The time and distance for each boat and gear are in the [Battery and air calculator](/calculators/battery-and-air/).

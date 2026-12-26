@@ -4,7 +4,7 @@ data_id: "researcher"
 group: "Headquarters"
 names: ["all research"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Start a campaign before {{ n.before | day }} and finish every project below. Later starts never count.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}The campaign has to begin before {{ n.before | day }}, and every project in the table below has to be finished in it. A campaign with a later start can never earn the achievement.
 
 ## Projects that count
 
@@ -12,4 +12,4 @@ names: ["all research"]
 {% for i in n.projects %}{% assign p = i | find_row: "projects" %}<tr><td>{{ i | ref: "projects" }}</td><td class="n">{{ p.days }}</td><td class="n">{{ p.reputation }}</td><td class="n">{{ p.date | day }}</td></tr>
 {% endfor %}</tbody></table></div>
 
-Torpedo projects are not checked. The [Research planner](/calculators/research-planner/) works out dates and cost.
+Projects for torpedoes are not needed. The dates and the cost of a whole plan are worked out by the [Research planner](/calculators/research-planner/).

@@ -13,21 +13,23 @@ layout: default
 <div class="prose">
 {% if p.text and p.text != "" %}<blockquote>{{ p.text | paragraphs }}</blockquote>{% endif %}
 {{ content }}
-{% capture hol %}{% for h in site.data.holidays.data %}{% if h.ports contains p.id %}<tr><td>{{ h.name }}</td><td class="n">{{ h.days }}</td><td class="n">{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</td></tr>{% endif %}{% endfor %}{% endcapture %}{% if hol contains "<tr>" %}<h2>Holidays only from here</h2>
-<p>What each one does is on <a href="{{ '/crew/holidays/' | relative_url }}">Holidays</a>.</p>
+{% capture hol %}{% for h in site.data.holidays.data %}{% if h.ports contains p.id %}<tr><td>{{ h.id | ref: "holidays" }}</td><td class="n">{{ h.days }}</td><td class="n">{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</td></tr>{% endif %}{% endfor %}{% endcapture %}{% if hol contains "<tr>" %}<h2>Holidays</h2>
+<p>Some <a href="{{ '/crew/holidays/' | relative_url }}">holidays</a> can only be taken from certain ports. These are the ones that depend on {{ p.name | replace: "Port of ", "" }}.</p>
 <table class="data"><thead><tr><th>Holiday</th><th class="n">Days</th><th class="n">Cost</th></tr></thead><tbody>{{ hol }}</tbody></table>{% endif %}
 {% if p.raid > 0 %}<h2>Air raids</h2>
-<p>Each time you come into port the game may plan one raid, for when you get ready to leave or just after you cast off. It happens {{ p.raid | times: 100 | round }}% of the time by day and {{ p.raid | times: rules.raid_night | times: 100 | round: 1 | num }}% at night. Fog or rain stops it.</p>
+<p>Allied aircraft can raid {{ p.name | replace: "Port of ", "" }} while a U-boat is there. On each arrival the game decides whether to plan one raid, which then comes while the boat is getting ready to leave or just after it casts off. The chance is {{ p.raid | times: 100 | round }}% by day and {{ p.raid | times: rules.raid_night | times: 100 | round: 1 | num }}% at night. No raid flies in fog or rain. The table compares it with the other ports that can be raided.</p>
 <table class="data"><thead><tr><th>Port</th><th class="n">By day</th><th class="n">At night</th></tr></thead><tbody>
 {% assign raided = site.data.ports.data | sort: "raid" | reverse %}{% for r in raided %}{% if r.raid > 0 %}<tr{% if r.id == p.id %} class="this"{% endif %}><td>{% if r.id == p.id %}{{ r.name }}{% else %}{{ r.id | ref: "ports" }}{% endif %}</td><td class="n">{{ r.raid | times: 100 | round }}%</td><td class="n">{{ r.raid | times: rules.raid_night | times: 100 | round: 1 | num }}%</td></tr>
 {% endif %}{% endfor %}</tbody></table>{% endif %}
 {% assign first = true %}{% for q in site.data.projects.data %}{% if page.pens and q.id contains page.pens %}{% if first %}<h2>Submarine pens</h2>
 <table class="data"><thead><tr><th>Project</th><th>Opens</th><th class="n">Days</th><th class="n">Reputation</th></tr></thead><tbody>{% assign first = false %}{% endif %}<tr><td>{{ q.id | ref: "projects" }}{% if q.needs.size > 0 %} (second){% endif %}</td><td>{{ q.opens | day }}</td><td class="n">{{ q.days }}</td><td class="n">{{ q.reputation }}</td></tr>{% endif %}{% endfor %}{% unless first %}</tbody></table>{% endunless %}
-{% assign starts = site.data.campaigns.data | where: "port", p.id %}{% if starts.size > 0 %}<h2>Campaign starts here</h2>
+{% assign starts = site.data.campaigns.data | where: "port", p.id %}{% if starts.size > 0 %}<h2>Campaign starts</h2>
+<p>A new career can begin in this port.</p>
 <table class="data"><thead><tr><th>Start</th><th>Date</th><th>Boat</th></tr></thead><tbody>{% for c in starts %}<tr><td>{{ c.id | ref: "campaigns" }}</td><td>{{ c.date | day }}</td><td>{{ c.boat | ref: "boats" }}</td></tr>
 {% endfor %}</tbody></table>{% endif %}
 {% capture rows %}{% for o in site.data.objectives.data %}{% if o.ports contains p.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{% if o.end > "1945-05-08" %}the end of the war{% else %}{{ o.end | day }}{% endif %}</td></tr>
-{% endif %}{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<h2>Objectives from here</h2>
+{% endif %}{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<h2>Campaign objectives</h2>
+<p>These campaign objectives can be taken while the boat is based here.</p>
 <div class="scroll"><table class="data"><thead><tr><th>Objective</th><th>From</th><th>Until</th></tr></thead><tbody>
 {{ rows }}</tbody></table></div>{% endif %}
 </div></article>

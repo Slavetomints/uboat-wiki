@@ -2,6 +2,6 @@
 title: "Silent Run"
 data_id: "silent-run"
 ---
-{% assign p = page.data_id | find_row: "perks" %}{% assign d = p.does %}## In numbers
+{% assign p = page.data_id | find_row: "perks" %}{% assign d = p.does %}## Effect
 
-Crew noise is {{ d.noise | abs }}% lower while the leader is at the command station. It has no effect on engine noise. What enemies hear is on [Being found](/how-it-works/being-found/).
+The noise made by the crew is {{ d.noise | abs }}% lower while a leader with this skill is at the command station. The noise of the engines stays the same. How noise gives a U-boat away is described in [Being found](/how-it-works/being-found/).

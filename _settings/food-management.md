@@ -5,4 +5,4 @@ names: ["option", "difficulty"]
 ---
 ## Food
 
-How cooking and food stores work is on [Food](/supplies/food/).
+With food management on, the crew eats from the stores of the boat. How cooking works, how long a store lasts and what each kind of food costs is described in [Food](/supplies/food/).

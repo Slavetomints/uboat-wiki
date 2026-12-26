@@ -5,10 +5,6 @@ group: "Sinking ships"
 pic: "ships/liberty"
 names: ["named ship"]
 ---
-{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Headquarters sometimes asks you to sink one named ship. This counts when that ship sails in a group of at least {{ n.ships }}.
+{% assign n = page.data_id | find_row: "achievements" %}{% assign n = n.needs %}Headquarters sometimes orders a boat on patrol to sink one ship, which is given by name. The achievement is given when that ship sails in a group of at least {{ n.ships }} ships and is the first of the group to be sunk. If another ship of the group sinks before it, the chance is lost. The rest of the group can be attacked afterwards.
 
-## Good to know
-
-- Sink the named ship first. Sinking any other ship of that group before it loses this chance.
-- The orders come during a patrol. How often depends on the {{ "mission-types" | ref: "settings" }} setting.
-- You can sink the rest afterwards.
+How often such orders arrive depends on the setting {{ "mission-types" | ref: "settings" }}.

@@ -1,0 +1,4 @@
+{% assign rules = site.data.rules.data %}{% assign g = page.data_id | find_row: "upgrades" %}
+The conning tower shields the people who stand on it, such as the lookouts and the gunners. When something explodes nearby and the tower stands between the explosion and a person, the tower takes away part of the damage to that person. An undamaged {{ g.name }} takes away {{ g.stats.CrewProtection | times: 100 | round }}%. The share goes down in step with the condition of the tower, so at half its health the protection is {{ g.stats.CrewProtection | times: 50 | round: 1 | num }}%. A person in the open, with nothing between them and the explosion, gets no protection from it.
+
+{% if g.standard_on.size == 0 %}{{ g.name }} is an upgrade and replaces the tower the boat was built with. Its guns can be found on [Guns](/guns/).{% else %}It is the tower that the {{ g.standard_on | refs: "boats" }} is built with.{% endif %}

@@ -68,7 +68,7 @@ module Lead
   def lead_ships(x, page)
     title = page["title"]
     kind = WORDS[x["category"]] || x["category"].downcase
-    one = %w[ms-rio-de-janeiro royal-oak].include?(x["id"])
+    one = %w[admiral-hipper ms-rio-de-janeiro royal-oak].include?(x["id"])
     parts = ["#{'The ' if title.match?(/-class|class /i) && !one}#{b(title)} is #{one ? a(kind) : "a class of #{kind}"} in <i>UBOAT</i>. #{users(x, page, 'ship')}"]
     size = []
     size << "is #{n(x['length'])} m long" if x["length"].to_f.positive?
@@ -79,7 +79,7 @@ module Lead
     size << "has a crew of #{n(x['crew'])}" if x["crew"].to_i.positive?
     parts << "\n\n#{one ? 'It' : 'A ship of this class'} #{list(size)}."
     parts << " It draws #{n(x['draught'])} m of water, so a torpedo set deeper than that passes underneath." if x["draught"].to_f.positive?
-    arms = x["guns"].any? ? "It is armed with #{guns(x['guns'])}." : "It carries no guns."
+    arms = x["guns"].any? ? "It is armed with #{guns(x['guns'])}." : (x["in_traffic"] ? "It carries no guns." : "The game files list no guns for it.")
     hunt = x["upgrades"].select { |u| u["slot"] == "Hydroacoustic Device" && u["fitted"] }.map { |u| data("enemy_tech").find { |t| t["name"] == u["fitted"] || t["file"] == u["fitted"] } }.compact
     sonar = hunt.map { |t| to("enemy", t["id"]) }
     if hunt.any? && x["charges"].any? then arms += " It hunts submarines with the #{list(sonar)} and depth charges."
@@ -216,7 +216,7 @@ module Lead
   end
 
   def lead_achievements(x, page)
-    "#{b(page['title'])} is a Steam achievement in <i>UBOAT</i>."
+    "#{b(page['title'])} is a Steam achievement in <i>UBOAT</i>#{ { 'Campaign objectives' => ' that belongs to a campaign objective', 'Medals' => ' that is earned with a medal', 'Tonnage' => ' for the tonnage sunk on one assignment', 'Sinking ships' => ' for combat', 'Finishing a campaign' => ' for finishing a campaign' }[page['group']]}."
   end
 
   POINTS = { "Iron Cross" => "Iron Cross points, which come from sinking ships and completing assignments", "Iron Cross Non Combatant" => "Iron Cross points earned outside combat", "War Badge" => "war badge points, which come from patrols", "Wound Badge" => "wound badge points, which come from being injured" }.freeze
@@ -225,7 +225,7 @@ module Lead
   end
 
   def lead_perks(x, page)
-    "#{b(page['title'])} is a reward skill in <i>UBOAT</i>. #{x['who']} get it as the #{x['stage']} reward of the campaign objective #{to('objectives', x['objective'])}, and it cannot be learned in any other way."
+    "#{b(page['title'])} is a reward skill in <i>UBOAT</i>. #{x['who']} #{x['who'].start_with?("All") ? "get" : "gets"} it as the #{x['stage']} reward of the campaign objective #{to('objectives', x['objective'])}, and it cannot be learned in any other way."
   end
 
   def lead_events(x, page)
@@ -234,7 +234,7 @@ module Lead
   end
 
   def lead_holidays(x, page)
-    "#{b(page['title'])} is a holiday the crew can be sent on between patrols in <i>UBOAT</i>. It lasts #{n(x['days'])} days, #{x['price'].zero? ? 'costs nothing' : "costs #{n(x['price'])} budget"}#{x['ports'].any? ? " and can be started from #{list(x['ports'].map { |i| to('ports', i) }, 'or')}" : ''}#{x['from_start'] ? '' : '. It is not open at the start of a campaign and has to be unlocked first'}."
+    "#{b(page['title'])} is a holiday the crew can be sent on between patrols in <i>UBOAT</i>. It lasts #{n(x['days'])} days and #{x['price'].zero? ? 'costs nothing' : "costs #{n(x['price'])} budget"}#{x['ports'].any? ? ", and can be started from #{list(x['ports'].map { |i| to('ports', i) }, 'or')}" : ', and can be started from any home port except Penang'}#{x['from_start'] ? '' : '. It is not open at the start of a campaign and has to be unlocked first'}."
   end
 
   def lead_sailors(x, page)
