@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign all = site.data.torpedoes.data | where: "model", page.model %}{% assign t = all[0] %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="torpedoes" id=t.id alt=page.title %}
+  <dl><div><dt>Damage</dt><dd>{{ t.damage[0] }} to {{ t.damage[1] }}</dd></div>
+  <div><dt>Blast radius</dt><dd>{{ t.blast }} m</dd></div>
+  <div><dt>Arms after</dt><dd>{{ t.arming | num }} m</dd></div>
+  <div><dt>Stays maintained for</dt><dd>{{ t.maintained_minutes }} minutes</dd></div>
+  <div><dt>Cost, first version</dt><dd>{{ t.price | price }}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+<h2>Speed and range</h2>
+<table class="data"><thead><tr><th class="n">Speed</th><th class="n">Range</th></tr></thead><tbody>{% assign speeds = t.settings | uniq %}{% for s in speeds %}<tr><td class="n">{{ s.speed_kn }} knots</td><td class="n">{{ s.range | num }} m</td></tr>{% endfor %}</tbody></table>
+<h2>Versions</h2>
+<p>The pistol is what sets off the warhead. Angles are measured from a square hit, so 0° is straight into the side.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Cost</th><th>Project</th><th class="n">Good angle up to</th><th class="n">Bad angle from</th></tr></thead><tbody>
+{% for v in all %}<tr id="{{ v.id }}"><td>{{ v.name }}</td><td class="n">{{ v.price | price }}</td><td>{% if v.project %}{{ v.project | ref: "projects" }}{% elsif v.prototype %}None, prototype{% else %}None, from the start{% endif %}</td><td class="n">{{ v.contact_always | num }}°</td><td class="n">{{ v.contact_never | num }}°</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Between the two angles it is random: each torpedo gets its own limit when it is fired.</p>
+<h2>Duds and early explosions</h2>
+<p>On the magnetic setting a torpedo can go off too early, or fail under the ship.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Version</th><th class="n">Goes off as it arms</th><th class="n">Then, every {{ rules.magnetic_check_m }} m</th><th class="n">Fails under the ship</th></tr></thead><tbody>
+{% for v in all %}<tr><td>{{ v.name }}</td><td class="n">{{ v.magnetic_early[0] }}%</td><td class="n">{{ v.magnetic_early[1] }}%</td><td class="n">{{ v.magnetic_fail }}%</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Maintenance multiplies both early chances by {{ rules.magnetic_maintained }}. It does nothing for failures under the ship. Duds on the impact setting are on <a href="{{ '/how-it-works/torpedo-duds/' | relative_url }}">Torpedo duds</a>.</p>
+</div></article>

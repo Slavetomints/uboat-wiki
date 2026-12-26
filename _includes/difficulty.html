@@ -1,0 +1,3 @@
+{% assign e = site.data.difficulty.data | where: "id", include.id | first %}<div class="scroll"><table class="data"><thead><tr><th>{{ include.title }}</th>{% for c in e.columns %}<th class="n">{{ c }}{% if forloop.index == 2 %} (Balanced){% endif %}</th>{% endfor %}</tr></thead><tbody>
+{% for r in e.rows %}{% if r.label %}{% if include.only == nil or include.only contains r.name %}<tr><td>{{ r.label }}</td>{% for v in r.values %}<td class="n">{% if include.plain or v > 20 %}{{ v | num }}{% else %}×{{ v }}{% endif %}</td>{% endfor %}</tr>
+{% endif %}{% endif %}{% endfor %}</tbody></table></div>

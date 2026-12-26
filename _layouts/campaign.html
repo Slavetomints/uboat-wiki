@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% assign c = page.data_id | find_row: "campaigns" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="campaign-unit" id=c.id alt=c.name %}
+  <dl><div><dt>Date</dt><dd>{{ c.date | day }}</dd></div>
+  <div><dt>Boat</dt><dd>{{ c.boat | ref: "boats" }}</dd></div>
+  <div><dt>Port</dt><dd>{{ c.port | ref: "ports" }}</dd></div>
+  <div><dt>Flotilla</dt><dd>{{ c.flotilla }}</dd></div>
+  <div><dt>Budget</dt><dd><span class="cash">{{ c.budget | num }}</span></dd></div>
+  <div><dt>Difficulty shown</dt><dd>{{ c.difficulty }}</dd></div></dl>
+</aside>
+<div class="prose">
+<blockquote>{{ c.text | paragraphs }}</blockquote>
+<div class="pair">{% include pic.html kind="campaign-map" id=c.id alt="The starting port on the game's map" %}{% include pic.html kind="campaign-crew" id=c.id alt="The crew" %}</div>
+{% if c.done.size > 0 %}<h2>Projects already finished</h2>
+<ul>{% for d in c.done %}<li>{{ d | ref: "projects" }}</li>{% endfor %}</ul>{% endif %}
+<h2>Objectives open on day one</h2>
+<p>These can be started from {{ c.port | ref: "ports" }} with this boat on {{ c.date | day }}.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Objective</th><th>Closes</th></tr></thead><tbody>
+{% for o in site.data.objectives.data %}{% if o.ports contains c.port and o.start <= c.date and o.end > c.date %}{% if o.boats == nil or o.boats contains c.boat %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.end | day }}</td></tr>
+{% endif %}{% endif %}{% endfor %}</tbody></table></div>
+{{ content }}
+</div></article>

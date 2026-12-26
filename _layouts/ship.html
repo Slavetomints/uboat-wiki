@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% assign s = page.data_id | find_row: "ships" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include plate.html kind="ships" id=s.id alt=s.name %}
+  <dl><div><dt>Kind</dt><dd>{{ s.category }}</dd></div>
+  <div><dt>Speed</dt><dd>{{ s.speed_kn | num }} knots</dd></div>
+  <div><dt>Draught</dt><dd>{{ s.draught | num }} m</dd></div>
+  <div><dt>Mast height</dt><dd>{{ s.mast | num }} m</dd></div>
+  <div><dt>Length</dt><dd>{{ s.length | num }} m</dd></div>
+  <div><dt>Beam</dt><dd>{{ s.beam | num }} m</dd></div>
+  <div><dt>Tonnage</dt><dd>{% assign g = s.grt | split: " - " %}{{ g[0] | num }}{% if g[1] %} to {{ g[1] | num }}{% endif %} GRT</dd></div>
+  <div><dt>Displacement</dt><dd>{{ s.standard_t | num }} t, full {{ s.full_t | num }} t</dd></div>
+  <div><dt>Crew</dt><dd>{{ s.crew | num }}</dd></div>
+  <div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>
+  <div><dt>Pays when sunk</dt><dd><span class="cash">{{ s.reward | num }}</span></dd></div>
+  <div><dt>Iron Cross points</dt><dd>{{ s.iron_cross | num }}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% include weapons.html x=s %}
+{% include built.html x=s %}
+{% if s.named.size > 0 %}<h2>Ship names</h2>
+<p>The game has {% assign total = 0 %}{% for n in s.named %}{% assign total = total | plus: n.count %}{% endfor %}{{ total | num }} named ships of this class.</p>
+{% for n in s.named %}<details class="fold"><summary>{{ n.country }} ({{ n.count }})</summary><p>{% if n.ships %}{{ n.ships | join: ", " }}.{% else %}Too many to list.{% endif %}</p></details>{% endfor %}{% endif %}
+</div></article>

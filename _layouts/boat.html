@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% assign b = page.data_id | find_row: "boats" %}{% if b.screen %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="boats" id=b.id alt=b.name %}
+  <dl>{% assign rows = "Displacement,Power,Speed,Range,Test depth,Length,Beam,Draught,Tubes,Torpedoes,Deck gun" | split: "," %}{% for r in rows %}{% if b.screen[r] %}<div><dt>{{ r }}</dt><dd>{{ b.screen[r] | replace: ",", "." }}</dd></div>{% endif %}{% endfor %}
+  <div><dt>Hull fails below</dt><dd>{{ b.crush | num }} meters</dd></div>
+  <div><dt>Diesels</dt><dd>{{ b.diesels | replace: " x ", " × " }}</dd></div><div><dt>Motors</dt><dd>{{ b.motors | replace: " x ", " × " }}</dd></div>
+  <div><dt>Conning tower</dt><dd>{{ b.tower }}</dd></div></dl>
+</aside>
+<div class="prose">
+<p>The size and speed figures are the ones on the game's own boat screen.</p>
+<h2>Depth</h2>
+{% depth_gauge page.data_id %}
+<p>Below {{ b.crush | num }} m a {{ rules.crush_seconds }} second countdown starts. A boat still below {{ b.crush | num }} m at the end of it is destroyed. Coming back up stops the countdown.</p>
+{% depth_scale page.data_id %}
+<h2>Getting one</h2>
+{% assign prev = nil %}{% for x in site.data.boats.data %}{% if x.id == b.id %}{% break %}{% endif %}{% assign prev = x %}{% endfor %}
+<p>{% if prev %}Unlocking it takes 1 boat upgrade point, and the {{ prev.id | ref: "boats" }} has to be unlocked first.{% else %}Unlocking it takes 1 boat upgrade point.{% endif %} The first change to a boat you just unlocked is free. Every later change of boat costs {{ rules.boat_change_price | num }}.</p>
+<p>These objectives give a boat upgrade point.</p>
+<ul>{% for o in site.data.objectives.data %}{% if o.silver contains "1 Ship Upgrade" or o.bronze contains "1 Ship Upgrade" or o.gold contains "1 Ship Upgrade" %}<li>{{ o.id | ref: "objectives" }}</li>{% endif %}{% endfor %}</ul>
+{% assign starts = site.data.campaigns.data | where: "boat", b.id %}{% if starts.size > 0 %}<p>These campaign starts begin with it.</p>
+<table class="data"><thead><tr><th>Start</th><th>Date</th><th>Port</th><th class="n">Budget</th></tr></thead><tbody>
+{% for c in starts %}<tr><td>{{ c.id | ref: "campaigns" }}</td><td>{{ c.date | day }}</td><td>{{ c.port | ref: "ports" }}</td><td class="n">{{ c.budget | num }}</td></tr>
+{% endfor %}</tbody></table>{% endif %}
+<h2>Upgrades</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Upgrade</th><th>Kind</th><th class="n">Cost</th><th>Research date</th></tr></thead><tbody>
+{% for g in site.data.gear.data %}{% if g.boats contains b.id %}<tr><td>{{ g.id | ref: "upgrades" }}</td><td>{{ g.kind }}</td><td class="n">{% if g.standard_on contains b.id %}Fitted{% else %}{{ g.price | price }}{% endif %}</td><td>{% if g.project %}{% assign p = g.project | find_row: "projects" %}<a href="{{ '/headquarters/#' | append: p.id | relative_url }}">{{ p.date | day }}</a>{% endif %}</td></tr>
+{% endif %}{% endfor %}</tbody></table></div>
+{{ content }}
+</div></article>{% else %}
+<article class="entry wide"><h1>{{ page.title }}</h1><div class="prose">
+<p class="note">The {{ b.name }} comes with a DLC, <a href="{{ site.dlc_url }}">UBOAT - Type IX: Distant Coasts</a>. This wiki does not have the DLC's files yet, so its stats are missing here.</p>
+{{ content }}
+<h2>Objectives it can take</h2>
+<p>These campaign objectives in the main game list it as a boat they accept.</p>
+<table class="data"><thead><tr><th>Objective</th><th>From</th><th>Until</th></tr></thead><tbody>
+{% for o in site.data.objectives.data %}{% if o.boats contains b.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{{ o.end | day }}</td></tr>
+{% endif %}{% endfor %}</tbody></table></div></article>{% endif %}

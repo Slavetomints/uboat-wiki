@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign s = page.data_id | find_row: "aircraft" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="aircraft" id=s.id alt=s.name %}
+  <dl><div><dt>Speed</dt><dd>{{ s.speed_kn | num }} knots, {{ s.speed_kmh | num }} km/h</dd></div>
+  <div><dt>Range</dt><dd>{{ s.range_km | num }} km</dd></div>
+  {% if s.crew > 0 %}<div><dt>Crew</dt><dd>{{ s.crew }}</dd></div>{% endif %}
+  <div><dt>Pays when shot down</dt><dd><span class="cash">{{ s.reward | num }}</span></dd></div>
+  <div><dt>Iron Cross points</dt><dd>{{ s.iron_cross | num }}</dd></div></dl>
+</aside>
+<div class="prose">
+{{ content }}
+{% include weapons.html x=s %}
+{% capture rows %}{% for r in site.data.enemy_tech.data %}{% if r.kind == "Aircraft radar" %}{% for i in r.issued %}{% for b in s.built %}{% if b.name == i.country %}<tr><td>{{ r.id | ref: "enemy" }}</td><td>{{ i.country }}</td><td>{{ i.date | day }}</td><td class="n">{{ r.radar_range | divided_by: 1000 | num }} km</td><td>{{ r.heard_by | refs: "upgrades" }}</td></tr>
+{% endif %}{% endfor %}{% endfor %}{% endif %}{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<h2>Radar</h2>
+<p>These sets reach the navies that fly it. The date is when the first ones arrive.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Radar</th><th>Country</th><th>From</th><th class="n">Range</th><th>Detectors that hear it</th></tr></thead><tbody>
+{{ rows }}</tbody></table></div>{% endif %}
+{% include built.html x=s %}
+</div></article>

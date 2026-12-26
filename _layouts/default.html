@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{ page.seo_title | escape }}</title>
+<meta name="description" content="{{ page.seo_description | escape }}">
+{% if page.sitemap == false %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+<meta name="theme-color" content="#23241d">
+<link rel="preload" href="{{ '/assets/fonts/frank-ruhl-libre.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<script src="{{ '/assets/site.js' | relative_url }}" data-base="{{ '/' | relative_url }}" data-index="{{ '/search.json' | relative_url }}" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.seo_title | escape }}">
+<meta property="og:description" content="{{ page.seo_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+{% if page.seo_image %}<meta property="og:image" content="{{ page.seo_image | absolute_url }}">
+{% endif %}<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ page.json_ld }}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+{% assign part = page.url | split: "/" %}{% assign scene = part[1] | default: "home" %}{% unless site.data.art.data.scenes[scene] %}{% assign scene = "home" %}{% endunless %}
+{% assign looks = "home:62,u-boats:45,torpedoes:45,supplies:50,ships:55,compare:22,enemy-equipment:28,aircraft:50,ports:48,campaigns:45,objectives:45,crew:40" | split: "," %}<div class="scene" aria-hidden="true"{% for l in looks %}{% assign l = l | split: ":" %}{% if l[0] == scene %} style="--look:{{ l[1] }}%"{% endif %}{% endfor %}><img src="{{ '/assets/img/scenes/' | append: scene | append: '.webp' | relative_url }}" alt="" width="1920" height="1080" fetchpriority="high"></div>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">UBOAT Wiki</a>
+  <form class="search" role="search" action="{{ '/search/' | relative_url }}">
+    <input type="search" id="q" placeholder="Search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <ul id="hits" role="listbox" aria-label="Pages" hidden></ul>
+  </form>
+  <details class="pages"><summary class="btn">Menu</summary><nav aria-label="Menu">{% include tabs.html %}</nav></details>
+</div></header>
+<div class="wrap shell">
+<nav class="tabs" aria-label="Main">{% include tabs.html %}</nav>
+<main id="content" class="window">
+{% if page.crumbs.size > 1 %}<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / {% for c in page.crumbs %}{% if forloop.last %}<span aria-current="page">{{ c[0] }}</span>{% else %}<a href="{{ c[1] | relative_url }}">{{ c[0] }}</a> / {% endif %}{% endfor %}</nav>{% endif %}
+<!--body-->{{ content }}<!--/body-->
+<!--sources-->
+{% unless page.bare %}<div class="folds"><!--navbox--><!--links--><details class="fold"><summary>Cite this page</summary><p>"{{ page.title | escape }}". UBOAT Wiki.{% if page.changed %} Last edited {{ page.changed | date: "%-d %B %Y" }}.{% endif %} Game build {{ site.game_build }}. {{ page.url | absolute_url }}</p></details></div>
+<div class="fix">{% if page.changed %}<span>Last edited {{ page.changed | date: "%-d %B %Y" }}</span> <a href="{{ site.repo_url }}/commits/main/{{ page.path }}">Page history</a> {% endif %}{% include report.html %} <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Edit this page's text</a></div>{% endunless %}
+</main>
+</div>
+<footer class="foot"><div class="wrap">
+  <p><strong>This is an unofficial fan wiki.</strong> It is not affiliated with, endorsed by or run by Deep Water Studio. UBOAT, its name and its artwork belong to them.</p>
+  <p class="links"><a href="{{ site.studio_url }}">Deep Water Studio's UBOAT page on Steam</a> <a href="{{ '/about/' | relative_url }}">About</a> <a href="{{ '/versions/' | relative_url }}">Game versions</a> <a href="{{ '/sitemap/' | relative_url }}">Site map</a></p>
+  <p>Stats are from game build {{ site.game_build }}.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<h2>Weapons and equipment</h2>
+{% capture rows %}{% for g in include.x.guns %}<tr><td>{{ g.name }}</td><td class="n">{{ g.count }}</td></tr>
+{% endfor %}{% for u in include.x.upgrades %}{% if u.fitted %}<tr><td>{{ u.fitted }}</td><td class="n">1</td></tr>
+{% endif %}{% endfor %}{% for c in include.x.charges %}<tr><td>{{ c.load | default: c.slot }}</td><td class="n"></td></tr>
+{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<table class="data"><thead><tr><th>Fitted</th><th class="n">Number</th></tr></thead><tbody>
+{{ rows }}</tbody></table>{% endif %}
+{% assign open = include.x.upgrades | where_exp: "u", "u.fitted == nil" | where_exp: "u", "u.slot != 'Antenna'" | map: "slot" | uniq %}{% if open.size > 0 %}<p>It {% if rows contains "<tr>" %}also {% endif %}has room for these, and gets them as its navy receives them: {{ open | join: ", " | downcase | replace: "hydroacoustic device", "sonar" }}.</p>{% elsif rows contains "<tr>" %}{% else %}<p>None.</p>{% endif %}

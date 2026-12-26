@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign p = page.data_id | find_row: "ports" %}{% assign rules = site.data.rules.data %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  <dl><div><dt>At the start of the war</dt><dd>{{ p.country }}</dd></div>
+  {% for o in p.owners %}<div><dt>From {{ o.date | day }}</dt><dd>{{ o.country }}</dd></div>{% endfor %}
+  {% if p.raid > 0 %}<div><dt>Air raid chance</dt><dd>{{ p.raid | times: 100 | round }}%</dd></div>{% endif %}
+  <div><dt>Position</dt><dd>{% if p.lat < 0 %}{{ p.lat | abs | round: 2 }}° S{% else %}{{ p.lat | round: 2 }}° N{% endif %}, {% if p.lon < 0 %}{{ p.lon | abs | round: 2 }}° W{% else %}{{ p.lon | round: 2 }}° E{% endif %}</dd></div></dl>
+</aside>
+<div class="prose">
+<blockquote>{{ p.text | paragraphs }}</blockquote>
+{{ content }}
+{% capture hol %}{% for h in site.data.holidays.data %}{% if h.ports contains p.id %}<tr><td>{{ h.name }}</td><td class="n">{{ h.days }}</td><td class="n">{% if h.price == 0 %}Free{% else %}<span class="cash">{{ h.price | num }}</span>{% endif %}</td></tr>{% endif %}{% endfor %}{% endcapture %}{% if hol contains "<tr>" %}<h2>Holidays only from here</h2>
+<p>What each one does is on <a href="{{ '/crew/holidays/' | relative_url }}">Holidays</a>.</p>
+<table class="data"><thead><tr><th>Holiday</th><th class="n">Days</th><th class="n">Cost</th></tr></thead><tbody>{{ hol }}</tbody></table>{% endif %}
+{% if p.raid > 0 %}<h2>Air raids</h2>
+<p>Each time you come into port the game may plan one raid, for when you get ready to leave or just after you cast off. It happens {{ p.raid | times: 100 | round }}% of the time by day and {{ p.raid | times: rules.raid_night | times: 100 | round: 1 | num }}% at night. Fog or rain stops it.</p>
+<table class="data"><thead><tr><th>Port</th><th class="n">By day</th><th class="n">At night</th></tr></thead><tbody>
+{% assign raided = site.data.ports.data | sort: "raid" | reverse %}{% for r in raided %}{% if r.raid > 0 %}<tr{% if r.id == p.id %} class="this"{% endif %}><td>{% if r.id == p.id %}{{ r.name }}{% else %}{{ r.id | ref: "ports" }}{% endif %}</td><td class="n">{{ r.raid | times: 100 | round }}%</td><td class="n">{{ r.raid | times: rules.raid_night | times: 100 | round: 1 | num }}%</td></tr>
+{% endif %}{% endfor %}</tbody></table>{% endif %}
+{% assign first = true %}{% for q in site.data.projects.data %}{% if page.pens and q.id contains page.pens %}{% if first %}<h2>Submarine pens</h2>
+<table class="data"><thead><tr><th>Project</th><th>Opens</th><th class="n">Days</th><th class="n">Reputation</th></tr></thead><tbody>{% assign first = false %}{% endif %}<tr><td>{{ q.id | ref: "projects" }}{% if q.needs.size > 0 %} (second){% endif %}</td><td>{{ q.opens | day }}</td><td class="n">{{ q.days }}</td><td class="n">{{ q.reputation }}</td></tr>{% endif %}{% endfor %}{% unless first %}</tbody></table>{% endunless %}
+{% assign starts = site.data.campaigns.data | where: "port", p.id %}{% if starts.size > 0 %}<h2>Campaign starts here</h2>
+<table class="data"><thead><tr><th>Start</th><th>Date</th><th>Boat</th></tr></thead><tbody>{% for c in starts %}<tr><td>{{ c.id | ref: "campaigns" }}</td><td>{{ c.date | day }}</td><td>{{ c.boat | ref: "boats" }}</td></tr>
+{% endfor %}</tbody></table>{% endif %}
+{% capture rows %}{% for o in site.data.objectives.data %}{% if o.ports contains p.id %}<tr><td>{{ o.id | ref: "objectives" }}</td><td>{{ o.start | day }}</td><td>{{ o.end | day }}</td></tr>
+{% endif %}{% endfor %}{% endcapture %}{% if rows contains "<tr>" %}<h2>Objectives from here</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Objective</th><th>From</th><th>Until</th></tr></thead><tbody>
+{{ rows }}</tbody></table></div>{% endif %}
+</div></article>

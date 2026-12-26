@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% assign i = page.data_id | find_row: "supplies" %}
+<article class="entry"><h1>{{ page.title }}</h1>
+<aside class="sheet" aria-label="Facts">
+  {% include pic.html kind="items" id=i.id alt=i.name %}
+  <dl><div><dt>Cost</dt><dd>{{ i.price | price }}</dd></div><div><dt>Fits in one slot</dt><dd>{{ i.stack | num }}</dd></div></dl>
+</aside>
+<div class="prose">
+<blockquote>{{ i.text | paragraphs }}</blockquote>
+{{ content }}
+</div></article>

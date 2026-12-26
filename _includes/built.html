@@ -1,0 +1,4 @@
+{% if include.x.built.size > 0 %}<h2>Who has it</h2>
+<table class="data"><thead><tr><th>Country</th><th>From</th><th class="n">First batch</th><th class="n">New each month</th></tr></thead><tbody>
+{% for b in include.x.built %}<tr><td>{{ b.name }}</td><td>{{ b.date | day }}</td><td class="n">{{ b.count }}</td><td class="n">{{ b.month }}</td></tr>
+{% endfor %}</tbody></table>{% endif %}
