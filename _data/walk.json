@@ -1,0 +1,10 @@
+{
+ "game_build": "24913406",
+ "data": {
+  "guard_km": 40,
+  "dive_m": 600,
+  "diver_xp": 50,
+  "strait_km": 30,
+  "strait_far_km": 60
+ }
+}
