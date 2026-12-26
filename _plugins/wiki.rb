@@ -29,7 +29,7 @@ class Wiki < Jekyll::Generator
     base = @site.config["baseurl"].to_s
     list = @docs.reject { |d| d.data["sitemap"] == false || d.url == "/" }.map do |d|
       kind = d.respond_to?(:collection) ? KINDS.fetch(d.collection.label) : d.data["layout"] == "category" ? "Category" : SITE.include?(d.url) ? "Site" : "Page"
-      { "t" => d.data["title"], "k" => kind, "u" => base + d.url, "a" => d.data["names"], "d" => summary(d), "i" => d.data["seo_image"] && base + d.data["seo_image"] }.compact
+      { "t" => d.data["title"], "k" => kind, "u" => base + d.url, "a" => names(d), "d" => summary(d), "i" => d.data["seo_image"] && base + d.data["seo_image"] }.compact
     end
     list
   end
@@ -53,6 +53,13 @@ class Wiki < Jekyll::Generator
   end
 
   # First line for link previews, without the words that are only there for search engines
+  # YAML turns a bare ON or 88 into something that is not text, and the search script then stops
+  def names(d)
+    bad = Array(d.data["names"]).reject { |n| n.is_a?(String) }
+    raise "#{d.relative_path}: put quotes around #{bad.join(', ')} in names" if bad.any?
+    d.data["names"]
+  end
+
   def summary(doc)
     text = doc.data["seo_description"].to_s.sub(/\A#{Regexp.escape(doc.data['title'].to_s)}(?: \(([^)]*)\))? in UBOAT[,:]?\s*/) { $1 ? "#{$1.capitalize}, " : "" }
     text.empty? ? text : "#{text[0].upcase}#{text[1..]}"

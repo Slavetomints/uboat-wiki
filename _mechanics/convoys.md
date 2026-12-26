@@ -1,6 +1,6 @@
 ---
 title: Convoys
-names: [convoy routes, convoy size, escorts, HX, SC, ON, PQ, tonnage]
+names: [convoy routes, convoy size, escorts, HX, SC, "ON", PQ, tonnage]
 description: "Every convoy route in UBOAT with its ports and dates, how many merchant ships and escorts sail in it, and what the convoy size setting changes."
 sources: { Lead: [text, data], Make-up: [data, code, sums], Size of convoys: [data, code, sums], Routes: [data], Departures: [data, code], Speed and course: [data, code] }
 ---

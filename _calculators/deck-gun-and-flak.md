@@ -4,7 +4,7 @@ order: 9
 calc: guns
 uses: [guns, ships]
 gives: Shells and time it takes to sink a ship or bring down an aircraft
-names: [deck gun calculator, shells to sink, flak, anti-aircraft, 88]
+names: [deck gun calculator, shells to sink, flak, anti-aircraft, "88"]
 description: "UBOAT deck gun and flak calculator: how many 8.8 cm shells sink each ship, how long that takes, and how many 2 cm hits bring down each aircraft."
 sources: { Ships: [data, code, sums], Aircraft: [data, code, sums] }
 ---
