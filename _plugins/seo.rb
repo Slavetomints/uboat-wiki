@@ -97,7 +97,7 @@ class Seo < Jekyll::Generator
   end
 
   def graph(doc, home)
-    base = @site.config["url"].to_s
+    base = @site.config["url"].to_s + @site.config["baseurl"].to_s
     game = { "@type" => "VideoGame", "@id" => "#{base}/#game", "name" => GAME, "url" => @site.config["steam_url"], "gamePlatform" => "PC", "genre" => "Submarine simulator", "author" => { "@type" => "Organization", "name" => "Deep Water Studio" } }
     page = { "@type" => "WebPage", "url" => "#{base}#{doc.url}", "name" => doc.data["title"], "description" => doc.data["seo_description"], "inLanguage" => "en", "about" => { "@id" => "#{base}/#game" } }
     page["dateModified"] = doc.data["changed"] if doc.data["changed"]
